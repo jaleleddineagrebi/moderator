@@ -1,6 +1,6 @@
 {
   "voice": "en-US-AvaMultilingualNeural",
-  "duration": 36.900068,
+  "duration": 37.662086,
   "scenes": [
     {
       "scene": "scene_01",
@@ -42,497 +42,509 @@
     {
       "scene": "scene_02",
       "start": 2.514,
-      "end": 7.818,
+      "end": 8.298,
       "words": [
         {
-          "start": 2.617,
-          "end": 2.743,
+          "start": 2.594,
+          "end": 2.709,
           "text": "Do"
         },
         {
-          "start": 2.755,
-          "end": 2.847,
+          "start": 2.72,
+          "end": 2.812,
           "text": "it"
         },
         {
-          "start": 2.847,
-          "end": 3.466,
+          "start": 2.824,
+          "end": 3.397,
           "text": "back-to-back"
         },
         {
-          "start": 3.672,
-          "end": 3.821,
+          "start": 3.512,
+          "end": 3.672,
           "text": "as"
         },
         {
-          "start": 3.833,
-          "end": 4.119,
+          "start": 3.672,
+          "end": 4.097,
           "text": "fast"
         },
         {
-          "start": 4.131,
-          "end": 4.2,
+          "start": 4.108,
+          "end": 4.188,
           "text": "as"
         },
         {
-          "start": 4.211,
-          "end": 4.303,
-          "text": "you"
+          "start": 4.2,
+          "end": 4.498,
+          "text": "humanly"
         },
         {
-          "start": 4.314,
-          "end": 4.647,
-          "text": "can"
+          "start": 4.509,
+          "end": 5.048,
+          "text": "possible"
         },
         {
-          "start": 4.98,
-          "end": 5.278,
-          "text": "Notice"
-        },
-        {
-          "start": 5.278,
-          "end": 5.37,
-          "text": "how"
-        },
-        {
-          "start": 5.37,
+          "start": 5.392,
           "end": 5.496,
-          "text": "your"
+          "text": "Your"
         },
         {
           "start": 5.507,
-          "end": 5.874,
+          "end": 5.897,
           "text": "throat"
         },
         {
-          "start": 5.931,
-          "end": 6.402,
-          "text": "instantly"
-        },
-        {
-          "start": 6.402,
-          "end": 6.746,
+          "start": 5.908,
+          "end": 6.241,
           "text": "starts"
         },
         {
-          "start": 6.757,
-          "end": 7.044,
+          "start": 6.241,
+          "end": 6.539,
           "text": "fighting"
         },
         {
-          "start": 7.055,
-          "end": 7.491,
+          "start": 6.551,
+          "end": 6.849,
           "text": "back"
+        },
+        {
+          "start": 6.952,
+          "end": 7.296,
+          "text": "almost"
+        },
+        {
+          "start": 7.353,
+          "end": 7.973,
+          "text": "immediately"
         }
       ]
     },
     {
       "scene": "scene_03",
-      "start": 7.908,
-      "end": 13.116,
+      "start": 8.388,
+      "end": 13.596,
       "words": [
         {
-          "start": 7.977,
-          "end": 8.091,
+          "start": 8.468,
+          "end": 8.583,
           "text": "By"
         },
         {
-          "start": 8.103,
-          "end": 8.55,
-          "text": "swallow"
+          "start": 8.594,
+          "end": 8.698,
+          "text": "the"
         },
         {
-          "start": 8.562,
-          "end": 8.871,
-          "text": "three"
+          "start": 8.709,
+          "end": 9.168,
+          "text": "third"
         },
         {
-          "start": 8.883,
-          "end": 9.032,
+          "start": 9.179,
+          "end": 9.351,
           "text": "or"
         },
         {
-          "start": 9.043,
-          "end": 9.399,
-          "text": "four"
+          "start": 9.363,
+          "end": 9.626,
+          "text": "fourth"
         },
         {
-          "start": 9.823,
-          "end": 9.926,
+          "start": 9.627,
+          "end": 10.039,
+          "text": "attempt"
+        },
+        {
+          "start": 10.246,
+          "end": 10.338,
           "text": "your"
         },
         {
-          "start": 9.938,
-          "end": 10.225,
-          "text": "throat"
-        },
-        {
-          "start": 10.236,
-          "end": 10.695,
+          "start": 10.338,
+          "end": 10.785,
           "text": "muscles"
         },
         {
-          "start": 10.706,
-          "end": 11.199,
-          "text": "completely"
+          "start": 10.796,
+          "end": 11.152,
+          "text": "physically"
         },
         {
-          "start": 11.211,
-          "end": 11.75,
-          "text": "freeze"
+          "start": 11.163,
+          "end": 11.416,
+          "text": "lock"
         },
         {
-          "start": 11.761,
-          "end": 11.887,
+          "start": 11.427,
+          "end": 11.656,
+          "text": "up"
+        },
+        {
+          "start": 11.771,
+          "end": 11.909,
           "text": "and"
         },
         {
-          "start": 11.899,
-          "end": 12.289,
+          "start": 11.909,
+          "end": 12.299,
+          "text": "simply"
+        },
+        {
+          "start": 12.31,
+          "end": 12.7,
           "text": "refuse"
         },
         {
-          "start": 12.289,
-          "end": 12.369,
+          "start": 12.711,
+          "end": 12.78,
           "text": "to"
         },
         {
-          "start": 12.38,
-          "end": 12.793,
+          "start": 12.792,
+          "end": 13.25,
           "text": "move"
         }
       ]
     },
     {
       "scene": "scene_04",
-      "start": 13.206,
-      "end": 17.31,
+      "start": 13.686,
+      "end": 17.862,
       "words": [
         {
-          "start": 13.332,
-          "end": 13.688,
-          "text": "Here"
+          "start": 13.755,
+          "end": 13.847,
+          "text": "But"
         },
         {
-          "start": 13.802,
-          "end": 14.02,
+          "start": 13.858,
+          "end": 14.11,
+          "text": "here"
+        },
+        {
+          "start": 14.122,
+          "end": 14.282,
           "text": "is"
         },
         {
-          "start": 14.032,
-          "end": 14.135,
+          "start": 14.294,
+          "end": 14.397,
           "text": "the"
         },
         {
-          "start": 14.146,
-          "end": 14.605,
+          "start": 14.408,
+          "end": 14.913,
           "text": "creepy"
         },
         {
-          "start": 14.617,
-          "end": 15.259,
+          "start": 14.925,
+          "end": 15.521,
           "text": "biological"
         },
         {
-          "start": 15.259,
-          "end": 15.649,
+          "start": 15.532,
+          "end": 15.83,
           "text": "reason"
         },
         {
-          "start": 15.878,
-          "end": 15.97,
+          "start": 15.842,
+          "end": 15.957,
           "text": "your"
         },
         {
-          "start": 15.981,
-          "end": 16.348,
-          "text": "hardware"
+          "start": 15.968,
+          "end": 16.347,
+          "text": "brain"
         },
         {
-          "start": 16.36,
-          "end": 16.967,
+          "start": 16.53,
+          "end": 16.851,
+          "text": "actually"
+        },
+        {
+          "start": 16.851,
+          "end": 17.528,
           "text": "crashes"
         }
       ]
     },
     {
       "scene": "scene_05",
-      "start": 17.4,
-      "end": 25.008,
+      "start": 17.952,
+      "end": 24.408,
       "words": [
         {
-          "start": 17.48,
-          "end": 17.629,
+          "start": 18.021,
+          "end": 18.147,
           "text": "Your"
         },
         {
-          "start": 17.641,
-          "end": 18.226,
+          "start": 18.147,
+          "end": 18.801,
           "text": "brainstem"
         },
         {
-          "start": 18.237,
-          "end": 18.65,
-          "text": "requires"
+          "start": 18.915,
+          "end": 19.133,
+          "text": "needs"
         },
         {
-          "start": 18.661,
-          "end": 18.73,
+          "start": 19.145,
+          "end": 19.213,
           "text": "a"
         },
         {
-          "start": 18.742,
-          "end": 19.212,
-          "text": "physical"
+          "start": 19.225,
+          "end": 19.592,
+          "text": "liquid"
         },
         {
-          "start": 19.223,
-          "end": 19.556,
+          "start": 19.603,
+          "end": 20.051,
           "text": "bolus"
         },
         {
-          "start": 19.556,
-          "end": 19.625,
-          "text": "of"
-        },
-        {
-          "start": 19.636,
-          "end": 20.152,
-          "text": "saliva"
-        },
-        {
-          "start": 20.164,
-          "end": 20.29,
+          "start": 20.051,
+          "end": 20.165,
           "text": "to"
         },
         {
-          "start": 20.301,
-          "end": 20.737,
+          "start": 20.177,
+          "end": 20.578,
           "text": "reset"
         },
         {
-          "start": 20.737,
-          "end": 21.242,
-          "text": "pharyngeal"
+          "start": 20.59,
+          "end": 20.658,
+          "text": "the"
         },
         {
-          "start": 21.253,
-          "end": 22.033,
-          "text": "peristalsis"
+          "start": 20.67,
+          "end": 21.071,
+          "text": "swallow"
         },
         {
-          "start": 22.423,
-          "end": 22.87,
+          "start": 21.083,
+          "end": 21.61,
+          "text": "reflex"
+        },
+        {
+          "start": 21.863,
+          "end": 22.264,
           "text": "creating"
         },
         {
-          "start": 22.882,
-          "end": 22.939,
-          "text": "an"
+          "start": 22.275,
+          "end": 22.321,
+          "text": "a"
         },
         {
-          "start": 22.95,
-          "end": 23.593,
-          "text": "involuntary"
+          "start": 22.321,
+          "end": 22.986,
+          "text": "mandatory"
         },
         {
-          "start": 23.604,
-          "end": 24.177,
+          "start": 22.998,
+          "end": 23.56,
           "text": "refractory"
         },
         {
-          "start": 24.189,
-          "end": 24.682,
+          "start": 23.571,
+          "end": 24.064,
           "text": "period"
         }
       ]
     },
     {
       "scene": "scene_06",
-      "start": 25.098,
-      "end": 31.194,
+      "start": 24.498,
+      "end": 30.834,
       "words": [
         {
-          "start": 25.178,
-          "end": 25.476,
+          "start": 24.578,
+          "end": 24.854,
           "text": "Without"
         },
         {
-          "start": 25.488,
-          "end": 25.832,
-          "text": "liquid"
+          "start": 24.865,
+          "end": 25.163,
+          "text": "enough"
         },
         {
-          "start": 26.222,
-          "end": 26.325,
-          "text": "your"
+          "start": 25.163,
+          "end": 25.702,
+          "text": "saliva"
         },
         {
-          "start": 26.337,
-          "end": 26.681,
-          "text": "nervous"
+          "start": 26.161,
+          "end": 26.574,
+          "text": "sensory"
         },
         {
-          "start": 26.692,
-          "end": 27.082,
-          "text": "system"
+          "start": 26.585,
+          "end": 27.147,
+          "text": "receptors"
         },
         {
-          "start": 27.093,
-          "end": 27.598,
-          "text": "slams"
+          "start": 27.159,
+          "end": 27.422,
+          "text": "can't"
         },
         {
-          "start": 27.609,
-          "end": 27.701,
+          "start": 27.422,
+          "end": 27.686,
+          "text": "trigger"
+        },
+        {
+          "start": 27.698,
+          "end": 27.766,
           "text": "the"
         },
         {
-          "start": 27.713,
-          "end": 27.965,
-          "text": "throat"
+          "start": 27.778,
+          "end": 28.34,
+          "text": "reflex"
         },
         {
-          "start": 27.965,
-          "end": 28.252,
-          "text": "shut"
+          "start": 28.592,
+          "end": 28.936,
+          "text": "pausing"
         },
         {
-          "start": 28.263,
-          "end": 28.343,
+          "start": 28.948,
+          "end": 29.005,
+          "text": "the"
+        },
+        {
+          "start": 29.016,
+          "end": 29.555,
+          "text": "muscles"
+        },
+        {
+          "start": 29.555,
+          "end": 29.636,
           "text": "to"
         },
         {
-          "start": 28.355,
-          "end": 28.71,
-          "text": "protect"
+          "start": 29.647,
+          "end": 29.98,
+          "text": "prevent"
         },
         {
-          "start": 28.722,
-          "end": 28.814,
-          "text": "your"
-        },
-        {
-          "start": 28.825,
-          "end": 29.158,
-          "text": "lungs"
-        },
-        {
-          "start": 29.169,
-          "end": 29.33,
-          "text": "from"
-        },
-        {
-          "start": 29.341,
-          "end": 29.96,
-          "text": "collapsing"
-        },
-        {
-          "start": 29.972,
-          "end": 30.144,
-          "text": "under"
-        },
-        {
-          "start": 30.144,
-          "end": 30.327,
-          "text": "dry"
-        },
-        {
-          "start": 30.339,
-          "end": 30.855,
-          "text": "suction"
+          "start": 29.991,
+          "end": 30.496,
+          "text": "choking"
         }
       ]
     },
     {
       "scene": "scene_07",
-      "start": 31.284,
-      "end": 36.9,
+      "start": 30.924,
+      "end": 35.7,
       "words": [
         {
-          "start": 31.353,
-          "end": 31.846,
+          "start": 30.993,
+          "end": 31.509,
           "text": "Subscribe"
         },
         {
-          "start": 31.857,
-          "end": 32.006,
+          "start": 31.509,
+          "end": 31.647,
           "text": "for"
         },
         {
-          "start": 32.018,
-          "end": 32.27,
+          "start": 31.658,
+          "end": 31.945,
           "text": "daily"
         },
         {
-          "start": 32.27,
-          "end": 32.511,
+          "start": 31.956,
+          "end": 32.197,
           "text": "body"
         },
         {
-          "start": 32.523,
-          "end": 32.981,
+          "start": 32.208,
+          "end": 32.633,
           "text": "hacks"
         },
         {
-          "start": 33.13,
-          "end": 33.497,
+          "start": 32.69,
+          "end": 32.862,
+          "text": "and"
+        },
+        {
+          "start": 32.862,
+          "end": 33.344,
           "text": "comment"
         },
         {
-          "start": 33.509,
-          "end": 33.566,
-          "text": "the"
+          "start": 33.355,
+          "end": 33.562,
+          "text": "which"
         },
         {
-          "start": 33.566,
-          "end": 33.945,
-          "text": "exact"
-        },
-        {
-          "start": 33.945,
-          "end": 34.151,
+          "start": 33.573,
+          "end": 33.837,
           "text": "number"
         },
         {
-          "start": 34.162,
-          "end": 34.266,
+          "start": 33.848,
+          "end": 33.951,
           "text": "your"
         },
         {
-          "start": 34.277,
-          "end": 34.552,
+          "start": 33.963,
+          "end": 34.25,
           "text": "throat"
         },
         {
-          "start": 34.564,
-          "end": 34.862,
+          "start": 34.261,
+          "end": 34.536,
           "text": "froze"
         },
         {
-          "start": 34.873,
-          "end": 35.137,
+          "start": 34.548,
+          "end": 34.846,
           "text": "on"
         },
         {
-          "start": 35.504,
-          "end": 35.676,
+          "start": 35.098,
+          "end": 35.385,
           "text": "then"
+        }
+      ]
+    },
+    {
+      "scene": "scene_08",
+      "start": 35.79,
+      "end": 37.662,
+      "words": [
+        {
+          "start": 35.905,
+          "end": 35.962,
+          "text": "see"
         },
         {
-          "start": 35.688,
-          "end": 35.848,
-          "text": "go"
+          "start": 36.019,
+          "end": 36.1,
+          "text": "if"
         },
         {
-          "start": 35.86,
-          "end": 36.227,
-          "text": "ahead"
+          "start": 36.111,
+          "end": 36.203,
+          "text": "you"
         },
         {
-          "start": 36.33,
-          "end": 36.548,
-          "text": "and"
+          "start": 36.214,
+          "end": 36.34,
+          "text": "can"
+        },
+        {
+          "start": 36.352,
+          "end": 36.902,
+          "text": "actually"
         }
       ]
     }
