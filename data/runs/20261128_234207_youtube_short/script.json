@@ -1,0 +1,138 @@
+{
+  "title": "The Impossible 4-Swallow Glitch",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Try swallowing four times right now."
+      },
+      "on_screen": {
+        "en": "TRY THIS RIGHT NOW"
+      },
+      "visual": {
+        "description": "Close-up of a digital countdown timer flashing numbers against a dark backdrop.",
+        "search_terms": [
+          "digital stopwatch counting",
+          "timer countdown glowing",
+          "clock numbers running"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Do it back-to-back as fast as you can. Notice how your throat instantly starts fighting back?"
+      },
+      "on_screen": {
+        "en": "IT LOCKS UP"
+      },
+      "visual": {
+        "description": "Side profile macro view of an adult man's throat swallowing repeatedly.",
+        "search_terms": [
+          "man throat swallowing",
+          "male neck adam apple",
+          "man swallowing closeup"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "By swallow three or four, your throat muscles completely freeze and refuse to move."
+      },
+      "on_screen": {
+        "en": "GLITCH NUMBER THREE"
+      },
+      "visual": {
+        "description": "Complex steel engine gears grinding together and abruptly jamming to a halt.",
+        "search_terms": [
+          "industrial gears jamming",
+          "cogs grinding stop",
+          "mechanical clockwork glitching"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Here is the creepy biological reason your hardware crashes."
+      },
+      "on_screen": {
+        "en": "CREEPY BODY GLITCH"
+      },
+      "visual": {
+        "description": "Luminous 3D medical visualization of human brainstem pulsing with electric cyber-yellow synapses.",
+        "search_terms": [
+          "brainstem neural firing",
+          "brain synapses glowing",
+          "neuron signals pulsing"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Your brainstem requires a physical bolus of saliva to reset pharyngeal peristalsis, creating an involuntary refractory period."
+      },
+      "on_screen": {
+        "en": "PERISTALSIS RESET ERROR"
+      },
+      "visual": {
+        "description": "Macro shot of a thick liquid droplet falling in ultra slow motion into rippling water.",
+        "search_terms": [
+          "water droplet impact",
+          "liquid drop slow motion",
+          "macro water ripple"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Without liquid, your nervous system slams the throat shut to protect your lungs from collapsing under dry suction."
+      },
+      "on_screen": {
+        "en": "AIRWAY LOCKDOWN ACTIVATED"
+      },
+      "visual": {
+        "description": "Heavy steel vault door mechanism rotating and slamming locked with safety bolts.",
+        "search_terms": [
+          "bank vault door closing",
+          "metal lock locking",
+          "heavy security mechanism"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for daily body hacks, comment the exact number your throat froze on, then go ahead and..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Male hand holding a glowing smartphone while rapidly scrolling through comments.",
+        "search_terms": [
+          "hand scrolling smartphone",
+          "finger tapping mobile screen",
+          "phone screen interaction"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "dry-swallow-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 35.3
+  }
+}
