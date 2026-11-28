@@ -6,126 +6,152 @@
         "en": "Try swallowing four times right now."
       },
       "on_screen": {
-        "en": "TRY THIS RIGHT NOW"
+        "en": "TRY THIS NOW"
       },
       "visual": {
-        "description": "Close-up of a digital countdown timer flashing numbers against a dark backdrop.",
+        "description": "A glowing digital neon stopwatch counts up rapidly in a dark room.",
         "search_terms": [
           "digital stopwatch counting",
-          "timer countdown glowing",
-          "clock numbers running"
+          "glowing neon clock",
+          "time passing fast"
         ],
         "prefer": "video"
       },
+      "chapter": "The Body Glitch Test",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "Do it back-to-back as fast as you can. Notice how your throat instantly starts fighting back?"
+        "en": "Do it back-to-back as fast as humanly possible. Your throat starts fighting back almost immediately."
       },
       "on_screen": {
         "en": "IT LOCKS UP"
       },
       "visual": {
-        "description": "Side profile macro view of an adult man's throat swallowing repeatedly.",
+        "description": "Macro side profile of a man's neck showing the movement of the Adam's apple.",
         "search_terms": [
           "man throat swallowing",
-          "male neck adam apple",
-          "man swallowing closeup"
+          "male neck closeup",
+          "swallow motion neck"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_02"
     },
     {
       "vo": {
-        "en": "By swallow three or four, your throat muscles completely freeze and refuse to move."
+        "en": "By the third or fourth attempt, your muscles physically lock up and simply refuse to move."
       },
       "on_screen": {
-        "en": "GLITCH NUMBER THREE"
+        "en": "GLITCH NUMBER 4"
       },
       "visual": {
-        "description": "Complex steel engine gears grinding together and abruptly jamming to a halt.",
+        "description": "Close-up of heavy industrial gears grinding and suddenly stopping with a spark.",
         "search_terms": [
-          "industrial gears jamming",
-          "cogs grinding stop",
-          "mechanical clockwork glitching"
+          "industrial machinery jamming",
+          "gears stopping suddenly",
+          "mechanical failure close"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_03"
     },
     {
       "vo": {
-        "en": "Here is the creepy biological reason your hardware crashes."
+        "en": "But here is the creepy biological reason your brain actually crashes."
       },
       "on_screen": {
-        "en": "CREEPY BODY GLITCH"
+        "en": "CREEPY BRAIN REASON"
       },
       "visual": {
-        "description": "Luminous 3D medical visualization of human brainstem pulsing with electric cyber-yellow synapses.",
+        "description": "3D visualization of a digital brain with glowing neural networks pulsing blue.",
         "search_terms": [
-          "brainstem neural firing",
-          "brain synapses glowing",
-          "neuron signals pulsing"
+          "abstract brain neurons",
+          "digital neural network",
+          "blue energy pulses"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "Your brainstem requires a physical bolus of saliva to reset pharyngeal peristalsis, creating an involuntary refractory period."
+        "en": "Your brainstem needs a liquid bolus to reset the swallow reflex, creating a mandatory refractory period."
       },
       "on_screen": {
-        "en": "PERISTALSIS RESET ERROR"
+        "en": "SYSTEM RESET ERROR"
       },
       "visual": {
-        "description": "Macro shot of a thick liquid droplet falling in ultra slow motion into rippling water.",
+        "description": "A single drop of water falling into a still pool in extreme slow motion.",
         "search_terms": [
-          "water droplet impact",
-          "liquid drop slow motion",
-          "macro water ripple"
+          "droplet hitting liquid",
+          "macro water splash",
+          "rippling surface slow"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_05"
     },
     {
       "vo": {
-        "en": "Without liquid, your nervous system slams the throat shut to protect your lungs from collapsing under dry suction."
+        "en": "Without enough saliva, sensory receptors can't trigger the reflex, pausing the muscles to prevent choking."
       },
       "on_screen": {
-        "en": "AIRWAY LOCKDOWN ACTIVATED"
+        "en": "CHOKE PREVENTION"
       },
       "visual": {
-        "description": "Heavy steel vault door mechanism rotating and slamming locked with safety bolts.",
+        "description": "A bright red warning light on a metal console flashing repeatedly.",
         "search_terms": [
-          "bank vault door closing",
-          "metal lock locking",
-          "heavy security mechanism"
+          "warning light flashing",
+          "red alarm lamp",
+          "emergency signal blinking"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_06"
     },
     {
       "vo": {
-        "en": "Subscribe for daily body hacks, comment the exact number your throat froze on, then go ahead and..."
+        "en": "Subscribe for daily body hacks and comment which number your throat froze on, then..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "Male hand holding a glowing smartphone while rapidly scrolling through comments.",
+        "description": "A man's hand holding a phone while scrolling through a social media comment section.",
         "search_terms": [
-          "hand scrolling smartphone",
-          "finger tapping mobile screen",
-          "phone screen interaction"
+          "man holding smartphone",
+          "thumb scrolling screen",
+          "phone app interaction"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_07"
+    },
+    {
+      "vo": {
+        "en": "...see if you can actually..."
+      },
+      "on_screen": {
+        "en": "TRY AGAIN"
+      },
+      "visual": {
+        "description": "An extreme close-up of a man's eyes looking intensely into the camera.",
+        "search_terms": [
+          "determined man face",
+          "intense eyes closeup",
+          "man looking forward"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_08"
     }
   ],
   "idea_id": "dry-swallow-glitch",
@@ -133,6 +159,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 35.3
+    "en": 35.6
   }
 }
