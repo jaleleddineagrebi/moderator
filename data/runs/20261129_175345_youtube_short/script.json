@@ -1,5 +1,5 @@
 {
-  "title": "The Interactive Blue Tool Mind Hack",
+  "title": "The Red Hammer Mind Hack",
   "scenes": [
     {
       "vo": {
@@ -9,11 +9,11 @@
         "en": "MIND READING TEST"
       },
       "visual": {
-        "description": "Extreme close-up of a man's intense, focused eyes looking directly into the camera lens with a dark, moody background.",
+        "description": "An extreme close-up of a man's intense, focused eyes staring directly into the camera lens with a dark, cinematic backlight.",
         "search_terms": [
           "man intense eyes",
-          "mysterious face close up",
-          "staring cinematic"
+          "staring camera close",
+          "mysterious face lighting"
         ],
         "prefer": "video"
       },
@@ -28,11 +28,11 @@
         "en": "ANSWER QUICKLY"
       },
       "visual": {
-        "description": "A man's hand rapidly writing mathematical equations on a chalkboard with white chalk dust flying.",
+        "description": "A close-up of a finger rapidly tapping numbers on a glowing neon digital keypad in a dark room.",
         "search_terms": [
-          "hand writing math",
-          "chalkboard equations",
-          "mathematics fast"
+          "finger tapping keypad",
+          "digital calculator screen",
+          "neon numbers glowing"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Now what is four minus two? Two minus two? Zero minus two? Keep focused on me."
+        "en": "Now what is four minus two? Two minus two? Zero minus two? Stay focused on me."
       },
       "on_screen": {
-        "en": "DON'T STOP"
+        "en": "STAY FOCUSED"
       },
       "visual": {
-        "description": "Macro shot of a vintage clock's internal gears and cogs spinning rapidly with mechanical precision.",
+        "description": "A macro shot of sand falling rapidly through a vintage hourglass with high-contrast shadows.",
         "search_terms": [
-          "clock gears spinning",
-          "mechanical movement macro",
-          "ticking watch engine"
+          "hourglass sand falling",
+          "time running out",
+          "macro glass texture"
         ],
         "prefer": "video"
       },
@@ -66,30 +66,30 @@
         "en": "THINK FAST"
       },
       "visual": {
-        "description": "A digital glitch effect transitioning between a vibrant blue screen and a flickering television static texture.",
+        "description": "A 3D animation of a human brain with blue and red electric neural pulses firing across the surface.",
         "search_terms": [
-          "digital glitch texture",
-          "vhs static distortion",
-          "tv signal error"
+          "brain neural network",
+          "energy pulses brain",
+          "synapse firing animation"
         ],
         "prefer": "video"
       },
-      "chapter": "The Cognitive Glitch",
+      "chapter": "The Glitch",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "Your brain is glitching because of the math, forcing you to pick one specific thing."
+        "en": "Your brain is glitching. That rapid subtraction creates a cognitive load that forces a mental shortcut."
       },
       "on_screen": {
-        "en": "BRAIN OVERLOAD"
+        "en": "COGNITIVE LOAD"
       },
       "visual": {
-        "description": "Close up of a man's hands mixing thick blue oil paint on a wooden palette with a metal knife.",
+        "description": "Abstract footage of electrical sparks flying from a circuit board with fast-moving light streaks.",
         "search_terms": [
-          "blue paint mixing",
-          "artist hands palette",
-          "thick liquid motion"
+          "circuit board sparks",
+          "electrical glitch motion",
+          "data stream background"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "You just ignored a billion different options to pick a Blue Hammer."
+        "en": "You just ignored every other option to pick a Red Hammer."
       },
       "on_screen": {
-        "en": "BLUE HAMMER"
+        "en": "RED HAMMER"
       },
       "visual": {
-        "description": "A heavy metal hammer striking a solid surface in slow motion, surrounded by a blue neon glow.",
+        "description": "A heavy metal hammer head striking a wooden surface in slow motion with red dust exploding from the impact.",
         "search_terms": [
-          "hammer hitting surface",
-          "blue neon workshop",
-          "tool striking macro"
+          "hammer hitting wood",
+          "carpenter tool workshop",
+          "heavy impact slowmo"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's brain test and comment YES if this worked, because..."
+        "en": "Subscribe for tomorrow's brain test and comment YES if this worked on you, which is why..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man's finger tapping a glowing smartphone screen in a dark room to like and subscribe.",
+        "description": "A man's hand clicking a glowing red subscribe button on a futuristic touchscreen interface.",
         "search_terms": [
-          "phone screen tap",
-          "hand using smartphone",
-          "notification alert clicking"
+          "clicking subscribe button",
+          "hand using interface",
+          "social media alert"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 33.8
+    "en": 35.3
   }
 }
