@@ -14,11 +14,11 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 1,0:00:00.05,0:00:01.91,Headline,,0,0,0,,{\fad(150,150)}MIND READING TEST
 Dialogue: 1,0:00:02.01,0:00:08.31,Headline,,0,0,0,,{\fad(150,150)}ANSWER QUICKLY
-Dialogue: 1,0:00:08.41,0:00:14.40,Headline,,0,0,0,,{\fad(150,150)}DON'T STOP
-Dialogue: 1,0:00:14.50,0:00:19.46,Headline,,0,0,0,,{\fad(150,150)}THINK FAST
-Dialogue: 1,0:00:19.56,0:00:24.18,Headline,,0,0,0,,{\fad(150,150)}BRAIN OVERLOAD
-Dialogue: 1,0:00:24.28,0:00:27.92,Headline,,0,0,0,,{\fad(150,150)}BLUE HAMMER
-Dialogue: 1,0:00:28.02,0:00:33.06,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 1,0:00:08.41,0:00:14.31,Headline,,0,0,0,,{\fad(150,150)}STAY FOCUSED
+Dialogue: 1,0:00:14.41,0:00:19.37,Headline,,0,0,0,,{\fad(150,150)}THINK FAST
+Dialogue: 1,0:00:19.47,0:00:25.70,Headline,,0,0,0,,{\fad(150,150)}COGNITIVE LOAD
+Dialogue: 1,0:00:25.80,0:00:29.05,Headline,,0,0,0,,{\fad(150,150)}RED HAMMER
+Dialogue: 1,0:00:29.15,0:00:34.57,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
 Dialogue: 0,0:00:00.09,0:00:00.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}I'll{\c&H00FFFFFF&} read your
 Dialogue: 0,0:00:00.54,0:00:01.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mind {\c&H0000E5FF&}right{\c&H00FFFFFF&} now
 Dialogue: 0,0:00:02.04,0:00:03.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Quickly{\c&H00FFFFFF&} answer these
@@ -27,28 +27,31 @@ Dialogue: 0,0:00:04.08,0:00:04.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx10
 Dialogue: 0,0:00:04.60,0:00:05.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}minus{\c&H00FFFFFF&} two
 Dialogue: 0,0:00:05.69,0:00:06.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Eight{\c&H00FFFFFF&} minus two
 Dialogue: 0,0:00:06.95,0:00:07.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Six {\c&H0000E5FF&}minus{\c&H00FFFFFF&} two
-Dialogue: 0,0:00:08.46,0:00:08.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now what is
-Dialogue: 0,0:00:08.97,0:00:09.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}four {\c&H0000E5FF&}minus{\c&H00FFFFFF&} two
-Dialogue: 0,0:00:10.27,0:00:11.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Two {\c&H0000E5FF&}minus{\c&H00FFFFFF&} two
-Dialogue: 0,0:00:11.52,0:00:12.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Zero {\c&H0000E5FF&}minus{\c&H00FFFFFF&} two
-Dialogue: 0,0:00:12.94,0:00:13.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Keep {\c&H0000E5FF&}focused{\c&H00FFFFFF&} on
-Dialogue: 0,0:00:13.73,0:00:14.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}me
-Dialogue: 0,0:00:14.54,0:00:15.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Wait{\c&H00FFFFFF&} here is
-Dialogue: 0,0:00:15.11,0:00:16.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:16.42,0:00:17.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}instantly{\c&H00FFFFFF&} think
-Dialogue: 0,0:00:17.49,0:00:18.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of a {\c&H0000E5FF&}color{\c&H00FFFFFF&}
-Dialogue: 0,0:00:18.07,0:00:18.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and a {\c&H0000E5FF&}basic{\c&H00FFFFFF&}
-Dialogue: 0,0:00:18.68,0:00:19.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}tool
-Dialogue: 0,0:00:19.59,0:00:20.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:20.18,0:00:20.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}glitching{\c&H00FFFFFF&} because of
-Dialogue: 0,0:00:21.00,0:00:22.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the math {\c&H0000E5FF&}forcing{\c&H00FFFFFF&}
-Dialogue: 0,0:00:22.19,0:00:22.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you to {\c&H0000E5FF&}pick{\c&H00FFFFFF&}
-Dialogue: 0,0:00:22.66,0:00:23.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}one {\c&H0000E5FF&}specific{\c&H00FFFFFF&} thing
-Dialogue: 0,0:00:24.33,0:00:25.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You just {\c&H0000E5FF&}ignored{\c&H00FFFFFF&}
-Dialogue: 0,0:00:25.09,0:00:25.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a billion {\c&H0000E5FF&}different{\c&H00FFFFFF&}
-Dialogue: 0,0:00:25.93,0:00:26.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}options{\c&H00FFFFFF&} to pick
-Dialogue: 0,0:00:26.77,0:00:27.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a Blue {\c&H0000E5FF&}Hammer{\c&H00FFFFFF&}
-Dialogue: 0,0:00:28.05,0:00:29.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
-Dialogue: 0,0:00:29.21,0:00:30.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
-Dialogue: 0,0:00:30.15,0:00:30.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES if
-Dialogue: 0,0:00:30.91,0:00:32.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this worked {\c&H0000E5FF&}because{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.45,0:00:08.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now what is
+Dialogue: 0,0:00:08.92,0:00:09.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}four {\c&H0000E5FF&}minus{\c&H00FFFFFF&} two
+Dialogue: 0,0:00:10.23,0:00:11.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Two {\c&H0000E5FF&}minus{\c&H00FFFFFF&} two
+Dialogue: 0,0:00:11.47,0:00:12.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Zero {\c&H0000E5FF&}minus{\c&H00FFFFFF&} two
+Dialogue: 0,0:00:12.81,0:00:13.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stay {\c&H0000E5FF&}focused{\c&H00FFFFFF&} on
+Dialogue: 0,0:00:13.66,0:00:14.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}me
+Dialogue: 0,0:00:14.44,0:00:15.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Wait{\c&H00FFFFFF&} here is
+Dialogue: 0,0:00:15.02,0:00:15.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:16.33,0:00:17.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}instantly{\c&H00FFFFFF&} think
+Dialogue: 0,0:00:17.39,0:00:17.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of a {\c&H0000E5FF&}color{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.97,0:00:18.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and a {\c&H0000E5FF&}basic{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.58,0:00:18.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}tool
+Dialogue: 0,0:00:19.50,0:00:20.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:20.04,0:00:20.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}glitching
+Dialogue: 0,0:00:20.97,0:00:22.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}That rapid {\c&H0000E5FF&}subtraction{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.18,0:00:23.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}creates a {\c&H0000E5FF&}cognitive{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.20,0:00:24.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}load that {\c&H0000E5FF&}forces{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.24,0:00:25.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a mental {\c&H0000E5FF&}shortcut{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.84,0:00:26.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You just {\c&H0000E5FF&}ignored{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.66,0:00:27.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}every other {\c&H0000E5FF&}option{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.57,0:00:27.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}pick{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:27.97,0:00:28.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Red {\c&H0000E5FF&}Hammer{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.18,0:00:30.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.34,0:00:31.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:31.11,0:00:31.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES if
+Dialogue: 0,0:00:31.95,0:00:32.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}worked{\c&H00FFFFFF&} on
+Dialogue: 0,0:00:32.54,0:00:33.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}which{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:33.24,0:00:33.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why
