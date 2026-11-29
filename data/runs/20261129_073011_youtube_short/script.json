@@ -1,0 +1,164 @@
+{
+  "title": "The Scent Trap Stealing Your Money",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Stop breathing in this smell."
+      },
+      "on_screen": {
+        "en": "STOP BREATHING THIS"
+      },
+      "visual": {
+        "description": "Extreme close up of an air conditioning vent with visible dust or mist particles blowing out.",
+        "search_terms": [
+          "vent blowing air",
+          "ac unit",
+          "mist particles"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Scent Trap",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Ever wondered why gas stations smell like fresh cookies? It’s not a bakery, it’s a trap."
+      },
+      "on_screen": {
+        "en": "IT'S A TRAP"
+      },
+      "visual": {
+        "description": "Atmospheric shot of a gas station at night with glowing neon signs and a fuel pump nozzle.",
+        "search_terms": [
+          "gas station night",
+          "fuel nozzle",
+          "gas pump handle"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "They use sophisticated HVAC systems to pump synthetic, chemical aerosols directly into your nostrils."
+      },
+      "on_screen": {
+        "en": "SYNTHETIC AEROSOLS"
+      },
+      "visual": {
+        "description": "Industrial metal ventilation pipes running across a dark ceiling with faint smoke drifting.",
+        "search_terms": [
+          "air ducts ceiling",
+          "industrial pipes",
+          "smoke vapor"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But here is the creepy part."
+      },
+      "on_screen": {
+        "en": "THE CREEPY PART"
+      },
+      "visual": {
+        "description": "A man in a dark room illuminated only by the blue light of a computer monitor, looking suspicious.",
+        "search_terms": [
+          "mysterious man face",
+          "dark computer room",
+          "glitch screen"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "Brain Hacking",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "These scents are engineered to trigger deep primal hunger, forcing your brain into impulse-buy mode."
+      },
+      "on_screen": {
+        "en": "BRAIN HACKED"
+      },
+      "visual": {
+        "description": "A man's hand quickly grabbing a bag of colorful potato chips from a store shelf.",
+        "search_terms": [
+          "man grabbing chips",
+          "store shelf reach",
+          "buying snacks"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Retailers call it Scent Marketing, and it increases the time you spend inside by forty percent."
+      },
+      "on_screen": {
+        "en": "40% MORE TIME"
+      },
+      "visual": {
+        "description": "A shopping cart moving rapidly through blurred grocery store aisles with heavy motion blur.",
+        "search_terms": [
+          "shopping cart wheels",
+          "fast supermarket motion",
+          "grocery aisle blur"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Comment YES if you’ve smelled this before, then subscribe to unlock more hidden secrets."
+      },
+      "on_screen": {
+        "en": "COMMENT YES"
+      },
+      "visual": {
+        "description": "A man's hands typing rapidly on a smartphone screen with the keyboard visible.",
+        "search_terms": [
+          "typing phone hands",
+          "smartphone display",
+          "scrolling mobile"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    },
+    {
+      "vo": {
+        "en": "Because they want you to..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "The automatic sliding glass doors of a large store opening as a person walks through.",
+        "search_terms": [
+          "automatic doors open",
+          "walking into mall",
+          "store entrance"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_08"
+    }
+  ],
+  "idea_id": "gas-station-vent-trick",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 33.1
+  }
+}
