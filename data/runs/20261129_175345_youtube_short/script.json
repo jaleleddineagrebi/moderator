@@ -1,5 +1,5 @@
 {
-  "title": "The Red Hammer Mind Hack",
+  "title": "The Interactive Red Hammer Mind Hack",
   "scenes": [
     {
       "vo": {
@@ -9,11 +9,12 @@
         "en": "MIND READING TEST"
       },
       "visual": {
-        "description": "An extreme close-up of a man's intense, focused eyes staring directly into the camera lens with a dark, cinematic backlight.",
+        "description": "An extreme close-up of a man's intense, focused eyes staring directly into the camera with dark cinematic lighting.",
         "search_terms": [
           "man intense eyes",
           "staring camera close",
-          "mysterious face lighting"
+          "mysterious face lighting",
+          "pupil dilating macro"
         ],
         "prefer": "video"
       },
@@ -28,11 +29,12 @@
         "en": "ANSWER QUICKLY"
       },
       "visual": {
-        "description": "A close-up of a finger rapidly tapping numbers on a glowing neon digital keypad in a dark room.",
+        "description": "A man's hand rapidly tapping numbers on a glowing neon digital keypad in a dark room.",
         "search_terms": [
-          "finger tapping keypad",
-          "digital calculator screen",
-          "neon numbers glowing"
+          "hand tapping keypad",
+          "digital interface fingers",
+          "neon numbers glowing",
+          "man using calculator"
         ],
         "prefer": "video"
       },
@@ -41,7 +43,7 @@
     },
     {
       "vo": {
-        "en": "Now what is four minus two? Two minus two? Zero minus two? Stay focused on me."
+        "en": "Now what is four minus two? Two minus two? Four minus zero? Stay focused on me."
       },
       "on_screen": {
         "en": "STAY FOCUSED"
@@ -50,8 +52,9 @@
         "description": "A macro shot of sand falling rapidly through a vintage hourglass with high-contrast shadows.",
         "search_terms": [
           "hourglass sand falling",
-          "time running out",
-          "macro glass texture"
+          "vintage time device",
+          "macro glass texture",
+          "clock gears motion"
         ],
         "prefer": "video"
       },
@@ -70,7 +73,8 @@
         "search_terms": [
           "brain neural network",
           "energy pulses brain",
-          "synapse firing animation"
+          "synapse firing animation",
+          "digital human brain"
         ],
         "prefer": "video"
       },
@@ -89,7 +93,8 @@
         "search_terms": [
           "circuit board sparks",
           "electrical glitch motion",
-          "data stream background"
+          "data stream background",
+          "short circuit flash"
         ],
         "prefer": "video"
       },
@@ -104,11 +109,12 @@
         "en": "RED HAMMER"
       },
       "visual": {
-        "description": "A heavy metal hammer head striking a wooden surface in slow motion with red dust exploding from the impact.",
+        "description": "A heavy metal hammer head striking a wooden surface in slow motion in a dim workshop.",
         "search_terms": [
           "hammer hitting wood",
           "carpenter tool workshop",
-          "heavy impact slowmo"
+          "heavy impact slowmo",
+          "metal tool macro"
         ],
         "prefer": "video"
       },
@@ -117,7 +123,7 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's brain test and comment YES if this worked on you, which is why..."
+        "en": "Subscribe for tomorrow's brain test and comment YES if this worked on you, which is exactly why"
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
@@ -127,7 +133,8 @@
         "search_terms": [
           "clicking subscribe button",
           "hand using interface",
-          "social media alert"
+          "social media alert",
+          "cursor clicking screen"
         ],
         "prefer": "video"
       },
@@ -140,6 +147,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 35.3
+    "en": 35.6
   }
 }

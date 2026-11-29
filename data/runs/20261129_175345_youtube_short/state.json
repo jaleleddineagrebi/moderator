@@ -67,15 +67,15 @@
   },
   "started_at": "2026-11-29T17:53:45+00:00",
   "ended_at": null,
-  "revision_rounds": 1,
+  "revision_rounds": 2,
   "cost": {
-    "total_usd": 0.032641,
+    "total_usd": 0.042478,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.003025,
-      "scriptwriter": 0.025119,
+      "scriptwriter": 0.032977,
       "packaging": 0.000945,
-      "qa_reviewer": 0.003554
+      "qa_reviewer": 0.005533
     }
   },
   "agents": {
@@ -373,9 +373,9 @@
       "checkpoint": "B",
       "status": "done",
       "progress": 100,
-      "started_at": "2026-11-29T17:57:11+00:00",
-      "ended_at": "2026-11-29T17:57:23+00:00",
-      "attempt": 2,
+      "started_at": "2026-11-29T17:59:17+00:00",
+      "ended_at": "2026-11-29T17:59:25+00:00",
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "default",
@@ -455,6 +455,41 @@
           "ts": "2026-11-29T17:57:23+00:00",
           "level": "info",
           "msg": "Approved by schedule (auto-approve)"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[en] accuracy review: The math logic in Scene 03 is incorrect. The question 'Zero minus two?' asks for a negative number (-2), which breaks the mental flow of simple subtraction used in this psychological trick. Change 'Zero minus two?' to 'Two minus zero?' or 'Four minus zero?' to maintain the rapid-fire pace."
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'default'"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        },
+        {
+          "ts": "2026-11-29T17:59:25+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 8.6s (tokens in 2240, out 1070, thinking 1176)"
+        },
+        {
+          "ts": "2026-11-29T17:59:25+00:00",
+          "level": "info",
+          "msg": "Estimated narration: en 35.6s"
+        },
+        {
+          "ts": "2026-11-29T17:59:26+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-11-29T17:59:26+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve)"
         }
       ],
       "errors": [],
@@ -463,9 +498,14 @@
           "ts": "2026-11-29T17:57:11+00:00",
           "from": "qa",
           "comment": "QA found:\n[en] accuracy review: The Red Hammer is the statistically dominant answer for this specific psychological priming test, not Blue Hammer. Change narration in scene_06 to 'Red Hammer' and on-screen text to 'RED HAMMER'."
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[en] accuracy review: The math logic in Scene 03 is incorrect. The question 'Zero minus two?' asks for a negative number (-2), which breaks the mental flow of simple subtraction used in this psychological trick. Change 'Zero minus two?' to 'Two minus zero?' or 'Four minus zero?' to maintain the rapid-fire pace."
         }
       ],
-      "cost_usd": 0.025119
+      "cost_usd": 0.032977
     },
     "visuals": {
       "title": "Source scene visuals",
@@ -474,11 +514,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-11-29T17:57:23+00:00",
-      "ended_at": "2026-11-29T17:58:19+00:00",
-      "attempt": 2,
+      "status": "running",
+      "progress": 0,
+      "started_at": "2026-11-29T17:59:26+00:00",
+      "ended_at": null,
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "stock_video",
@@ -615,6 +655,36 @@
           "ts": "2026-11-29T17:58:19+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[all] people rule: scene_01: A woman wearing a headscarf is visible in the middle frame, showing her upper body as she holds a phone.. Replace with footage without women (a face-only close-up is the only exception).\n[all] people rule: scene_04: A woman's face, neck, shoulder, and hand holding a phone are visible in the first and middle frames.. Replace with footage without women (a face-only close-up is the only exception)."
+        },
+        {
+          "ts": "2026-11-29T17:59:26+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'stock_video'"
+        },
+        {
+          "ts": "2026-11-29T17:59:26+00:00",
+          "level": "info",
+          "msg": "Revision feedback: QA found:\n[all] people rule: scene_01: A woman wearing a headscarf is visible in the middle frame, showing her upper body as she holds a phone.. Replace with footage without women (a face-only close-up is the only exception).\n[all] people rule: scene_04: A woman's face, neck, shoulder, and hand holding a phone are visible in the first and middle frames.. Replace with footage without women (a face-only close-up is the only exception)."
+        },
+        {
+          "ts": "2026-11-29T17:59:26+00:00",
+          "level": "info",
+          "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
+        },
+        {
+          "ts": "2026-11-29T17:59:26+00:00",
+          "level": "info",
+          "msg": "Replacing scene_01, scene_04; keeping 3 unchanged scene(s)"
         }
       ],
       "errors": [],
@@ -623,6 +693,11 @@
           "ts": "2026-11-29T17:57:11+00:00",
           "from": "qa",
           "comment": "QA found:\n[all] people rule: scene_02: A girl's hair and arms are clearly visible as she plays at a table.. Replace with footage without women (a face-only close-up is the only exception)."
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[all] people rule: scene_01: A woman wearing a headscarf is visible in the middle frame, showing her upper body as she holds a phone.. Replace with footage without women (a face-only close-up is the only exception).\n[all] people rule: scene_04: A woman's face, neck, shoulder, and hand holding a phone are visible in the first and middle frames.. Replace with footage without women (a face-only close-up is the only exception)."
         }
       ],
       "cost_usd": 0.0
@@ -634,11 +709,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-11-29T17:57:23+00:00",
-      "ended_at": "2026-11-29T17:58:17+00:00",
-      "attempt": 2,
+      "status": "running",
+      "progress": 0,
+      "started_at": "2026-11-29T17:59:26+00:00",
+      "ended_at": null,
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "primary_voice",
@@ -709,6 +784,21 @@
           "ts": "2026-11-29T17:58:17+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-11-29T17:59:26+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'primary_voice'"
+        },
+        {
+          "ts": "2026-11-29T17:59:26+00:00",
+          "level": "info",
+          "msg": "Narrating en with en-US-EmmaMultilingualNeural"
         }
       ],
       "errors": [],
@@ -723,8 +813,8 @@
         "visuals"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-11-29T17:58:19+00:00",
       "ended_at": "2026-11-29T17:58:21+00:00",
       "attempt": 2,
@@ -848,6 +938,16 @@
           "ts": "2026-11-29T17:58:21+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -862,8 +962,8 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-11-29T17:58:19+00:00",
       "ended_at": "2026-11-29T17:59:03+00:00",
       "attempt": 2,
@@ -934,6 +1034,16 @@
           "ts": "2026-11-29T17:59:03+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -948,10 +1058,10 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-11-29T17:59:03+00:00",
-      "ended_at": null,
+      "ended_at": "2026-11-29T17:59:17+00:00",
       "attempt": 2,
       "retries": 0,
       "max_retries": 2,
@@ -1030,11 +1140,41 @@
           "ts": "2026-11-29T17:59:07+00:00",
           "level": "info",
           "msg": "Gemini (gemini-3-flash-preview) answered in 1.3s (tokens in 1227, out 92, thinking 0)"
+        },
+        {
+          "ts": "2026-11-29T17:59:14+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 2.9s (tokens in 3490, out 78, thinking 0)"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "warning",
+          "msg": "3 blocking issue(s); sending back to: script, visuals"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-11-29T17:59:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.003554
+      "cost_usd": 0.005533
     }
   },
   "checkpoints": {
@@ -1074,7 +1214,7 @@
       "options": [],
       "choice": null,
       "comment": null,
-      "decided_at": "2026-11-29T17:57:23+00:00"
+      "decided_at": "2026-11-29T17:59:26+00:00"
     },
     "C": {
       "title": "Approve the final videos (never uploaded without your OK)",
@@ -1091,7 +1231,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-11-29T17:59:13+00:00",
+    "exported_at": "2026-11-29T17:59:38+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/46292100773"
   }
