@@ -1,0 +1,145 @@
+{
+  "title": "The Interactive Blue Tool Mind Hack",
+  "scenes": [
+    {
+      "vo": {
+        "en": "I'll read your mind right now."
+      },
+      "on_screen": {
+        "en": "MIND READING TEST"
+      },
+      "visual": {
+        "description": "Extreme close-up of a man's intense, focused eyes looking directly into the camera lens with a dark, moody background.",
+        "search_terms": [
+          "man intense eyes",
+          "mysterious face close up",
+          "staring cinematic"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Challenge",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Quickly, answer these out loud. What is ten minus two? Eight minus two? Six minus two?"
+      },
+      "on_screen": {
+        "en": "ANSWER QUICKLY"
+      },
+      "visual": {
+        "description": "A man's hand rapidly writing mathematical equations on a chalkboard with white chalk dust flying.",
+        "search_terms": [
+          "hand writing math",
+          "chalkboard equations",
+          "mathematics fast"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Now what is four minus two? Two minus two? Zero minus two? Keep focused on me."
+      },
+      "on_screen": {
+        "en": "DON'T STOP"
+      },
+      "visual": {
+        "description": "Macro shot of a vintage clock's internal gears and cogs spinning rapidly with mechanical precision.",
+        "search_terms": [
+          "clock gears spinning",
+          "mechanical movement macro",
+          "ticking watch engine"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Wait, here is the creepy part. Now, instantly, think of a color and a basic tool."
+      },
+      "on_screen": {
+        "en": "THINK FAST"
+      },
+      "visual": {
+        "description": "A digital glitch effect transitioning between a vibrant blue screen and a flickering television static texture.",
+        "search_terms": [
+          "digital glitch texture",
+          "vhs static distortion",
+          "tv signal error"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Cognitive Glitch",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Your brain is glitching because of the math, forcing you to pick one specific thing."
+      },
+      "on_screen": {
+        "en": "BRAIN OVERLOAD"
+      },
+      "visual": {
+        "description": "Close up of a man's hands mixing thick blue oil paint on a wooden palette with a metal knife.",
+        "search_terms": [
+          "blue paint mixing",
+          "artist hands palette",
+          "thick liquid motion"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "You just ignored a billion different options to pick a Blue Hammer."
+      },
+      "on_screen": {
+        "en": "BLUE HAMMER"
+      },
+      "visual": {
+        "description": "A heavy metal hammer striking a solid surface in slow motion, surrounded by a blue neon glow.",
+        "search_terms": [
+          "hammer hitting surface",
+          "blue neon workshop",
+          "tool striking macro"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's brain test and comment YES if this worked, because..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A man's finger tapping a glowing smartphone screen in a dark room to like and subscribe.",
+        "search_terms": [
+          "phone screen tap",
+          "hand using smartphone",
+          "notification alert clicking"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "interactive-word-blindness-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 33.8
+  }
+}
