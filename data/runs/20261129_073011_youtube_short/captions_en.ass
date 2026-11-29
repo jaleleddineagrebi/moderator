@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.06,Headline,,0,0,0,,{\fad(150,150)}STOP BREATHING THIS
+Dialogue: 1,0:00:02.16,0:00:07.38,Headline,,0,0,0,,{\fad(150,150)}IT'S A TRAP
+Dialogue: 1,0:00:07.48,0:00:13.88,Headline,,0,0,0,,{\fad(150,150)}SYNTHETIC AEROSOLS
+Dialogue: 1,0:00:13.98,0:00:15.91,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
+Dialogue: 1,0:00:16.01,0:00:21.90,Headline,,0,0,0,,{\fad(150,150)}BRAIN HACKED
+Dialogue: 1,0:00:22.00,0:00:27.56,Headline,,0,0,0,,{\fad(150,150)}40% MORE TIME
+Dialogue: 1,0:00:27.66,0:00:32.93,Headline,,0,0,0,,{\fad(150,150)}COMMENT YES
+Dialogue: 1,0:00:33.03,0:00:35.50,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.05,0:00:01.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stop {\c&H0000E5FF&}breathing{\c&H00FFFFFF&} in
+Dialogue: 0,0:00:01.07,0:00:01.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}smell{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.19,0:00:02.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Ever {\c&H0000E5FF&}wondered{\c&H00FFFFFF&} why
+Dialogue: 0,0:00:02.91,0:00:03.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}gas {\c&H0000E5FF&}stations{\c&H00FFFFFF&} smell
+Dialogue: 0,0:00:03.98,0:00:04.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}like fresh {\c&H0000E5FF&}cookies{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.29,0:00:05.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}It’s{\c&H00FFFFFF&} not a
+Dialogue: 0,0:00:05.73,0:00:06.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}bakery{\c&H00FFFFFF&} it’s a
+Dialogue: 0,0:00:06.46,0:00:06.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}trap
+Dialogue: 0,0:00:07.50,0:00:08.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}They use {\c&H0000E5FF&}sophisticated{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.69,0:00:09.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}HVAC {\c&H0000E5FF&}systems{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:09.75,0:00:10.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}pump {\c&H0000E5FF&}synthetic{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.06,0:00:12.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}chemical{\c&H00FFFFFF&} aerosols directly
+Dialogue: 0,0:00:12.51,0:00:13.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}into your {\c&H0000E5FF&}nostrils{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.00,0:00:14.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:14.62,0:00:15.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:16.02,0:00:16.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}These {\c&H0000E5FF&}scents{\c&H00FFFFFF&} are
+Dialogue: 0,0:00:16.71,0:00:17.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}engineered{\c&H00FFFFFF&} to trigger
+Dialogue: 0,0:00:17.74,0:00:18.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}deep {\c&H0000E5FF&}primal{\c&H00FFFFFF&} hunger
+Dialogue: 0,0:00:19.27,0:00:20.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}forcing{\c&H00FFFFFF&} your brain
+Dialogue: 0,0:00:20.25,0:00:21.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}into {\c&H0000E5FF&}impulse-buy{\c&H00FFFFFF&} mode
+Dialogue: 0,0:00:22.04,0:00:22.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Retailers{\c&H00FFFFFF&} call it
+Dialogue: 0,0:00:22.86,0:00:24.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Scent {\c&H0000E5FF&}Marketing{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:24.22,0:00:25.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it {\c&H0000E5FF&}increases{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:25.05,0:00:25.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}time you {\c&H0000E5FF&}spend{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.80,0:00:26.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}inside{\c&H00FFFFFF&} by forty
+Dialogue: 0,0:00:26.66,0:00:27.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}percent
+Dialogue: 0,0:00:27.68,0:00:28.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Comment{\c&H00FFFFFF&} YES if
+Dialogue: 0,0:00:28.44,0:00:29.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you’ve {\c&H0000E5FF&}smelled{\c&H00FFFFFF&} this
+Dialogue: 0,0:00:29.12,0:00:29.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}before
+Dialogue: 0,0:00:30.22,0:00:31.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}then {\c&H0000E5FF&}subscribe{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:31.04,0:00:31.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}unlock{\c&H00FFFFFF&} more hidden
+Dialogue: 0,0:00:31.96,0:00:32.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}secrets
+Dialogue: 0,0:00:33.05,0:00:33.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Because{\c&H00FFFFFF&} they want
+Dialogue: 0,0:00:33.74,0:00:34.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you to
