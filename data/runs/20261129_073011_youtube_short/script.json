@@ -9,11 +9,11 @@
         "en": "STOP BREATHING THIS"
       },
       "visual": {
-        "description": "Extreme close up of an air conditioning vent with visible dust or mist particles blowing out.",
+        "description": "Extreme close-up of a sleek silver air conditioning vent with a faint vapor mist drifting out.",
         "search_terms": [
           "vent blowing air",
-          "ac unit",
-          "mist particles"
+          "ac unit close",
+          "mist vapor"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Ever wondered why gas stations smell like fresh cookies? It’s not a bakery, it’s a trap."
+        "en": "That fresh cookie scent in the store? It’s not a bakery, it’s a calculated mind-hack."
       },
       "on_screen": {
-        "en": "IT'S A TRAP"
+        "en": "CALCULATED MIND HACK"
       },
       "visual": {
-        "description": "Atmospheric shot of a gas station at night with glowing neon signs and a fuel pump nozzle.",
+        "description": "A close-up of a man's nose and eyes as he tilts his head back slightly to sniff the air.",
         "search_terms": [
-          "gas station night",
-          "fuel nozzle",
-          "gas pump handle"
+          "man sniffing air",
+          "smelling scent face",
+          "deep breath"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "They use sophisticated HVAC systems to pump synthetic, chemical aerosols directly into your nostrils."
+        "en": "Major retailers use hidden aroma machines to pump synthetic chemicals directly into your nostrils."
       },
       "on_screen": {
-        "en": "SYNTHETIC AEROSOLS"
+        "en": "HIDDEN SCENT MACHINES"
       },
       "visual": {
-        "description": "Industrial metal ventilation pipes running across a dark ceiling with faint smoke drifting.",
+        "description": "A low-angle shot of a high-end retail mall ceiling with industrial ventilation pipes.",
         "search_terms": [
-          "air ducts ceiling",
-          "industrial pipes",
-          "smoke vapor"
+          "industrial ceiling vents",
+          "mall interior ceiling",
+          "ventilation pipes"
         ],
         "prefer": "video"
       },
@@ -66,11 +66,11 @@
         "en": "THE CREEPY PART"
       },
       "visual": {
-        "description": "A man in a dark room illuminated only by the blue light of a computer monitor, looking suspicious.",
+        "description": "Dark blue glowing digital data streams or abstract matrix-style code scrolling fast.",
         "search_terms": [
-          "mysterious man face",
-          "dark computer room",
-          "glitch screen"
+          "digital data stream",
+          "cyber code background",
+          "matrix glitch"
         ],
         "prefer": "video"
       },
@@ -79,17 +79,17 @@
     },
     {
       "vo": {
-        "en": "These scents are engineered to trigger deep primal hunger, forcing your brain into impulse-buy mode."
+        "en": "These scents bypass logic and hit your limbic system, triggering intense hunger and impulse buys."
       },
       "on_screen": {
-        "en": "BRAIN HACKED"
+        "en": "IMPULSE BUY MODE"
       },
       "visual": {
-        "description": "A man's hand quickly grabbing a bag of colorful potato chips from a store shelf.",
+        "description": "A man's hand quickly reaching out and grabbing a shiny bag of snacks from a crowded shelf.",
         "search_terms": [
-          "man grabbing chips",
-          "store shelf reach",
-          "buying snacks"
+          "grabbing snacks shelf",
+          "impulse purchase",
+          "hand reaching store"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Retailers call it Scent Marketing, and it increases the time you spend inside by forty percent."
+        "en": "Research shows this Scent Marketing can increase your time spent shopping by forty percent."
       },
       "on_screen": {
         "en": "40% MORE TIME"
       },
       "visual": {
-        "description": "A shopping cart moving rapidly through blurred grocery store aisles with heavy motion blur.",
+        "description": "An hourglass with golden sand falling rapidly against a black background.",
         "search_terms": [
-          "shopping cart wheels",
-          "fast supermarket motion",
-          "grocery aisle blur"
+          "hourglass sand falling",
+          "time passing fast",
+          "clock ticking"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Comment YES if you’ve smelled this before, then subscribe to unlock more hidden secrets."
+        "en": "Subscribe for tomorrow's brain hack and comment YES if you've smelled cookies at a gas station."
       },
       "on_screen": {
         "en": "COMMENT YES"
       },
       "visual": {
-        "description": "A man's hands typing rapidly on a smartphone screen with the keyboard visible.",
+        "description": "A close-up of a person's thumbs typing very fast on a glowing smartphone screen.",
         "search_terms": [
-          "typing phone hands",
-          "smartphone display",
-          "scrolling mobile"
+          "typing on smartphone",
+          "hands using mobile",
+          "phone screen light"
         ],
         "prefer": "video"
       },
@@ -136,17 +136,17 @@
     },
     {
       "vo": {
-        "en": "Because they want you to..."
+        "en": "Stop letting them manipulate..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "The automatic sliding glass doors of a large store opening as a person walks through.",
+        "description": "Automatic glass sliding doors of a large store opening wide into a bright lobby.",
         "search_terms": [
           "automatic doors open",
-          "walking into mall",
-          "store entrance"
+          "store entrance wide",
+          "sliding doors"
         ],
         "prefer": "video"
       },
@@ -159,6 +159,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 33.1
+    "en": 32.4
   }
 }

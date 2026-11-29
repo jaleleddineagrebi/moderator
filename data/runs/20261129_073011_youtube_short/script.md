@@ -1,26 +1,26 @@
 # The Scent Trap Stealing Your Money
-Estimated narration: en 33.1s
+Estimated narration: en 32.4s
 
-## scene_01 · Extreme close up of an air conditioning vent with visible dust or mist particles blowing out.
+## scene_01 · Extreme close-up of a sleek silver air conditioning vent with a faint vapor mist drifting out.
 EN  [STOP BREATHING THIS]  Stop breathing in this smell.
 
-## scene_02 · Atmospheric shot of a gas station at night with glowing neon signs and a fuel pump nozzle.
-EN  [IT'S A TRAP]  Ever wondered why gas stations smell like fresh cookies? It’s not a bakery, it’s a trap.
+## scene_02 · A close-up of a man's nose and eyes as he tilts his head back slightly to sniff the air.
+EN  [CALCULATED MIND HACK]  That fresh cookie scent in the store? It’s not a bakery, it’s a calculated mind-hack.
 
-## scene_03 · Industrial metal ventilation pipes running across a dark ceiling with faint smoke drifting.
-EN  [SYNTHETIC AEROSOLS]  They use sophisticated HVAC systems to pump synthetic, chemical aerosols directly into your nostrils.
+## scene_03 · A low-angle shot of a high-end retail mall ceiling with industrial ventilation pipes.
+EN  [HIDDEN SCENT MACHINES]  Major retailers use hidden aroma machines to pump synthetic chemicals directly into your nostrils.
 
-## scene_04 · A man in a dark room illuminated only by the blue light of a computer monitor, looking suspicious.
+## scene_04 · Dark blue glowing digital data streams or abstract matrix-style code scrolling fast.
 EN  [THE CREEPY PART]  But here is the creepy part.
 
-## scene_05 · A man's hand quickly grabbing a bag of colorful potato chips from a store shelf.
-EN  [BRAIN HACKED]  These scents are engineered to trigger deep primal hunger, forcing your brain into impulse-buy mode.
+## scene_05 · A man's hand quickly reaching out and grabbing a shiny bag of snacks from a crowded shelf.
+EN  [IMPULSE BUY MODE]  These scents bypass logic and hit your limbic system, triggering intense hunger and impulse buys.
 
-## scene_06 · A shopping cart moving rapidly through blurred grocery store aisles with heavy motion blur.
-EN  [40% MORE TIME]  Retailers call it Scent Marketing, and it increases the time you spend inside by forty percent.
+## scene_06 · An hourglass with golden sand falling rapidly against a black background.
+EN  [40% MORE TIME]  Research shows this Scent Marketing can increase your time spent shopping by forty percent.
 
-## scene_07 · A man's hands typing rapidly on a smartphone screen with the keyboard visible.
-EN  [COMMENT YES]  Comment YES if you’ve smelled this before, then subscribe to unlock more hidden secrets.
+## scene_07 · A close-up of a person's thumbs typing very fast on a glowing smartphone screen.
+EN  [COMMENT YES]  Subscribe for tomorrow's brain hack and comment YES if you've smelled cookies at a gas station.
 
-## scene_08 · The automatic sliding glass doors of a large store opening as a person walks through.
-EN  [SUBSCRIBE 🔔]  Because they want you to...
+## scene_08 · Automatic glass sliding doors of a large store opening wide into a bright lobby.
+EN  [SUBSCRIBE 🔔]  Stop letting them manipulate...
