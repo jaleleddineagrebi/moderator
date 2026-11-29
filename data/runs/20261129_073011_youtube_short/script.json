@@ -9,30 +9,30 @@
         "en": "STOP BREATHING THIS"
       },
       "visual": {
-        "description": "Extreme close-up of a sleek silver air conditioning vent with a faint vapor mist drifting out.",
+        "description": "A close-up of a high-tech air conditioning vent with a very faint, almost invisible mist escaping.",
         "search_terms": [
-          "vent blowing air",
-          "ac unit close",
-          "mist vapor"
+          "air vent blowing",
+          "ac unit mist",
+          "ventilation grill"
         ],
         "prefer": "video"
       },
-      "chapter": "The Scent Trap",
+      "chapter": "Hidden Marketing",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "That fresh cookie scent in the store? It’s not a bakery, it’s a calculated mind-hack."
+        "en": "That fresh coffee or cookie scent? It’s rarely food—it’s a calculated mind-hack."
       },
       "on_screen": {
-        "en": "CALCULATED MIND HACK"
+        "en": "SCENT MIND HACK"
       },
       "visual": {
-        "description": "A close-up of a man's nose and eyes as he tilts his head back slightly to sniff the air.",
+        "description": "A man closes his eyes and takes a deep, appreciative sniff of the air in a retail environment.",
         "search_terms": [
           "man sniffing air",
-          "smelling scent face",
-          "deep breath"
+          "man deep breath",
+          "close up nose"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Major retailers use hidden aroma machines to pump synthetic chemicals directly into your nostrils."
+        "en": "Retailers and convenience stores use hidden aroma machines to pump synthetic chemicals into the vents."
       },
       "on_screen": {
-        "en": "HIDDEN SCENT MACHINES"
+        "en": "SYNTHETIC AROMA VENTS"
       },
       "visual": {
-        "description": "A low-angle shot of a high-end retail mall ceiling with industrial ventilation pipes.",
+        "description": "A wide angle looking up at industrial ventilation pipes and lighting in a modern store ceiling.",
         "search_terms": [
-          "industrial ceiling vents",
-          "mall interior ceiling",
-          "ventilation pipes"
+          "shopping mall ceiling",
+          "industrial pipes roof",
+          "convenience store shelf"
         ],
         "prefer": "video"
       },
@@ -66,30 +66,30 @@
         "en": "THE CREEPY PART"
       },
       "visual": {
-        "description": "Dark blue glowing digital data streams or abstract matrix-style code scrolling fast.",
+        "description": "A glowing blue digital human brain with neural networks pulsing and data streams flowing.",
         "search_terms": [
-          "digital data stream",
-          "cyber code background",
-          "matrix glitch"
+          "blue digital brain",
+          "abstract data flow",
+          "cyber technology background"
         ],
         "prefer": "video"
       },
-      "chapter": "Brain Hacking",
+      "chapter": "The Brain Hack",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "These scents bypass logic and hit your limbic system, triggering intense hunger and impulse buys."
+        "en": "These laboratory-made scents bypass your logic, hitting your limbic system to trigger instant cravings."
       },
       "on_screen": {
-        "en": "IMPULSE BUY MODE"
+        "en": "TRIGGERING CRAVINGS"
       },
       "visual": {
-        "description": "A man's hand quickly reaching out and grabbing a shiny bag of snacks from a crowded shelf.",
+        "description": "A man's hand quickly reaches out to grab a colorful bag of snacks from a store shelf.",
         "search_terms": [
-          "grabbing snacks shelf",
-          "impulse purchase",
-          "hand reaching store"
+          "hand grabbing chocolate",
+          "impulse buy retail",
+          "picking item shelf"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Research shows this Scent Marketing can increase your time spent shopping by forty percent."
+        "en": "It’s called sensory branding, and it’s engineered to increase your dwell time and impulse buys."
       },
       "on_screen": {
-        "en": "40% MORE TIME"
+        "en": "40% MORE SPENDING"
       },
       "visual": {
-        "description": "An hourglass with golden sand falling rapidly against a black background.",
+        "description": "An hourglass against a dark background with sand falling through the glass rapidly.",
         "search_terms": [
-          "hourglass sand falling",
-          "time passing fast",
-          "clock ticking"
+          "hourglass falling sand",
+          "vintage pocket watch",
+          "fast clock motion"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's brain hack and comment YES if you've smelled cookies at a gas station."
+        "en": "Research shows these invisible triggers can trick you into spending forty percent more cash."
       },
       "on_screen": {
-        "en": "COMMENT YES"
+        "en": "INVISIBLE RETAIL TRAPS"
       },
       "visual": {
-        "description": "A close-up of a person's thumbs typing very fast on a glowing smartphone screen.",
+        "description": "A person's hands counting out several dollar bills quickly over a counter.",
         "search_terms": [
-          "typing on smartphone",
-          "hands using mobile",
-          "phone screen light"
+          "counting paper money",
+          "paying cash store",
+          "wallet cash hands"
         ],
         "prefer": "video"
       },
@@ -136,17 +136,17 @@
     },
     {
       "vo": {
-        "en": "Stop letting them manipulate..."
+        "en": "Subscribe for more brain hacks and comment YES if you’ve smelled this. So you have to..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "Automatic glass sliding doors of a large store opening wide into a bright lobby.",
+        "description": "Close up of a man's thumbs typing a message on a glowing smartphone in a dimly lit room.",
         "search_terms": [
-          "automatic doors open",
-          "store entrance wide",
-          "sliding doors"
+          "typing on phone",
+          "scrolling social media",
+          "fingers phone screen"
         ],
         "prefer": "video"
       },
@@ -159,6 +159,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 32.4
+    "en": 35.3
   }
 }

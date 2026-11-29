@@ -1,26 +1,26 @@
 # The Scent Trap Stealing Your Money
-Estimated narration: en 32.4s
+Estimated narration: en 35.3s
 
-## scene_01 · Extreme close-up of a sleek silver air conditioning vent with a faint vapor mist drifting out.
+## scene_01 · A close-up of a high-tech air conditioning vent with a very faint, almost invisible mist escaping.
 EN  [STOP BREATHING THIS]  Stop breathing in this smell.
 
-## scene_02 · A close-up of a man's nose and eyes as he tilts his head back slightly to sniff the air.
-EN  [CALCULATED MIND HACK]  That fresh cookie scent in the store? It’s not a bakery, it’s a calculated mind-hack.
+## scene_02 · A man closes his eyes and takes a deep, appreciative sniff of the air in a retail environment.
+EN  [SCENT MIND HACK]  That fresh coffee or cookie scent? It’s rarely food—it’s a calculated mind-hack.
 
-## scene_03 · A low-angle shot of a high-end retail mall ceiling with industrial ventilation pipes.
-EN  [HIDDEN SCENT MACHINES]  Major retailers use hidden aroma machines to pump synthetic chemicals directly into your nostrils.
+## scene_03 · A wide angle looking up at industrial ventilation pipes and lighting in a modern store ceiling.
+EN  [SYNTHETIC AROMA VENTS]  Retailers and convenience stores use hidden aroma machines to pump synthetic chemicals into the vents.
 
-## scene_04 · Dark blue glowing digital data streams or abstract matrix-style code scrolling fast.
+## scene_04 · A glowing blue digital human brain with neural networks pulsing and data streams flowing.
 EN  [THE CREEPY PART]  But here is the creepy part.
 
-## scene_05 · A man's hand quickly reaching out and grabbing a shiny bag of snacks from a crowded shelf.
-EN  [IMPULSE BUY MODE]  These scents bypass logic and hit your limbic system, triggering intense hunger and impulse buys.
+## scene_05 · A man's hand quickly reaches out to grab a colorful bag of snacks from a store shelf.
+EN  [TRIGGERING CRAVINGS]  These laboratory-made scents bypass your logic, hitting your limbic system to trigger instant cravings.
 
-## scene_06 · An hourglass with golden sand falling rapidly against a black background.
-EN  [40% MORE TIME]  Research shows this Scent Marketing can increase your time spent shopping by forty percent.
+## scene_06 · An hourglass against a dark background with sand falling through the glass rapidly.
+EN  [40% MORE SPENDING]  It’s called sensory branding, and it’s engineered to increase your dwell time and impulse buys.
 
-## scene_07 · A close-up of a person's thumbs typing very fast on a glowing smartphone screen.
-EN  [COMMENT YES]  Subscribe for tomorrow's brain hack and comment YES if you've smelled cookies at a gas station.
+## scene_07 · A person's hands counting out several dollar bills quickly over a counter.
+EN  [INVISIBLE RETAIL TRAPS]  Research shows these invisible triggers can trick you into spending forty percent more cash.
 
-## scene_08 · Automatic glass sliding doors of a large store opening wide into a bright lobby.
-EN  [SUBSCRIBE 🔔]  Stop letting them manipulate...
+## scene_08 · Close up of a man's thumbs typing a message on a glowing smartphone in a dimly lit room.
+EN  [SUBSCRIBE 🔔]  Subscribe for more brain hacks and comment YES if you’ve smelled this. So you have to...
