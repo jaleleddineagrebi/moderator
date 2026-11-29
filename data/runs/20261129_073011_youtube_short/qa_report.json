@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "35.6s (must be under 60s; target 32-50s)",
+      "detail": "34.4s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "35.6s",
+      "detail": "34.4s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.3 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.1 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "91 words, 34 caption events",
+      "detail": "89 words, 32 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -91,19 +91,19 @@
       "severity": "blocker"
     },
     {
-      "check": "accuracy review",
+      "check": "grammar review",
       "lang": "en",
       "ok": false,
-      "detail": "Gas stations do not pump 'fresh cookie' smells through HVAC systems. While 'scent marketing' exists in high-end retail and some convenience stores (like Wawa or 7-Eleven) may use aroma machines for coffee/food, the claim that gas stations specifically use synthetic cookie aerosols to trap people is a common conspiracy theory/misinformation. Fix: Frame it as a retail tactic in general or specify it refers to certain convenience stores rather than a universal gas station 'trap'.",
+      "detail": "The script ends mid-sentence in scene 08. Complete the narration to say 'Stop letting them manipulate you.'",
       "send_to": "script",
       "severity": "blocker"
     },
     {
       "check": "people rule",
       "lang": null,
-      "ok": true,
-      "detail": "no women beyond face close-ups in 8 scenes and 1 thumbnail(s)",
-      "send_to": null,
+      "ok": false,
+      "detail": "scene_04: A woman is visible in the background sitting behind the man, wearing a white and red patterned jacket.. Replace with footage without women (a face-only close-up is the only exception).",
+      "send_to": "visuals",
       "severity": "blocker"
     }
   ]
