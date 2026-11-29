@@ -13,42 +13,45 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 1,0:00:00.05,0:00:02.06,Headline,,0,0,0,,{\fad(150,150)}STOP BREATHING THIS
-Dialogue: 1,0:00:02.16,0:00:07.35,Headline,,0,0,0,,{\fad(150,150)}CALCULATED MIND HACK
-Dialogue: 1,0:00:07.45,0:00:13.20,Headline,,0,0,0,,{\fad(150,150)}HIDDEN SCENT MACHINES
-Dialogue: 1,0:00:13.30,0:00:15.24,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
-Dialogue: 1,0:00:15.34,0:00:21.40,Headline,,0,0,0,,{\fad(150,150)}IMPULSE BUY MODE
-Dialogue: 1,0:00:21.50,0:00:26.48,Headline,,0,0,0,,{\fad(150,150)}40% MORE TIME
-Dialogue: 1,0:00:26.58,0:00:31.56,Headline,,0,0,0,,{\fad(150,150)}COMMENT YES
-Dialogue: 1,0:00:31.66,0:00:34.35,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 1,0:00:02.16,0:00:07.14,Headline,,0,0,0,,{\fad(150,150)}SCENT MIND HACK
+Dialogue: 1,0:00:07.24,0:00:12.84,Headline,,0,0,0,,{\fad(150,150)}SYNTHETIC AROMA VENTS
+Dialogue: 1,0:00:12.94,0:00:14.88,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
+Dialogue: 1,0:00:14.98,0:00:21.21,Headline,,0,0,0,,{\fad(150,150)}TRIGGERING CRAVINGS
+Dialogue: 1,0:00:21.31,0:00:26.51,Headline,,0,0,0,,{\fad(150,150)}40% MORE SPENDING
+Dialogue: 1,0:00:26.61,0:00:31.90,Headline,,0,0,0,,{\fad(150,150)}INVISIBLE RETAIL TRAPS
+Dialogue: 1,0:00:32.00,0:00:37.47,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
 Dialogue: 0,0:00:00.05,0:00:01.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stop {\c&H0000E5FF&}breathing{\c&H00FFFFFF&} in
 Dialogue: 0,0:00:01.07,0:00:01.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}smell{\c&H00FFFFFF&}
-Dialogue: 0,0:00:02.19,0:00:03.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}That fresh {\c&H0000E5FF&}cookie{\c&H00FFFFFF&}
-Dialogue: 0,0:00:03.04,0:00:03.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}scent{\c&H00FFFFFF&} in the
-Dialogue: 0,0:00:03.60,0:00:04.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}store{\c&H00FFFFFF&} It’s not
-Dialogue: 0,0:00:04.81,0:00:05.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}bakery{\c&H00FFFFFF&} it’s
-Dialogue: 0,0:00:05.63,0:00:06.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}calculated{\c&H00FFFFFF&} mind-hack
-Dialogue: 0,0:00:07.49,0:00:08.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Major {\c&H0000E5FF&}retailers{\c&H00FFFFFF&} use
-Dialogue: 0,0:00:08.68,0:00:09.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hidden aroma {\c&H0000E5FF&}machines{\c&H00FFFFFF&}
-Dialogue: 0,0:00:09.89,0:00:10.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to pump {\c&H0000E5FF&}synthetic{\c&H00FFFFFF&}
-Dialogue: 0,0:00:10.77,0:00:12.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}chemicals{\c&H00FFFFFF&} directly into
-Dialogue: 0,0:00:12.06,0:00:12.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}nostrils{\c&H00FFFFFF&}
-Dialogue: 0,0:00:13.32,0:00:13.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:13.95,0:00:14.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:15.36,0:00:16.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}These {\c&H0000E5FF&}scents{\c&H00FFFFFF&} bypass
-Dialogue: 0,0:00:16.31,0:00:17.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}logic{\c&H00FFFFFF&} and hit
-Dialogue: 0,0:00:17.15,0:00:18.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}limbic{\c&H00FFFFFF&} system
-Dialogue: 0,0:00:18.59,0:00:19.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}triggering{\c&H00FFFFFF&} intense hunger
-Dialogue: 0,0:00:19.98,0:00:21.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}impulse{\c&H00FFFFFF&} buys
-Dialogue: 0,0:00:21.53,0:00:22.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Research{\c&H00FFFFFF&} shows this
-Dialogue: 0,0:00:22.50,0:00:23.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Scent {\c&H0000E5FF&}Marketing{\c&H00FFFFFF&} can
-Dialogue: 0,0:00:23.47,0:00:24.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}increase{\c&H00FFFFFF&} your time
-Dialogue: 0,0:00:24.38,0:00:25.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}spent {\c&H0000E5FF&}shopping{\c&H00FFFFFF&} by
-Dialogue: 0,0:00:25.28,0:00:26.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}forty {\c&H0000E5FF&}percent{\c&H00FFFFFF&}
-Dialogue: 0,0:00:26.58,0:00:27.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
-Dialogue: 0,0:00:27.76,0:00:28.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} hack and
-Dialogue: 0,0:00:28.50,0:00:29.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES if
-Dialogue: 0,0:00:29.33,0:00:30.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you've {\c&H0000E5FF&}smelled{\c&H00FFFFFF&} cookies
-Dialogue: 0,0:00:30.25,0:00:30.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}at a gas
-Dialogue: 0,0:00:30.67,0:00:31.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}station
-Dialogue: 0,0:00:31.66,0:00:32.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stop {\c&H0000E5FF&}letting{\c&H00FFFFFF&} them
-Dialogue: 0,0:00:32.59,0:00:33.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}manipulate
+Dialogue: 0,0:00:02.19,0:00:03.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}That fresh {\c&H0000E5FF&}coffee{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.14,0:00:03.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}or {\c&H0000E5FF&}cookie{\c&H00FFFFFF&} scent
+Dialogue: 0,0:00:04.22,0:00:05.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It’s {\c&H0000E5FF&}rarely{\c&H00FFFFFF&} food
+Dialogue: 0,0:00:05.25,0:00:06.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it’s a {\c&H0000E5FF&}calculated{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.07,0:00:06.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mind-hack
+Dialogue: 0,0:00:07.27,0:00:08.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Retailers and {\c&H0000E5FF&}convenience{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.56,0:00:09.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}stores{\c&H00FFFFFF&} use hidden
+Dialogue: 0,0:00:09.46,0:00:10.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}aroma {\c&H0000E5FF&}machines{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:10.44,0:00:11.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}pump {\c&H0000E5FF&}synthetic{\c&H00FFFFFF&} chemicals
+Dialogue: 0,0:00:11.66,0:00:12.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}into the {\c&H0000E5FF&}vents{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.96,0:00:13.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:13.59,0:00:14.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:15.00,0:00:16.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}These {\c&H0000E5FF&}laboratory-made{\c&H00FFFFFF&} scents
+Dialogue: 0,0:00:16.31,0:00:17.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}bypass{\c&H00FFFFFF&} your logic
+Dialogue: 0,0:00:17.95,0:00:18.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}hitting{\c&H00FFFFFF&} your limbic
+Dialogue: 0,0:00:18.83,0:00:19.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}system to {\c&H0000E5FF&}trigger{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.86,0:00:20.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}instant {\c&H0000E5FF&}cravings{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.31,0:00:22.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It’s called {\c&H0000E5FF&}sensory{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.13,0:00:23.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}branding{\c&H00FFFFFF&} and it’s
+Dialogue: 0,0:00:23.21,0:00:24.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}engineered{\c&H00FFFFFF&} to increase
+Dialogue: 0,0:00:24.41,0:00:25.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}dwell{\c&H00FFFFFF&} time
+Dialogue: 0,0:00:25.15,0:00:26.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}impulse{\c&H00FFFFFF&} buys
+Dialogue: 0,0:00:26.64,0:00:27.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Research{\c&H00FFFFFF&} shows these
+Dialogue: 0,0:00:27.75,0:00:28.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}invisible{\c&H00FFFFFF&} triggers can
+Dialogue: 0,0:00:28.93,0:00:29.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}trick{\c&H00FFFFFF&} you into
+Dialogue: 0,0:00:29.74,0:00:30.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}spending{\c&H00FFFFFF&} forty percent
+Dialogue: 0,0:00:30.81,0:00:31.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}more{\c&H00FFFFFF&} cash
+Dialogue: 0,0:00:32.00,0:00:32.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:33.00,0:00:33.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} hacks and
+Dialogue: 0,0:00:33.80,0:00:34.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES if
+Dialogue: 0,0:00:34.58,0:00:35.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you’ve {\c&H0000E5FF&}smelled{\c&H00FFFFFF&} this
+Dialogue: 0,0:00:35.71,0:00:36.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}So you have
+Dialogue: 0,0:00:36.20,0:00:36.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to
