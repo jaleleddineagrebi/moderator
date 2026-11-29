@@ -1,12 +1,12 @@
 {
-  "passed": false,
-  "revision_round": 0,
+  "passed": true,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "37.6s (must be under 60s; target 32-50s)",
+      "detail": "38.4s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "37.6s",
+      "detail": "38.4s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.3 LUFS, peak -1.4 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.3 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "97 words, 36 caption events",
+      "detail": "98 words, 35 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -70,7 +70,7 @@
       "check": "visual licenses",
       "lang": null,
       "ok": true,
-      "detail": "7 assets: pixabay",
+      "detail": "8 assets: pixabay",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,23 +94,23 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "In scene_06, the claim that the nervous system locks the throat 'to protect your lungs from collapsing under dry suction' is biologically inaccurate. Swallowing shuts the airway (epiglottis/larynx closure) to prevent aspiration, while repetitive dry swallowing halts due to sensory adaptation/lack of stimulation in the pharynx and a central refractory period, not because lungs would collapse from dry suction. Change vo to: 'Without enough saliva, sensory receptors can't trigger the swallow reflex, pausing the muscles to prevent choking.'",
+      "detail": "The script claims 'your brain actually crashes', which is a hyperbolic metaphor that may be seen as misleading. Change 'crashes' to 'blocks the signal'.",
       "send_to": "script",
-      "severity": "blocker"
+      "severity": "minor"
     },
     {
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "In description, 'protect your lungs from dry suction' repeats the inaccurate claim. Update description line 2 to: 'Your brainstem pauses your swallowing reflex when there is no saliva left to trigger it.'",
-      "send_to": "packaging",
+      "detail": "The script mentions 'GLITCH NUMBER 4' on-screen, but the narration doesn't establish this as a list of glitches. Change to 'BRAIN GLITCH'.",
+      "send_to": "script",
       "severity": "minor"
     },
     {
       "check": "people rule",
       "lang": null,
       "ok": true,
-      "detail": "no women beyond face close-ups in 7 scenes and 1 thumbnail(s)",
+      "detail": "no women beyond face close-ups in 8 scenes and 1 thumbnail(s)",
       "send_to": null,
       "severity": "blocker"
     }
