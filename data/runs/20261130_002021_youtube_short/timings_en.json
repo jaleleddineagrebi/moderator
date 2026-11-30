@@ -1,0 +1,525 @@
+{
+  "voice": "en-GB-RyanNeural",
+  "duration": 35.86805,
+  "scenes": [
+    {
+      "scene": "scene_01",
+      "start": 0.0,
+      "end": 3.048,
+      "words": [
+        {
+          "start": 0.1,
+          "end": 0.457,
+          "text": "Stop"
+        },
+        {
+          "start": 0.469,
+          "end": 0.862,
+          "text": "copying"
+        },
+        {
+          "start": 0.874,
+          "end": 1.421,
+          "text": "passwords"
+        },
+        {
+          "start": 1.433,
+          "end": 1.54,
+          "text": "on"
+        },
+        {
+          "start": 1.552,
+          "end": 1.707,
+          "text": "your"
+        },
+        {
+          "start": 1.719,
+          "end": 2.207,
+          "text": "phone"
+        }
+      ]
+    },
+    {
+      "scene": "scene_02",
+      "start": 3.138,
+      "end": 8.706,
+      "words": [
+        {
+          "start": 3.238,
+          "end": 3.393,
+          "text": "The"
+        },
+        {
+          "start": 3.405,
+          "end": 3.702,
+          "text": "second"
+        },
+        {
+          "start": 3.714,
+          "end": 3.821,
+          "text": "you"
+        },
+        {
+          "start": 3.833,
+          "end": 4.0,
+          "text": "hit"
+        },
+        {
+          "start": 4.012,
+          "end": 4.333,
+          "text": "copy"
+        },
+        {
+          "start": 4.488,
+          "end": 4.643,
+          "text": "that"
+        },
+        {
+          "start": 4.655,
+          "end": 5.107,
+          "text": "sensitive"
+        },
+        {
+          "start": 5.119,
+          "end": 5.428,
+          "text": "text"
+        },
+        {
+          "start": 5.44,
+          "end": 5.631,
+          "text": "sits"
+        },
+        {
+          "start": 5.643,
+          "end": 6.095,
+          "text": "completely"
+        },
+        {
+          "start": 6.107,
+          "end": 6.714,
+          "text": "unencrypted"
+        },
+        {
+          "start": 6.726,
+          "end": 6.809,
+          "text": "in"
+        },
+        {
+          "start": 6.821,
+          "end": 6.964,
+          "text": "your"
+        },
+        {
+          "start": 6.976,
+          "end": 7.44,
+          "text": "temporary"
+        },
+        {
+          "start": 7.452,
+          "end": 7.869,
+          "text": "memory"
+        }
+      ]
+    },
+    {
+      "scene": "scene_03",
+      "start": 8.796,
+      "end": 15.468,
+      "words": [
+        {
+          "start": 8.896,
+          "end": 9.336,
+          "text": "Sneaky"
+        },
+        {
+          "start": 9.348,
+          "end": 9.586,
+          "text": "apps"
+        },
+        {
+          "start": 9.598,
+          "end": 9.705,
+          "text": "and"
+        },
+        {
+          "start": 9.717,
+          "end": 9.991,
+          "text": "free"
+        },
+        {
+          "start": 10.003,
+          "end": 10.444,
+          "text": "mobile"
+        },
+        {
+          "start": 10.456,
+          "end": 10.789,
+          "text": "games"
+        },
+        {
+          "start": 10.801,
+          "end": 11.253,
+          "text": "silently"
+        },
+        {
+          "start": 11.265,
+          "end": 11.67,
+          "text": "harvest"
+        },
+        {
+          "start": 11.682,
+          "end": 12.075,
+          "text": "whatever"
+        },
+        {
+          "start": 12.086,
+          "end": 12.229,
+          "text": "is"
+        },
+        {
+          "start": 12.241,
+          "end": 12.337,
+          "text": "on"
+        },
+        {
+          "start": 12.348,
+          "end": 12.491,
+          "text": "your"
+        },
+        {
+          "start": 12.503,
+          "end": 12.956,
+          "text": "clipboard"
+        },
+        {
+          "start": 12.967,
+          "end": 13.289,
+          "text": "without"
+        },
+        {
+          "start": 13.301,
+          "end": 13.789,
+          "text": "requesting"
+        },
+        {
+          "start": 13.801,
+          "end": 14.122,
+          "text": "single"
+        },
+        {
+          "start": 14.134,
+          "end": 14.634,
+          "text": "permission"
+        }
+      ]
+    },
+    {
+      "scene": "scene_04",
+      "start": 15.558,
+      "end": 18.246,
+      "words": [
+        {
+          "start": 15.658,
+          "end": 15.991,
+          "text": "Wait"
+        },
+        {
+          "start": 16.003,
+          "end": 16.194,
+          "text": "until"
+        },
+        {
+          "start": 16.206,
+          "end": 16.277,
+          "text": "you"
+        },
+        {
+          "start": 16.289,
+          "end": 16.575,
+          "text": "test"
+        },
+        {
+          "start": 16.587,
+          "end": 16.741,
+          "text": "this"
+        },
+        {
+          "start": 16.753,
+          "end": 17.015,
+          "text": "right"
+        },
+        {
+          "start": 17.027,
+          "end": 17.42,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "scene": "scene_05",
+      "start": 18.336,
+      "end": 23.616,
+      "words": [
+        {
+          "start": 18.436,
+          "end": 18.722,
+          "text": "Tap"
+        },
+        {
+          "start": 18.734,
+          "end": 18.912,
+          "text": "any"
+        },
+        {
+          "start": 18.924,
+          "end": 19.21,
+          "text": "blank"
+        },
+        {
+          "start": 19.222,
+          "end": 19.484,
+          "text": "text"
+        },
+        {
+          "start": 19.496,
+          "end": 19.757,
+          "text": "field"
+        },
+        {
+          "start": 19.769,
+          "end": 19.876,
+          "text": "on"
+        },
+        {
+          "start": 19.888,
+          "end": 20.031,
+          "text": "your"
+        },
+        {
+          "start": 20.043,
+          "end": 20.4,
+          "text": "phone"
+        },
+        {
+          "start": 20.412,
+          "end": 20.507,
+          "text": "and"
+        },
+        {
+          "start": 20.519,
+          "end": 20.698,
+          "text": "hit"
+        },
+        {
+          "start": 20.71,
+          "end": 20.948,
+          "text": "paste"
+        },
+        {
+          "start": 20.96,
+          "end": 21.043,
+          "text": "to"
+        },
+        {
+          "start": 21.055,
+          "end": 21.46,
+          "text": "uncover"
+        },
+        {
+          "start": 21.472,
+          "end": 21.686,
+          "text": "what"
+        },
+        {
+          "start": 21.698,
+          "end": 21.817,
+          "text": "is"
+        },
+        {
+          "start": 21.829,
+          "end": 22.127,
+          "text": "sitting"
+        },
+        {
+          "start": 22.138,
+          "end": 22.793,
+          "text": "exposed"
+        }
+      ]
+    },
+    {
+      "scene": "scene_06",
+      "start": 23.706,
+      "end": 29.514,
+      "words": [
+        {
+          "start": 23.806,
+          "end": 24.139,
+          "text": "Open"
+        },
+        {
+          "start": 24.151,
+          "end": 24.282,
+          "text": "your"
+        },
+        {
+          "start": 24.294,
+          "end": 24.699,
+          "text": "privacy"
+        },
+        {
+          "start": 24.711,
+          "end": 25.104,
+          "text": "settings"
+        },
+        {
+          "start": 25.116,
+          "end": 25.723,
+          "text": "immediately"
+        },
+        {
+          "start": 25.735,
+          "end": 25.854,
+          "text": "and"
+        },
+        {
+          "start": 25.866,
+          "end": 26.151,
+          "text": "switch"
+        },
+        {
+          "start": 26.163,
+          "end": 26.282,
+          "text": "on"
+        },
+        {
+          "start": 26.294,
+          "end": 26.627,
+          "text": "paste"
+        },
+        {
+          "start": 26.639,
+          "end": 27.044,
+          "text": "access"
+        },
+        {
+          "start": 27.056,
+          "end": 27.461,
+          "text": "alerts"
+        },
+        {
+          "start": 27.473,
+          "end": 27.58,
+          "text": "to"
+        },
+        {
+          "start": 27.592,
+          "end": 27.865,
+          "text": "block"
+        },
+        {
+          "start": 27.877,
+          "end": 28.294,
+          "text": "snooping"
+        },
+        {
+          "start": 28.306,
+          "end": 28.687,
+          "text": "apps"
+        }
+      ]
+    },
+    {
+      "scene": "scene_07",
+      "start": 29.604,
+      "end": 35.868,
+      "words": [
+        {
+          "start": 29.704,
+          "end": 30.299,
+          "text": "Subscribe"
+        },
+        {
+          "start": 30.311,
+          "end": 30.406,
+          "text": "for"
+        },
+        {
+          "start": 30.418,
+          "end": 30.716,
+          "text": "hidden"
+        },
+        {
+          "start": 30.728,
+          "end": 30.942,
+          "text": "tech"
+        },
+        {
+          "start": 30.954,
+          "end": 31.466,
+          "text": "secrets"
+        },
+        {
+          "start": 31.644,
+          "end": 31.966,
+          "text": "comment"
+        },
+        {
+          "start": 31.978,
+          "end": 32.121,
+          "text": "what"
+        },
+        {
+          "start": 32.133,
+          "end": 32.549,
+          "text": "crazy"
+        },
+        {
+          "start": 32.561,
+          "end": 32.894,
+          "text": "item"
+        },
+        {
+          "start": 32.906,
+          "end": 33.037,
+          "text": "you"
+        },
+        {
+          "start": 33.049,
+          "end": 33.299,
+          "text": "just"
+        },
+        {
+          "start": 33.311,
+          "end": 33.573,
+          "text": "found"
+        },
+        {
+          "start": 33.585,
+          "end": 34.037,
+          "text": "pasted"
+        },
+        {
+          "start": 34.168,
+          "end": 34.335,
+          "text": "which"
+        },
+        {
+          "start": 34.347,
+          "end": 34.442,
+          "text": "is"
+        },
+        {
+          "start": 34.454,
+          "end": 34.668,
+          "text": "why"
+        },
+        {
+          "start": 34.68,
+          "end": 35.037,
+          "text": "you"
+        }
+      ]
+    }
+  ]
+}
