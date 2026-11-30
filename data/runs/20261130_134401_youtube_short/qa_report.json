@@ -1,12 +1,12 @@
 {
-  "passed": false,
-  "revision_round": 1,
+  "passed": true,
+  "revision_round": 2,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "36.2s (must be under 60s; target 32-50s)",
+      "detail": "39.0s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "36.2s",
+      "detail": "39.0s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-13.9 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.0 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -54,7 +54,7 @@
       "check": "hook timing",
       "lang": "en",
       "ok": true,
-      "detail": "scene_01 spoken in 3.0s (target <= 4s)",
+      "detail": "scene_01 spoken in 2.2s (target <= 4s)",
       "send_to": null,
       "severity": "minor"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "101 words, 37 caption events",
+      "detail": "95 words, 34 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,17 +94,25 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "The script claims the swallow reflex freezes to stop you from 'inhaling air'. In reality, the swallow reflex inhibits respiration (apnea) to prevent inhaling food or saliva into the lungs. Inhaling air is normal; the danger is aspiration of solids/liquids. Change 'inhaling air' to 'inhaling food or liquid'.",
+      "detail": "In scene 3, the on-screen text \"BRAIN RE-BOOT\" contradicts the narration which states the brain \"cuts the power\". Change the on-screen text to \"POWER CUT\" to ensure it aligns with the spoken script.",
       "send_to": "script",
-      "severity": "blocker"
+      "severity": "minor"
+    },
+    {
+      "check": "accuracy review",
+      "lang": "en",
+      "ok": false,
+      "detail": "In the description, the claim \"Your brain stops you from choking on air\" is factually incorrect as you cannot choke on air. Change this to \"Your brain stops you from choking on saliva\" to match the script's content in scene 6.",
+      "send_to": "packaging",
+      "severity": "minor"
     },
     {
       "check": "people rule",
       "lang": null,
-      "ok": true,
-      "detail": "no women beyond face close-ups in 7 scenes and 1 thumbnail(s)",
+      "ok": false,
+      "detail": "could not check images (ReadTimeout: ); check manually",
       "send_to": null,
-      "severity": "blocker"
+      "severity": "minor"
     }
   ]
 }
