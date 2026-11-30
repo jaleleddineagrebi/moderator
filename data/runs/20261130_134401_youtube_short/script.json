@@ -3,17 +3,17 @@
   "scenes": [
     {
       "vo": {
-        "en": "You cannot swallow four times. No, seriously. Don't scroll, just try it right now."
+        "en": "You cannot swallow four times. Try it."
       },
       "on_screen": {
-        "en": "YOU CANNOT DO THIS"
+        "en": "YOU CAN'T DO THIS"
       },
       "visual": {
-        "description": "Macro close-up of a man's Adam's apple moving as he swallows.",
+        "description": "Macro close-up of a man's neck with visible muscle tension during a swallow.",
         "search_terms": [
           "man swallowing throat",
-          "male neck close up",
-          "adam's apple movement"
+          "adam's apple move",
+          "male neck tension"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "One... two... three... and that’s where your throat suddenly freezes like a broken computer."
+        "en": "Right now. One... two... three... and your throat suddenly freezes like a broken computer."
       },
       "on_screen": {
-        "en": "TRY IT NOW"
+        "en": "START THE TEST"
       },
       "visual": {
-        "description": "A man looking confused and touching his neck while trying the challenge.",
+        "description": "A person counting on their fingers with a blurred digital stopwatch in the background.",
         "search_terms": [
-          "man confused face",
-          "male hand touching neck",
-          "frustrated man"
+          "man counting fingers",
+          "digital stopwatch count",
+          "confused male face"
         ],
         "prefer": "video"
       },
@@ -44,14 +44,14 @@
         "en": "It’s not your muscles; it’s a hardwired survival glitch in your brainstem called the refractory period."
       },
       "on_screen": {
-        "en": "BRAIN GLITCHED?"
+        "en": "BRAIN GLITCH"
       },
       "visual": {
-        "description": "Abstract digital glitch overlaying a dark background with blue glowing lines.",
+        "description": "Abstract digital glitch effects overlaying a glowing blue neural network background.",
         "search_terms": [
-          "digital glitch effect",
-          "vhs static distortion",
-          "data error animation"
+          "cyber glitch distortion",
+          "neural network blue",
+          "digital error screen"
         ],
         "prefer": "video"
       },
@@ -60,17 +60,17 @@
     },
     {
       "vo": {
-        "en": "But here’s the creepy part—your body is actually trying to save your life right now."
+        "en": "But here is the creepy part. Your body is doing this for a terrifying reason."
       },
       "on_screen": {
-        "en": "SAVING YOUR LIFE"
+        "en": "THE CREEPY REASON"
       },
       "visual": {
-        "description": "A high-tech 3D model of a human brain glowing with golden electrical pulses.",
+        "description": "A high-tech 3D model of a human brain with intense golden pulses of energy.",
         "search_terms": [
-          "human brain 3d",
-          "neural network pulse",
-          "brain activity scan"
+          "human brain glow",
+          "pulsing biotechnology",
+          "scientific brain scan"
         ],
         "prefer": "video"
       },
@@ -79,17 +79,17 @@
     },
     {
       "vo": {
-        "en": "Your brain forces this lock to prevent you from accidentally inhaling air while the throat door is open."
+        "en": "Your brain triggers a mechanical block to stop you from inhaling air while the swallow valve is wide open."
       },
       "on_screen": {
-        "en": "REFRACTORY PERIOD"
+        "en": "EMERGENCY LOCKDOWN"
       },
       "visual": {
-        "description": "A heavy metal vault door or a padlock closing shut with force.",
+        "description": "A heavy industrial metal vault door slamming shut with force.",
         "search_terms": [
-          "metal gate closing",
-          "heavy padlock lock",
-          "secure vault door"
+          "heavy steel door",
+          "mechanical vault lock",
+          "secure metal gate"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "If this reflex didn't have a cooldown, you would literally drown on your own saliva within seconds."
+        "en": "Without this mandatory cooldown, you would accidentally choke or inhale saliva directly into your lungs."
       },
       "on_screen": {
         "en": "PREVENTING CHOKING"
       },
       "visual": {
-        "description": "Dramatic footage of water crashing against rocks or bubbles rising underwater.",
+        "description": "Microscopic visualization of white particles flowing through a dark organic tube.",
         "search_terms": [
-          "water bubbles rising",
-          "crashing ocean waves",
-          "splashing water macro"
+          "mist through pipe",
+          "microscopic air flow",
+          "smoke particles moving"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's brain test and comment LOCK if your throat stopped, which is exactly why..."
+        "en": "Subscribe for tomorrow’s brain hack and comment LOCK if you failed, which is exactly why..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man pointing directly at the camera with an intense look and nodding.",
+        "description": "A man in a dark shirt pointing directly at the camera with a confident expression.",
         "search_terms": [
-          "man pointing camera",
-          "male hand clicking",
-          "confident man nodding"
+          "man pointing finger",
+          "male clicking button",
+          "confident guy nodding"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 40.0
+    "en": 36.7
   }
 }
