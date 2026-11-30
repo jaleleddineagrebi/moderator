@@ -12,47 +12,44 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.05,0:00:03.06,Headline,,0,0,0,,{\fad(150,150)}YOU CAN'T DO THIS
-Dialogue: 1,0:00:03.16,0:00:08.27,Headline,,0,0,0,,{\fad(150,150)}START THE TEST
-Dialogue: 1,0:00:08.37,0:00:14.00,Headline,,0,0,0,,{\fad(150,150)}BRAIN GLITCH
-Dialogue: 1,0:00:14.10,0:00:18.67,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY REASON
-Dialogue: 1,0:00:18.77,0:00:24.50,Headline,,0,0,0,,{\fad(150,150)}EMERGENCY LOCKDOWN
-Dialogue: 1,0:00:24.60,0:00:30.78,Headline,,0,0,0,,{\fad(150,150)}PREVENTING CHOKING
-Dialogue: 1,0:00:30.88,0:00:36.18,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
-Dialogue: 0,0:00:00.07,0:00:01.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You cannot {\c&H0000E5FF&}swallow{\c&H00FFFFFF&}
-Dialogue: 0,0:00:01.03,0:00:01.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}four {\c&H0000E5FF&}times{\c&H00FFFFFF&}
-Dialogue: 0,0:00:02.18,0:00:02.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Try it
-Dialogue: 0,0:00:03.19,0:00:04.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Right{\c&H00FFFFFF&} now One
-Dialogue: 0,0:00:04.51,0:00:05.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}two {\c&H0000E5FF&}three{\c&H00FFFFFF&} and
-Dialogue: 0,0:00:05.54,0:00:06.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your throat {\c&H0000E5FF&}suddenly{\c&H00FFFFFF&}
-Dialogue: 0,0:00:06.36,0:00:07.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}freezes{\c&H00FFFFFF&} like a
-Dialogue: 0,0:00:07.11,0:00:07.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}broken {\c&H0000E5FF&}computer{\c&H00FFFFFF&}
-Dialogue: 0,0:00:08.40,0:00:08.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}It’s{\c&H00FFFFFF&} not your
-Dialogue: 0,0:00:08.87,0:00:09.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}muscles
-Dialogue: 0,0:00:09.74,0:00:10.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it’s a {\c&H0000E5FF&}hardwired{\c&H00FFFFFF&}
-Dialogue: 0,0:00:10.59,0:00:11.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}survival{\c&H00FFFFFF&} glitch in
-Dialogue: 0,0:00:11.48,0:00:12.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}brainstem{\c&H00FFFFFF&} called
-Dialogue: 0,0:00:12.43,0:00:13.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}refractory{\c&H00FFFFFF&} period
-Dialogue: 0,0:00:14.12,0:00:14.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:14.62,0:00:15.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:15.77,0:00:16.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}body{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:16.37,0:00:17.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}doing{\c&H00FFFFFF&} this for
-Dialogue: 0,0:00:17.05,0:00:18.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}terrifying{\c&H00FFFFFF&} reason
-Dialogue: 0,0:00:18.79,0:00:19.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your brain {\c&H0000E5FF&}triggers{\c&H00FFFFFF&}
-Dialogue: 0,0:00:19.63,0:00:20.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}mechanical{\c&H00FFFFFF&} block
-Dialogue: 0,0:00:20.49,0:00:21.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}stop{\c&H00FFFFFF&} you
-Dialogue: 0,0:00:21.02,0:00:21.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}from {\c&H0000E5FF&}inhaling{\c&H00FFFFFF&} air
-Dialogue: 0,0:00:22.16,0:00:22.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}while the {\c&H0000E5FF&}swallow{\c&H00FFFFFF&}
-Dialogue: 0,0:00:22.78,0:00:23.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}valve{\c&H00FFFFFF&} is wide
-Dialogue: 0,0:00:23.70,0:00:24.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}open
-Dialogue: 0,0:00:24.61,0:00:25.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Without this {\c&H0000E5FF&}mandatory{\c&H00FFFFFF&}
-Dialogue: 0,0:00:25.70,0:00:26.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}cooldown
-Dialogue: 0,0:00:26.68,0:00:27.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you would {\c&H0000E5FF&}accidentally{\c&H00FFFFFF&}
-Dialogue: 0,0:00:27.56,0:00:28.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}choke or {\c&H0000E5FF&}inhale{\c&H00FFFFFF&}
-Dialogue: 0,0:00:28.66,0:00:29.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}saliva {\c&H0000E5FF&}directly{\c&H00FFFFFF&} into
-Dialogue: 0,0:00:29.83,0:00:30.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}lungs{\c&H00FFFFFF&}
-Dialogue: 0,0:00:30.89,0:00:31.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow’s{\c&H00FFFFFF&}
-Dialogue: 0,0:00:31.91,0:00:32.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} hack and
-Dialogue: 0,0:00:32.85,0:00:33.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} LOCK if
-Dialogue: 0,0:00:33.56,0:00:34.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}failed{\c&H00FFFFFF&} which
-Dialogue: 0,0:00:34.21,0:00:35.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
+Dialogue: 1,0:00:00.05,0:00:02.20,Headline,,0,0,0,,{\fad(150,150)}YOU CAN'T DO THIS
+Dialogue: 1,0:00:02.30,0:00:09.15,Headline,,0,0,0,,{\fad(150,150)}TEST IT NOW
+Dialogue: 1,0:00:09.25,0:00:16.06,Headline,,0,0,0,,{\fad(150,150)}BRAIN RE-BOOT
+Dialogue: 1,0:00:16.16,0:00:21.72,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY REASON
+Dialogue: 1,0:00:21.82,0:00:27.69,Headline,,0,0,0,,{\fad(150,150)}EMERGENCY LOCKDOWN
+Dialogue: 1,0:00:27.79,0:00:32.72,Headline,,0,0,0,,{\fad(150,150)}LUNG PROTECTION
+Dialogue: 1,0:00:32.82,0:00:38.94,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.06,0:00:00.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You cannot {\c&H0000E5FF&}swallow{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.97,0:00:01.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}four {\c&H0000E5FF&}times{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.31,0:00:03.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Try it now
+Dialogue: 0,0:00:03.51,0:00:03.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}One
+Dialogue: 0,0:00:04.61,0:00:05.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}two {\c&H0000E5FF&}three{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.04,0:00:06.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and your {\c&H0000E5FF&}throat{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.75,0:00:07.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}suddenly{\c&H00FFFFFF&} freezes like
+Dialogue: 0,0:00:07.76,0:00:08.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}stalled{\c&H00FFFFFF&} engine
+Dialogue: 0,0:00:09.25,0:00:10.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It’s a {\c&H0000E5FF&}hardwired{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.22,0:00:11.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}survival{\c&H00FFFFFF&} glitch called
+Dialogue: 0,0:00:11.57,0:00:12.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}refractory{\c&H00FFFFFF&} period
+Dialogue: 0,0:00:13.29,0:00:14.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your brain {\c&H0000E5FF&}effectively{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.59,0:00:15.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}cuts the {\c&H0000E5FF&}power{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.20,0:00:16.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:16.86,0:00:17.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}scary{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:18.30,0:00:19.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}body{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:19.14,0:00:20.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}doing{\c&H00FFFFFF&} this for
+Dialogue: 0,0:00:20.04,0:00:21.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}life-saving{\c&H00FFFFFF&} reason
+Dialogue: 0,0:00:21.83,0:00:22.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}mechanical{\c&H00FFFFFF&} block
+Dialogue: 0,0:00:22.91,0:00:23.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}stops{\c&H00FFFFFF&} you from
+Dialogue: 0,0:00:23.78,0:00:24.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}inhaling{\c&H00FFFFFF&} food or
+Dialogue: 0,0:00:24.91,0:00:25.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}liquid{\c&H00FFFFFF&} while the
+Dialogue: 0,0:00:25.69,0:00:26.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}swallow{\c&H00FFFFFF&} valve is
+Dialogue: 0,0:00:26.55,0:00:27.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}wide{\c&H00FFFFFF&} open
+Dialogue: 0,0:00:27.83,0:00:28.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Without this {\c&H0000E5FF&}cooldown{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.92,0:00:30.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you’d {\c&H0000E5FF&}accidentally{\c&H00FFFFFF&} choke
+Dialogue: 0,0:00:30.20,0:00:31.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}or pull {\c&H0000E5FF&}saliva{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.09,0:00:31.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}straight{\c&H00FFFFFF&} into your
+Dialogue: 0,0:00:31.82,0:00:32.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}lungs
+Dialogue: 0,0:00:32.82,0:00:33.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:33.88,0:00:34.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} hacks and
+Dialogue: 0,0:00:34.80,0:00:35.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} LOCK if
+Dialogue: 0,0:00:35.62,0:00:36.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}failed{\c&H00FFFFFF&} which
+Dialogue: 0,0:00:36.72,0:00:37.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
