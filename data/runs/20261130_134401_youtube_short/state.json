@@ -1081,10 +1081,10 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "running",
-      "progress": 0,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-11-30T13:54:36+00:00",
-      "ended_at": null,
+      "ended_at": "2026-11-30T13:55:32+00:00",
       "attempt": 3,
       "retries": 0,
       "max_retries": 2,
@@ -1163,6 +1163,11 @@
           "ts": "2026-11-30T13:54:36+00:00",
           "level": "info",
           "msg": "Rendering en: 7 scenes, 39.0s, xfade transitions"
+        },
+        {
+          "ts": "2026-11-30T13:55:32+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
@@ -1177,11 +1182,11 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "queued",
-      "progress": 0,
-      "started_at": "2026-11-30T13:49:45+00:00",
-      "ended_at": "2026-11-30T13:49:59+00:00",
-      "attempt": 2,
+      "status": "running",
+      "progress": 60,
+      "started_at": "2026-11-30T13:55:32+00:00",
+      "ended_at": null,
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "full_review",
@@ -1279,6 +1284,16 @@
           "ts": "2026-11-30T13:49:59+00:00",
           "level": "info",
           "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-11-30T13:55:32+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'full_review'"
+        },
+        {
+          "ts": "2026-11-30T13:55:35+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
         }
       ],
       "errors": [],
@@ -1340,7 +1355,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-11-30T13:54:54+00:00",
+    "exported_at": "2026-11-30T13:55:43+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/46431307618"
   }
