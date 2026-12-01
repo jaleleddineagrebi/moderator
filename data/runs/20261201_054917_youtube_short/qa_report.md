@@ -1,4 +1,4 @@
-# QA report: CHANGES NEEDED
+# QA report: PASSED
 
 - ✅ **length** [en]: 41.4s (must be under 60s; target 32-50s)
 - ✅ **target length** [en]: 41.4s
@@ -11,6 +11,6 @@
 - ✅ **visual licenses**: 7 assets: pixabay
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
-- ⚠️ **accuracy review** [en]: The script mentions the second-place bidder bids 'one-twenty' to minimize loss, but as the first person is at 'one-ten', the rival's bid would be 'one-twenty' to win, not minimize loss. The logic is slightly reversed from standard descriptions of the Dollar Auction. Suggest changing 'minimize his loss' to 'avoid paying for nothing'.
-- ❌ **people rule**: scene_01: the torso, shoulders and lower face of a woman are shown as she holds a sparkler in all three frames. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
-- ❌ **people rule**: thumbnail_en: the torso, shoulders and lower face of a woman are shown as she holds a sparkler. Replace with footage without women (a face-only close-up is the only exception). → sent to packaging
+- ⚠️ **accuracy review** [en]: In scene 4, the VO says 'one-ten' but the visual context implies a dollar amount ($1.10). Ensure the captions/on-screen text display '$1.10' for clarity to match the currency context established.
+- ⚠️ **accuracy review** [en]: In scene 5, the VO says 'one-twenty'. Ensure the captions/on-screen text display '$1.20' to maintain consistency with the dollar auction theme.
+- ✅ **people rule**: no women beyond face close-ups in 7 scenes and 1 thumbnail(s)
