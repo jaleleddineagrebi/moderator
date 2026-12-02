@@ -1,6 +1,6 @@
 {
-  "passed": false,
-  "revision_round": 0,
+  "passed": true,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
@@ -101,9 +101,9 @@
     {
       "check": "people rule",
       "lang": null,
-      "ok": false,
-      "detail": "scene_01: A woman is clearly visible in the middle frame, showing her upper body (head, shoulders, and torso) while taking a photo.. Replace with footage without women (a face-only close-up is the only exception).",
-      "send_to": "visuals",
+      "ok": true,
+      "detail": "no women beyond face close-ups in 8 scenes and 1 thumbnail(s)",
+      "send_to": null,
       "severity": "blocker"
     }
   ]
