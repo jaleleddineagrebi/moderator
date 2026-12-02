@@ -1,0 +1,607 @@
+{
+  "voice": "en-US-BrianMultilingualNeural",
+  "duration": 39.966032,
+  "scenes": [
+    {
+      "scene": "scene_01",
+      "start": 0.0,
+      "end": 2.88,
+      "words": [
+        {
+          "start": 0.058,
+          "end": 0.139,
+          "text": "I'm"
+        },
+        {
+          "start": 0.15,
+          "end": 0.266,
+          "text": "going"
+        },
+        {
+          "start": 0.278,
+          "end": 0.347,
+          "text": "to"
+        },
+        {
+          "start": 0.359,
+          "end": 0.59,
+          "text": "read"
+        },
+        {
+          "start": 0.602,
+          "end": 0.729,
+          "text": "your"
+        },
+        {
+          "start": 0.741,
+          "end": 1.227,
+          "text": "mind"
+        },
+        {
+          "start": 1.574,
+          "end": 1.921,
+          "text": "Focus"
+        },
+        {
+          "start": 1.933,
+          "end": 2.153,
+          "text": "right"
+        },
+        {
+          "start": 2.164,
+          "end": 2.523,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "scene": "scene_02",
+      "start": 2.97,
+      "end": 8.73,
+      "words": [
+        {
+          "start": 3.028,
+          "end": 3.491,
+          "text": "Quickly"
+        },
+        {
+          "start": 3.85,
+          "end": 3.954,
+          "text": "What"
+        },
+        {
+          "start": 3.965,
+          "end": 4.104,
+          "text": "is"
+        },
+        {
+          "start": 4.116,
+          "end": 4.301,
+          "text": "two"
+        },
+        {
+          "start": 4.313,
+          "end": 4.613,
+          "text": "plus"
+        },
+        {
+          "start": 4.625,
+          "end": 4.938,
+          "text": "two"
+        },
+        {
+          "start": 5.296,
+          "end": 5.401,
+          "text": "Four"
+        },
+        {
+          "start": 5.412,
+          "end": 5.69,
+          "text": "plus"
+        },
+        {
+          "start": 5.702,
+          "end": 6.049,
+          "text": "four"
+        },
+        {
+          "start": 6.388,
+          "end": 6.573,
+          "text": "Eight"
+        },
+        {
+          "start": 6.585,
+          "end": 6.874,
+          "text": "plus"
+        },
+        {
+          "start": 6.886,
+          "end": 7.187,
+          "text": "eight"
+        },
+        {
+          "start": 7.519,
+          "end": 7.704,
+          "text": "Keep"
+        },
+        {
+          "start": 7.715,
+          "end": 7.889,
+          "text": "up"
+        },
+        {
+          "start": 7.901,
+          "end": 8.051,
+          "text": "with"
+        },
+        {
+          "start": 8.063,
+          "end": 8.375,
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "scene": "scene_03",
+      "start": 8.82,
+      "end": 15.348,
+      "words": [
+        {
+          "start": 8.87,
+          "end": 9.553,
+          "text": "Sixteen"
+        },
+        {
+          "start": 9.564,
+          "end": 9.75,
+          "text": "plus"
+        },
+        {
+          "start": 9.761,
+          "end": 10.386,
+          "text": "sixteen"
+        },
+        {
+          "start": 10.73,
+          "end": 11.112,
+          "text": "Now"
+        },
+        {
+          "start": 11.47,
+          "end": 11.644,
+          "text": "pick"
+        },
+        {
+          "start": 11.656,
+          "end": 11.702,
+          "text": "a"
+        },
+        {
+          "start": 11.713,
+          "end": 11.945,
+          "text": "whole"
+        },
+        {
+          "start": 11.957,
+          "end": 12.269,
+          "text": "number"
+        },
+        {
+          "start": 12.281,
+          "end": 12.605,
+          "text": "between"
+        },
+        {
+          "start": 12.616,
+          "end": 13.021,
+          "text": "twelve"
+        },
+        {
+          "start": 13.033,
+          "end": 13.137,
+          "text": "and"
+        },
+        {
+          "start": 13.149,
+          "end": 13.612,
+          "text": "five"
+        },
+        {
+          "start": 13.982,
+          "end": 14.19,
+          "text": "Think"
+        },
+        {
+          "start": 14.202,
+          "end": 14.283,
+          "text": "of"
+        },
+        {
+          "start": 14.295,
+          "end": 14.433,
+          "text": "it"
+        },
+        {
+          "start": 14.445,
+          "end": 15.001,
+          "text": "clearly"
+        }
+      ]
+    },
+    {
+      "scene": "scene_04",
+      "start": 15.438,
+      "end": 21.078,
+      "words": [
+        {
+          "start": 15.484,
+          "end": 15.669,
+          "text": "Keep"
+        },
+        {
+          "start": 15.681,
+          "end": 15.866,
+          "text": "that"
+        },
+        {
+          "start": 15.878,
+          "end": 16.294,
+          "text": "number"
+        },
+        {
+          "start": 16.306,
+          "end": 16.468,
+          "text": "but"
+        },
+        {
+          "start": 16.48,
+          "end": 16.792,
+          "text": "here"
+        },
+        {
+          "start": 16.804,
+          "end": 16.966,
+          "text": "is"
+        },
+        {
+          "start": 16.977,
+          "end": 17.07,
+          "text": "the"
+        },
+        {
+          "start": 17.081,
+          "end": 17.417,
+          "text": "creepy"
+        },
+        {
+          "start": 17.429,
+          "end": 17.845,
+          "text": "part"
+        },
+        {
+          "start": 18.227,
+          "end": 18.401,
+          "text": "Your"
+        },
+        {
+          "start": 18.413,
+          "end": 19.049,
+          "text": "subconscious"
+        },
+        {
+          "start": 19.061,
+          "end": 19.419,
+          "text": "brain"
+        },
+        {
+          "start": 19.431,
+          "end": 19.616,
+          "text": "is"
+        },
+        {
+          "start": 19.628,
+          "end": 19.987,
+          "text": "already"
+        },
+        {
+          "start": 19.998,
+          "end": 20.218,
+          "text": "being"
+        },
+        {
+          "start": 20.23,
+          "end": 20.727,
+          "text": "hacked"
+        }
+      ]
+    },
+    {
+      "scene": "scene_05",
+      "start": 21.168,
+      "end": 27.048,
+      "words": [
+        {
+          "start": 21.249,
+          "end": 21.469,
+          "text": "Think"
+        },
+        {
+          "start": 21.48,
+          "end": 21.562,
+          "text": "of"
+        },
+        {
+          "start": 21.573,
+          "end": 21.654,
+          "text": "a"
+        },
+        {
+          "start": 21.666,
+          "end": 22.152,
+          "text": "color"
+        },
+        {
+          "start": 22.491,
+          "end": 22.723,
+          "text": "Any"
+        },
+        {
+          "start": 22.734,
+          "end": 23.186,
+          "text": "color"
+        },
+        {
+          "start": 23.541,
+          "end": 23.876,
+          "text": "Now"
+        },
+        {
+          "start": 24.409,
+          "end": 24.582,
+          "text": "name"
+        },
+        {
+          "start": 24.594,
+          "end": 24.663,
+          "text": "the"
+        },
+        {
+          "start": 24.675,
+          "end": 24.976,
+          "text": "first"
+        },
+        {
+          "start": 24.987,
+          "end": 25.508,
+          "text": "vegetable"
+        },
+        {
+          "start": 25.52,
+          "end": 25.67,
+          "text": "that"
+        },
+        {
+          "start": 25.682,
+          "end": 26.052,
+          "text": "pops"
+        },
+        {
+          "start": 26.064,
+          "end": 26.249,
+          "text": "into"
+        },
+        {
+          "start": 26.261,
+          "end": 26.365,
+          "text": "your"
+        },
+        {
+          "start": 26.376,
+          "end": 26.712,
+          "text": "head"
+        }
+      ]
+    },
+    {
+      "scene": "scene_06",
+      "start": 27.138,
+      "end": 32.826,
+      "words": [
+        {
+          "start": 27.196,
+          "end": 27.254,
+          "text": "You"
+        },
+        {
+          "start": 27.265,
+          "end": 27.543,
+          "text": "chose"
+        },
+        {
+          "start": 27.555,
+          "end": 27.902,
+          "text": "red"
+        },
+        {
+          "start": 27.913,
+          "end": 28.006,
+          "text": "and"
+        },
+        {
+          "start": 28.018,
+          "end": 28.076,
+          "text": "a"
+        },
+        {
+          "start": 28.087,
+          "end": 28.492,
+          "text": "carrot"
+        },
+        {
+          "start": 28.504,
+          "end": 28.735,
+          "text": "didn't"
+        },
+        {
+          "start": 28.747,
+          "end": 28.978,
+          "text": "you"
+        },
+        {
+          "start": 29.36,
+          "end": 29.545,
+          "text": "This"
+        },
+        {
+          "start": 29.557,
+          "end": 30.124,
+          "text": "prototype"
+        },
+        {
+          "start": 30.136,
+          "end": 30.46,
+          "text": "glitch"
+        },
+        {
+          "start": 30.471,
+          "end": 30.888,
+          "text": "works"
+        },
+        {
+          "start": 30.911,
+          "end": 31.119,
+          "text": "on"
+        },
+        {
+          "start": 31.131,
+          "end": 31.455,
+          "text": "ninety"
+        },
+        {
+          "start": 31.467,
+          "end": 31.849,
+          "text": "percent"
+        },
+        {
+          "start": 31.86,
+          "end": 31.93,
+          "text": "of"
+        },
+        {
+          "start": 31.941,
+          "end": 32.474,
+          "text": "humans"
+        }
+      ]
+    },
+    {
+      "scene": "scene_07",
+      "start": 32.916,
+      "end": 38.004,
+      "words": [
+        {
+          "start": 32.964,
+          "end": 33.52,
+          "text": "Subscribe"
+        },
+        {
+          "start": 33.531,
+          "end": 33.693,
+          "text": "for"
+        },
+        {
+          "start": 33.705,
+          "end": 34.145,
+          "text": "tomorrow's"
+        },
+        {
+          "start": 34.156,
+          "end": 34.422,
+          "text": "brain"
+        },
+        {
+          "start": 34.434,
+          "end": 34.816,
+          "text": "test"
+        },
+        {
+          "start": 34.828,
+          "end": 34.955,
+          "text": "and"
+        },
+        {
+          "start": 34.966,
+          "end": 35.302,
+          "text": "comment"
+        },
+        {
+          "start": 35.314,
+          "end": 35.58,
+          "text": "YES"
+        },
+        {
+          "start": 35.591,
+          "end": 35.719,
+          "text": "if"
+        },
+        {
+          "start": 35.73,
+          "end": 35.8,
+          "text": "I"
+        },
+        {
+          "start": 35.811,
+          "end": 36.078,
+          "text": "caught"
+        },
+        {
+          "start": 36.089,
+          "end": 36.321,
+          "text": "you"
+        },
+        {
+          "start": 36.658,
+          "end": 36.785,
+          "text": "It's"
+        },
+        {
+          "start": 36.797,
+          "end": 37.156,
+          "text": "truly"
+        },
+        {
+          "start": 37.167,
+          "end": 37.654,
+          "text": "wild"
+        }
+      ]
+    },
+    {
+      "scene": "scene_08",
+      "start": 38.094,
+      "end": 39.966,
+      "words": [
+        {
+          "start": 38.256,
+          "end": 38.291,
+          "text": "which"
+        },
+        {
+          "start": 38.36,
+          "end": 38.476,
+          "text": "is"
+        },
+        {
+          "start": 38.488,
+          "end": 39.055,
+          "text": "exactly"
+        },
+        {
+          "start": 39.066,
+          "end": 39.494,
+          "text": "why"
+        }
+      ]
+    }
+  ]
+}
