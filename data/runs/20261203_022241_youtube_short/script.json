@@ -3,17 +3,17 @@
   "scenes": [
     {
       "vo": {
-        "en": "You can't spot the fake."
+        "en": "You can't hear the lie."
       },
       "on_screen": {
-        "en": "CAN YOU SPOT IT?"
+        "en": "CAN'T HEAR THE LIE"
       },
       "visual": {
-        "description": "A man staring intently into the camera lens with wide, focused eyes in a dark room.",
+        "description": "Extreme close-up of a man's intense, unblinking eye reflecting a digital screen.",
         "search_terms": [
-          "man staring camera",
-          "eyes wide focused",
-          "intense look face"
+          "man eye reflection screen",
+          "intense iris close up",
+          "macro human eye"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "AI voices are evolving. They no longer sound like robots; they sound exactly like us, even down to the breath."
+        "en": "AI voices are now so perfect they even simulate the biological sound of human lungs."
       },
       "on_screen": {
-        "en": "AI IS EVOLVING"
+        "en": "PERFECT AI VOICE"
       },
       "visual": {
-        "description": "Abstract glowing cyan audio waveforms pulsing across a dark digital background.",
+        "description": "Abstract neon audio spectrum bars jumping to a deep bass beat on a dark background.",
         "search_terms": [
-          "digital audio waveform",
-          "sound frequency pulse",
-          "cyber technology lines"
+          "audio spectrum visualizer",
+          "sound wave neon digital",
+          "music frequency motion"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Here is Clip A. Pay attention to the rhythm and the slight intake of air between sentences."
+        "en": "Listen to Clip A. Watch for the rhythm and the subtle intake of air between words."
       },
       "on_screen": {
         "en": "LISTEN TO CLIP A"
       },
       "visual": {
-        "description": "Extreme macro close-up of a man's ear as if listening to something very quiet.",
+        "description": "A man wearing high-end studio headphones, eyes closed in deep concentration.",
         "search_terms": [
-          "human ear macro",
-          "man listening intently",
-          "close up ear"
+          "man wearing headphones listening",
+          "concentrating music producer",
+          "man studio audio"
         ],
         "prefer": "video"
       },
@@ -60,17 +60,17 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part. Clip B sounds identical, but one tiny frequency is mathematically impossible for a human."
+        "en": "But here is the creepy part. Clip B sounds identical, but one frequency is mathematically impossible for a human."
       },
       "on_screen": {
         "en": "SOMETHING IS WRONG"
       },
       "visual": {
-        "description": "Digital screen glitching with static and distorted green text scrolling rapidly.",
+        "description": "A computer monitor displaying complex green code that suddenly glitches and distorts into red.",
         "search_terms": [
-          "digital glitch distortion",
-          "screen static noise",
-          "hacker code animation"
+          "computer glitch screen",
+          "scrolling digital data",
+          "hacker screen distortion"
         ],
         "prefer": "video"
       },
@@ -79,17 +79,17 @@
     },
     {
       "vo": {
-        "en": "It is called the uncanny valley of audio. A machine mimics a biological lung, but it never actually needs to inhale."
+        "en": "It is the audio uncanny valley. Machines mimic breathing, but never actually inhale, creating a micro-glitch."
       },
       "on_screen": {
         "en": "UNCANNY VALLEY"
       },
       "visual": {
-        "description": "A man exhaling a visible cloud of vapor into cold winter air to emphasize biological breathing.",
+        "description": "Macro shot of an hourglass with sand falling rapidly to represent biological time.",
         "search_terms": [
-          "man breathing cold",
-          "winter breath vapor",
-          "exhale smoke air"
+          "hourglass sand falling",
+          "time passing macro",
+          "clock mechanism motion"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Did you catch the glitch? Most people fail because their brains want to believe the machine is human."
+        "en": "Did you catch it? Most brains ignore the error because they desperately want to believe the voice is real."
       },
       "on_screen": {
         "en": "DID YOU HEAR IT?"
       },
       "visual": {
-        "description": "Glowing blue neural network nodes connecting and firing like brain synapses.",
+        "description": "Glowing blue neural network pathways firing rapidly like brain synapses.",
         "search_terms": [
-          "neural network animation",
-          "brain synapses glowing",
-          "ai brain connections"
+          "neural network pulse",
+          "brain synapses ai",
+          "artificial intelligence nodes"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's brain test and comment B if you found the lie. This secret is scary, which is exactly why"
+        "en": "Subscribe for tomorrow's brain test and comment B if you heard it. The tech is evolving, which is exactly why"
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "Close up of a man's hand tapping a smartphone screen repeatedly followed by him nodding slowly.",
+        "description": "A man's hand firmly pressing a glowing red button on a futuristic interface.",
         "search_terms": [
-          "hand clicking phone",
-          "man nodding camera",
-          "finger tapping screen"
+          "hand pressing button",
+          "finger clicking touchscreen",
+          "pushing red switch"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 44.4
+    "en": 40.0
   }
 }
