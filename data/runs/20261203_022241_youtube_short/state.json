@@ -69,12 +69,12 @@
   "ended_at": null,
   "revision_rounds": 2,
   "cost": {
-    "total_usd": 0.036096,
+    "total_usd": 0.036565,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.002659,
       "scriptwriter": 0.027339,
-      "packaging": 0.000926,
+      "packaging": 0.001395,
       "qa_reviewer": 0.005172
     }
   },
@@ -544,10 +544,10 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "running",
-      "progress": 66,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-03T02:33:46+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-03T02:34:26+00:00",
       "attempt": 3,
       "retries": 0,
       "max_retries": 2,
@@ -710,6 +710,21 @@
           "ts": "2026-12-03T02:34:14+00:00",
           "level": "info",
           "msg": "scene_06: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-03T02:34:24+00:00",
+          "level": "info",
+          "msg": "scene_07: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-03T02:34:25+00:00",
+          "level": "info",
+          "msg": "scene_05: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-03T02:34:26+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
@@ -723,10 +738,10 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "running",
-      "progress": 80,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-03T02:33:46+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-03T02:34:21+00:00",
       "attempt": 3,
       "retries": 0,
       "max_retries": 2,
@@ -823,6 +838,11 @@
           "ts": "2026-12-03T02:34:10+00:00",
           "level": "info",
           "msg": "Generating an ambient music bed (no library tracks): progression #3, transpose -2, 5s chords"
+        },
+        {
+          "ts": "2026-12-03T02:34:21+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
@@ -837,11 +857,11 @@
         "visuals"
       ],
       "checkpoint": null,
-      "status": "queued",
-      "progress": 0,
-      "started_at": "2026-12-03T02:29:22+00:00",
-      "ended_at": "2026-12-03T02:29:24+00:00",
-      "attempt": 2,
+      "status": "done",
+      "progress": 100,
+      "started_at": "2026-12-03T02:34:26+00:00",
+      "ended_at": "2026-12-03T02:34:29+00:00",
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "banana_thumbnail",
@@ -962,11 +982,41 @@
           "ts": "2026-12-03T02:30:23+00:00",
           "level": "info",
           "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-03T02:34:26+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'banana_thumbnail'"
+        },
+        {
+          "ts": "2026-12-03T02:34:27+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.5-flash-lite, low complexity, thinking minimal)"
+        },
+        {
+          "ts": "2026-12-03T02:34:28+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.5-flash-lite) answered in 1.3s (tokens in 496, out 230, thinking 0)"
+        },
+        {
+          "ts": "2026-12-03T02:34:28+00:00",
+          "level": "info",
+          "msg": "Generating 9:16 image with Nano Banana (gemini-nano-banana-2.1)"
+        },
+        {
+          "ts": "2026-12-03T02:34:28+00:00",
+          "level": "warning",
+          "msg": "Nano Banana thumbnail background failed (Gemini API 429: daily quota used up (or model not enabled) for gemini-nano-banana-2.1, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-2.5-flash-image); using scene_01 frame instead"
+        },
+        {
+          "ts": "2026-12-03T02:34:29+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.000926
+      "cost_usd": 0.001395
     },
     "edit": {
       "title": "Edit the final videos",
@@ -976,11 +1026,11 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "queued",
+      "status": "running",
       "progress": 0,
-      "started_at": "2026-12-03T02:29:22+00:00",
-      "ended_at": "2026-12-03T02:29:57+00:00",
-      "attempt": 2,
+      "started_at": "2026-12-03T02:34:27+00:00",
+      "ended_at": null,
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "transitions",
@@ -1048,6 +1098,16 @@
           "ts": "2026-12-03T02:30:23+00:00",
           "level": "info",
           "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-03T02:34:27+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'transitions'"
+        },
+        {
+          "ts": "2026-12-03T02:34:27+00:00",
+          "level": "info",
+          "msg": "Rendering en: 7 scenes, 35.9s, xfade transitions"
         }
       ],
       "errors": [],
@@ -1225,7 +1285,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-03T02:34:19+00:00",
+    "exported_at": "2026-12-03T02:34:39+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/47019078027"
   }

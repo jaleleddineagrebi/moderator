@@ -13,49 +13,43 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 1,0:00:00.05,0:00:01.91,Headline,,0,0,0,,{\fad(150,150)}CAN'T HEAR THE LIE
-Dialogue: 1,0:00:02.01,0:00:07.40,Headline,,0,0,0,,{\fad(150,150)}PERFECT AI VOICE
-Dialogue: 1,0:00:07.50,0:00:12.56,Headline,,0,0,0,,{\fad(150,150)}LISTEN TO CLIP A
-Dialogue: 1,0:00:12.66,0:00:19.97,Headline,,0,0,0,,{\fad(150,150)}SOMETHING IS WRONG
-Dialogue: 1,0:00:20.07,0:00:27.26,Headline,,0,0,0,,{\fad(150,150)}UNCANNY VALLEY
-Dialogue: 1,0:00:27.36,0:00:33.15,Headline,,0,0,0,,{\fad(150,150)}DID YOU HEAR IT?
-Dialogue: 1,0:00:33.25,0:00:40.65,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 1,0:00:02.01,0:00:07.26,Headline,,0,0,0,,{\fad(150,150)}PERFECT AI VOICE
+Dialogue: 1,0:00:07.36,0:00:12.46,Headline,,0,0,0,,{\fad(150,150)}LISTEN TO CLIP
+Dialogue: 1,0:00:12.56,0:00:18.79,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
+Dialogue: 1,0:00:18.89,0:00:25.22,Headline,,0,0,0,,{\fad(150,150)}UNCANNY SOUND WAVE
+Dialogue: 1,0:00:25.32,0:00:29.79,Headline,,0,0,0,,{\fad(150,150)}BRAIN TRICKED AGAIN
+Dialogue: 1,0:00:29.89,0:00:35.85,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
 Dialogue: 0,0:00:00.08,0:00:00.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}can't{\c&H00FFFFFF&} hear
 Dialogue: 0,0:00:00.63,0:00:01.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the lie
 Dialogue: 0,0:00:02.04,0:00:02.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}AI {\c&H0000E5FF&}voices{\c&H00FFFFFF&} are
-Dialogue: 0,0:00:02.94,0:00:03.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}now so {\c&H0000E5FF&}perfect{\c&H00FFFFFF&}
-Dialogue: 0,0:00:03.93,0:00:04.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}they even {\c&H0000E5FF&}simulate{\c&H00FFFFFF&}
-Dialogue: 0,0:00:04.93,0:00:06.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}biological{\c&H00FFFFFF&} sound
-Dialogue: 0,0:00:06.08,0:00:07.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of {\c&H0000E5FF&}human{\c&H00FFFFFF&} lungs
-Dialogue: 0,0:00:07.54,0:00:08.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Listen{\c&H00FFFFFF&} to Clip
-Dialogue: 0,0:00:08.26,0:00:08.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}A
-Dialogue: 0,0:00:08.98,0:00:09.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Watch{\c&H00FFFFFF&} for the
-Dialogue: 0,0:00:09.49,0:00:10.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}rhythm{\c&H00FFFFFF&} and the
-Dialogue: 0,0:00:10.15,0:00:11.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}subtle{\c&H00FFFFFF&} intake of
-Dialogue: 0,0:00:11.02,0:00:12.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}air {\c&H0000E5FF&}between{\c&H00FFFFFF&} words
-Dialogue: 0,0:00:12.71,0:00:13.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:13.15,0:00:14.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:14.47,0:00:15.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Clip B {\c&H0000E5FF&}sounds{\c&H00FFFFFF&}
-Dialogue: 0,0:00:15.20,0:00:16.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}identical{\c&H00FFFFFF&} but one
-Dialogue: 0,0:00:16.56,0:00:18.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}frequency is {\c&H0000E5FF&}mathematically{\c&H00FFFFFF&}
-Dialogue: 0,0:00:18.18,0:00:19.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}impossible{\c&H00FFFFFF&} for a
-Dialogue: 0,0:00:19.05,0:00:19.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}human
-Dialogue: 0,0:00:20.10,0:00:20.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It is the
-Dialogue: 0,0:00:20.48,0:00:21.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}audio {\c&H0000E5FF&}uncanny{\c&H00FFFFFF&} valley
-Dialogue: 0,0:00:22.23,0:00:23.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Machines mimic {\c&H0000E5FF&}breathing{\c&H00FFFFFF&}
-Dialogue: 0,0:00:23.77,0:00:24.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}but never {\c&H0000E5FF&}actually{\c&H00FFFFFF&}
-Dialogue: 0,0:00:24.78,0:00:26.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}inhale {\c&H0000E5FF&}creating{\c&H00FFFFFF&} a
-Dialogue: 0,0:00:26.02,0:00:26.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}micro-glitch
-Dialogue: 0,0:00:27.39,0:00:27.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Did you {\c&H0000E5FF&}catch{\c&H00FFFFFF&}
-Dialogue: 0,0:00:27.97,0:00:28.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it
-Dialogue: 0,0:00:28.60,0:00:29.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Most {\c&H0000E5FF&}brains{\c&H00FFFFFF&} ignore
-Dialogue: 0,0:00:29.63,0:00:30.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the error {\c&H0000E5FF&}because{\c&H00FFFFFF&}
-Dialogue: 0,0:00:30.40,0:00:31.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}they {\c&H0000E5FF&}desperately{\c&H00FFFFFF&} want
-Dialogue: 0,0:00:31.35,0:00:31.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}believe{\c&H00FFFFFF&} the
-Dialogue: 0,0:00:31.90,0:00:32.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}voice{\c&H00FFFFFF&} is real
-Dialogue: 0,0:00:33.29,0:00:34.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
-Dialogue: 0,0:00:34.48,0:00:35.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
-Dialogue: 0,0:00:35.42,0:00:36.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} B if
-Dialogue: 0,0:00:36.07,0:00:36.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}heard{\c&H00FFFFFF&} it
-Dialogue: 0,0:00:37.12,0:00:37.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}The {\c&H0000E5FF&}tech{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:37.63,0:00:38.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}evolving{\c&H00FFFFFF&} which is
-Dialogue: 0,0:00:38.75,0:00:39.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
+Dialogue: 0,0:00:02.94,0:00:03.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}now {\c&H0000E5FF&}trained{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:03.63,0:00:04.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}simulate{\c&H00FFFFFF&} the exact
+Dialogue: 0,0:00:04.75,0:00:06.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}biological{\c&H00FFFFFF&} intake of
+Dialogue: 0,0:00:06.02,0:00:06.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}human{\c&H00FFFFFF&} lungs
+Dialogue: 0,0:00:07.39,0:00:08.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Listen {\c&H0000E5FF&}closely{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:08.31,0:00:09.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the audio {\c&H0000E5FF&}rhythm{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.75,0:00:10.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} down to
+Dialogue: 0,0:00:10.30,0:00:11.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}tiny{\c&H00FFFFFF&} gaps
+Dialogue: 0,0:00:11.15,0:00:12.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}between{\c&H00FFFFFF&} words
+Dialogue: 0,0:00:12.61,0:00:13.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:13.06,0:00:14.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:14.41,0:00:15.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}One voice {\c&H0000E5FF&}contains{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.51,0:00:16.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a pattern {\c&H0000E5FF&}mathematically{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.72,0:00:17.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}impossible{\c&H00FFFFFF&} for human
+Dialogue: 0,0:00:17.90,0:00:18.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}lungs
+Dialogue: 0,0:00:18.92,0:00:20.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Machines mimic {\c&H0000E5FF&}breathing{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.52,0:00:21.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}but they {\c&H0000E5FF&}never{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.16,0:00:22.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}actually{\c&H00FFFFFF&} inhale creating
+Dialogue: 0,0:00:22.85,0:00:23.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a subtle {\c&H0000E5FF&}micro-glitch{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.97,0:00:24.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in the {\c&H0000E5FF&}soundwave{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.35,0:00:26.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your brain {\c&H0000E5FF&}ignores{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.22,0:00:27.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this flaw {\c&H0000E5FF&}because{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.04,0:00:27.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it {\c&H0000E5FF&}desperately{\c&H00FFFFFF&} wants
+Dialogue: 0,0:00:27.99,0:00:28.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}believe{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:28.56,0:00:29.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}sound{\c&H00FFFFFF&} is real
+Dialogue: 0,0:00:29.93,0:00:31.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.13,0:00:32.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:32.08,0:00:32.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} B if
+Dialogue: 0,0:00:32.74,0:00:33.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}caught{\c&H00FFFFFF&} it
+Dialogue: 0,0:00:33.59,0:00:34.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.44,0:00:34.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why
