@@ -470,6 +470,21 @@
           "ts": "2026-12-03T02:30:23+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        },
+        {
+          "ts": "2026-12-03T02:30:28+00:00",
+          "level": "warning",
+          "msg": "'gemini-3-flash-preview' returned 503; retrying once in 2s"
+        },
+        {
+          "ts": "2026-12-03T02:30:37+00:00",
+          "level": "warning",
+          "msg": "Model 'gemini-3-flash-preview' returned 503; falling back to 'gemini-3.8-flash'"
+        },
+        {
+          "ts": "2026-12-03T02:30:40+00:00",
+          "level": "warning",
+          "msg": "'gemini-3.8-flash' returned 503; retrying once in 2s"
         }
       ],
       "errors": [],
@@ -1120,7 +1135,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-03T02:30:27+00:00",
+    "exported_at": "2026-12-03T02:30:46+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/47019078027"
   }
