@@ -1,0 +1,145 @@
+{
+  "title": "The Interactive AI Ear-Consistency Test",
+  "scenes": [
+    {
+      "vo": {
+        "en": "You can't spot the fake."
+      },
+      "on_screen": {
+        "en": "CAN YOU SPOT IT?"
+      },
+      "visual": {
+        "description": "A man staring intently into the camera lens with wide, focused eyes in a dark room.",
+        "search_terms": [
+          "man staring camera",
+          "eyes wide focused",
+          "intense look face"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The AI Hearing Test",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "AI voices are evolving. They no longer sound like robots; they sound exactly like us, even down to the breath."
+      },
+      "on_screen": {
+        "en": "AI IS EVOLVING"
+      },
+      "visual": {
+        "description": "Abstract glowing cyan audio waveforms pulsing across a dark digital background.",
+        "search_terms": [
+          "digital audio waveform",
+          "sound frequency pulse",
+          "cyber technology lines"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Here is Clip A. Pay attention to the rhythm and the slight intake of air between sentences."
+      },
+      "on_screen": {
+        "en": "LISTEN TO CLIP A"
+      },
+      "visual": {
+        "description": "Extreme macro close-up of a man's ear as if listening to something very quiet.",
+        "search_terms": [
+          "human ear macro",
+          "man listening intently",
+          "close up ear"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But here is the creepy part. Clip B sounds identical, but one tiny frequency is mathematically impossible for a human."
+      },
+      "on_screen": {
+        "en": "SOMETHING IS WRONG"
+      },
+      "visual": {
+        "description": "Digital screen glitching with static and distorted green text scrolling rapidly.",
+        "search_terms": [
+          "digital glitch distortion",
+          "screen static noise",
+          "hacker code animation"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Glitch Reveal",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "It is called the uncanny valley of audio. A machine mimics a biological lung, but it never actually needs to inhale."
+      },
+      "on_screen": {
+        "en": "UNCANNY VALLEY"
+      },
+      "visual": {
+        "description": "A man exhaling a visible cloud of vapor into cold winter air to emphasize biological breathing.",
+        "search_terms": [
+          "man breathing cold",
+          "winter breath vapor",
+          "exhale smoke air"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Did you catch the glitch? Most people fail because their brains want to believe the machine is human."
+      },
+      "on_screen": {
+        "en": "DID YOU HEAR IT?"
+      },
+      "visual": {
+        "description": "Glowing blue neural network nodes connecting and firing like brain synapses.",
+        "search_terms": [
+          "neural network animation",
+          "brain synapses glowing",
+          "ai brain connections"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's brain test and comment B if you found the lie. This secret is scary, which is exactly why"
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Close up of a man's hand tapping a smartphone screen repeatedly followed by him nodding slowly.",
+        "search_terms": [
+          "hand clicking phone",
+          "man nodding camera",
+          "finger tapping screen"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "interactive-ai-ear-test",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 44.4
+  }
+}
