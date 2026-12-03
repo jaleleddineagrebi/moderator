@@ -9,11 +9,11 @@
         "en": "CAN'T HEAR THE LIE"
       },
       "visual": {
-        "description": "Extreme close-up of a man's intense, unblinking eye reflecting a digital screen.",
+        "description": "Extreme close-up of a man's unblinking eye reflecting digital code on a dark monitor.",
         "search_terms": [
-          "man eye reflection screen",
-          "intense iris close up",
-          "macro human eye"
+          "man eye macro",
+          "iris reflection screen",
+          "intense pupil close up"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "AI voices are now so perfect they even simulate the biological sound of human lungs."
+        "en": "AI voices are now trained to simulate the exact biological intake of human lungs."
       },
       "on_screen": {
         "en": "PERFECT AI VOICE"
       },
       "visual": {
-        "description": "Abstract neon audio spectrum bars jumping to a deep bass beat on a dark background.",
+        "description": "Neon audio equalizer bars dancing dynamically against a dark abstract background.",
         "search_terms": [
-          "audio spectrum visualizer",
-          "sound wave neon digital",
-          "music frequency motion"
+          "audio spectrum motion",
+          "neon frequency wave",
+          "sound equalizer visualizer"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Listen to Clip A. Watch for the rhythm and the subtle intake of air between words."
+        "en": "Listen closely to the audio rhythm, right down to the tiny gaps between words."
       },
       "on_screen": {
-        "en": "LISTEN TO CLIP A"
+        "en": "LISTEN TO CLIP"
       },
       "visual": {
-        "description": "A man wearing high-end studio headphones, eyes closed in deep concentration.",
+        "description": "A man wearing sound-studio headphones with eyes closed in focused concentration.",
         "search_terms": [
-          "man wearing headphones listening",
-          "concentrating music producer",
-          "man studio audio"
+          "man wearing headphones",
+          "audio engineer studio",
+          "listening to sound"
         ],
         "prefer": "video"
       },
@@ -60,36 +60,36 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part. Clip B sounds identical, but one frequency is mathematically impossible for a human."
+        "en": "But here is the creepy part. One voice contains a pattern mathematically impossible for human lungs."
       },
       "on_screen": {
-        "en": "SOMETHING IS WRONG"
+        "en": "THE CREEPY PART"
       },
       "visual": {
-        "description": "A computer monitor displaying complex green code that suddenly glitches and distorts into red.",
+        "description": "High-tech server room with flashing green indicator lights fading into a digital glitch effect.",
         "search_terms": [
-          "computer glitch screen",
-          "scrolling digital data",
-          "hacker screen distortion"
+          "server room lights",
+          "data center rack",
+          "digital screen glitch"
         ],
         "prefer": "video"
       },
-      "chapter": "The Glitch Reveal",
+      "chapter": "",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "It is the audio uncanny valley. Machines mimic breathing, but never actually inhale, creating a micro-glitch."
+        "en": "Machines mimic breathing, but they never actually inhale, creating a subtle micro-glitch in the soundwave."
       },
       "on_screen": {
-        "en": "UNCANNY VALLEY"
+        "en": "UNCANNY SOUND WAVE"
       },
       "visual": {
-        "description": "Macro shot of an hourglass with sand falling rapidly to represent biological time.",
+        "description": "Macro video of sand flowing rapidly through an elegant glass hourglass.",
         "search_terms": [
           "hourglass sand falling",
           "time passing macro",
-          "clock mechanism motion"
+          "flowing sand timer"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Did you catch it? Most brains ignore the error because they desperately want to believe the voice is real."
+        "en": "Your brain ignores this flaw because it desperately wants to believe the sound is real."
       },
       "on_screen": {
-        "en": "DID YOU HEAR IT?"
+        "en": "BRAIN TRICKED AGAIN"
       },
       "visual": {
-        "description": "Glowing blue neural network pathways firing rapidly like brain synapses.",
+        "description": "Glowing blue neural network nodes flashing and transmitting data signals.",
         "search_terms": [
-          "neural network pulse",
-          "brain synapses ai",
-          "artificial intelligence nodes"
+          "neural network nodes",
+          "ai brain simulation",
+          "glowing digital plexus"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's brain test and comment B if you heard it. The tech is evolving, which is exactly why"
+        "en": "Subscribe for tomorrow's brain test and comment B if you caught it, which is exactly why"
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man's hand firmly pressing a glowing red button on a futuristic interface.",
+        "description": "A man's hand pressing a illuminated red button on a metallic control panel.",
         "search_terms": [
           "hand pressing button",
-          "finger clicking touchscreen",
-          "pushing red switch"
+          "finger pushing switch",
+          "clicking red button"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 40.0
+    "en": 34.5
   }
 }

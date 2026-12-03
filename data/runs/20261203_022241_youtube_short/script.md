@@ -1,23 +1,23 @@
 # The Interactive AI Ear-Consistency Test
-Estimated narration: en 40.0s
+Estimated narration: en 34.5s
 
-## scene_01 · Extreme close-up of a man's intense, unblinking eye reflecting a digital screen.
+## scene_01 · Extreme close-up of a man's unblinking eye reflecting digital code on a dark monitor.
 EN  [CAN'T HEAR THE LIE]  You can't hear the lie.
 
-## scene_02 · Abstract neon audio spectrum bars jumping to a deep bass beat on a dark background.
-EN  [PERFECT AI VOICE]  AI voices are now so perfect they even simulate the biological sound of human lungs.
+## scene_02 · Neon audio equalizer bars dancing dynamically against a dark abstract background.
+EN  [PERFECT AI VOICE]  AI voices are now trained to simulate the exact biological intake of human lungs.
 
-## scene_03 · A man wearing high-end studio headphones, eyes closed in deep concentration.
-EN  [LISTEN TO CLIP A]  Listen to Clip A. Watch for the rhythm and the subtle intake of air between words.
+## scene_03 · A man wearing sound-studio headphones with eyes closed in focused concentration.
+EN  [LISTEN TO CLIP]  Listen closely to the audio rhythm, right down to the tiny gaps between words.
 
-## scene_04 · A computer monitor displaying complex green code that suddenly glitches and distorts into red.
-EN  [SOMETHING IS WRONG]  But here is the creepy part. Clip B sounds identical, but one frequency is mathematically impossible for a human.
+## scene_04 · High-tech server room with flashing green indicator lights fading into a digital glitch effect.
+EN  [THE CREEPY PART]  But here is the creepy part. One voice contains a pattern mathematically impossible for human lungs.
 
-## scene_05 · Macro shot of an hourglass with sand falling rapidly to represent biological time.
-EN  [UNCANNY VALLEY]  It is the audio uncanny valley. Machines mimic breathing, but never actually inhale, creating a micro-glitch.
+## scene_05 · Macro video of sand flowing rapidly through an elegant glass hourglass.
+EN  [UNCANNY SOUND WAVE]  Machines mimic breathing, but they never actually inhale, creating a subtle micro-glitch in the soundwave.
 
-## scene_06 · Glowing blue neural network pathways firing rapidly like brain synapses.
-EN  [DID YOU HEAR IT?]  Did you catch it? Most brains ignore the error because they desperately want to believe the voice is real.
+## scene_06 · Glowing blue neural network nodes flashing and transmitting data signals.
+EN  [BRAIN TRICKED AGAIN]  Your brain ignores this flaw because it desperately wants to believe the sound is real.
 
-## scene_07 · A man's hand firmly pressing a glowing red button on a futuristic interface.
-EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's brain test and comment B if you heard it. The tech is evolving, which is exactly why
+## scene_07 · A man's hand pressing a illuminated red button on a metallic control panel.
+EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's brain test and comment B if you caught it, which is exactly why
