@@ -1,6 +1,6 @@
 {
   "voice": "en-US-BrianMultilingualNeural",
-  "duration": 37.188073,
+  "duration": 38.532063,
   "scenes": [
     {
       "scene": "scene_01",
@@ -42,481 +42,511 @@
     {
       "scene": "scene_02",
       "start": 2.082,
-      "end": 7.17,
+      "end": 7.458,
       "words": [
         {
-          "start": 2.142,
-          "end": 2.237,
+          "start": 2.153,
+          "end": 2.249,
           "text": "You"
         },
         {
-          "start": 2.249,
-          "end": 2.487,
+          "start": 2.261,
+          "end": 2.546,
           "text": "flip"
         },
         {
-          "start": 2.499,
-          "end": 2.57,
+          "start": 2.558,
+          "end": 2.63,
           "text": "the"
         },
         {
-          "start": 2.582,
-          "end": 3.106,
+          "start": 2.642,
+          "end": 3.094,
           "text": "switch"
         },
         {
-          "start": 3.427,
-          "end": 3.63,
-          "text": "cut"
-        },
-        {
-          "start": 3.642,
-          "end": 4.249,
-          "text": "cellular"
-        },
-        {
-          "start": 4.463,
-          "end": 4.63,
+          "start": 3.118,
+          "end": 3.261,
           "text": "and"
         },
         {
-          "start": 4.642,
-          "end": 5.034,
-          "text": "assume"
+          "start": 3.272,
+          "end": 3.475,
+          "text": "cut"
         },
         {
-          "start": 5.058,
-          "end": 5.356,
+          "start": 3.487,
+          "end": 4.094,
+          "text": "cellular"
+        },
+        {
+          "start": 4.558,
+          "end": 4.963,
+          "text": "thinking"
+        },
+        {
+          "start": 4.975,
+          "end": 5.249,
           "text": "every"
         },
         {
-          "start": 5.368,
-          "end": 5.749,
+          "start": 5.261,
+          "end": 5.642,
           "text": "digital"
         },
         {
-          "start": 5.761,
-          "end": 6.046,
+          "start": 5.653,
+          "end": 5.951,
           "text": "ear"
         },
         {
-          "start": 6.058,
-          "end": 6.165,
+          "start": 5.963,
+          "end": 6.07,
           "text": "is"
         },
         {
-          "start": 6.177,
-          "end": 6.415,
+          "start": 6.082,
+          "end": 6.332,
           "text": "shut"
         },
         {
-          "start": 6.427,
-          "end": 6.82,
+          "start": 6.344,
+          "end": 6.582,
           "text": "down"
+        },
+        {
+          "start": 6.594,
+          "end": 6.737,
+          "text": "for"
+        },
+        {
+          "start": 6.749,
+          "end": 7.094,
+          "text": "good"
         }
       ]
     },
     {
       "scene": "scene_03",
-      "start": 7.26,
-      "end": 14.772,
+      "start": 7.548,
+      "end": 15.036,
       "words": [
         {
-          "start": 7.309,
-          "end": 7.773,
+          "start": 7.631,
+          "end": 7.715,
+          "text": "But"
+        },
+        {
+          "start": 7.727,
+          "end": 8.179,
           "text": "Stanford"
         },
         {
-          "start": 7.785,
-          "end": 8.475,
-          "text": "cybersecurity"
+          "start": 8.191,
+          "end": 8.786,
+          "text": "researchers"
         },
         {
-          "start": 8.487,
-          "end": 8.88,
-          "text": "tests"
+          "start": 8.798,
+          "end": 9.048,
+          "text": "found"
         },
         {
-          "start": 8.892,
-          "end": 9.261,
-          "text": "revealed"
-        },
-        {
-          "start": 9.273,
-          "end": 9.952,
+          "start": 9.06,
+          "end": 9.738,
           "text": "gyroscopes"
         },
         {
-          "start": 9.964,
-          "end": 10.178,
+          "start": 9.75,
+          "end": 9.953,
           "text": "pick"
         },
         {
-          "start": 10.19,
-          "end": 10.321,
+          "start": 9.965,
+          "end": 10.096,
           "text": "up"
         },
         {
-          "start": 10.333,
-          "end": 10.666,
+          "start": 10.108,
+          "end": 10.441,
           "text": "voice"
         },
         {
-          "start": 10.678,
-          "end": 11.178,
+          "start": 10.453,
+          "end": 11.036,
           "text": "acoustics"
         },
         {
-          "start": 11.19,
-          "end": 11.571,
-          "text": "straight"
+          "start": 11.048,
+          "end": 11.524,
+          "text": "directly"
         },
         {
-          "start": 11.583,
-          "end": 11.773,
+          "start": 11.536,
+          "end": 11.703,
           "text": "through"
         },
         {
-          "start": 11.785,
-          "end": 11.928,
-          "text": "your"
+          "start": 11.715,
+          "end": 11.786,
+          "text": "the"
         },
         {
-          "start": 11.94,
-          "end": 12.202,
-          "text": "phone"
-        },
-        {
-          "start": 12.214,
-          "end": 12.654,
+          "start": 11.798,
+          "end": 12.298,
           "text": "screen"
         },
         {
-          "start": 12.678,
-          "end": 12.999,
+          "start": 12.608,
+          "end": 12.965,
           "text": "without"
         },
         {
-          "start": 13.011,
-          "end": 13.309,
+          "start": 12.977,
+          "end": 13.322,
           "text": "needing"
         },
         {
-          "start": 13.321,
-          "end": 13.797,
+          "start": 13.334,
+          "end": 13.548,
+          "text": "any"
+        },
+        {
+          "start": 13.56,
+          "end": 14.06,
           "text": "microphone"
         },
         {
-          "start": 13.809,
-          "end": 14.416,
+          "start": 14.072,
+          "end": 14.691,
           "text": "permissions"
         }
       ]
     },
     {
       "scene": "scene_04",
-      "start": 14.862,
-      "end": 17.478,
+      "start": 15.126,
+      "end": 18.006,
       "words": [
         {
-          "start": 14.922,
-          "end": 15.231,
+          "start": 15.209,
+          "end": 15.507,
           "text": "Wait"
         },
         {
-          "start": 15.255,
-          "end": 15.588,
+          "start": 15.519,
+          "end": 15.828,
           "text": "until"
         },
         {
-          "start": 15.6,
-          "end": 15.743,
+          "start": 15.84,
+          "end": 15.936,
           "text": "you"
         },
         {
-          "start": 15.755,
-          "end": 16.1,
-          "text": "hear"
+          "start": 15.947,
+          "end": 16.233,
+          "text": "see"
         },
         {
-          "start": 16.112,
-          "end": 16.195,
-          "text": "the"
+          "start": 16.245,
+          "end": 16.447,
+          "text": "how"
         },
         {
-          "start": 16.207,
-          "end": 16.719,
-          "text": "creepiest"
+          "start": 16.459,
+          "end": 16.757,
+          "text": "deep"
         },
         {
-          "start": 16.731,
-          "end": 17.124,
-          "text": "part"
+          "start": 16.769,
+          "end": 16.983,
+          "text": "this"
+        },
+        {
+          "start": 16.995,
+          "end": 17.197,
+          "text": "leak"
+        },
+        {
+          "start": 17.209,
+          "end": 17.65,
+          "text": "goes"
         }
       ]
     },
     {
       "scene": "scene_05",
-      "start": 17.568,
-      "end": 24.576,
+      "start": 18.096,
+      "end": 25.656,
       "words": [
         {
-          "start": 17.651,
-          "end": 18.08,
-          "text": "Offline"
+          "start": 18.179,
+          "end": 18.739,
+          "text": "Researchers"
         },
         {
-          "start": 18.092,
-          "end": 18.354,
-          "text": "neural"
+          "start": 18.751,
+          "end": 19.096,
+          "text": "proved"
         },
         {
-          "start": 18.366,
-          "end": 18.77,
-          "text": "engines"
+          "start": 19.108,
+          "end": 19.548,
+          "text": "offline"
         },
         {
-          "start": 18.782,
-          "end": 19.318,
+          "start": 19.56,
+          "end": 19.941,
+          "text": "AI"
+        },
+        {
+          "start": 19.953,
+          "end": 20.144,
+          "text": "could"
+        },
+        {
+          "start": 20.156,
+          "end": 20.691,
+          "text": "theoretically"
+        },
+        {
+          "start": 20.703,
+          "end": 21.286,
           "text": "transcribe"
         },
         {
-          "start": 19.33,
-          "end": 19.485,
-          "text": "your"
+          "start": 21.298,
+          "end": 21.453,
+          "text": "these"
         },
         {
-          "start": 19.497,
-          "end": 19.77,
-          "text": "room"
+          "start": 21.465,
+          "end": 22.096,
+          "text": "vibrations"
         },
         {
-          "start": 19.782,
-          "end": 19.949,
-          "text": "in"
+          "start": 22.108,
+          "end": 22.334,
+          "text": "into"
         },
         {
-          "start": 19.961,
-          "end": 20.163,
-          "text": "real"
-        },
-        {
-          "start": 20.175,
-          "end": 20.592,
-          "text": "time"
-        },
-        {
-          "start": 21.104,
-          "end": 21.473,
-          "text": "saving"
-        },
-        {
-          "start": 21.485,
-          "end": 21.794,
+          "start": 22.346,
+          "end": 22.656,
           "text": "text"
         },
         {
-          "start": 21.806,
-          "end": 22.08,
+          "start": 22.667,
+          "end": 23.072,
           "text": "logs"
         },
         {
-          "start": 22.092,
-          "end": 22.627,
-          "text": "silently"
+          "start": 23.394,
+          "end": 23.798,
+          "text": "waiting"
         },
         {
-          "start": 22.639,
-          "end": 22.877,
+          "start": 23.81,
+          "end": 24.072,
           "text": "until"
         },
         {
-          "start": 22.889,
-          "end": 22.985,
+          "start": 24.084,
+          "end": 24.215,
           "text": "you"
         },
         {
-          "start": 22.997,
-          "end": 23.33,
-          "text": "connect"
+          "start": 24.227,
+          "end": 24.644,
+          "text": "reconnect"
         },
         {
-          "start": 23.342,
-          "end": 23.556,
-          "text": "back"
-        },
-        {
-          "start": 23.568,
-          "end": 23.651,
+          "start": 24.656,
+          "end": 24.727,
           "text": "to"
         },
         {
-          "start": 23.663,
-          "end": 24.211,
+          "start": 24.739,
+          "end": 25.298,
           "text": "WiFi"
         }
       ]
     },
     {
       "scene": "scene_06",
-      "start": 24.666,
-      "end": 31.218,
+      "start": 25.746,
+      "end": 32.538,
       "words": [
         {
-          "start": 24.749,
-          "end": 25.13,
-          "text": "Hardware"
+          "start": 25.806,
+          "end": 25.972,
+          "text": "These"
         },
         {
-          "start": 25.142,
-          "end": 25.571,
+          "start": 25.984,
+          "end": 26.389,
+          "text": "hardware"
+        },
+        {
+          "start": 26.401,
+          "end": 26.913,
           "text": "sensors"
         },
         {
-          "start": 25.583,
-          "end": 26.106,
+          "start": 26.925,
+          "end": 27.341,
+          "text": "literally"
+        },
+        {
+          "start": 27.353,
+          "end": 27.889,
           "text": "vibrate"
         },
         {
-          "start": 26.118,
-          "end": 26.309,
+          "start": 27.901,
+          "end": 28.067,
           "text": "from"
         },
         {
-          "start": 26.321,
-          "end": 26.642,
-          "text": "vocal"
-        },
-        {
-          "start": 26.654,
-          "end": 27.178,
-          "text": "cords"
-        },
-        {
-          "start": 27.654,
-          "end": 28.154,
-          "text": "completely"
-        },
-        {
-          "start": 28.166,
-          "end": 28.88,
-          "text": "bypassing"
-        },
-        {
-          "start": 28.892,
-          "end": 29.19,
-          "text": "every"
-        },
-        {
-          "start": 29.202,
-          "end": 29.666,
-          "text": "privacy"
-        },
-        {
-          "start": 29.678,
-          "end": 30.13,
-          "text": "toggle"
-        },
-        {
-          "start": 30.142,
-          "end": 30.273,
-          "text": "on"
-        },
-        {
-          "start": 30.285,
-          "end": 30.392,
+          "start": 28.079,
+          "end": 28.198,
           "text": "your"
         },
         {
-          "start": 30.404,
-          "end": 30.868,
-          "text": "screen"
+          "start": 28.21,
+          "end": 28.532,
+          "text": "vocal"
+        },
+        {
+          "start": 28.544,
+          "end": 29.02,
+          "text": "cords"
+        },
+        {
+          "start": 29.472,
+          "end": 30.175,
+          "text": "bypassing"
+        },
+        {
+          "start": 30.186,
+          "end": 30.448,
+          "text": "every"
+        },
+        {
+          "start": 30.46,
+          "end": 30.901,
+          "text": "software"
+        },
+        {
+          "start": 30.913,
+          "end": 31.317,
+          "text": "privacy"
+        },
+        {
+          "start": 31.329,
+          "end": 31.675,
+          "text": "toggle"
+        },
+        {
+          "start": 31.686,
+          "end": 31.794,
+          "text": "you"
+        },
+        {
+          "start": 31.806,
+          "end": 32.175,
+          "text": "have"
         }
       ]
     },
     {
       "scene": "scene_07",
-      "start": 31.308,
-      "end": 37.188,
+      "start": 32.628,
+      "end": 38.532,
       "words": [
         {
-          "start": 31.356,
-          "end": 31.892,
+          "start": 32.676,
+          "end": 33.247,
           "text": "Subscribe"
         },
         {
-          "start": 31.904,
-          "end": 32.035,
+          "start": 33.259,
+          "end": 33.426,
           "text": "for"
         },
         {
-          "start": 32.047,
-          "end": 32.475,
+          "start": 33.438,
+          "end": 33.914,
           "text": "tomorrow's"
         },
         {
-          "start": 32.487,
-          "end": 32.725,
+          "start": 33.926,
+          "end": 34.223,
           "text": "hidden"
         },
         {
-          "start": 32.737,
-          "end": 32.951,
+          "start": 34.235,
+          "end": 34.426,
           "text": "tech"
         },
         {
-          "start": 32.963,
-          "end": 33.451,
-          "text": "exploit"
+          "start": 34.438,
+          "end": 34.902,
+          "text": "secret"
         },
         {
-          "start": 33.475,
-          "end": 33.618,
+          "start": 34.914,
+          "end": 35.045,
           "text": "and"
         },
         {
-          "start": 33.63,
-          "end": 34.059,
+          "start": 35.057,
+          "end": 35.402,
           "text": "comment"
         },
         {
-          "start": 34.071,
-          "end": 34.19,
+          "start": 35.414,
+          "end": 35.937,
+          "text": "PRIVACY"
+        },
+        {
+          "start": 35.949,
+          "end": 36.08,
           "text": "if"
         },
         {
-          "start": 34.201,
-          "end": 34.285,
+          "start": 36.092,
+          "end": 36.176,
           "text": "you"
         },
         {
-          "start": 34.297,
-          "end": 34.475,
+          "start": 36.188,
+          "end": 36.378,
           "text": "knew"
         },
         {
-          "start": 34.487,
-          "end": 34.868,
+          "start": 36.39,
+          "end": 36.747,
           "text": "this"
         },
         {
-          "start": 35.511,
-          "end": 35.725,
+          "start": 36.938,
+          "end": 37.164,
           "text": "which"
         },
         {
-          "start": 35.737,
-          "end": 35.844,
+          "start": 37.176,
+          "end": 37.283,
           "text": "is"
         },
         {
-          "start": 35.856,
-          "end": 36.368,
+          "start": 37.295,
+          "end": 37.759,
           "text": "exactly"
         },
         {
-          "start": 36.38,
-          "end": 36.832,
+          "start": 37.771,
+          "end": 38.164,
           "text": "why"
         }
       ]
