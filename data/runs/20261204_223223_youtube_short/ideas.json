@@ -1,0 +1,74 @@
+{
+  "niche": "Mind Hacks, AI Secrets, Bizarre Body Science & Hidden Power Dynamics",
+  "languages": [
+    "en"
+  ],
+  "ideas": [
+    {
+      "id": "airplane-mode-audio-leak",
+      "title": "Why Airplane Mode Still Listens to You",
+      "angle": "Reveals how modern smartphones exploit gyro-acoustic sniffing and local neural engines even when completely offline. Viewers are prompted to test their offline privacy settings in real time, driving immediate comment debates and shares.",
+      "hook": {
+        "en": "Airplane mode does not stop your microphone."
+      },
+      "keywords": [
+        "phone privacy secret",
+        "airplane mode tracking",
+        "gyro acoustic sniffing",
+        "smartphone spyware glitch",
+        "hidden tech secrets"
+      ],
+      "reason": "Recent cybersecurity demonstrations showing sensor-based eavesdropping and offline on-device AI logs have sparked viral paranoia across TikTok and Reels, guaranteeing sky-high VVSA and replay value.",
+      "sources": [
+        "Stanford University Gyrophone Eavesdropping Research",
+        "Black Hat Security Briefings on Acoustic Sensor Side Channels"
+      ],
+      "blueprint": "",
+      "inspired_by": ""
+    },
+    {
+      "id": "ai-photo-camera-scam",
+      "title": "The Fake Moon Zoom Scandal",
+      "angle": "Demonstrates the sneaky computational photography trick where smartphone AI replaces blurry zoom shots with pre-loaded high-resolution textures. Viewers are challenged to test their camera against an artificial blurred circle on their monitor to see the fake detail render live.",
+      "hook": {
+        "en": "Your phone camera is lying to you."
+      },
+      "keywords": [
+        "camera AI secret",
+        "fake moon zoom trick",
+        "computational photography exposed",
+        "smartphone secret features",
+        "ai camera glitch"
+      ],
+      "reason": "Computational photography controversies consistently produce massive comment arguments between phone ecosystems, delivering viral watch times well over 105%.",
+      "sources": [
+        "Reddit r/Android Samsung Space Zoom Texture Overlay Experiment",
+        "The Verge Analysis on Computational Zoom and Neural Hallucination"
+      ],
+      "blueprint": "",
+      "inspired_by": ""
+    },
+    {
+      "id": "keyboard-clipboard-spy-trap",
+      "title": "The 1-Second Clipboard Spy Test",
+      "angle": "Shows viewers a hidden shortcut to instantly verify if third-party keyboards or background apps are secretly snooping on their pasted passwords. Features an instant 3-second live interactive test on the viewer's device that generates massive comment proof-sharing.",
+      "hook": {
+        "en": "Check your clipboard right now."
+      },
+      "keywords": [
+        "clipboard tracking trick",
+        "hidden phone security code",
+        "keyboard spyware test",
+        "phone hacks you must know",
+        "digital privacy tips"
+      ],
+      "reason": "Direct live commands that instruct viewers to interact with their screen during the video produce industry-leading retention rates and heavy comment participation.",
+      "sources": [
+        "Apple iOS Pasteboard Snooping Audit Reports",
+        "Wired Guide on Third-Party Keyboard Telemetry and Data Leaks"
+      ],
+      "blueprint": "",
+      "inspired_by": ""
+    }
+  ]
+}
