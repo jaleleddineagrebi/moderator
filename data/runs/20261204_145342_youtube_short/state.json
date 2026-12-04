@@ -394,6 +394,11 @@
           "ts": "2026-12-04T14:56:45+00:00",
           "level": "warning",
           "msg": "'gemini-3.8-flash' returned 503; retrying once in 2s"
+        },
+        {
+          "ts": "2026-12-04T14:56:55+00:00",
+          "level": "warning",
+          "msg": "Model 'gemini-3.8-flash' returned 503; falling back to 'gemini-3-flash-preview'"
         }
       ],
       "errors": [],
@@ -568,7 +573,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-04T14:56:47+00:00",
+    "exported_at": "2026-12-04T14:57:06+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/47358691521"
   }
