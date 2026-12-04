@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-04T15:40:04+00:00",
+  "updated_at": "2026-12-04T15:42:43+00:00",
   "repo": "jaleleddineagrebi/moderator",
-  "live_run_id": "20261204_145342_youtube_short",
+  "live_run_id": "20261204_154225_youtube_short",
   "runs": [
+    {
+      "run_id": "20261204_154225_youtube_short",
+      "workflow": "youtube_short",
+      "workflow_title": "YouTube Short",
+      "topic": "",
+      "status": "running",
+      "progress": 16,
+      "started_at": "2026-12-04T15:42:25+00:00",
+      "ended_at": null,
+      "cost_usd": 0.0,
+      "is_live": true,
+      "has_uploads": false,
+      "issue_url": "",
+      "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/47367680659"
+    },
     {
       "run_id": "20261204_145342_youtube_short",
       "workflow": "youtube_short",
@@ -13,7 +28,7 @@
       "started_at": "2026-12-04T14:53:42+00:00",
       "ended_at": "2026-12-04T15:13:02+00:00",
       "cost_usd": 0.0149,
-      "is_live": true,
+      "is_live": false,
       "has_uploads": true,
       "issue_url": "",
       "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/47358691521"
@@ -137,21 +152,6 @@
       "has_uploads": true,
       "issue_url": "",
       "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/46238246699"
-    },
-    {
-      "run_id": "20261128_234207_youtube_short",
-      "workflow": "youtube_short",
-      "workflow_title": "YouTube Short",
-      "topic": "",
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-11-28T23:42:07+00:00",
-      "ended_at": "2026-11-29T00:00:06+00:00",
-      "cost_usd": 0.0707,
-      "is_live": false,
-      "has_uploads": true,
-      "issue_url": "",
-      "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/46202824468"
     }
   ],
   "seed_state": null
