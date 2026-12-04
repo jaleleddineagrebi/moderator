@@ -447,7 +447,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 54,
+      "progress": 90,
       "started_at": "2026-12-04T15:04:51+00:00",
       "ended_at": null,
       "attempt": 1,
@@ -494,6 +494,21 @@
           "ts": "2026-12-04T15:05:26+00:00",
           "level": "info",
           "msg": "scene_04: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-04T15:05:29+00:00",
+          "level": "info",
+          "msg": "scene_05: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-04T15:05:40+00:00",
+          "level": "info",
+          "msg": "scene_06: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-04T15:05:48+00:00",
+          "level": "info",
+          "msg": "scene_07: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -687,7 +702,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-04T15:05:28+00:00",
+    "exported_at": "2026-12-04T15:05:48+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/47358691521"
   }
