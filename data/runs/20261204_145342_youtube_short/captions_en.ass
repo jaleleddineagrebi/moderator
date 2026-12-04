@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.18,Headline,,0,0,0,,{\fad(150,150)}YOU ALWAYS OVERPAY
+Dialogue: 1,0:00:02.28,0:00:09.15,Headline,,0,0,0,,{\fad(150,150)}TWO SIMPLE TIERS
+Dialogue: 1,0:00:09.25,0:00:15.12,Headline,,0,0,0,,{\fad(150,150)}A THIRD OPTION
+Dialogue: 1,0:00:15.22,0:00:20.01,Headline,,0,0,0,,{\fad(150,150)}THE USELESS DECOY
+Dialogue: 1,0:00:20.11,0:00:26.68,Headline,,0,0,0,,{\fad(150,150)}84% FELL FOR IT
+Dialogue: 1,0:00:26.78,0:00:31.43,Headline,,0,0,0,,{\fad(150,150)}APPS TRICK YOU
+Dialogue: 1,0:00:31.53,0:00:39.25,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.07,0:00:00.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}always{\c&H00FFFFFF&} pick
+Dialogue: 0,0:00:00.82,0:00:01.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}expensive{\c&H00FFFFFF&} option
+Dialogue: 0,0:00:02.31,0:00:03.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Behavioral{\c&H00FFFFFF&} scientists tested
+Dialogue: 0,0:00:03.96,0:00:04.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}two {\c&H0000E5FF&}subscriptions{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.42,0:00:06.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}web-only{\c&H00FFFFFF&} for fifty
+Dialogue: 0,0:00:06.29,0:00:06.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}dollars
+Dialogue: 0,0:00:07.17,0:00:08.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}or {\c&H0000E5FF&}print-and-web{\c&H00FFFFFF&} for
+Dialogue: 0,0:00:08.26,0:00:08.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}hundred{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.28,0:00:10.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Most {\c&H0000E5FF&}people{\c&H00FFFFFF&} chose
+Dialogue: 0,0:00:10.30,0:00:11.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the cheap {\c&H0000E5FF&}fifty-dollar{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.19,0:00:11.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}deal
+Dialogue: 0,0:00:11.92,0:00:12.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}then{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.84,0:00:13.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}researchers{\c&H00FFFFFF&} added a
+Dialogue: 0,0:00:13.85,0:00:14.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}third {\c&H0000E5FF&}option{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.27,0:00:16.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Here{\c&H00FFFFFF&} is the
+Dialogue: 0,0:00:16.04,0:00:17.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}creepy {\c&H0000E5FF&}psychological{\c&H00FFFFFF&} trick
+Dialogue: 0,0:00:18.09,0:00:18.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}print-only{\c&H00FFFFFF&} for a
+Dialogue: 0,0:00:18.82,0:00:19.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}hundred{\c&H00FFFFFF&} dollars
+Dialogue: 0,0:00:20.15,0:00:21.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Nobody{\c&H00FFFFFF&} bought it
+Dialogue: 0,0:00:21.23,0:00:21.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}but it {\c&H0000E5FF&}made{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.79,0:00:22.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}bundle{\c&H00FFFFFF&} look
+Dialogue: 0,0:00:22.36,0:00:22.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}free
+Dialogue: 0,0:00:23.13,0:00:23.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Suddenly
+Dialogue: 0,0:00:24.10,0:00:25.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}eighty-four{\c&H00FFFFFF&} percent bought
+Dialogue: 0,0:00:25.18,0:00:26.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}hundred-dollar{\c&H00FFFFFF&} tier
+Dialogue: 0,0:00:26.81,0:00:27.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Streaming{\c&H00FFFFFF&} apps use
+Dialogue: 0,0:00:27.82,0:00:28.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}decoy{\c&H00FFFFFF&} trick
+Dialogue: 0,0:00:28.89,0:00:29.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}every{\c&H00FFFFFF&} day to
+Dialogue: 0,0:00:29.76,0:00:30.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}silently{\c&H00FFFFFF&} drain your
+Dialogue: 0,0:00:30.68,0:00:31.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}wallet
+Dialogue: 0,0:00:31.55,0:00:32.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} to master
+Dialogue: 0,0:00:32.66,0:00:34.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}behavioral{\c&H00FFFFFF&} psychology check
+Dialogue: 0,0:00:34.09,0:00:34.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}favorite{\c&H00FFFFFF&} app
+Dialogue: 0,0:00:34.67,0:00:35.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} now and
+Dialogue: 0,0:00:35.46,0:00:36.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} what decoy
+Dialogue: 0,0:00:36.45,0:00:37.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}found{\c&H00FFFFFF&} which
+Dialogue: 0,0:00:37.38,0:00:38.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why

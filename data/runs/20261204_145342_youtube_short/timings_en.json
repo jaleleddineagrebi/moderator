@@ -1,0 +1,535 @@
+{
+  "voice": "en-US-AvaMultilingualNeural",
+  "duration": 38.604036,
+  "scenes": [
+    {
+      "scene": "scene_01",
+      "start": 0.0,
+      "end": 2.136,
+      "words": [
+        {
+          "start": 0.071,
+          "end": 0.224,
+          "text": "You"
+        },
+        {
+          "start": 0.283,
+          "end": 0.66,
+          "text": "always"
+        },
+        {
+          "start": 0.672,
+          "end": 0.825,
+          "text": "pick"
+        },
+        {
+          "start": 0.825,
+          "end": 0.873,
+          "text": "the"
+        },
+        {
+          "start": 0.884,
+          "end": 1.333,
+          "text": "expensive"
+        },
+        {
+          "start": 1.344,
+          "end": 1.804,
+          "text": "option"
+        }
+      ]
+    },
+    {
+      "scene": "scene_02",
+      "start": 2.226,
+      "end": 9.114,
+      "words": [
+        {
+          "start": 2.309,
+          "end": 2.816,
+          "text": "Behavioral"
+        },
+        {
+          "start": 2.827,
+          "end": 3.452,
+          "text": "scientists"
+        },
+        {
+          "start": 3.464,
+          "end": 3.959,
+          "text": "tested"
+        },
+        {
+          "start": 3.96,
+          "end": 4.125,
+          "text": "two"
+        },
+        {
+          "start": 4.136,
+          "end": 4.891,
+          "text": "subscriptions"
+        },
+        {
+          "start": 5.422,
+          "end": 5.858,
+          "text": "web-only"
+        },
+        {
+          "start": 5.87,
+          "end": 6.011,
+          "text": "for"
+        },
+        {
+          "start": 6.011,
+          "end": 6.294,
+          "text": "fifty"
+        },
+        {
+          "start": 6.294,
+          "end": 6.766,
+          "text": "dollars"
+        },
+        {
+          "start": 7.167,
+          "end": 7.356,
+          "text": "or"
+        },
+        {
+          "start": 7.367,
+          "end": 8.11,
+          "text": "print-and-web"
+        },
+        {
+          "start": 8.122,
+          "end": 8.264,
+          "text": "for"
+        },
+        {
+          "start": 8.264,
+          "end": 8.287,
+          "text": "a"
+        },
+        {
+          "start": 8.299,
+          "end": 8.771,
+          "text": "hundred"
+        }
+      ]
+    },
+    {
+      "scene": "scene_03",
+      "start": 9.204,
+      "end": 15.084,
+      "words": [
+        {
+          "start": 9.275,
+          "end": 9.558,
+          "text": "Most"
+        },
+        {
+          "start": 9.57,
+          "end": 9.864,
+          "text": "people"
+        },
+        {
+          "start": 9.876,
+          "end": 10.301,
+          "text": "chose"
+        },
+        {
+          "start": 10.301,
+          "end": 10.395,
+          "text": "the"
+        },
+        {
+          "start": 10.407,
+          "end": 10.666,
+          "text": "cheap"
+        },
+        {
+          "start": 10.678,
+          "end": 11.185,
+          "text": "fifty-dollar"
+        },
+        {
+          "start": 11.185,
+          "end": 11.563,
+          "text": "deal"
+        },
+        {
+          "start": 11.916,
+          "end": 12.046,
+          "text": "But"
+        },
+        {
+          "start": 12.046,
+          "end": 12.353,
+          "text": "then"
+        },
+        {
+          "start": 12.836,
+          "end": 13.39,
+          "text": "researchers"
+        },
+        {
+          "start": 13.402,
+          "end": 13.709,
+          "text": "added"
+        },
+        {
+          "start": 13.768,
+          "end": 13.838,
+          "text": "a"
+        },
+        {
+          "start": 13.85,
+          "end": 14.204,
+          "text": "third"
+        },
+        {
+          "start": 14.216,
+          "end": 14.723,
+          "text": "option"
+        }
+      ]
+    },
+    {
+      "scene": "scene_04",
+      "start": 15.174,
+      "end": 19.974,
+      "words": [
+        {
+          "start": 15.268,
+          "end": 15.599,
+          "text": "Here"
+        },
+        {
+          "start": 15.716,
+          "end": 15.917,
+          "text": "is"
+        },
+        {
+          "start": 15.929,
+          "end": 16.035,
+          "text": "the"
+        },
+        {
+          "start": 16.035,
+          "end": 16.495,
+          "text": "creepy"
+        },
+        {
+          "start": 16.507,
+          "end": 17.155,
+          "text": "psychological"
+        },
+        {
+          "start": 17.167,
+          "end": 17.544,
+          "text": "trick"
+        },
+        {
+          "start": 18.087,
+          "end": 18.606,
+          "text": "print-only"
+        },
+        {
+          "start": 18.617,
+          "end": 18.771,
+          "text": "for"
+        },
+        {
+          "start": 18.782,
+          "end": 18.806,
+          "text": "a"
+        },
+        {
+          "start": 18.818,
+          "end": 19.089,
+          "text": "hundred"
+        },
+        {
+          "start": 19.101,
+          "end": 19.62,
+          "text": "dollars"
+        }
+      ]
+    },
+    {
+      "scene": "scene_05",
+      "start": 20.064,
+      "end": 26.64,
+      "words": [
+        {
+          "start": 20.147,
+          "end": 20.571,
+          "text": "Nobody"
+        },
+        {
+          "start": 20.583,
+          "end": 20.819,
+          "text": "bought"
+        },
+        {
+          "start": 20.83,
+          "end": 21.031,
+          "text": "it"
+        },
+        {
+          "start": 21.231,
+          "end": 21.385,
+          "text": "but"
+        },
+        {
+          "start": 21.397,
+          "end": 21.503,
+          "text": "it"
+        },
+        {
+          "start": 21.514,
+          "end": 21.774,
+          "text": "made"
+        },
+        {
+          "start": 21.786,
+          "end": 21.868,
+          "text": "the"
+        },
+        {
+          "start": 21.88,
+          "end": 22.175,
+          "text": "bundle"
+        },
+        {
+          "start": 22.187,
+          "end": 22.352,
+          "text": "look"
+        },
+        {
+          "start": 22.364,
+          "end": 22.753,
+          "text": "free"
+        },
+        {
+          "start": 23.13,
+          "end": 23.614,
+          "text": "Suddenly"
+        },
+        {
+          "start": 24.097,
+          "end": 24.498,
+          "text": "eighty-four"
+        },
+        {
+          "start": 24.498,
+          "end": 24.958,
+          "text": "percent"
+        },
+        {
+          "start": 24.97,
+          "end": 25.17,
+          "text": "bought"
+        },
+        {
+          "start": 25.182,
+          "end": 25.241,
+          "text": "the"
+        },
+        {
+          "start": 25.253,
+          "end": 25.889,
+          "text": "hundred-dollar"
+        },
+        {
+          "start": 25.901,
+          "end": 26.29,
+          "text": "tier"
+        }
+      ]
+    },
+    {
+      "scene": "scene_06",
+      "start": 26.73,
+      "end": 31.386,
+      "words": [
+        {
+          "start": 26.813,
+          "end": 27.249,
+          "text": "Streaming"
+        },
+        {
+          "start": 27.261,
+          "end": 27.555,
+          "text": "apps"
+        },
+        {
+          "start": 27.567,
+          "end": 27.803,
+          "text": "use"
+        },
+        {
+          "start": 27.815,
+          "end": 28.004,
+          "text": "this"
+        },
+        {
+          "start": 28.015,
+          "end": 28.463,
+          "text": "decoy"
+        },
+        {
+          "start": 28.475,
+          "end": 28.782,
+          "text": "trick"
+        },
+        {
+          "start": 28.888,
+          "end": 29.112,
+          "text": "every"
+        },
+        {
+          "start": 29.124,
+          "end": 29.442,
+          "text": "day"
+        },
+        {
+          "start": 29.631,
+          "end": 29.749,
+          "text": "to"
+        },
+        {
+          "start": 29.761,
+          "end": 30.291,
+          "text": "silently"
+        },
+        {
+          "start": 30.291,
+          "end": 30.551,
+          "text": "drain"
+        },
+        {
+          "start": 30.563,
+          "end": 30.669,
+          "text": "your"
+        },
+        {
+          "start": 30.68,
+          "end": 31.046,
+          "text": "wallet"
+        }
+      ]
+    },
+    {
+      "scene": "scene_07",
+      "start": 31.476,
+      "end": 38.604,
+      "words": [
+        {
+          "start": 31.547,
+          "end": 32.101,
+          "text": "Subscribe"
+        },
+        {
+          "start": 32.113,
+          "end": 32.207,
+          "text": "to"
+        },
+        {
+          "start": 32.219,
+          "end": 32.643,
+          "text": "master"
+        },
+        {
+          "start": 32.655,
+          "end": 32.985,
+          "text": "behavioral"
+        },
+        {
+          "start": 32.997,
+          "end": 33.658,
+          "text": "psychology"
+        },
+        {
+          "start": 33.905,
+          "end": 34.082,
+          "text": "check"
+        },
+        {
+          "start": 34.094,
+          "end": 34.188,
+          "text": "your"
+        },
+        {
+          "start": 34.2,
+          "end": 34.483,
+          "text": "favorite"
+        },
+        {
+          "start": 34.495,
+          "end": 34.672,
+          "text": "app"
+        },
+        {
+          "start": 34.672,
+          "end": 34.825,
+          "text": "right"
+        },
+        {
+          "start": 34.837,
+          "end": 35.167,
+          "text": "now"
+        },
+        {
+          "start": 35.179,
+          "end": 35.45,
+          "text": "and"
+        },
+        {
+          "start": 35.462,
+          "end": 35.922,
+          "text": "comment"
+        },
+        {
+          "start": 35.934,
+          "end": 36.11,
+          "text": "what"
+        },
+        {
+          "start": 36.11,
+          "end": 36.441,
+          "text": "decoy"
+        },
+        {
+          "start": 36.452,
+          "end": 36.594,
+          "text": "you"
+        },
+        {
+          "start": 36.606,
+          "end": 36.995,
+          "text": "found"
+        },
+        {
+          "start": 37.195,
+          "end": 37.372,
+          "text": "which"
+        },
+        {
+          "start": 37.384,
+          "end": 37.467,
+          "text": "is"
+        },
+        {
+          "start": 37.478,
+          "end": 37.879,
+          "text": "exactly"
+        },
+        {
+          "start": 37.891,
+          "end": 38.257,
+          "text": "why"
+        }
+      ]
+    }
+  ]
+}
