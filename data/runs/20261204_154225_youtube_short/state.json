@@ -69,10 +69,11 @@
   "ended_at": null,
   "revision_rounds": 0,
   "cost": {
-    "total_usd": 0.004006,
+    "total_usd": 0.014671,
     "budget_usd": 1.0,
     "by_agent": {
-      "trend_researcher": 0.004006
+      "trend_researcher": 0.004006,
+      "scriptwriter": 0.010665
     }
   },
   "agents": {
@@ -428,10 +429,10 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "running",
-      "progress": 10,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-04T15:50:08+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-04T15:52:02+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -443,7 +444,10 @@
         ],
         "comment_at_selection": null
       },
-      "outputs": {},
+      "outputs": {
+        "script": "script.md",
+        "data": "script.json"
+      },
       "logs": [
         {
           "ts": "2026-12-04T15:50:08+00:00",
@@ -484,11 +488,31 @@
           "ts": "2026-12-04T15:51:41+00:00",
           "level": "warning",
           "msg": "Model 'gemini-3.7-flash' returned 503; falling back to 'gemini-3.6-flash'"
+        },
+        {
+          "ts": "2026-12-04T15:52:02+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.6-flash) answered in 113.1s (tokens in 934, out 1015, thinking 3139)"
+        },
+        {
+          "ts": "2026-12-04T15:52:02+00:00",
+          "level": "info",
+          "msg": "Estimated narration: en 39.3s"
+        },
+        {
+          "ts": "2026-12-04T15:52:02+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-04T15:52:02+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve)"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.0
+      "cost_usd": 0.010665
     },
     "visuals": {
       "title": "Source scene visuals",
@@ -497,17 +521,36 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "queued",
+      "status": "running",
       "progress": 0,
-      "started_at": null,
+      "started_at": "2026-12-04T15:52:02+00:00",
       "ended_at": null,
-      "attempt": 0,
+      "attempt": 1,
       "retries": 0,
       "max_retries": 2,
-      "strategy": null,
-      "inputs": {},
+      "strategy": "stock_video",
+      "inputs": {
+        "script": "script.json",
+        "providers": [
+          "pixabay",
+          "wikimedia"
+        ],
+        "nano_banana": true,
+        "starting_tier": "stock_video"
+      },
       "outputs": {},
-      "logs": [],
+      "logs": [
+        {
+          "ts": "2026-12-04T15:52:02+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'stock_video'"
+        },
+        {
+          "ts": "2026-12-04T15:52:02+00:00",
+          "level": "info",
+          "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
+        }
+      ],
       "errors": [],
       "feedback": [],
       "cost_usd": 0.0
@@ -519,17 +562,36 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "queued",
+      "status": "running",
       "progress": 0,
-      "started_at": null,
+      "started_at": "2026-12-04T15:52:02+00:00",
       "ended_at": null,
-      "attempt": 0,
+      "attempt": 1,
       "retries": 0,
       "max_retries": 2,
-      "strategy": null,
-      "inputs": {},
+      "strategy": "primary_voice",
+      "inputs": {
+        "script": "script.json",
+        "languages": [
+          "en"
+        ],
+        "voices": {
+          "en": "en-US-AvaMultilingualNeural"
+        }
+      },
       "outputs": {},
-      "logs": [],
+      "logs": [
+        {
+          "ts": "2026-12-04T15:52:02+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'primary_voice'"
+        },
+        {
+          "ts": "2026-12-04T15:52:02+00:00",
+          "level": "info",
+          "msg": "Narrating en with en-US-AvaMultilingualNeural"
+        }
+      ],
       "errors": [],
       "feedback": [],
       "cost_usd": 0.0
@@ -637,11 +699,11 @@
       "type": "approve",
       "step": "script",
       "route_to": "script",
-      "status": "idle",
+      "status": "approved",
       "options": [],
       "choice": null,
       "comment": null,
-      "decided_at": null
+      "decided_at": "2026-12-04T15:52:02+00:00"
     },
     "C": {
       "title": "Approve the final videos (never uploaded without your OK)",
@@ -658,7 +720,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-04T15:51:56+00:00",
+    "exported_at": "2026-12-04T15:52:20+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/47367680659"
   }
