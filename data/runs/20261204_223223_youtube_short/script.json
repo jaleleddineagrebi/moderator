@@ -11,53 +11,56 @@
       "visual": {
         "description": "A man staring suspiciously at a glowing smartphone resting on a dark desk in a moody room.",
         "search_terms": [
-          "man looking at phone",
-          "smartphone glowing dark table",
-          "hands holding smartphone macro"
+          "man looking smartphone",
+          "glowing screen dark room",
+          "suspicious male face"
         ],
         "prefer": "video"
       },
+      "chapter": "The Offline Privacy Myth",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "You flip the switch, cut cellular, and assume every digital ear is shut down."
+        "en": "You flip the switch and cut cellular, thinking every digital ear is shut down for good."
       },
       "on_screen": {
         "en": "AIRPLANE MODE IS FAKE"
       },
       "visual": {
-        "description": "Macro close-up of a man's finger tapping to toggle airplane mode in mobile settings.",
+        "description": "Macro close-up of a finger tapping to toggle airplane mode in mobile settings.",
         "search_terms": [
-          "tapping smartphone screen",
-          "phone screen swipe close up",
-          "hand activating airplane mode"
+          "tapping phone screen",
+          "hand using smartphone",
+          "mobile settings menu"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_02"
     },
     {
       "vo": {
-        "en": "Stanford cybersecurity tests revealed gyroscopes pick up voice acoustics straight through your phone screen without needing microphone permissions."
+        "en": "But Stanford researchers found gyroscopes pick up voice acoustics directly through the screen, without needing any microphone permissions."
       },
       "on_screen": {
         "en": "GYROSCOPES SNIFF AUDIO"
       },
       "visual": {
-        "description": "Extreme close-up of a high-tech silicon microchip vibrating under blue laboratory microscope lighting.",
+        "description": "Extreme close-up of a high-tech silicon microchip with blue laboratory lighting.",
         "search_terms": [
           "microchip macro circuit",
-          "oscilloscope sound frequency wave",
-          "circuit board electronic components"
+          "oscilloscope sound wave",
+          "electronic circuit board"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_03"
     },
     {
       "vo": {
-        "en": "Wait until you hear the creepiest part."
+        "en": "Wait until you see how deep this leak goes."
       },
       "on_screen": {
         "en": "BUT IT GETS WORSE"
@@ -65,53 +68,56 @@
       "visual": {
         "description": "A man looking up abruptly in dim cinematic lighting with an alerted expression.",
         "search_terms": [
-          "man turning head dark",
-          "male silhouette dramatic lighting",
-          "security camera rotating corner"
+          "man turning head",
+          "male silhouette dramatic",
+          "shadowy man looking"
         ],
         "prefer": "video"
       },
+      "chapter": "The Hidden AI Log",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "Offline neural engines transcribe your room in real time, saving text logs silently until you connect back to WiFi."
+        "en": "Researchers proved offline AI could theoretically transcribe these vibrations into text logs, waiting until you reconnect to WiFi."
       },
       "on_screen": {
         "en": "OFFLINE AI LOGGING"
       },
       "visual": {
-        "description": "Fast scrolling green machine code and digital data processing rapidly on a server screen.",
+        "description": "Fast scrolling green machine code and digital data processing on a dark screen.",
         "search_terms": [
-          "code streaming screen",
-          "server rack flashing lights",
-          "digital data processing visualization"
+          "scrolling code screen",
+          "digital data processing",
+          "hacker terminal motion"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_05"
     },
     {
       "vo": {
-        "en": "Hardware sensors vibrate from vocal cords, completely bypassing every privacy toggle on your screen."
+        "en": "These hardware sensors literally vibrate from your vocal cords, bypassing every software privacy toggle you have."
       },
       "on_screen": {
-        "en": "BYPASSING EVERY PERMISSION"
+        "en": "BYPASSING ALL PERMISSIONS"
       },
       "visual": {
         "description": "A heavy bass speaker cone pulsating dust particles into the air in slow motion.",
         "search_terms": [
-          "speaker cone vibrating dust",
-          "audio spectrum visualizer",
-          "sound wave simulation macro"
+          "speaker cone vibrating",
+          "sound wave physics",
+          "dust particles motion"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_06"
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's hidden tech exploit, and comment if you knew this... which is exactly why..."
+        "en": "Subscribe for tomorrow's hidden tech secret and comment PRIVACY if you knew this, which is exactly why"
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
@@ -119,12 +125,13 @@
       "visual": {
         "description": "Man firmly placing his phone face-down on a wooden desk and pushing it away.",
         "search_terms": [
-          "putting phone face down",
-          "hands turning off phone",
-          "phone resting on table"
+          "hand placing phone",
+          "smartphone on desk",
+          "pushing phone away"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_07"
     }
   ],
@@ -133,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 34.2
+    "en": 36.4
   }
 }
