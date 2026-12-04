@@ -220,3 +220,16 @@ Long videos are **manual only** (Actions → *Generate Long Video* → Run workf
 **Weekly report.** The `Channel Report` workflow (Mondays, or run it by hand) lists your Shorts and long videos with views, the best and the weakest, in the run summary and in one open issue named *Weekly channel report*. It needs the secret `YOUTUBE_API_KEY`. Locally: `uv run python -m moderator channel-report`. CTR and average view duration are only in YouTube Studio, because they need a different permission.
 
 **If views stay at zero**, check YouTube Studio first: videos uploaded through an API project that has not passed YouTube's audit are locked as private.
+
+## 11. Viral Scout: Remaking What Already Works (Shorts)
+
+Before the idea step, the Shorts workflow has a **Viral Scout** step. It needs the secret `YOUTUBE_API_KEY` (without it the step is skipped and nothing else changes).
+
+1. It searches YouTube for Shorts of the **last 3 weeks** in the active pillar and keeps those that got far more views than their channel's size predicts (`views / subscribers`), so a small channel that blew up counts more than a huge channel with normal numbers.
+2. The model reverse-engineers each one: the hook formula, the beats, why it worked, and how our version must differ.
+3. The idea step must make at least 2 of its 3 ideas an **original remake** of one of them: same topic and hook mechanism, but our own words, examples and visuals. The review issue shows which viral Short each idea remakes.
+4. The script follows the beats but must be written in our own words. The video id is saved in the topic history, so the same reference is never remade twice.
+
+**Why not an exact clone.** Ideas, topics and facts are free to reuse; someone else's script, footage, voice or music are not. Reposting or lightly re-editing another creator's video is what YouTube's *reused content* policy targets, and it can get a channel demonetized or struck. The scout therefore copies the *winning formula*, never the expression, and the prompts forbid quoting or paraphrasing the original.
+
+**Quota.** One search per pillar per day costs about 102 of the 10,000 daily API units, and the result is cached for the day by the workflow (so 8 Shorts a day cost roughly 4 searches, not 8). Uploads cost 1,600 each, so they remain the real limit.

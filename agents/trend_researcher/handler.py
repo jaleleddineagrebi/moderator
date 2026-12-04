@@ -2,6 +2,7 @@ import json
 
 from moderator.engine.agent import Agent, StepContext
 from moderator.tools import history, youtube
+from moderator.tools.pillars import active_pillar as pick_pillar
 from moderator.tools.languages import describe, lang_schema, names, normalize_langs, sensitivity_guidance
 
 
@@ -22,6 +23,8 @@ def make_schema(langs: list[str]) -> dict:
                 "keywords": {"type": "array", "items": {"type": "string"}, "description": f"search keywords ({', '.join(langs)})"},
                 "reason": {"type": "string", "description": "why this will perform now, with evidence"},
                 "sources": {"type": "array", "items": {"type": "string"}},
+                "inspired_by": {"type": "string", "description": "video_id of the viral reference this is an original remake of, or empty"},
+                "blueprint": {"type": "string", "description": "when inspired_by is set: the beats of the reference adapted to this idea (never its sentences)"},
             },
         }}},
     }
@@ -37,23 +40,20 @@ class Handler(Agent):
         langs = normalize_langs(p.get("languages"))
 
         done_before = history.recent()
-        pillars = p.get("viral_pillars") or []
-        active_pillar = None
-        if isinstance(pillars, list) and pillars and not topic:
-            requested_pillar = str(p.get("pillar") or "").strip().lower()
-            if requested_pillar:
-                active_pillar = next(
-                    (pl for pl in pillars if requested_pillar in (str(pl.get("id", "")).lower(), str(pl.get("name", "")).lower())),
-                    None,
-                )
-            if not active_pillar:
-                active_pillar = pillars[history.count() % len(pillars)]
+        active_pillar = pick_pillar(p, topic, history.count())
+        if active_pillar:
             ctx.log(f"Rotating viral pillar for this run: {active_pillar.get('name')} ({active_pillar.get('id')})")
 
         effective_niche = f"{niche} — Focus Pillar: {active_pillar['name']}" if active_pillar else niche
         ctx.set_inputs(niche=effective_niche, topic=topic, languages=langs)
 
         is_long_run = str(p.get("format") or "short").lower() == "long"
+        # Viral Shorts from other channels, studied by the viral_scout step (Shorts workflow only)
+        references: list[dict] = []
+        try:
+            references = ctx.read_json(ctx.upstream("scout")["data"]).get("references", [])
+        except (KeyError, FileNotFoundError, ValueError):
+            pass
         evidence = ""
         if is_long_run and ctx.strategy == "web_and_youtube":
             # long videos are found through search and suggested videos, so study long videos and what people type
@@ -82,6 +82,9 @@ class Handler(Agent):
             except Exception as e:  # noqa: BLE001
                 ctx.log(f"Own channel stats unavailable: {e}", "warning")
             evidence = "\n\n".join(parts)
+        elif references:
+            evidence = ("PROVEN VIRAL SHORTS FROM OTHER CHANNELS (outliers for their channel size). Learn WHY they worked; "
+                        "never copy their words, footage or audio:\n" + json.dumps(references, ensure_ascii=False)[:12000])
         elif ctx.strategy == "web_and_youtube" and youtube.available():
             ctx.log("Checking what performed in the niche over the last 14 days")
             data = {}
@@ -130,6 +133,14 @@ Each idea must:
 - be factually solid (prefer well-documented science, tech, or behavioral research; note sources)"""
         ).format(langs=names(langs), sens=sensitivity_guidance(langs))
 
+        remake_block = ""
+        if references and not is_long_run:
+            remake_block = (
+                "REMAKE RULE: at least 2 of the 3 ideas must be an ORIGINAL REMAKE of one reference above: the same topic and the same "
+                "hook mechanism and beat structure, but with your own wording, your own examples and different visuals, clearly more "
+                "interesting than the original. For those ideas set `inspired_by` to the reference's video_id and `blueprint` to its beats "
+                "adapted to your idea. Use each reference at most once. The third idea may be fully original (leave `inspired_by` empty). "
+                "Never reuse a creator's sentences, catchphrase, footage, music or voice; facts and ideas are free to reuse.")
         prompt = f"""You are a 10M+ view YouTube growth strategist & viral trend researcher for a faceless channel.
 Niche: {effective_niche}. {p.get('niche_summary', '')}
 {pillar_block}{f'Requested topic: {topic}.' if topic else 'Pick the highest-velocity viral topics inside the active pillar.'}
@@ -141,6 +152,8 @@ Style: {p.get('style')}.
 {format_instructions}
 
 {evidence}
+
+{remake_block}
 
 {avoid}
 
@@ -155,6 +168,7 @@ Style: {p.get('style')}.
             hooks_md = [f"Hook ({code}): {idea['hook'][code]}" for code in langs]
             md += [f"## {i}. {idea['title']}", idea["angle"], "", *hooks_md,
                    f"Why now: {idea['reason']}", f"Keywords: {', '.join(idea['keywords'])}",
+                   *([f"Original remake of https://www.youtube.com/shorts/{idea['inspired_by']}"] if idea.get("inspired_by") else []),
                    *[f"- {s}" for s in idea["sources"]], ""]
         ctx.path("ideas.md").write_text("\n".join(md), encoding="utf-8")
         ctx.offer_choices([{
@@ -164,6 +178,7 @@ Style: {p.get('style')}.
                 idea["angle"],
                 *(f"Hook ({code}): {idea['hook'][code]}" for code in langs),
                 f"Why: {idea['reason']}",
+                *([f"Remake of a viral Short: https://www.youtube.com/shorts/{idea['inspired_by']}"] if idea.get("inspired_by") else []),
             ]),
         } for i, idea in enumerate(ideas, 1)])
         return {"ideas": "ideas.md", "data": out}

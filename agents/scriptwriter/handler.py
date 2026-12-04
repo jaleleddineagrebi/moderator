@@ -52,7 +52,15 @@ class Handler(Agent):
         full_idea = next((i for i in ideas if idea and i["id"] == idea["id"]), ideas[0])
         langs = normalize_langs(p.get("languages"))
         ctx.set_inputs(idea=full_idea["title"], languages=langs, comment_at_selection=ctx.decision("A")["comment"])
-        history.record(ctx.store.data["run_id"], full_idea["title"], full_idea["angle"])
+        history.record(ctx.store.data["run_id"], full_idea["title"], full_idea["angle"], reference=full_idea.get("inspired_by") or "")
+        reference_block = ""
+        if full_idea.get("inspired_by") and full_idea.get("blueprint"):
+            reference_block = (
+                "REFERENCE BLUEPRINT (a proven viral Short by another channel; same topic, same beat structure):\n"
+                f"{full_idea['blueprint']}\n"
+                "Follow these beats and the same emotional pacing, but EVERY sentence must be your own words, with your own examples and "
+                "your own wording of the hook. Do not reuse their phrases, catchphrases or exact numbers of examples. Make it clearly better: "
+                "a sharper hook, a more surprising payoff.\n")
 
         is_long = str(p.get("format") or "short").lower() == "long"
         target_sec = LONG_BUDGET_SECONDS if is_long else BUDGET_SECONDS
@@ -99,7 +107,8 @@ class Handler(Agent):
                       if is_long else p.get('style'))
         prompt = f"""Write a {format_label} script in {names(langs)}.
 
-IDEA: {json.dumps(full_idea, ensure_ascii=False)}
+IDEA: {json.dumps({k: v for k, v in full_idea.items() if k != 'blueprint'}, ensure_ascii=False)}
+{reference_block}
 {f"Owner's note when picking it: {ctx.decision('A')['comment']}" if ctx.decision('A')['comment'] else ''}
 NICHE: {p.get('niche')}
 STYLE: {style_line}

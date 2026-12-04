@@ -11,9 +11,13 @@ settings:
   max_revision_rounds: 2
   retry_backoff_s: 1.0
 steps:
+  - id: scout
+    title: Study Shorts that went viral on other channels
+    agent: viral_scout
   - id: research
-    title: Find 3 video ideas
+    title: Find 3 video ideas (original remakes of what works)
     agent: trend_researcher
+    depends_on: [scout]
     checkpoint: {id: A, title: Pick the video idea, type: choice}
   - id: script
     title: Write the script
