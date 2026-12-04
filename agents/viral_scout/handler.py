@@ -1,6 +1,8 @@
 import json
+import os
 import re
 from datetime import date
+from pathlib import Path
 
 from moderator import ROOT
 from moderator.engine.agent import Agent, StepContext
@@ -8,7 +10,10 @@ from moderator.tools import history, youtube
 from moderator.tools.languages import normalize_langs
 from moderator.tools.pillars import active_pillar
 
-CACHE_DIR = ROOT / ".cache" / "viral_refs"  # one search per pillar per day (a search costs 100 of the 10,000 daily quota units)
+# one search per pillar per day (a search costs 100 of the 10,000 daily quota units); the workflow caches this folder
+def cache_dir() -> Path:
+    return Path(os.environ.get("MODERATOR_CACHE_DIR") or ROOT / ".cache") / "viral_refs"
+
 MAX_CANDIDATES = 8
 
 SCHEMA = {
@@ -64,7 +69,7 @@ class Handler(Agent):
         if not query or not youtube.available():
             return finish([], "No YouTube API key (or nothing to search for): continuing without viral references.")
 
-        cache = CACHE_DIR / f"{re.sub(r'[^a-z0-9]+', '_', query.lower())}_{lang}_{date.today().isoformat()}.json"
+        cache = cache_dir() / f"{re.sub(r'[^a-z0-9]+', '_', query.lower())}_{lang}_{date.today().isoformat()}.json"
         candidates: list[dict] = []
         try:
             if cache.exists():

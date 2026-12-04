@@ -48,11 +48,9 @@ def test_active_pillar_rotates_and_respects_overrides():
 
 
 def test_scout_to_remake_flow_end_to_end(tmp_path, monkeypatch):
-    from agents.viral_scout import handler as scout_mod
-
     monkeypatch.setenv("GEMINI_API_KEY", "fake-gemini-key")
     monkeypatch.setattr(history, "PATH", tmp_path / "topics.jsonl")
-    monkeypatch.setattr(scout_mod, "CACHE_DIR", tmp_path / "cache")
+    monkeypatch.setenv("MODERATOR_CACHE_DIR", str(tmp_path / "cache"))
     monkeypatch.setattr(stock, "available", lambda: {"pexels": False, "pixabay": False})
     monkeypatch.setattr(youtube, "available", lambda: True)
     searches = []
