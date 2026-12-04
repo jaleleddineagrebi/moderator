@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "37.9s (must be under 60s; target 32-50s)",
+      "detail": "39.2s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "37.9s",
+      "detail": "39.2s",
       "send_to": null,
       "severity": "minor"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "94 words, 34 caption events",
+      "detail": "100 words, 35 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,7 +94,7 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "Claiming that offline neural engines actively transcribe ambient room conversations silently by default is factually inaccurate fearmongering/misinformation. Rephrase to reflect researched proof-of-concept exploits: 'Researchers proved offline AI could theoretically transcribe these vibrations into text logs, waiting until you reconnect to WiFi.'",
+      "detail": "In scene 07, the narration ends with an incomplete sentence: 'which is exactly why'. This phrase should be removed or the sentence should be completed to make sense. Fix: Remove 'which is exactly why'.",
       "send_to": "script",
       "severity": "blocker"
     },
