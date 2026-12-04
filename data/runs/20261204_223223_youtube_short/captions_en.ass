@@ -13,43 +13,44 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 1,0:00:00.05,0:00:02.03,Headline,,0,0,0,,{\fad(150,150)}IT STILL HEARS YOU
-Dialogue: 1,0:00:02.13,0:00:07.21,Headline,,0,0,0,,{\fad(150,150)}AIRPLANE MODE IS FAKE
-Dialogue: 1,0:00:07.31,0:00:14.81,Headline,,0,0,0,,{\fad(150,150)}GYROSCOPES SNIFF AUDIO
-Dialogue: 1,0:00:14.91,0:00:17.52,Headline,,0,0,0,,{\fad(150,150)}BUT IT GETS WORSE
-Dialogue: 1,0:00:17.62,0:00:24.62,Headline,,0,0,0,,{\fad(150,150)}OFFLINE AI LOGGING
-Dialogue: 1,0:00:24.72,0:00:31.26,Headline,,0,0,0,,{\fad(150,150)}BYPASSING EVERY PERMISSION
-Dialogue: 1,0:00:31.36,0:00:37.84,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 1,0:00:02.13,0:00:07.50,Headline,,0,0,0,,{\fad(150,150)}AIRPLANE MODE IS FAKE
+Dialogue: 1,0:00:07.60,0:00:15.08,Headline,,0,0,0,,{\fad(150,150)}GYROSCOPES SNIFF AUDIO
+Dialogue: 1,0:00:15.18,0:00:18.05,Headline,,0,0,0,,{\fad(150,150)}BUT IT GETS WORSE
+Dialogue: 1,0:00:18.15,0:00:25.70,Headline,,0,0,0,,{\fad(150,150)}OFFLINE AI LOGGING
+Dialogue: 1,0:00:25.80,0:00:32.58,Headline,,0,0,0,,{\fad(150,150)}BYPASSING ALL PERMISSIONS
+Dialogue: 1,0:00:32.68,0:00:39.18,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
 Dialogue: 0,0:00:00.07,0:00:00.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}phone{\c&H00FFFFFF&} hears
 Dialogue: 0,0:00:00.84,0:00:01.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}right{\c&H00FFFFFF&} now
-Dialogue: 0,0:00:02.14,0:00:02.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}flip{\c&H00FFFFFF&} the
-Dialogue: 0,0:00:02.58,0:00:04.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}switch cut {\c&H0000E5FF&}cellular{\c&H00FFFFFF&}
-Dialogue: 0,0:00:04.46,0:00:05.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}assume{\c&H00FFFFFF&} every
-Dialogue: 0,0:00:05.37,0:00:06.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}digital{\c&H00FFFFFF&} ear is
-Dialogue: 0,0:00:06.18,0:00:06.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}shut{\c&H00FFFFFF&} down
-Dialogue: 0,0:00:07.31,0:00:08.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stanford {\c&H0000E5FF&}cybersecurity{\c&H00FFFFFF&} tests
-Dialogue: 0,0:00:08.89,0:00:10.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}revealed {\c&H0000E5FF&}gyroscopes{\c&H00FFFFFF&} pick
-Dialogue: 0,0:00:10.19,0:00:11.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}up voice {\c&H0000E5FF&}acoustics{\c&H00FFFFFF&}
-Dialogue: 0,0:00:11.19,0:00:11.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}straight{\c&H00FFFFFF&} through your
-Dialogue: 0,0:00:11.94,0:00:13.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}phone screen {\c&H0000E5FF&}without{\c&H00FFFFFF&}
-Dialogue: 0,0:00:13.01,0:00:14.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}needing microphone {\c&H0000E5FF&}permissions{\c&H00FFFFFF&}
-Dialogue: 0,0:00:14.92,0:00:15.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
-Dialogue: 0,0:00:15.76,0:00:16.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hear the {\c&H0000E5FF&}creepiest{\c&H00FFFFFF&}
-Dialogue: 0,0:00:16.73,0:00:17.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}part
-Dialogue: 0,0:00:17.65,0:00:18.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Offline{\c&H00FFFFFF&} neural engines
-Dialogue: 0,0:00:18.78,0:00:19.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}transcribe{\c&H00FFFFFF&} your room
-Dialogue: 0,0:00:19.78,0:00:20.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in {\c&H0000E5FF&}real{\c&H00FFFFFF&} time
-Dialogue: 0,0:00:21.10,0:00:22.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}saving{\c&H00FFFFFF&} text logs
-Dialogue: 0,0:00:22.09,0:00:22.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}silently{\c&H00FFFFFF&} until you
-Dialogue: 0,0:00:23.00,0:00:23.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}connect{\c&H00FFFFFF&} back to
-Dialogue: 0,0:00:23.66,0:00:24.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}WiFi
-Dialogue: 0,0:00:24.75,0:00:26.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Hardware{\c&H00FFFFFF&} sensors vibrate
-Dialogue: 0,0:00:26.12,0:00:27.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}from {\c&H0000E5FF&}vocal{\c&H00FFFFFF&} cords
-Dialogue: 0,0:00:27.65,0:00:29.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}completely{\c&H00FFFFFF&} bypassing every
-Dialogue: 0,0:00:29.20,0:00:30.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}privacy{\c&H00FFFFFF&} toggle on
-Dialogue: 0,0:00:30.29,0:00:30.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}screen{\c&H00FFFFFF&}
-Dialogue: 0,0:00:31.36,0:00:32.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
-Dialogue: 0,0:00:32.49,0:00:33.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hidden tech {\c&H0000E5FF&}exploit{\c&H00FFFFFF&}
-Dialogue: 0,0:00:33.48,0:00:34.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} if
-Dialogue: 0,0:00:34.20,0:00:34.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}knew{\c&H00FFFFFF&} this
-Dialogue: 0,0:00:35.51,0:00:36.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
-Dialogue: 0,0:00:36.38,0:00:36.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why
+Dialogue: 0,0:00:02.15,0:00:02.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}flip{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:02.64,0:00:03.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}switch{\c&H00FFFFFF&} and cut
+Dialogue: 0,0:00:03.49,0:00:04.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}cellular
+Dialogue: 0,0:00:04.56,0:00:05.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}thinking{\c&H00FFFFFF&} every digital
+Dialogue: 0,0:00:05.65,0:00:06.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ear is {\c&H0000E5FF&}shut{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.34,0:00:07.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}down{\c&H00FFFFFF&} for good
+Dialogue: 0,0:00:07.63,0:00:08.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But Stanford {\c&H0000E5FF&}researchers{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.80,0:00:09.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}found {\c&H0000E5FF&}gyroscopes{\c&H00FFFFFF&} pick
+Dialogue: 0,0:00:09.96,0:00:11.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}up voice {\c&H0000E5FF&}acoustics{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.05,0:00:11.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}directly{\c&H00FFFFFF&} through the
+Dialogue: 0,0:00:11.80,0:00:13.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}screen {\c&H0000E5FF&}without{\c&H00FFFFFF&} needing
+Dialogue: 0,0:00:13.33,0:00:14.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}any microphone {\c&H0000E5FF&}permissions{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.21,0:00:15.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:15.95,0:00:16.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}see how {\c&H0000E5FF&}deep{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.77,0:00:17.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}leak{\c&H00FFFFFF&} goes
+Dialogue: 0,0:00:18.18,0:00:19.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Researchers{\c&H00FFFFFF&} proved offline
+Dialogue: 0,0:00:19.56,0:00:20.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}AI could {\c&H0000E5FF&}theoretically{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.70,0:00:22.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}transcribe{\c&H00FFFFFF&} these vibrations
+Dialogue: 0,0:00:22.11,0:00:23.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}into {\c&H0000E5FF&}text{\c&H00FFFFFF&} logs
+Dialogue: 0,0:00:23.39,0:00:24.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}waiting{\c&H00FFFFFF&} until you
+Dialogue: 0,0:00:24.23,0:00:25.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}reconnect{\c&H00FFFFFF&} to WiFi
+Dialogue: 0,0:00:25.81,0:00:26.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}These {\c&H0000E5FF&}hardware{\c&H00FFFFFF&} sensors
+Dialogue: 0,0:00:26.93,0:00:28.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}literally{\c&H00FFFFFF&} vibrate from
+Dialogue: 0,0:00:28.08,0:00:29.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}vocal{\c&H00FFFFFF&} cords
+Dialogue: 0,0:00:29.47,0:00:30.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}bypassing{\c&H00FFFFFF&} every software
+Dialogue: 0,0:00:30.91,0:00:31.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}privacy{\c&H00FFFFFF&} toggle you
+Dialogue: 0,0:00:31.81,0:00:32.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}have
+Dialogue: 0,0:00:32.68,0:00:33.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.93,0:00:34.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}hidden{\c&H00FFFFFF&} tech secret
+Dialogue: 0,0:00:34.91,0:00:35.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} PRIVACY
+Dialogue: 0,0:00:35.95,0:00:36.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if you {\c&H0000E5FF&}knew{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.39,0:00:37.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}which{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:37.30,0:00:38.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
