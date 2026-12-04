@@ -28,10 +28,12 @@ def count(path: Path | None = None) -> int:
     return sum(1 for line in target.read_text(encoding="utf-8").splitlines() if line.strip())
 
 
-def record(run_id: str, title: str, angle: str = "", path: Path | None = None) -> None:
+def record(run_id: str, title: str, angle: str = "", path: Path | None = None, reference: str = "") -> None:
     """Record or update the topic chosen for `run_id` (updates in-place if revised within the same run)."""
     target = path or PATH
     entry = {"date": date.today().isoformat(), "run_id": run_id, "title": title, "angle": angle}
+    if reference:
+        entry["reference"] = reference  # YouTube id of the viral Short this video is an original remake of
     target.parent.mkdir(parents=True, exist_ok=True)
     if not target.exists():
         target.write_text(json.dumps(entry, ensure_ascii=False) + "\n", encoding="utf-8")
