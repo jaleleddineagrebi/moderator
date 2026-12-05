@@ -1,4 +1,4 @@
-# QA report: CHANGES NEEDED
+# QA report: PASSED
 
 - ✅ **length** [en]: 40.5s (must be under 60s; target 32-50s)
 - ✅ **target length** [en]: 40.5s
@@ -12,4 +12,4 @@
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
 - ⚠️ **grammar review** [en]: In scene_05 vo, 'left-to-right' is used adverbially and does not require hyphens. Change 'left-to-right' to 'left to right'.
-- ❌ **people rule**: scene_04: A woman with blonde hair tied in a bun is visible in the background in frame 1.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ✅ **people rule**: no women beyond face close-ups in 7 scenes and 1 thumbnail(s)
