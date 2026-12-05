@@ -1,0 +1,138 @@
+{
+  "title": "The Ghost Arm Floating Glitch",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Stand inside your doorway right now."
+      },
+      "on_screen": {
+        "en": "TRY THIS RIGHT NOW"
+      },
+      "visual": {
+        "description": "First-person point of view standing directly centered inside a wooden doorway frame.",
+        "search_terms": [
+          "man in doorway",
+          "open door frame",
+          "standing in room"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Press the backs of your wrists outward against the frame as hard as possible."
+      },
+      "on_screen": {
+        "en": "PUSH OUTWARD HARD"
+      },
+      "visual": {
+        "description": "Extreme close-up of a man's wrists forcefully pushing outward against wooden door jambs with visible muscle tension.",
+        "search_terms": [
+          "hands pushing wall",
+          "man wrists pressing",
+          "muscle isometric contraction"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Hold that intense pressure and do not let go for twenty seconds."
+      },
+      "on_screen": {
+        "en": "HOLD FOR 20 SECONDS"
+      },
+      "visual": {
+        "description": "A high-contrast digital stopwatch rapidly counting down numbers against a dark glowing background.",
+        "search_terms": [
+          "stopwatch counting down",
+          "digital timer glowing",
+          "neon clock ticking"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Now here is the creepy part. Step forward and completely relax your arms."
+      },
+      "on_screen": {
+        "en": "STEP FORWARD NOW"
+      },
+      "visual": {
+        "description": "A man's feet taking two deliberate steps forward across a sleek hardwood floor in slow motion.",
+        "search_terms": [
+          "man stepping forward",
+          "sneakers walking floor",
+          "stepping out doorway"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Without your permission, your arms will slowly float into the air like invisible strings are pulling them."
+      },
+      "on_screen": {
+        "en": "GHOST ARM EFFECT"
+      },
+      "visual": {
+        "description": "A man's arms rising smoothly and involuntarily to shoulder height in a minimalist studio room.",
+        "search_terms": [
+          "arms raising slowly",
+          "man floating arms",
+          "levitation movement slow"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Science calls this the Kohnstamm effect. Your nervous system stays locked in contraction overdrive."
+      },
+      "on_screen": {
+        "en": "NERVOUS SYSTEM OVERDRIVE"
+      },
+      "visual": {
+        "description": "Macro 3D biological animation of electrical motor impulses firing rapidly along nerve fibers.",
+        "search_terms": [
+          "neural pathways firing",
+          "synapse brain signals",
+          "nervous system animation"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's brain hack, and comment if this worked on you, which is why you must"
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Close-up of a hand tapping the subscribe bell icon on a glowing smartphone display.",
+        "search_terms": [
+          "finger pressing screen",
+          "bell notification alert",
+          "tap smartphone screen"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "paralyzed-arm-doorframe-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 33.8
+  }
+}
