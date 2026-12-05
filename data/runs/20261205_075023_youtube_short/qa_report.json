@@ -1,12 +1,12 @@
 {
-  "passed": false,
-  "revision_round": 0,
+  "passed": true,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "32.9s (must be under 60s; target 32-50s)",
+      "detail": "31.0s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "32.9s",
+      "detail": "31.0s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.1 LUFS, peak -2.6 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.0 LUFS, peak -2.2 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -54,7 +54,7 @@
       "check": "hook timing",
       "lang": "en",
       "ok": true,
-      "detail": "scene_01 spoken in 2.3s (target <= 4s)",
+      "detail": "scene_01 spoken in 2.2s (target <= 4s)",
       "send_to": null,
       "severity": "minor"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "93 words, 33 caption events",
+      "detail": "92 words, 33 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,9 +94,9 @@
       "check": "grammar review",
       "lang": "en",
       "ok": false,
-      "detail": "Scene 7 narration ends abruptly with an incomplete thought: ', which is why you must'. Remove that trailing clause so the sentence ends cleanly: 'Subscribe for tomorrow's brain hack, and comment if this worked on you.'",
+      "detail": "The script in scene_07 ends with 'which is why you must', which is a fragmented sentence. It likely stems from a template error. Remove 'which is why you must' to ensure a natural flow.",
       "send_to": "script",
-      "severity": "blocker"
+      "severity": "minor"
     },
     {
       "check": "people rule",
