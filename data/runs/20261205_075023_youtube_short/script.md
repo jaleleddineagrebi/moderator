@@ -1,23 +1,23 @@
 # The Ghost Arm Floating Glitch
-Estimated narration: en 33.8s
+Estimated narration: en 33.5s
 
-## scene_01 · First-person point of view standing directly centered inside a wooden doorway frame.
-EN  [TRY THIS RIGHT NOW]  Stand inside your doorway right now.
+## scene_01 · A man standing centered in a wide doorway, arms hanging at his sides.
+EN  [TRY THIS NOW]  Press your wrists against a doorframe.
 
-## scene_02 · Extreme close-up of a man's wrists forcefully pushing outward against wooden door jambs with visible muscle tension.
-EN  [PUSH OUTWARD HARD]  Press the backs of your wrists outward against the frame as hard as possible.
+## scene_02 · Extreme close-up of a man's wrists pressing forcefully against a wooden door frame, veins slightly visible.
+EN  [PUSH OUTWARD HARD]  Do it right now and push outward as hard as you possibly can.
 
-## scene_03 · A high-contrast digital stopwatch rapidly counting down numbers against a dark glowing background.
-EN  [HOLD FOR 20 SECONDS]  Hold that intense pressure and do not let go for twenty seconds.
+## scene_03 · A digital countdown timer on a futuristic interface glowing in a dark room.
+EN  [HOLD FOR 30s]  Keep that pressure intense for exactly thirty seconds. Do not stop.
 
-## scene_04 · A man's feet taking two deliberate steps forward across a sleek hardwood floor in slow motion.
-EN  [STEP FORWARD NOW]  Now here is the creepy part. Step forward and completely relax your arms.
+## scene_04 · Low angle shot of a man's feet in clean sneakers stepping forward across a polished floor.
+EN  [STEP FORWARD NOW]  Now here is the creepy part. Step forward and just let go.
 
-## scene_05 · A man's arms rising smoothly and involuntarily to shoulder height in a minimalist studio room.
-EN  [GHOST ARM EFFECT]  Without your permission, your arms will slowly float into the air like invisible strings are pulling them.
+## scene_05 · A man's arms floating upward slowly and involuntarily in a brightly lit white studio.
+EN  [GHOST ARM EFFECT]  Your arms will start rising into the air by themselves like a ghost is pulling them up.
 
-## scene_06 · Macro 3D biological animation of electrical motor impulses firing rapidly along nerve fibers.
-EN  [NERVOUS SYSTEM OVERDRIVE]  Science calls this the Kohnstamm effect. Your nervous system stays locked in contraction overdrive.
+## scene_06 · Abstract 3D animation of electrical blue energy pulses firing through a network of nerves.
+EN  [NERVOUS SYSTEM GLITCH]  This is the Kohnstamm phenomenon. Your brain is literally glitching from the intense isometric contraction.
 
-## scene_07 · Close-up of a hand tapping the subscribe bell icon on a glowing smartphone display.
-EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's brain hack, and comment if this worked on you, which is why you must
+## scene_07 · A man's thumb tapping the notification bell icon on a glowing smartphone screen.
+EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's mind hack and comment YES if it worked on you, which is why you must

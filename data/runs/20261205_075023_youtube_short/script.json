@@ -3,128 +3,135 @@
   "scenes": [
     {
       "vo": {
-        "en": "Stand inside your doorway right now."
+        "en": "Press your wrists against a doorframe."
       },
       "on_screen": {
-        "en": "TRY THIS RIGHT NOW"
+        "en": "TRY THIS NOW"
       },
       "visual": {
-        "description": "First-person point of view standing directly centered inside a wooden doorway frame.",
+        "description": "A man standing centered in a wide doorway, arms hanging at his sides.",
         "search_terms": [
-          "man in doorway",
-          "open door frame",
-          "standing in room"
+          "man standing doorway",
+          "empty room door",
+          "minimalist house interior"
         ],
         "prefer": "video"
       },
+      "chapter": "The Body Glitch",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "Press the backs of your wrists outward against the frame as hard as possible."
+        "en": "Do it right now and push outward as hard as you possibly can."
       },
       "on_screen": {
         "en": "PUSH OUTWARD HARD"
       },
       "visual": {
-        "description": "Extreme close-up of a man's wrists forcefully pushing outward against wooden door jambs with visible muscle tension.",
+        "description": "Extreme close-up of a man's wrists pressing forcefully against a wooden door frame, veins slightly visible.",
         "search_terms": [
-          "hands pushing wall",
-          "man wrists pressing",
-          "muscle isometric contraction"
+          "wrists pressing wall",
+          "tension in hands",
+          "pushing against wood"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_02"
     },
     {
       "vo": {
-        "en": "Hold that intense pressure and do not let go for twenty seconds."
+        "en": "Keep that pressure intense for exactly thirty seconds. Do not stop."
       },
       "on_screen": {
-        "en": "HOLD FOR 20 SECONDS"
+        "en": "HOLD FOR 30s"
       },
       "visual": {
-        "description": "A high-contrast digital stopwatch rapidly counting down numbers against a dark glowing background.",
+        "description": "A digital countdown timer on a futuristic interface glowing in a dark room.",
         "search_terms": [
-          "stopwatch counting down",
-          "digital timer glowing",
-          "neon clock ticking"
+          "digital countdown timer",
+          "neon clock ticking",
+          "stopwatch interface"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_03"
     },
     {
       "vo": {
-        "en": "Now here is the creepy part. Step forward and completely relax your arms."
+        "en": "Now here is the creepy part. Step forward and just let go."
       },
       "on_screen": {
         "en": "STEP FORWARD NOW"
       },
       "visual": {
-        "description": "A man's feet taking two deliberate steps forward across a sleek hardwood floor in slow motion.",
+        "description": "Low angle shot of a man's feet in clean sneakers stepping forward across a polished floor.",
         "search_terms": [
-          "man stepping forward",
-          "sneakers walking floor",
-          "stepping out doorway"
+          "walking forward sneakers",
+          "man stepping floor",
+          "movement close up"
         ],
         "prefer": "video"
       },
+      "chapter": "The Ghost Sensation",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "Without your permission, your arms will slowly float into the air like invisible strings are pulling them."
+        "en": "Your arms will start rising into the air by themselves like a ghost is pulling them up."
       },
       "on_screen": {
         "en": "GHOST ARM EFFECT"
       },
       "visual": {
-        "description": "A man's arms rising smoothly and involuntarily to shoulder height in a minimalist studio room.",
+        "description": "A man's arms floating upward slowly and involuntarily in a brightly lit white studio.",
         "search_terms": [
           "arms raising slowly",
-          "man floating arms",
-          "levitation movement slow"
+          "levitating hand movement",
+          "slow motion arms"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_05"
     },
     {
       "vo": {
-        "en": "Science calls this the Kohnstamm effect. Your nervous system stays locked in contraction overdrive."
+        "en": "This is the Kohnstamm phenomenon. Your brain is literally glitching from the intense isometric contraction."
       },
       "on_screen": {
-        "en": "NERVOUS SYSTEM OVERDRIVE"
+        "en": "NERVOUS SYSTEM GLITCH"
       },
       "visual": {
-        "description": "Macro 3D biological animation of electrical motor impulses firing rapidly along nerve fibers.",
+        "description": "Abstract 3D animation of electrical blue energy pulses firing through a network of nerves.",
         "search_terms": [
-          "neural pathways firing",
-          "synapse brain signals",
-          "nervous system animation"
+          "neural network animation",
+          "electrical brain impulses",
+          "abstract energy flow"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_06"
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's brain hack, and comment if this worked on you, which is why you must"
+        "en": "Subscribe for tomorrow's mind hack and comment YES if it worked on you, which is why you must"
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "Close-up of a hand tapping the subscribe bell icon on a glowing smartphone display.",
+        "description": "A man's thumb tapping the notification bell icon on a glowing smartphone screen.",
         "search_terms": [
-          "finger pressing screen",
-          "bell notification alert",
-          "tap smartphone screen"
+          "tapping phone screen",
+          "notification bell icon",
+          "clicking smartphone"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_07"
     }
   ],
@@ -133,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 33.8
+    "en": 33.5
   }
 }
