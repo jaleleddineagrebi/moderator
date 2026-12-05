@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.32,Headline,,0,0,0,,{\fad(150,150)}TRY THIS RIGHT NOW
+Dialogue: 1,0:00:02.42,0:00:06.47,Headline,,0,0,0,,{\fad(150,150)}PUSH OUTWARD HARD
+Dialogue: 1,0:00:06.57,0:00:10.52,Headline,,0,0,0,,{\fad(150,150)}HOLD FOR 20 SECONDS
+Dialogue: 1,0:00:10.62,0:00:15.29,Headline,,0,0,0,,{\fad(150,150)}STEP FORWARD NOW
+Dialogue: 1,0:00:15.39,0:00:21.14,Headline,,0,0,0,,{\fad(150,150)}GHOST ARM EFFECT
+Dialogue: 1,0:00:21.24,0:00:27.08,Headline,,0,0,0,,{\fad(150,150)}NERVOUS SYSTEM OVERDRIVE
+Dialogue: 1,0:00:27.18,0:00:32.82,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:00.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stand {\c&H0000E5FF&}inside{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:00.96,0:00:01.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}doorway{\c&H00FFFFFF&} right now
+Dialogue: 0,0:00:02.46,0:00:03.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Press{\c&H00FFFFFF&} the backs
+Dialogue: 0,0:00:03.15,0:00:03.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of your {\c&H0000E5FF&}wrists{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.84,0:00:04.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}outward{\c&H00FFFFFF&} against the
+Dialogue: 0,0:00:04.65,0:00:05.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}frame{\c&H00FFFFFF&} as hard
+Dialogue: 0,0:00:05.35,0:00:06.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}as {\c&H0000E5FF&}possible{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.61,0:00:07.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Hold that {\c&H0000E5FF&}intense{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.46,0:00:08.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}pressure{\c&H00FFFFFF&} and do
+Dialogue: 0,0:00:08.47,0:00:09.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}not let go
+Dialogue: 0,0:00:09.04,0:00:10.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}for twenty {\c&H0000E5FF&}seconds{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.66,0:00:11.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:11.17,0:00:12.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:12.41,0:00:13.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Step {\c&H0000E5FF&}forward{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:13.29,0:00:14.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}completely{\c&H00FFFFFF&} relax your
+Dialogue: 0,0:00:14.40,0:00:14.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}arms
+Dialogue: 0,0:00:15.44,0:00:16.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Without your {\c&H0000E5FF&}permission{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.93,0:00:17.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}arms{\c&H00FFFFFF&} will
+Dialogue: 0,0:00:17.53,0:00:18.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}slowly{\c&H00FFFFFF&} float into
+Dialogue: 0,0:00:18.51,0:00:19.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the air {\c&H0000E5FF&}like{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.07,0:00:20.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}invisible{\c&H00FFFFFF&} strings are
+Dialogue: 0,0:00:20.13,0:00:20.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}pulling{\c&H00FFFFFF&} them
+Dialogue: 0,0:00:21.27,0:00:22.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Science{\c&H00FFFFFF&} calls this
+Dialogue: 0,0:00:22.11,0:00:23.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}Kohnstamm{\c&H00FFFFFF&} effect
+Dialogue: 0,0:00:23.68,0:00:24.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}nervous{\c&H00FFFFFF&} system
+Dialogue: 0,0:00:24.56,0:00:25.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}stays {\c&H0000E5FF&}locked{\c&H00FFFFFF&} in
+Dialogue: 0,0:00:25.37,0:00:26.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}contraction{\c&H00FFFFFF&} overdrive
+Dialogue: 0,0:00:27.21,0:00:28.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.35,0:00:29.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} hack and
+Dialogue: 0,0:00:29.37,0:00:30.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} if this
+Dialogue: 0,0:00:30.07,0:00:30.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}worked{\c&H00FFFFFF&} on you
+Dialogue: 0,0:00:30.73,0:00:31.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}which{\c&H00FFFFFF&} is why
+Dialogue: 0,0:00:31.20,0:00:31.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}must{\c&H00FFFFFF&}
