@@ -1,0 +1,515 @@
+{
+  "voice": "en-US-AvaMultilingualNeural",
+  "duration": 31.740068,
+  "scenes": [
+    {
+      "scene": "scene_01",
+      "start": 0.0,
+      "end": 2.136,
+      "words": [
+        {
+          "start": 0.069,
+          "end": 0.22,
+          "text": "Pick"
+        },
+        {
+          "start": 0.232,
+          "end": 0.266,
+          "text": "a"
+        },
+        {
+          "start": 0.278,
+          "end": 0.694,
+          "text": "number"
+        },
+        {
+          "start": 0.706,
+          "end": 0.903,
+          "text": "under"
+        },
+        {
+          "start": 0.903,
+          "end": 1.238,
+          "text": "fifty"
+        },
+        {
+          "start": 1.25,
+          "end": 1.435,
+          "text": "right"
+        },
+        {
+          "start": 1.435,
+          "end": 1.806,
+          "text": "now"
+        }
+      ]
+    },
+    {
+      "scene": "scene_02",
+      "start": 2.226,
+      "end": 6.138,
+      "words": [
+        {
+          "start": 2.284,
+          "end": 2.446,
+          "text": "Make"
+        },
+        {
+          "start": 2.458,
+          "end": 2.689,
+          "text": "sure"
+        },
+        {
+          "start": 2.701,
+          "end": 2.897,
+          "text": "both"
+        },
+        {
+          "start": 2.897,
+          "end": 2.955,
+          "text": "of"
+        },
+        {
+          "start": 2.967,
+          "end": 3.048,
+          "text": "your"
+        },
+        {
+          "start": 3.048,
+          "end": 3.383,
+          "text": "digits"
+        },
+        {
+          "start": 3.395,
+          "end": 3.627,
+          "text": "are"
+        },
+        {
+          "start": 3.638,
+          "end": 3.812,
+          "text": "odd"
+        },
+        {
+          "start": 3.823,
+          "end": 4.24,
+          "text": "numbers"
+        },
+        {
+          "start": 4.46,
+          "end": 4.853,
+          "text": "between"
+        },
+        {
+          "start": 4.853,
+          "end": 5.189,
+          "text": "one"
+        },
+        {
+          "start": 5.201,
+          "end": 5.351,
+          "text": "and"
+        },
+        {
+          "start": 5.363,
+          "end": 5.791,
+          "text": "nine"
+        }
+      ]
+    },
+    {
+      "scene": "scene_03",
+      "start": 6.228,
+      "end": 10.476,
+      "words": [
+        {
+          "start": 6.309,
+          "end": 6.622,
+          "text": "Now"
+        },
+        {
+          "start": 6.633,
+          "end": 6.853,
+          "text": "rule"
+        },
+        {
+          "start": 6.865,
+          "end": 7.003,
+          "text": "out"
+        },
+        {
+          "start": 7.003,
+          "end": 7.466,
+          "text": "repeats"
+        },
+        {
+          "start": 7.478,
+          "end": 7.721,
+          "text": "so"
+        },
+        {
+          "start": 7.733,
+          "end": 8.045,
+          "text": "both"
+        },
+        {
+          "start": 8.057,
+          "end": 8.462,
+          "text": "digits"
+        },
+        {
+          "start": 8.473,
+          "end": 8.67,
+          "text": "are"
+        },
+        {
+          "start": 8.682,
+          "end": 9.214,
+          "text": "completely"
+        },
+        {
+          "start": 9.226,
+          "end": 9.492,
+          "text": "different"
+        },
+        {
+          "start": 9.503,
+          "end": 9.619,
+          "text": "from"
+        },
+        {
+          "start": 9.631,
+          "end": 9.77,
+          "text": "each"
+        },
+        {
+          "start": 9.781,
+          "end": 10.117,
+          "text": "other"
+        }
+      ]
+    },
+    {
+      "scene": "scene_04",
+      "start": 10.566,
+      "end": 14.766,
+      "words": [
+        {
+          "start": 10.647,
+          "end": 11.11,
+          "text": "Wait"
+        },
+        {
+          "start": 11.33,
+          "end": 11.457,
+          "text": "do"
+        },
+        {
+          "start": 11.469,
+          "end": 11.654,
+          "text": "not"
+        },
+        {
+          "start": 11.666,
+          "end": 11.955,
+          "text": "switch"
+        },
+        {
+          "start": 11.966,
+          "end": 12.047,
+          "text": "it"
+        },
+        {
+          "start": 12.059,
+          "end": 12.14,
+          "text": "at"
+        },
+        {
+          "start": 12.152,
+          "end": 12.221,
+          "text": "the"
+        },
+        {
+          "start": 12.233,
+          "end": 12.51,
+          "text": "last"
+        },
+        {
+          "start": 12.522,
+          "end": 12.869,
+          "text": "second"
+        },
+        {
+          "start": 13.367,
+          "end": 13.598,
+          "text": "lock"
+        },
+        {
+          "start": 13.61,
+          "end": 13.726,
+          "text": "that"
+        },
+        {
+          "start": 13.726,
+          "end": 14.038,
+          "text": "exact"
+        },
+        {
+          "start": 14.05,
+          "end": 14.235,
+          "text": "number"
+        },
+        {
+          "start": 14.247,
+          "end": 14.443,
+          "text": "in"
+        }
+      ]
+    },
+    {
+      "scene": "scene_05",
+      "start": 14.856,
+      "end": 19.248,
+      "words": [
+        {
+          "start": 14.937,
+          "end": 15.053,
+          "text": "You"
+        },
+        {
+          "start": 15.053,
+          "end": 15.284,
+          "text": "think"
+        },
+        {
+          "start": 15.284,
+          "end": 15.388,
+          "text": "you"
+        },
+        {
+          "start": 15.4,
+          "end": 15.597,
+          "text": "made"
+        },
+        {
+          "start": 15.608,
+          "end": 15.736,
+          "text": "an"
+        },
+        {
+          "start": 15.828,
+          "end": 16.442,
+          "text": "unpredictable"
+        },
+        {
+          "start": 16.453,
+          "end": 16.962,
+          "text": "choice"
+        },
+        {
+          "start": 17.124,
+          "end": 17.356,
+          "text": "but"
+        },
+        {
+          "start": 17.368,
+          "end": 17.472,
+          "text": "your"
+        },
+        {
+          "start": 17.483,
+          "end": 17.784,
+          "text": "exact"
+        },
+        {
+          "start": 17.784,
+          "end": 18.027,
+          "text": "number"
+        },
+        {
+          "start": 18.039,
+          "end": 18.224,
+          "text": "is"
+        },
+        {
+          "start": 18.236,
+          "end": 18.918,
+          "text": "thirty-seven"
+        }
+      ]
+    },
+    {
+      "scene": "scene_06",
+      "start": 19.338,
+      "end": 26.706,
+      "words": [
+        {
+          "start": 19.419,
+          "end": 19.813,
+          "text": "Cognitive"
+        },
+        {
+          "start": 19.813,
+          "end": 20.438,
+          "text": "psychology"
+        },
+        {
+          "start": 20.438,
+          "end": 20.692,
+          "text": "shows"
+        },
+        {
+          "start": 20.704,
+          "end": 20.808,
+          "text": "your"
+        },
+        {
+          "start": 20.82,
+          "end": 21.178,
+          "text": "brain"
+        },
+        {
+          "start": 21.236,
+          "end": 21.884,
+          "text": "instinctively"
+        },
+        {
+          "start": 21.896,
+          "end": 22.185,
+          "text": "skips"
+        },
+        {
+          "start": 22.197,
+          "end": 22.463,
+          "text": "low"
+        },
+        {
+          "start": 22.475,
+          "end": 22.857,
+          "text": "numbers"
+        },
+        {
+          "start": 22.868,
+          "end": 23.076,
+          "text": "like"
+        },
+        {
+          "start": 23.088,
+          "end": 23.655,
+          "text": "thirteen"
+        },
+        {
+          "start": 24.049,
+          "end": 24.176,
+          "text": "and"
+        },
+        {
+          "start": 24.188,
+          "end": 24.581,
+          "text": "avoids"
+        },
+        {
+          "start": 24.593,
+          "end": 25.183,
+          "text": "duplicates"
+        },
+        {
+          "start": 25.438,
+          "end": 25.681,
+          "text": "like"
+        },
+        {
+          "start": 25.727,
+          "end": 26.363,
+          "text": "thirty-three"
+        }
+      ]
+    },
+    {
+      "scene": "scene_07",
+      "start": 26.796,
+      "end": 31.74,
+      "words": [
+        {
+          "start": 26.877,
+          "end": 27.409,
+          "text": "Subscribe"
+        },
+        {
+          "start": 27.421,
+          "end": 27.537,
+          "text": "for"
+        },
+        {
+          "start": 27.548,
+          "end": 27.942,
+          "text": "tomorrow's"
+        },
+        {
+          "start": 27.953,
+          "end": 28.231,
+          "text": "brain"
+        },
+        {
+          "start": 28.243,
+          "end": 28.717,
+          "text": "test"
+        },
+        {
+          "start": 28.775,
+          "end": 28.949,
+          "text": "drop"
+        },
+        {
+          "start": 28.96,
+          "end": 29.007,
+          "text": "a"
+        },
+        {
+          "start": 29.018,
+          "end": 29.423,
+          "text": "comment"
+        },
+        {
+          "start": 29.435,
+          "end": 29.527,
+          "text": "if"
+        },
+        {
+          "start": 29.539,
+          "end": 29.678,
+          "text": "this"
+        },
+        {
+          "start": 29.689,
+          "end": 29.99,
+          "text": "worked"
+        },
+        {
+          "start": 30.199,
+          "end": 30.384,
+          "text": "and"
+        },
+        {
+          "start": 30.5,
+          "end": 30.72,
+          "text": "dare"
+        },
+        {
+          "start": 30.731,
+          "end": 30.986,
+          "text": "someone"
+        },
+        {
+          "start": 30.997,
+          "end": 31.229,
+          "text": "else"
+        },
+        {
+          "start": 31.229,
+          "end": 31.414,
+          "text": "to"
+        }
+      ]
+    }
+  ]
+}

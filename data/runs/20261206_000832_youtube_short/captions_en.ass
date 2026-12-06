@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.18,Headline,,0,0,0,,{\fad(150,150)}PICK A NUMBER NOW
+Dialogue: 1,0:00:02.28,0:00:06.18,Headline,,0,0,0,,{\fad(150,150)}BOTH DIGITS ODD
+Dialogue: 1,0:00:06.28,0:00:10.52,Headline,,0,0,0,,{\fad(150,150)}NO MATCHING DIGITS
+Dialogue: 1,0:00:10.62,0:00:14.81,Headline,,0,0,0,,{\fad(150,150)}LOCK IT IN
+Dialogue: 1,0:00:14.91,0:00:19.29,Headline,,0,0,0,,{\fad(150,150)}YOUR NUMBER IS 37
+Dialogue: 1,0:00:19.39,0:00:26.75,Headline,,0,0,0,,{\fad(150,150)}PREDICTABLE BRAIN HACK
+Dialogue: 1,0:00:26.85,0:00:32.39,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.07,0:00:00.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Pick a {\c&H0000E5FF&}number{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.71,0:00:01.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}under{\c&H00FFFFFF&} fifty right
+Dialogue: 0,0:00:01.44,0:00:01.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}now
+Dialogue: 0,0:00:02.28,0:00:02.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Make{\c&H00FFFFFF&} sure both
+Dialogue: 0,0:00:02.90,0:00:03.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of your {\c&H0000E5FF&}digits{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.40,0:00:04.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}are odd {\c&H0000E5FF&}numbers{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.46,0:00:05.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}between{\c&H00FFFFFF&} one and
+Dialogue: 0,0:00:05.36,0:00:05.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}nine
+Dialogue: 0,0:00:06.31,0:00:07.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}rule{\c&H00FFFFFF&} out
+Dialogue: 0,0:00:07.00,0:00:08.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}repeats{\c&H00FFFFFF&} so both
+Dialogue: 0,0:00:08.06,0:00:09.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}digits are {\c&H0000E5FF&}completely{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.23,0:00:09.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}different{\c&H00FFFFFF&} from each
+Dialogue: 0,0:00:09.78,0:00:10.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}other
+Dialogue: 0,0:00:10.65,0:00:11.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Wait{\c&H00FFFFFF&} do not
+Dialogue: 0,0:00:11.67,0:00:12.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}switch{\c&H00FFFFFF&} it at
+Dialogue: 0,0:00:12.15,0:00:12.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the last {\c&H0000E5FF&}second{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.37,0:00:14.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}lock that {\c&H0000E5FF&}exact{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.05,0:00:14.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}number{\c&H00FFFFFF&} in
+Dialogue: 0,0:00:14.94,0:00:15.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}think{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:15.40,0:00:16.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}made an {\c&H0000E5FF&}unpredictable{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.45,0:00:17.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}choice{\c&H00FFFFFF&} but your
+Dialogue: 0,0:00:17.48,0:00:18.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}exact {\c&H0000E5FF&}number{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:18.24,0:00:18.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}thirty-seven
+Dialogue: 0,0:00:19.42,0:00:20.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Cognitive {\c&H0000E5FF&}psychology{\c&H00FFFFFF&} shows
+Dialogue: 0,0:00:20.70,0:00:21.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your brain {\c&H0000E5FF&}instinctively{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.90,0:00:22.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}skips low {\c&H0000E5FF&}numbers{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.87,0:00:23.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}like {\c&H0000E5FF&}thirteen{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.05,0:00:25.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and avoids {\c&H0000E5FF&}duplicates{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.44,0:00:26.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}like {\c&H0000E5FF&}thirty-three{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.88,0:00:27.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.95,0:00:28.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test drop
+Dialogue: 0,0:00:28.96,0:00:29.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}comment{\c&H00FFFFFF&} if
+Dialogue: 0,0:00:29.54,0:00:30.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}worked{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:30.50,0:00:31.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}dare {\c&H0000E5FF&}someone{\c&H00FFFFFF&} else
+Dialogue: 0,0:00:31.23,0:00:31.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to
