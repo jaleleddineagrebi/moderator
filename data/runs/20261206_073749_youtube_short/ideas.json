@@ -1,0 +1,73 @@
+{
+  "niche": "Mind Hacks, AI Secrets, Bizarre Body Science & Hidden Power Dynamics",
+  "languages": [
+    "en"
+  ],
+  "ideas": [
+    {
+      "id": "hidden-wifi-probe-tracker",
+      "title": "Turn Off This WiFi Setting Before Leaving Home",
+      "angle": "Demonstrates how your phone broadcasts your private location history via MAC probe requests even when disconnected from WiFi, showing the exact toggle to turn on MAC randomization to fix it. Built-in comment trigger: asks viewers to comment whether their phone had this enabled or disabled.",
+      "hook": {
+        "en": "Your phone is broadcasting your address."
+      },
+      "keywords": [
+        "phone tracking",
+        "wifi probe requests",
+        "mac address randomization",
+        "tech privacy hacks",
+        "cyber security tips"
+      ],
+      "reason": "Cybersecurity privacy checks consistently achieve top-tier VVSA (>82%) because they present an immediate personal security threat followed by an instant actionable fix.",
+      "sources": [
+        "IEEE 802.11 Probe Request Fingerprinting Research",
+        "EFF (Electronic Frontier Foundation) Mobile Tracking Studies"
+      ],
+      "blueprint": "Hook calling out unseen vulnerability -> visual demonstration of phone beaconing past SSIDs -> 3-step walkthrough to verify Private/Randomized MAC address -> subscribe trigger for digital defense hacks.",
+      "inspired_by": ""
+    },
+    {
+      "id": "ai-keystroke-acoustic-spy",
+      "title": "Why You Must Mute Keystrokes on Video Calls",
+      "angle": "Reveals recent computer science breakthroughs where AI models can reconstruct passwords and messages with 95% accuracy just by listening to keyboard audio over Zoom or phone mics. Comment trigger: prompts viewers to guess if mechanical or laptop keyboards are easier to crack.",
+      "hook": {
+        "en": "Never type passwords on video calls."
+      },
+      "keywords": [
+        "ai keystroke eavesdropping",
+        "acoustic side channel attack",
+        "cyber security AI",
+        "zoom privacy risk",
+        "hidden tech traps"
+      ],
+      "reason": "AI side-channel attacks are trending heavily across tech communities; exposing how invisible audio data trains AI creates extreme shock value and high rewatch rates.",
+      "sources": [
+        "Cornell University / IEEE European Symposium on Security and Privacy (Acoustic Keystroke AI Research 2023)"
+      ],
+      "blueprint": "Urgent command hook -> reveal audio spectrogram of mechanical typing -> explain the 95% AI acoustic decoding paper -> show 2 simple countermeasures -> call to action.",
+      "inspired_by": ""
+    },
+    {
+      "id": "hidden-bluetooth-airdrop-beacon",
+      "title": "The Hidden Bluetooth Glitch Exposing Your Real Name",
+      "angle": "Shows how default AirDrop/Nearby Share and Bluetooth advertising packets blast your first and last name to anyone within 30 feet holding an RF scanner app. Comment trigger: challenges viewers to check their device name right now and comment if it lists their real full name.",
+      "hook": {
+        "en": "Strangers know your real full name."
+      },
+      "keywords": [
+        "bluetooth beacon tracking",
+        "airdrop privacy flaw",
+        "hidden smartphone settings",
+        "phone security hacks",
+        "digital privacy"
+      ],
+      "reason": "Interactive self-audit Shorts drive 100%+ completion rates because viewers pause or rewatch while verifying their own phone settings.",
+      "sources": [
+        "TU Darmstadt Secure Mobile Networking Lab (AirDrop Contact Sharing Vulnerability)",
+        "Bluetooth SIG Advertising Protocol Documentation"
+      ],
+      "blueprint": "High-urgency pattern interrupt hook -> demonstrate free BLE scanner picking up real names in a coffee shop -> interactive instruction to check device name -> subscriber loop.",
+      "inspired_by": ""
+    }
+  ]
+}
