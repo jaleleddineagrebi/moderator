@@ -11,4 +11,4 @@
 - ✅ **visual licenses**: 7 assets: pixabay
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
-- ❌ **people rule**: scene_02: Women are visible in the background and crowd around the street food stall (including visible bodies/clothing).. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ❌ **people rule**: scene_02: Crowd scene where women are clearly visible walking on the street. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals

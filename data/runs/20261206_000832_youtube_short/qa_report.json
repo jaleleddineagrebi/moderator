@@ -1,6 +1,6 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
@@ -94,7 +94,7 @@
       "check": "people rule",
       "lang": null,
       "ok": false,
-      "detail": "scene_02: Women are visible in the background and crowd around the street food stall (including visible bodies/clothing).. Replace with footage without women (a face-only close-up is the only exception).",
+      "detail": "scene_02: Crowd scene where women are clearly visible walking on the street. Replace with footage without women (a face-only close-up is the only exception).",
       "send_to": "visuals",
       "severity": "blocker"
     }
