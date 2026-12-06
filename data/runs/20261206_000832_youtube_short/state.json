@@ -981,6 +981,11 @@
           "ts": "2026-12-06T00:16:44+00:00",
           "level": "info",
           "msg": "Gemini (gemini-3.8-flash) answered from CACHE (0 API tokens consumed, $0.00 cost)"
+        },
+        {
+          "ts": "2026-12-06T00:16:51+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
         }
       ],
       "errors": [],
@@ -1042,7 +1047,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-06T00:16:47+00:00",
+    "exported_at": "2026-12-06T00:17:06+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/47586096304"
   }
