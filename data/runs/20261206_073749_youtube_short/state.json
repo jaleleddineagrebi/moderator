@@ -2,7 +2,7 @@
   "run_id": "20261206_073749_youtube_short",
   "workflow": "youtube_short",
   "workflow_title": "YouTube Short",
-  "status": "running",
+  "status": "done",
   "params": {
     "languages": [
       "en"
@@ -66,16 +66,16 @@
     "llm": "gemini"
   },
   "started_at": "2026-12-06T07:37:49+00:00",
-  "ended_at": null,
+  "ended_at": "2026-12-06T07:40:19+00:00",
   "revision_rounds": 0,
   "cost": {
-    "total_usd": 0.021731,
+    "total_usd": 0.024382,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.004259,
       "scriptwriter": 0.015487,
       "packaging": 0.000467,
-      "qa_reviewer": 0.001517
+      "qa_reviewer": 0.004168
     }
   },
   "agents": {
@@ -590,6 +590,7 @@
         }
       },
       "outputs": {
+        "voiceover_en": "voiceover_en.mp3",
         "timings_en": "timings_en.json"
       },
       "logs": [
@@ -760,6 +761,7 @@
         "strategy": "transitions"
       },
       "outputs": {
+        "video_en": "final_short_en.mp4",
         "captions_en": "captions_en.ass"
       },
       "logs": [
@@ -791,10 +793,10 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-06T07:39:48+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-06T07:40:08+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -808,7 +810,12 @@
         ],
         "metadata": "metadata.json"
       },
-      "outputs": {},
+      "outputs": {
+        "report": "qa_report.md",
+        "data": "qa_report.json",
+        "video_en": "final_short_en.mp4",
+        "thumbnail_en": "thumbnail_en.png"
+      },
       "logs": [
         {
           "ts": "2026-12-06T07:39:48+00:00",
@@ -829,11 +836,31 @@
           "ts": "2026-12-06T07:39:59+00:00",
           "level": "info",
           "msg": "Gemini (gemini-3.8-flash) answered in 9.4s (tokens in 1238, out 157, thinking 0)"
+        },
+        {
+          "ts": "2026-12-06T07:40:05+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-06T07:40:08+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.8-flash) answered in 3.3s (tokens in 3490, out 9, thinking 0)"
+        },
+        {
+          "ts": "2026-12-06T07:40:08+00:00",
+          "level": "info",
+          "msg": "All checks passed"
+        },
+        {
+          "ts": "2026-12-06T07:40:08+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.001517
+      "cost_usd": 0.004168
     }
   },
   "checkpoints": {
@@ -880,18 +907,50 @@
       "type": "approve",
       "step": "qa",
       "route_to": "edit",
-      "status": "idle",
+      "status": "approved",
       "options": [],
       "choice": null,
-      "comment": null,
-      "decided_at": null
+      "comment": "approved by auto-publish",
+      "decided_at": "2026-12-06T07:40:19+00:00"
     }
   },
-  "notifications": [],
+  "notifications": [
+    {
+      "ts": "2026-12-06T07:40:08+00:00",
+      "level": "action",
+      "msg": "Approval needed: Approve the final videos (never uploaded without your OK)",
+      "step": "qa"
+    },
+    {
+      "ts": "2026-12-06T07:40:24+00:00",
+      "level": "success",
+      "msg": "Uploaded en to 'Mind Decoder' as public: https://youtube.com/shorts/u0F13wnWiTs",
+      "step": null
+    }
+  ],
+  "uploads": [
+    {
+      "lang": "en",
+      "id": "u0F13wnWiTs",
+      "url": "https://youtube.com/shorts/u0F13wnWiTs",
+      "privacy": "public",
+      "channel": "Mind Decoder",
+      "thumbnail": "set"
+    }
+  ],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-06T07:40:00+00:00",
-    "uploads": [],
+    "exported_at": "2026-12-06T07:40:26+00:00",
+    "uploads": [
+      {
+        "lang": "en",
+        "id": "u0F13wnWiTs",
+        "url": "https://youtube.com/shorts/u0F13wnWiTs",
+        "privacy": "public",
+        "channel": "Mind Decoder",
+        "thumbnail": "set"
+      }
+    ],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/47623764396"
   }
 }
