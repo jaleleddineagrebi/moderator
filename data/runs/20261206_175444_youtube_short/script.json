@@ -1,0 +1,145 @@
+{
+  "title": "The Paralyzed Third Finger Glitch",
+  "scenes": [
+    {
+      "vo": {
+        "en": "You physically cannot lift this finger."
+      },
+      "on_screen": {
+        "en": "YOU CAN'T DO THIS"
+      },
+      "visual": {
+        "description": "A close-up shot of a man's hand trembling as he tries to lift a finger while the others are flat.",
+        "search_terms": [
+          "man hand macro",
+          "strained finger movement",
+          "hand on wood table"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Glitch Test",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Place your hand flat on a table. Now, tuck your middle finger completely under your palm like this."
+      },
+      "on_screen": {
+        "en": "TUCK MIDDLE FINGER"
+      },
+      "visual": {
+        "description": "Point of view shot of a man's hand performing the specific tucking motion on a clean desk.",
+        "search_terms": [
+          "hand on desk",
+          "folding fingers",
+          "man palm flat"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Keep it pressed down hard. Now try to lift your thumb. Easy. Your index? Simple. Your pinky? No problem."
+      },
+      "on_screen": {
+        "en": "LIFT THE OTHERS"
+      },
+      "visual": {
+        "description": "Fast cuts of various fingers lifting effortlessly while the middle finger stays tucked.",
+        "search_terms": [
+          "finger lifting motion",
+          "man moving thumb",
+          "pinky finger extension"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But here is the creepy part. Now, try to lift your ring finger. Go on, try harder."
+      },
+      "on_screen": {
+        "en": "NOW TRY THIS"
+      },
+      "visual": {
+        "description": "An overhead shot of a man's hand visibly straining, tendons bulging, but the ring finger won't budge.",
+        "search_terms": [
+          "strained hand muscles",
+          "struggling man close",
+          "hand tension"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Physical Lock",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "It’s completely impossible. Your brain is screaming at your hand to move, but your ring finger is literally paralyzed."
+      },
+      "on_screen": {
+        "en": "FINGER IS PARALYZED"
+      },
+      "visual": {
+        "description": "Abstract visualization of neural pulses traveling down an arm but stopping at the wrist.",
+        "search_terms": [
+          "neural network glowing",
+          "digital anatomy hand",
+          "brain signal animation"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "This happens because your middle and ring fingers share the same extensor tendon. One locks, they both lock."
+      },
+      "on_screen": {
+        "en": "ANATOMY GLITCH"
+      },
+      "visual": {
+        "description": "3D medical animation showing the interior tendons of a human hand working together.",
+        "search_terms": [
+          "hand tendon anatomy",
+          "skeletal hand movement",
+          "medical 3d hand"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's brain test and comment GLITCH if your finger stayed stuck. You're trapped because..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A man looking at the camera with a shocked expression, holding his hand up to show the 'glitch'.",
+        "search_terms": [
+          "shocked man face",
+          "man using smartphone",
+          "surprised person"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "paralyzed-third-finger-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 41.1
+  }
+}
