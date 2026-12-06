@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:10:59+00:00",
+  "updated_at": "2026-12-06T00:12:53+00:00",
   "repo": "jaleleddineagrebi/moderator",
   "live_run_id": "20261206_000832_youtube_short",
   "runs": [
@@ -9,10 +9,10 @@
       "workflow_title": "YouTube Short",
       "topic": "",
       "status": "running",
-      "progress": 26,
+      "progress": 38,
       "started_at": "2026-12-06T00:08:32+00:00",
       "ended_at": null,
-      "cost_usd": 0.004,
+      "cost_usd": 0.0259,
       "is_live": true,
       "has_uploads": false,
       "issue_url": "",
