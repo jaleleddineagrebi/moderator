@@ -1,0 +1,71 @@
+{
+  "niche": "Mind Hacks, AI Secrets, Bizarre Body Science & Hidden Power Dynamics",
+  "languages": [
+    "en"
+  ],
+  "ideas": [
+    {
+      "id": "paralyzed-third-finger-glitch",
+      "title": "The Paralyzed Third Finger Glitch",
+      "angle": "An interactive physical test where viewers place their hand flat on a table with the middle finger tucked under. They can move every finger except the ring finger, which stays 'paralyzed' due to shared tendons. This forces the viewer to try it live and comment their results.",
+      "hook": {
+        "en": "You physically cannot lift this finger."
+      },
+      "keywords": [
+        "body glitch",
+        "human body secrets",
+        "interactive test",
+        "anatomy facts",
+        "brain hacks"
+      ],
+      "reason": "Interactive physical constraints are currently dominating the 'Bizarre Body' niche because they provide instant proof. This specific 'tendon lock' glitch has high VVSA because it challenges the viewer's autonomy over their own body.",
+      "sources": [
+        "Hand anatomy: The extensor digitorum communis and independent tendon movement",
+        "The Juncturae Tendinum effect on ring finger mobility"
+      ],
+      "blueprint": "1. Command viewer to place hand flat. 2. Command to tuck middle finger under. 3. Challenge them to lift the ring finger. 4. Explain the shared tendon science. 5. Call to action: 'Try it and comment if yours moved.'"
+    },
+    {
+      "id": "mammalian-dive-reflex-glitch",
+      "title": "The Instant Calm Water Glitch",
+      "angle": "A survival hack showing how splashing ice-cold water on your eyes triggers the Mammalian Dive Reflex, instantly dropping your heart rate. It appeals to viewers interested in bio-hacking and anxiety control.",
+      "hook": {
+        "en": "This splash instantly resets your brain."
+      },
+      "keywords": [
+        "survival hacks",
+        "mammalian dive reflex",
+        "anxiety hacks",
+        "body glitches",
+        "vagus nerve"
+      ],
+      "reason": "Bio-hacking and 'instant physiological resets' are trending as viewers look for practical survival/mental health shortcuts that actually work and feel like magic.",
+      "sources": [
+        "Harvard Health: The Vagus Nerve and Mammalian Dive Reflex",
+        "Scientific American: How cold water triggers the dive response"
+      ],
+      "blueprint": "1. Show someone panicking vs. calm. 2. Explain the cold water eye-contact rule. 3. Show the heart rate drop data. 4. Explain the evolutionary 'dive' trigger. 5. Subscribe for more body secrets."
+    },
+    {
+      "id": "phantom-vibration-syndrome-glitch",
+      "title": "The Phantom Vibration Brain Glitch",
+      "angle": "A psychological 'call-out' video about why your leg vibrates when your phone isn't even in your pocket. It exposes how tech has rewired our somatosensory cortex, turning a common annoyance into a 'glitch' narrative.",
+      "hook": {
+        "en": "Your phone just vibrated—but it didn’t."
+      },
+      "keywords": [
+        "phantom vibration syndrome",
+        "brain glitches",
+        "psychology secrets",
+        "tech addiction",
+        "neuroscience"
+      ],
+      "reason": "Relatability drives high retention. 90% of people experience this, and explaining the science behind it as a 'brain glitch' creates a high 'share' factor and comment section 'me too' validation.",
+      "sources": [
+        "Georgia Institute of Technology: Research on Phantom Vibration Syndrome",
+        "Psychology Today: Somatosensory cortex rewiring in smartphone users"
+      ],
+      "blueprint": "1. Recreate the 'phantom buzz' feeling. 2. Call out the viewer for experiencing it. 3. Explain the somatosensory cortex misfire. 4. Reveal the 'hypersensitivity' survival mechanism. 5. Comment 'YES' if you felt it today."
+    }
+  ]
+}
