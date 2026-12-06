@@ -585,7 +585,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 29,
+      "progress": 78,
       "started_at": "2026-12-06T18:03:09+00:00",
       "ended_at": null,
       "attempt": 3,
@@ -735,6 +735,26 @@
           "ts": "2026-12-06T18:03:27+00:00",
           "level": "info",
           "msg": "scene_01: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-06T18:03:47+00:00",
+          "level": "info",
+          "msg": "scene_05: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-06T18:03:47+00:00",
+          "level": "info",
+          "msg": "scene_03: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-06T18:03:53+00:00",
+          "level": "info",
+          "msg": "scene_04: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-06T18:03:59+00:00",
+          "level": "info",
+          "msg": "scene_07: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -748,10 +768,10 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "running",
-      "progress": 0,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-06T18:03:09+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-06T18:04:00+00:00",
       "attempt": 3,
       "retries": 0,
       "max_retries": 2,
@@ -838,6 +858,21 @@
           "ts": "2026-12-06T18:03:09+00:00",
           "level": "info",
           "msg": "Narrating en with en-US-BrianMultilingualNeural"
+        },
+        {
+          "ts": "2026-12-06T18:03:48+00:00",
+          "level": "info",
+          "msg": "en voiceover: 37.7s"
+        },
+        {
+          "ts": "2026-12-06T18:03:48+00:00",
+          "level": "info",
+          "msg": "Generating an ambient music bed (no library tracks): progression #6, transpose -2, 5s chords"
+        },
+        {
+          "ts": "2026-12-06T18:04:00+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
@@ -1240,7 +1275,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-06T18:03:39+00:00",
+    "exported_at": "2026-12-06T18:04:01+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/47681930885"
   }
