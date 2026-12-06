@@ -6,33 +6,33 @@
         "en": "You physically cannot lift this finger."
       },
       "on_screen": {
-        "en": "YOU CAN'T DO THIS"
+        "en": "YOU CAN'T LIFT THIS"
       },
       "visual": {
-        "description": "A close-up shot of a man's hand trembling as he tries to lift a finger while the others are flat.",
+        "description": "A close-up shot of a man's hand pressed flat against a textured wooden table.",
         "search_terms": [
-          "man hand macro",
-          "strained finger movement",
-          "hand on wood table"
+          "hand macro table",
+          "man fingers flat",
+          "strained skin texture"
         ],
         "prefer": "video"
       },
-      "chapter": "The Glitch Test",
+      "chapter": "The Physical Lock",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "Place your hand flat on a table. Now, tuck your middle finger completely under your palm like this."
+        "en": "Put your hand flat on a table. Now, tuck your middle finger under your palm like this."
       },
       "on_screen": {
-        "en": "TUCK MIDDLE FINGER"
+        "en": "TUCK YOUR MIDDLE FINGER"
       },
       "visual": {
-        "description": "Point of view shot of a man's hand performing the specific tucking motion on a clean desk.",
+        "description": "Top-down view of a hand folding the middle finger underneath the palm while the others stay straight.",
         "search_terms": [
-          "hand on desk",
-          "folding fingers",
-          "man palm flat"
+          "folding middle finger",
+          "hand desk side",
+          "fingers tucking down"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Keep it pressed down hard. Now try to lift your thumb. Easy. Your index? Simple. Your pinky? No problem."
+        "en": "Keep it pressed down. Now lift your thumb. Easy. Index? Simple. Pinky? No problem at all."
       },
       "on_screen": {
         "en": "LIFT THE OTHERS"
       },
       "visual": {
-        "description": "Fast cuts of various fingers lifting effortlessly while the middle finger stays tucked.",
+        "description": "Rapid cuts of a thumb, index, and pinky finger lifting and tapping back down.",
         "search_terms": [
-          "finger lifting motion",
-          "man moving thumb",
-          "pinky finger extension"
+          "thumb lifting motion",
+          "index finger tap",
+          "man moving hand"
         ],
         "prefer": "video"
       },
@@ -60,36 +60,36 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part. Now, try to lift your ring finger. Go on, try harder."
+        "en": "But here’s where the glitch happens. Now, try to lift your ring finger. Try harder."
       },
       "on_screen": {
-        "en": "NOW TRY THIS"
+        "en": "NOW TRY THE RING"
       },
       "visual": {
-        "description": "An overhead shot of a man's hand visibly straining, tendons bulging, but the ring finger won't budge.",
+        "description": "Extreme close-up of a hand visibly shaking as the ring finger refuses to move off the table.",
         "search_terms": [
-          "strained hand muscles",
-          "struggling man close",
-          "hand tension"
+          "hand muscle tension",
+          "macro struggling hand",
+          "finger stiff movement"
         ],
         "prefer": "video"
       },
-      "chapter": "The Physical Lock",
+      "chapter": "The Glitch Occurs",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "It’s completely impossible. Your brain is screaming at your hand to move, but your ring finger is literally paralyzed."
+        "en": "It's impossible. Your brain sends the signal, but that finger is completely locked in place."
       },
       "on_screen": {
-        "en": "FINGER IS PARALYZED"
+        "en": "IT’S TOTALLY LOCKED"
       },
       "visual": {
-        "description": "Abstract visualization of neural pulses traveling down an arm but stopping at the wrist.",
+        "description": "Abstract neon visualization of electrical signals firing through a digital neural network.",
         "search_terms": [
-          "neural network glowing",
-          "digital anatomy hand",
-          "brain signal animation"
+          "digital brain pulses",
+          "electrical blue nodes",
+          "neural pathway neon"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "This happens because your middle and ring fingers share the same extensor tendon. One locks, they both lock."
+        "en": "This is a hardware error. Your middle and ring fingers are actually linked by a single tendon."
       },
       "on_screen": {
-        "en": "ANATOMY GLITCH"
+        "en": "TENDON HARDWARE ERROR"
       },
       "visual": {
-        "description": "3D medical animation showing the interior tendons of a human hand working together.",
+        "description": "A 3D medical render of a human hand showing the internal connection of the extensor tendons.",
         "search_terms": [
-          "hand tendon anatomy",
-          "skeletal hand movement",
-          "medical 3d hand"
+          "anatomical hand bone",
+          "human tendon diagram",
+          "3d skeletal hand"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's brain test and comment GLITCH if your finger stayed stuck. You're trapped because..."
+        "en": "Subscribe for more body hacks and comment STUCK if this worked on you. You're trapped because..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man looking at the camera with a shocked expression, holding his hand up to show the 'glitch'.",
+        "description": "A man staring at his hand in disbelief before looking at the camera and nodding.",
         "search_terms": [
-          "shocked man face",
-          "man using smartphone",
-          "surprised person"
+          "surprised man close",
+          "man scrolling phone",
+          "shocked face expression"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 41.1
+    "en": 37.1
   }
 }
