@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 1,
+  "revision_round": 2,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "37.7s (must be under 60s; target 32-50s)",
+      "detail": "38.4s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "37.7s",
+      "detail": "38.4s",
       "send_to": null,
       "severity": "minor"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "102 words, 36 caption events",
+      "detail": "108 words, 38 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -91,10 +91,10 @@
       "severity": "blocker"
     },
     {
-      "check": "accuracy review",
+      "check": "grammar review",
       "lang": "en",
       "ok": false,
-      "detail": "In scene_06, it says the middle and ring fingers share a single tendon. This is inaccurate. They have separate tendons, but the ring finger's extensor tendon is linked to the middle and pinky fingers by connective tissue bands called juncturae tendinum. Change 'linked by a single tendon' to 'linked by a shared connection'.",
+      "detail": "The narration in scene_07 ends with 'which is exactly why' but the sentence is incomplete and logically disconnected from the call to action. Remove 'which is exactly why' from the script.",
       "send_to": "script",
       "severity": "blocker"
     },
