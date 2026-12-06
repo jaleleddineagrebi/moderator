@@ -1,0 +1,63 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.42,Headline,,0,0,0,,{\fad(150,150)}YOU CAN'T DO THIS
+Dialogue: 1,0:00:02.52,0:00:08.46,Headline,,0,0,0,,{\fad(150,150)}TUCK MIDDLE FINGER
+Dialogue: 1,0:00:08.56,0:00:16.59,Headline,,0,0,0,,{\fad(150,150)}LIFT THE OTHERS
+Dialogue: 1,0:00:16.69,0:00:22.25,Headline,,0,0,0,,{\fad(150,150)}NOW TRY THIS
+Dialogue: 1,0:00:22.35,0:00:29.27,Headline,,0,0,0,,{\fad(150,150)}FINGER IS PARALYZED
+Dialogue: 1,0:00:29.37,0:00:35.65,Headline,,0,0,0,,{\fad(150,150)}ANATOMY GLITCH
+Dialogue: 1,0:00:35.75,0:00:42.35,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.07,0:00:01.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}physically{\c&H00FFFFFF&} cannot
+Dialogue: 0,0:00:01.10,0:00:02.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}lift this {\c&H0000E5FF&}finger{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.54,0:00:03.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Place{\c&H00FFFFFF&} your hand
+Dialogue: 0,0:00:03.27,0:00:03.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}flat{\c&H00FFFFFF&} on a
+Dialogue: 0,0:00:03.89,0:00:05.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}table{\c&H00FFFFFF&} Now tuck
+Dialogue: 0,0:00:05.52,0:00:06.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}middle{\c&H00FFFFFF&} finger
+Dialogue: 0,0:00:06.27,0:00:07.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}completely{\c&H00FFFFFF&} under your
+Dialogue: 0,0:00:07.22,0:00:08.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}palm{\c&H00FFFFFF&} like this
+Dialogue: 0,0:00:08.55,0:00:09.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Keep it {\c&H0000E5FF&}pressed{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.16,0:00:10.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}down{\c&H00FFFFFF&} hard Now
+Dialogue: 0,0:00:10.37,0:00:11.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}try to {\c&H0000E5FF&}lift{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.05,0:00:11.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}thumb{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.95,0:00:12.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Easy
+Dialogue: 0,0:00:12.65,0:00:14.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your index {\c&H0000E5FF&}Simple{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.59,0:00:15.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}pinky{\c&H00FFFFFF&} No
+Dialogue: 0,0:00:15.66,0:00:16.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}problem
+Dialogue: 0,0:00:16.71,0:00:17.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:17.32,0:00:18.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:18.52,0:00:19.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now try to
+Dialogue: 0,0:00:19.18,0:00:19.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}lift{\c&H00FFFFFF&} your ring
+Dialogue: 0,0:00:19.86,0:00:21.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}finger{\c&H00FFFFFF&} Go on
+Dialogue: 0,0:00:21.11,0:00:21.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}try {\c&H0000E5FF&}harder{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.34,0:00:23.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It’s {\c&H0000E5FF&}completely{\c&H00FFFFFF&} impossible
+Dialogue: 0,0:00:24.16,0:00:24.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:24.68,0:00:25.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}screaming{\c&H00FFFFFF&} at your
+Dialogue: 0,0:00:25.38,0:00:26.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}hand{\c&H00FFFFFF&} to move
+Dialogue: 0,0:00:26.65,0:00:27.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}but your {\c&H0000E5FF&}ring{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.25,0:00:28.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}finger is {\c&H0000E5FF&}literally{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.19,0:00:28.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}paralyzed
+Dialogue: 0,0:00:29.41,0:00:30.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}happens{\c&H00FFFFFF&} because
+Dialogue: 0,0:00:30.39,0:00:31.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}middle{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:31.12,0:00:32.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ring {\c&H0000E5FF&}fingers{\c&H00FFFFFF&} share
+Dialogue: 0,0:00:32.13,0:00:32.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the same {\c&H0000E5FF&}extensor{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.99,0:00:33.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}tendon
+Dialogue: 0,0:00:33.79,0:00:34.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}One {\c&H0000E5FF&}locks{\c&H00FFFFFF&} they
+Dialogue: 0,0:00:34.57,0:00:35.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}both{\c&H00FFFFFF&} lock
+Dialogue: 0,0:00:35.75,0:00:36.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.99,0:00:37.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:37.86,0:00:38.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} GLITCH if
+Dialogue: 0,0:00:38.77,0:00:39.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}finger{\c&H00FFFFFF&} stayed
+Dialogue: 0,0:00:39.44,0:00:39.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}stuck
+Dialogue: 0,0:00:40.25,0:00:41.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You're {\c&H0000E5FF&}trapped{\c&H00FFFFFF&} because
