@@ -9,11 +9,11 @@
         "en": "YOU CAN'T LIFT THIS"
       },
       "visual": {
-        "description": "A close-up shot of a man's hand pressed flat against a textured wooden table.",
+        "description": "A close-up shot of a man's hand pressed firmly flat against a dark wooden table surface.",
         "search_terms": [
-          "hand macro table",
-          "man fingers flat",
-          "strained skin texture"
+          "hand pressing table",
+          "fingers flat surface",
+          "man hand texture"
         ],
         "prefer": "video"
       },
@@ -22,15 +22,15 @@
     },
     {
       "vo": {
-        "en": "Put your hand flat on a table. Now, tuck your middle finger under your palm like this."
+        "en": "Place your hand flat on a table right now. Tuck your middle finger under your palm like this."
       },
       "on_screen": {
         "en": "TUCK YOUR MIDDLE FINGER"
       },
       "visual": {
-        "description": "Top-down view of a hand folding the middle finger underneath the palm while the others stay straight.",
+        "description": "A man's hand folding his middle finger underneath his palm while keeping the other fingers extended.",
         "search_terms": [
-          "folding middle finger",
+          "man folding finger",
           "hand desk side",
           "fingers tucking down"
         ],
@@ -44,14 +44,14 @@
         "en": "Keep it pressed down. Now lift your thumb. Easy. Index? Simple. Pinky? No problem at all."
       },
       "on_screen": {
-        "en": "LIFT THE OTHERS"
+        "en": "MOVE THE OTHERS"
       },
       "visual": {
-        "description": "Rapid cuts of a thumb, index, and pinky finger lifting and tapping back down.",
+        "description": "Quick cuts of a thumb, then an index, then a pinky finger tapping rapidly on a desk.",
         "search_terms": [
+          "finger tapping surface",
           "thumb lifting motion",
-          "index finger tap",
-          "man moving hand"
+          "man hand agility"
         ],
         "prefer": "video"
       },
@@ -60,17 +60,17 @@
     },
     {
       "vo": {
-        "en": "But here’s where the glitch happens. Now, try to lift your ring finger. Try harder."
+        "en": "Wait, here is the creepy part. Now, try to lift your ring finger. Try as hard as you can."
       },
       "on_screen": {
-        "en": "NOW TRY THE RING"
+        "en": "NOW THE RING FINGER"
       },
       "visual": {
-        "description": "Extreme close-up of a hand visibly shaking as the ring finger refuses to move off the table.",
+        "description": "Macro shot of a ring finger straining and trembling but unable to leave the table surface.",
         "search_terms": [
-          "hand muscle tension",
-          "macro struggling hand",
-          "finger stiff movement"
+          "strained hand muscles",
+          "man hand shaking",
+          "finger trying to lift"
         ],
         "prefer": "video"
       },
@@ -79,17 +79,17 @@
     },
     {
       "vo": {
-        "en": "It's impossible. Your brain sends the signal, but that finger is completely locked in place."
+        "en": "It’s impossible. You’re literally trying to move it, but your ring finger is completely locked in place."
       },
       "on_screen": {
         "en": "IT’S TOTALLY LOCKED"
       },
       "visual": {
-        "description": "Abstract neon visualization of electrical signals firing through a digital neural network.",
+        "description": "Abstract animation of bright neon blue energy pulses traveling through a digital circuit board.",
         "search_terms": [
-          "digital brain pulses",
-          "electrical blue nodes",
-          "neural pathway neon"
+          "electric neural pulses",
+          "cyber blue lines",
+          "digital circuit flow"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "This is a hardware error. Your middle and ring fingers are actually linked by a single tendon."
+        "en": "This is a hardware glitch. Your ring finger is linked to the others by a shared connection."
       },
       "on_screen": {
-        "en": "TENDON HARDWARE ERROR"
+        "en": "SHARED CONNECTION"
       },
       "visual": {
-        "description": "A 3D medical render of a human hand showing the internal connection of the extensor tendons.",
+        "description": "A translucent 3D medical render showing the bones and connective tissues of a moving human hand.",
         "search_terms": [
-          "anatomical hand bone",
-          "human tendon diagram",
-          "3d skeletal hand"
+          "3d skeletal hand",
+          "human bone anatomy",
+          "transparent hand layer"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for more body hacks and comment STUCK if this worked on you. You're trapped because..."
+        "en": "Subscribe for more body hacks and comment STUCK if this worked, which is exactly why"
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man staring at his hand in disbelief before looking at the camera and nodding.",
+        "description": "A man looking at his hand with a shocked expression before looking directly into the camera.",
         "search_terms": [
-          "surprised man close",
-          "man scrolling phone",
-          "shocked face expression"
+          "man looking shocked",
+          "person staring camera",
+          "man amazed reaction"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 37.1
+    "en": 39.3
   }
 }
