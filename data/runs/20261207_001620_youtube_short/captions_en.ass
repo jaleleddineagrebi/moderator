@@ -13,42 +13,46 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 1,0:00:00.05,0:00:02.85,Headline,,0,0,0,,{\fad(150,150)}CHECK THE MENU ⚠️
-Dialogue: 1,0:00:02.95,0:00:07.57,Headline,,0,0,0,,{\fad(150,150)}WHERE IS THE SIGN?
-Dialogue: 1,0:00:07.67,0:00:12.51,Headline,,0,0,0,,{\fad(150,150)}A PSYCHOLOGICAL TRAP
-Dialogue: 1,0:00:12.61,0:00:15.55,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART 🧠
-Dialogue: 1,0:00:15.65,0:00:23.15,Headline,,0,0,0,,{\fad(150,150)}PAIN RECEPTORS TRIGGERED
-Dialogue: 1,0:00:23.25,0:00:28.88,Headline,,0,0,0,,{\fad(150,150)}SPENDING JUMPS EIGHT PERCENT
-Dialogue: 1,0:00:28.98,0:00:36.42,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 1,0:00:02.95,0:00:07.43,Headline,,0,0,0,,{\fad(150,150)}WHERE IS THE SIGN?
+Dialogue: 1,0:00:07.53,0:00:13.37,Headline,,0,0,0,,{\fad(150,150)}A MENTAL TRAP 🪤
+Dialogue: 1,0:00:13.47,0:00:17.18,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART 🧠
+Dialogue: 1,0:00:17.28,0:00:23.80,Headline,,0,0,0,,{\fad(150,150)}PAIN RECEPTORS ⚡
+Dialogue: 1,0:00:23.90,0:00:29.53,Headline,,0,0,0,,{\fad(150,150)}SPENDING JUMPS 📈
+Dialogue: 1,0:00:29.63,0:00:37.00,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
 Dialogue: 0,0:00:00.09,0:00:00.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Never{\c&H00FFFFFF&} order from
 Dialogue: 0,0:00:00.99,0:00:01.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}menus {\c&H0000E5FF&}missing{\c&H00FFFFFF&} this
 Dialogue: 0,0:00:02.00,0:00:02.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}symbol
-Dialogue: 0,0:00:02.98,0:00:03.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Notice how {\c&H0000E5FF&}high-end{\c&H00FFFFFF&}
-Dialogue: 0,0:00:03.91,0:00:05.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}steakhouses write {\c&H0000E5FF&}thirty-eight{\c&H00FFFFFF&}
-Dialogue: 0,0:00:05.43,0:00:06.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}instead{\c&H00FFFFFF&} of dollar
-Dialogue: 0,0:00:06.25,0:00:07.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}sign {\c&H0000E5FF&}thirty-eight{\c&H00FFFFFF&}
-Dialogue: 0,0:00:07.71,0:00:08.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}That is not
-Dialogue: 0,0:00:08.23,0:00:09.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}aesthetic {\c&H0000E5FF&}minimalism{\c&H00FFFFFF&}
-Dialogue: 0,0:00:09.93,0:00:10.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It is an
-Dialogue: 0,0:00:10.29,0:00:12.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}aggressive {\c&H0000E5FF&}psychological{\c&H00FFFFFF&} trap
-Dialogue: 0,0:00:12.64,0:00:13.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:13.12,0:00:13.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:13.91,0:00:15.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}scientists{\c&H00FFFFFF&} discovered
-Dialogue: 0,0:00:15.68,0:00:16.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Seeing a {\c&H0000E5FF&}currency{\c&H00FFFFFF&}
-Dialogue: 0,0:00:16.61,0:00:17.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}sign {\c&H0000E5FF&}activates{\c&H00FFFFFF&} the
-Dialogue: 0,0:00:17.73,0:00:18.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}literal pain {\c&H0000E5FF&}receptors{\c&H00FFFFFF&}
-Dialogue: 0,0:00:19.00,0:00:19.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in your {\c&H0000E5FF&}brain{\c&H00FFFFFF&}
-Dialogue: 0,0:00:20.06,0:00:21.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Removing it {\c&H0000E5FF&}instantly{\c&H00FFFFFF&}
-Dialogue: 0,0:00:21.15,0:00:22.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}detaches{\c&H00FFFFFF&} you from
-Dialogue: 0,0:00:22.07,0:00:22.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}cash{\c&H00FFFFFF&}
-Dialogue: 0,0:00:23.29,0:00:24.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Cornell {\c&H0000E5FF&}researchers{\c&H00FFFFFF&} proved
-Dialogue: 0,0:00:24.64,0:00:25.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}diners{\c&H00FFFFFF&} spend over
-Dialogue: 0,0:00:25.67,0:00:26.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}eight {\c&H0000E5FF&}percent{\c&H00FFFFFF&} more
-Dialogue: 0,0:00:26.50,0:00:27.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}just {\c&H0000E5FF&}because{\c&H00FFFFFF&} that
-Dialogue: 0,0:00:27.25,0:00:28.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}tiny mark {\c&H0000E5FF&}vanished{\c&H00FFFFFF&}
-Dialogue: 0,0:00:29.02,0:00:30.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
-Dialogue: 0,0:00:30.21,0:00:31.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}mind{\c&H00FFFFFF&} hack and
-Dialogue: 0,0:00:31.22,0:00:31.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} your last
-Dialogue: 0,0:00:31.99,0:00:32.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}restaurant{\c&H00FFFFFF&} bill
-Dialogue: 0,0:00:33.19,0:00:34.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Always stay {\c&H0000E5FF&}vigilant{\c&H00FFFFFF&}
-Dialogue: 0,0:00:34.32,0:00:34.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}which{\c&H00FFFFFF&} is why
-Dialogue: 0,0:00:34.80,0:00:35.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}must{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.99,0:00:03.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Notice how {\c&H0000E5FF&}high-end{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.95,0:00:04.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}spots{\c&H00FFFFFF&} use the
+Dialogue: 0,0:00:04.71,0:00:05.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}number twenty {\c&H0000E5FF&}instead{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.76,0:00:06.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of {\c&H0000E5FF&}writing{\c&H00FFFFFF&} twenty
+Dialogue: 0,0:00:06.47,0:00:07.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}dollars
+Dialogue: 0,0:00:07.57,0:00:08.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}isn't{\c&H00FFFFFF&} about
+Dialogue: 0,0:00:08.30,0:00:09.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}minimalist{\c&H00FFFFFF&} aesthetics
+Dialogue: 0,0:00:10.13,0:00:11.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It's a {\c&H0000E5FF&}calculated{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.05,0:00:12.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}trap to {\c&H0000E5FF&}disconnect{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.12,0:00:12.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you from your
+Dialogue: 0,0:00:12.58,0:00:12.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}money
+Dialogue: 0,0:00:13.52,0:00:13.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:13.99,0:00:14.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:14.77,0:00:16.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}scientists{\c&H00FFFFFF&} discovered about
+Dialogue: 0,0:00:16.18,0:00:16.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}brain{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.32,0:00:18.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Seeing{\c&H00FFFFFF&} a dollar
+Dialogue: 0,0:00:18.06,0:00:19.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}sign {\c&H0000E5FF&}triggers{\c&H00FFFFFF&} literal
+Dialogue: 0,0:00:19.18,0:00:20.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}pain {\c&H0000E5FF&}receptors{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.61,0:00:21.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Removing{\c&H00FFFFFF&} it tricks
+Dialogue: 0,0:00:21.58,0:00:22.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}mind{\c&H00FFFFFF&} into
+Dialogue: 0,0:00:22.30,0:00:23.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}forgetting{\c&H00FFFFFF&} the cost
+Dialogue: 0,0:00:23.93,0:00:25.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Cornell {\c&H0000E5FF&}researchers{\c&H00FFFFFF&} proved
+Dialogue: 0,0:00:25.32,0:00:25.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you will {\c&H0000E5FF&}spend{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.88,0:00:26.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}over eight {\c&H0000E5FF&}percent{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.74,0:00:27.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}more just {\c&H0000E5FF&}because{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.65,0:00:28.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}that {\c&H0000E5FF&}tiny{\c&H00FFFFFF&} mark
+Dialogue: 0,0:00:28.50,0:00:29.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}vanished
+Dialogue: 0,0:00:29.66,0:00:30.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.86,0:00:31.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}mind{\c&H00FFFFFF&} hack and
+Dialogue: 0,0:00:31.64,0:00:32.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} your last
+Dialogue: 0,0:00:32.46,0:00:33.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}dining{\c&H00FFFFFF&} bill
+Dialogue: 0,0:00:33.49,0:00:34.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Always{\c&H00FFFFFF&} stay alert
+Dialogue: 0,0:00:34.65,0:00:35.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.50,0:00:35.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why you
