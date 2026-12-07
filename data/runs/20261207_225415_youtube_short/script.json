@@ -1,0 +1,145 @@
+{
+  "title": "Why Airplane Mode Still Tracks Your Exact Location",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Airplane mode secretly tracks your exact location."
+      },
+      "on_screen": {
+        "en": "AIRPLANE MODE STILL TRACKS"
+      },
+      "visual": {
+        "description": "Close-up of a man's thumb toggling the airplane mode switch on a smartphone screen in dark moody lighting.",
+        "search_terms": [
+          "hand toggling smartphone",
+          "airplane mode toggle",
+          "phone screen tap"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "You think flipping that switch cuts all tracking, but it only kills your cellular and Wi-Fi radios."
+      },
+      "on_screen": {
+        "en": "SIGNALS ARE NOT DEAD"
+      },
+      "visual": {
+        "description": "High-tech server rack with glowing blue and amber ethernet cables blinking rapidly in a server facility.",
+        "search_terms": [
+          "server rack blinking",
+          "datacenter cables blinking",
+          "network server lights"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Your phone's GPS is a separate one-way receiver, constantly listening to orbital satellite signals from space."
+      },
+      "on_screen": {
+        "en": "SATELLITES ARE ALWAYS LISTENING"
+      },
+      "visual": {
+        "description": "Realistic satellite orbiting high above planet Earth with solar panels catching bright sunlight.",
+        "search_terms": [
+          "satellite orbiting earth",
+          "space satellite orbit",
+          "earth orbit technology"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Wait until you test this creepy truth yourself."
+      },
+      "on_screen": {
+        "en": "TEST THIS CREEPY TRUTH"
+      },
+      "visual": {
+        "description": "Man in a hooded jacket walking fast down a rain-soaked neon city street at night holding a phone.",
+        "search_terms": [
+          "man walking night city",
+          "hooded man street neon",
+          "fast walking urban"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Switch to airplane mode, open offline maps, and watch that blue dot follow every single step."
+      },
+      "on_screen": {
+        "en": "BLUE DOT STILL MOVES"
+      },
+      "visual": {
+        "description": "Macro shot of a digital navigation map interface on a mobile device showing a glowing tracking dot.",
+        "search_terms": [
+          "gps navigation screen",
+          "digital map interface",
+          "radar screen tracking"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Apps quietly log your coordinates in local memory, uploading your movement history the moment you reconnect."
+      },
+      "on_screen": {
+        "en": "COORDINATES SILENTLY SAVED"
+      },
+      "visual": {
+        "description": "Microscopic camera zoom into glowing gold computer circuits and a microchip processor storing binary data.",
+        "search_terms": [
+          "microchip macro zoom",
+          "computer motherboard glowing",
+          "processor chip circuitry"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's digital privacy hacks and comment if your dot moved, which is exactly why..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Man sitting in a dark room illuminated by multiple glowing monitors displaying encryption telemetry.",
+        "search_terms": [
+          "man dark computer room",
+          "hacker multiple monitors",
+          "cyber security workstation"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "airplane-mode-location-leak",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 34.9
+  }
+}
