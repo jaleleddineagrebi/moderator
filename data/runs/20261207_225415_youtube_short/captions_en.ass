@@ -12,48 +12,53 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.05,0:00:03.09,Headline,,0,0,0,,{\fad(150,150)}YOU ARE STILL TRACKED
-Dialogue: 1,0:00:03.19,0:00:08.55,Headline,,0,0,0,,{\fad(150,150)}SIGNALS ARE NOT DEAD
-Dialogue: 1,0:00:08.65,0:00:14.88,Headline,,0,0,0,,{\fad(150,150)}GPS CHIP NEVER SLEEPS
-Dialogue: 1,0:00:14.98,0:00:17.97,Headline,,0,0,0,,{\fad(150,150)}TEST THIS CREEPY TRUTH
-Dialogue: 1,0:00:18.07,0:00:23.08,Headline,,0,0,0,,{\fad(150,150)}BLUE DOT STILL MOVES
-Dialogue: 1,0:00:23.18,0:00:29.58,Headline,,0,0,0,,{\fad(150,150)}LOCATION HISTORY SAVED
-Dialogue: 1,0:00:29.68,0:00:35.68,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
-Dialogue: 0,0:00:00.08,0:00:00.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You are {\c&H0000E5FF&}being{\c&H00FFFFFF&}
-Dialogue: 0,0:00:00.59,0:00:01.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}tracked{\c&H00FFFFFF&} right now
-Dialogue: 0,0:00:01.52,0:00:02.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}even in {\c&H0000E5FF&}airplane{\c&H00FFFFFF&}
-Dialogue: 0,0:00:02.31,0:00:02.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mode
-Dialogue: 0,0:00:03.27,0:00:04.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Flipping{\c&H00FFFFFF&} that switch
-Dialogue: 0,0:00:04.11,0:00:04.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}kills your {\c&H0000E5FF&}cellular{\c&H00FFFFFF&}
-Dialogue: 0,0:00:04.96,0:00:06.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}data and {\c&H0000E5FF&}Wi-Fi{\c&H00FFFFFF&}
-Dialogue: 0,0:00:06.30,0:00:06.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}but it {\c&H0000E5FF&}doesn't{\c&H00FFFFFF&}
-Dialogue: 0,0:00:06.94,0:00:07.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}stop the {\c&H0000E5FF&}hardware{\c&H00FFFFFF&}
-Dialogue: 0,0:00:07.71,0:00:08.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}tracking
-Dialogue: 0,0:00:08.69,0:00:09.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your phone’s {\c&H0000E5FF&}internal{\c&H00FFFFFF&}
-Dialogue: 0,0:00:09.64,0:00:10.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}GPS is a
-Dialogue: 0,0:00:10.57,0:00:11.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}separate{\c&H00FFFFFF&} one-way receiver
-Dialogue: 0,0:00:11.82,0:00:12.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}that stays {\c&H0000E5FF&}active{\c&H00FFFFFF&}
-Dialogue: 0,0:00:12.85,0:00:13.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}listens{\c&H00FFFFFF&} to
-Dialogue: 0,0:00:13.48,0:00:14.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}space {\c&H0000E5FF&}satellites{\c&H00FFFFFF&}
-Dialogue: 0,0:00:15.02,0:00:15.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:15.60,0:00:16.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:16.36,0:00:16.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}need{\c&H00FFFFFF&} to
-Dialogue: 0,0:00:16.67,0:00:17.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}test {\c&H0000E5FF&}immediately{\c&H00FFFFFF&}
-Dialogue: 0,0:00:18.12,0:00:18.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Open an {\c&H0000E5FF&}offline{\c&H00FFFFFF&}
-Dialogue: 0,0:00:18.94,0:00:19.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}map {\c&H0000E5FF&}while{\c&H00FFFFFF&} in
-Dialogue: 0,0:00:19.68,0:00:20.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}airplane{\c&H00FFFFFF&} mode and
-Dialogue: 0,0:00:20.66,0:00:21.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}watch{\c&H00FFFFFF&} your blue
-Dialogue: 0,0:00:21.33,0:00:21.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}dot {\c&H0000E5FF&}follow{\c&H00FFFFFF&} your
-Dialogue: 0,0:00:22.06,0:00:22.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}every{\c&H00FFFFFF&} move
-Dialogue: 0,0:00:23.21,0:00:24.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your phone {\c&H0000E5FF&}silently{\c&H00FFFFFF&}
-Dialogue: 0,0:00:24.29,0:00:25.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}caches these {\c&H0000E5FF&}coordinates{\c&H00FFFFFF&}
-Dialogue: 0,0:00:25.55,0:00:26.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in local {\c&H0000E5FF&}memory{\c&H00FFFFFF&}
-Dialogue: 0,0:00:26.79,0:00:27.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}uploading{\c&H00FFFFFF&} your entire
-Dialogue: 0,0:00:27.77,0:00:28.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}path the {\c&H0000E5FF&}moment{\c&H00FFFFFF&}
-Dialogue: 0,0:00:28.48,0:00:29.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}reconnect{\c&H00FFFFFF&}
-Dialogue: 0,0:00:29.69,0:00:30.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} to protect
-Dialogue: 0,0:00:30.68,0:00:31.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}digital{\c&H00FFFFFF&} privacy
-Dialogue: 0,0:00:31.72,0:00:32.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES
-Dialogue: 0,0:00:32.80,0:00:33.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if your dot
-Dialogue: 0,0:00:33.10,0:00:33.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}moved{\c&H00FFFFFF&} which is
-Dialogue: 0,0:00:33.83,0:00:34.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
+Dialogue: 1,0:00:00.05,0:00:02.49,Headline,,0,0,0,,{\fad(150,150)}YOU AREN'T INVISIBLE
+Dialogue: 1,0:00:02.59,0:00:08.65,Headline,,0,0,0,,{\fad(150,150)}SIGNALS REMAIN ACTIVE
+Dialogue: 1,0:00:08.75,0:00:15.94,Headline,,0,0,0,,{\fad(150,150)}GPS CHIP NEVER SLEEPS
+Dialogue: 1,0:00:16.04,0:00:18.65,Headline,,0,0,0,,{\fad(150,150)}TEST THIS NOW
+Dialogue: 1,0:00:18.75,0:00:24.86,Headline,,0,0,0,,{\fad(150,150)}BLUE DOT IS MOVING
+Dialogue: 1,0:00:24.96,0:00:31.16,Headline,,0,0,0,,{\fad(150,150)}YOUR PATH IS LOGGED
+Dialogue: 1,0:00:31.26,0:00:40.55,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:01.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You think {\c&H0000E5FF&}Airplane{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.05,0:00:02.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Mode stops {\c&H0000E5FF&}tracking{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.67,0:00:03.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Flipping{\c&H00FFFFFF&} that switch
+Dialogue: 0,0:00:03.53,0:00:04.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}cuts{\c&H00FFFFFF&} your cell
+Dialogue: 0,0:00:04.17,0:00:05.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}signal{\c&H00FFFFFF&} and Wi-Fi
+Dialogue: 0,0:00:05.61,0:00:06.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}but it {\c&H0000E5FF&}often{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.30,0:00:07.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}leaves your {\c&H0000E5FF&}location{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.10,0:00:08.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}hardware{\c&H00FFFFFF&} wide open
+Dialogue: 0,0:00:08.76,0:00:09.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your GPS {\c&H0000E5FF&}chip{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.90,0:00:10.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is a {\c&H0000E5FF&}passive{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.56,0:00:11.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}receiver
+Dialogue: 0,0:00:11.46,0:00:11.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It {\c&H0000E5FF&}doesn't{\c&H00FFFFFF&} need
+Dialogue: 0,0:00:11.97,0:00:12.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}data{\c&H00FFFFFF&} to hear
+Dialogue: 0,0:00:12.64,0:00:14.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}satellites{\c&H00FFFFFF&} orbiting twenty
+Dialogue: 0,0:00:14.02,0:00:15.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}thousand {\c&H0000E5FF&}kilometers{\c&H00FFFFFF&} above
+Dialogue: 0,0:00:15.25,0:00:15.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you
+Dialogue: 0,0:00:16.07,0:00:16.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:16.70,0:00:17.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:17.45,0:00:17.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}need{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:17.74,0:00:18.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}test
+Dialogue: 0,0:00:18.78,0:00:19.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Open an {\c&H0000E5FF&}offline{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.59,0:00:20.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}map {\c&H0000E5FF&}right{\c&H00FFFFFF&} now
+Dialogue: 0,0:00:20.80,0:00:21.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}blue{\c&H00FFFFFF&} dot
+Dialogue: 0,0:00:21.80,0:00:22.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}will {\c&H0000E5FF&}follow{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:22.40,0:00:23.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}across{\c&H00FFFFFF&} the city
+Dialogue: 0,0:00:23.11,0:00:23.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}even{\c&H00FFFFFF&} with zero
+Dialogue: 0,0:00:23.98,0:00:24.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}bars
+Dialogue: 0,0:00:24.99,0:00:25.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}phone{\c&H00FFFFFF&} logs
+Dialogue: 0,0:00:25.79,0:00:27.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}these {\c&H0000E5FF&}coordinates{\c&H00FFFFFF&} locally
+Dialogue: 0,0:00:27.10,0:00:27.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}syncs{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:27.93,0:00:28.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}entire{\c&H00FFFFFF&} travel path
+Dialogue: 0,0:00:29.00,0:00:29.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}moment{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:29.62,0:00:30.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}reconnect{\c&H00FFFFFF&} to the
+Dialogue: 0,0:00:30.32,0:00:30.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}internet
+Dialogue: 0,0:00:31.30,0:00:32.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Manually{\c&H00FFFFFF&} toggle Location
+Dialogue: 0,0:00:32.64,0:00:33.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Services{\c&H00FFFFFF&} to truly
+Dialogue: 0,0:00:34.00,0:00:34.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}disappear
+Dialogue: 0,0:00:35.01,0:00:35.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:35.75,0:00:36.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}privacy{\c&H00FFFFFF&} secrets and
+Dialogue: 0,0:00:36.85,0:00:37.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES if
+Dialogue: 0,0:00:37.85,0:00:38.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your dot {\c&H0000E5FF&}moved{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.50,0:00:39.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.21,0:00:39.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why
