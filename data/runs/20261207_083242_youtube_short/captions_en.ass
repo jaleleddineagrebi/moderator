@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.80,Headline,,0,0,0,,{\fad(150,150)}YOUR HANDS AREN'T YOURS
+Dialogue: 1,0:00:02.90,0:00:09.44,Headline,,0,0,0,,{\fad(150,150)}LOCK THEM TIGHT
+Dialogue: 1,0:00:09.54,0:00:16.42,Headline,,0,0,0,,{\fad(150,150)}DO NOT TOUCH
+Dialogue: 1,0:00:16.52,0:00:22.49,Headline,,0,0,0,,{\fad(150,150)}THEY ARE MOVING ALONE
+Dialogue: 1,0:00:22.59,0:00:29.30,Headline,,0,0,0,,{\fad(150,150)}BRAIN GLITCH REVEALED
+Dialogue: 1,0:00:29.40,0:00:34.02,Headline,,0,0,0,,{\fad(150,150)}PHYSICAL TENSION TRAP
+Dialogue: 1,0:00:34.12,0:00:40.57,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.10,0:00:00.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I’m {\c&H0000E5FF&}controlling{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:00.93,0:00:01.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}hands{\c&H00FFFFFF&} right now
+Dialogue: 0,0:00:02.95,0:00:03.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Lock your {\c&H0000E5FF&}fingers{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.77,0:00:04.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}together{\c&H00FFFFFF&} tight
+Dialogue: 0,0:00:05.33,0:00:06.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}extend{\c&H00FFFFFF&} both
+Dialogue: 0,0:00:06.48,0:00:07.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}index {\c&H0000E5FF&}fingers{\c&H00FFFFFF&} with
+Dialogue: 0,0:00:07.32,0:00:07.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}tiny{\c&H00FFFFFF&} gap
+Dialogue: 0,0:00:07.98,0:00:08.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}between{\c&H00FFFFFF&} them
+Dialogue: 0,0:00:09.59,0:00:10.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Stare{\c&H00FFFFFF&} at that
+Dialogue: 0,0:00:10.39,0:00:10.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}gap
+Dialogue: 0,0:00:11.54,0:00:12.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Whatever{\c&H00FFFFFF&} you do
+Dialogue: 0,0:00:12.47,0:00:12.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}don't{\c&H00FFFFFF&} let them
+Dialogue: 0,0:00:12.97,0:00:13.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}touch
+Dialogue: 0,0:00:14.20,0:00:14.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Fight{\c&H00FFFFFF&} the urge
+Dialogue: 0,0:00:14.97,0:00:15.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}move{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.57,0:00:17.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Here{\c&H00FFFFFF&} is the
+Dialogue: 0,0:00:17.11,0:00:17.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:18.75,0:00:19.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Even{\c&H00FFFFFF&} if you
+Dialogue: 0,0:00:19.27,0:00:20.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}resist your {\c&H0000E5FF&}fingers{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.43,0:00:21.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}are {\c&H0000E5FF&}closing{\c&H00FFFFFF&} in
+Dialogue: 0,0:00:21.06,0:00:21.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}on {\c&H0000E5FF&}their{\c&H00FFFFFF&} own
+Dialogue: 0,0:00:22.64,0:00:23.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:23.33,0:00:23.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}falling{\c&H00FFFFFF&} for the
+Dialogue: 0,0:00:23.87,0:00:25.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Ideomotor{\c&H00FFFFFF&} Effect
+Dialogue: 0,0:00:25.84,0:00:26.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It's a {\c&H0000E5FF&}glitch{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.37,0:00:27.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}where your {\c&H0000E5FF&}subconscious{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.34,0:00:28.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}moves your {\c&H0000E5FF&}muscles{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.45,0:00:30.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}The {\c&H0000E5FF&}tension{\c&H00FFFFFF&} in
+Dialogue: 0,0:00:30.02,0:00:30.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}tendons{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:30.74,0:00:31.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}literally{\c&H00FFFFFF&} forcing them
+Dialogue: 0,0:00:31.74,0:00:32.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to snap {\c&H0000E5FF&}together{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.49,0:00:33.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}like{\c&H00FFFFFF&} a trap
+Dialogue: 0,0:00:34.17,0:00:35.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:35.07,0:00:35.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}body {\c&H0000E5FF&}hacks{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:35.75,0:00:36.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} TOUCHED if
+Dialogue: 0,0:00:36.47,0:00:36.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}they{\c&H00FFFFFF&} hit
+Dialogue: 0,0:00:37.76,0:00:38.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}cannot{\c&H00FFFFFF&} resist
+Dialogue: 0,0:00:38.61,0:00:39.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}because
