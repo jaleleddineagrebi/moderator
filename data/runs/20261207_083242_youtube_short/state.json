@@ -346,12 +346,12 @@
       "checkpoint": "A",
       "status": "running",
       "progress": 25,
-      "started_at": "2026-12-07T08:43:20+00:00",
+      "started_at": "2026-12-07T08:53:22+00:00",
       "ended_at": null,
-      "attempt": 2,
-      "retries": 1,
+      "attempt": 3,
+      "retries": 2,
       "max_retries": 2,
-      "strategy": "web_only",
+      "strategy": "no_web",
       "inputs": {
         "niche": "Mind Hacks, AI Secrets, Bizarre Body Science & Hidden Power Dynamics — Focus Pillar: Interactive Brain Tests, Dark Psychology & Micro-Behaviors",
         "topic": null,
@@ -420,6 +420,26 @@
           "ts": "2026-12-07T08:43:20+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        },
+        {
+          "ts": "2026-12-07T08:53:20+00:00",
+          "level": "error",
+          "msg": "ReadTimeout: "
+        },
+        {
+          "ts": "2026-12-07T08:53:22+00:00",
+          "level": "info",
+          "msg": "Attempt 3/3, strategy 'no_web'"
+        },
+        {
+          "ts": "2026-12-07T08:53:22+00:00",
+          "level": "info",
+          "msg": "Rotating viral pillar for this run: Interactive Brain Tests, Dark Psychology & Micro-Behaviors (mind_hacks)"
+        },
+        {
+          "ts": "2026-12-07T08:53:22+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
         }
       ],
       "errors": [
@@ -427,6 +447,12 @@
           "ts": "2026-12-07T08:43:19+00:00",
           "attempt": 1,
           "strategy": "web_and_youtube",
+          "error": "ReadTimeout: "
+        },
+        {
+          "ts": "2026-12-07T08:53:20+00:00",
+          "attempt": 2,
+          "strategy": "web_only",
           "error": "ReadTimeout: "
         }
       ],
@@ -607,7 +633,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-07T08:43:22+00:00",
+    "exported_at": "2026-12-07T08:53:25+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/47781180497"
   }
