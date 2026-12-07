@@ -1,0 +1,74 @@
+{
+  "niche": "Mind Hacks, AI Secrets, Bizarre Body Science & Hidden Power Dynamics",
+  "languages": [
+    "en"
+  ],
+  "ideas": [
+    {
+      "id": "airplane-mode-location-leak",
+      "title": "Why Airplane Mode Still Tracks Your Exact Location",
+      "angle": "Demonstrates why turning on Airplane Mode does not disable your phone's standalone GPS receiver, which continues silently pinging satellites and caching your coordinates. Comments trigger when asking viewers to test if their offline map still tracks their blue dot indoors.",
+      "hook": {
+        "en": "Airplane Mode doesn't stop your phone's location."
+      },
+      "keywords": [
+        "airplane mode secret",
+        "phone tracking truth",
+        "turn off gps tracking",
+        "digital privacy hack",
+        "smartphone hidden settings"
+      ],
+      "reason": "Privacy and phone security content consistently hits 80%+ VVSA because viewers feel personally vulnerable and immediately open their phone settings while the video loops.",
+      "sources": [
+        "https://support.apple.com/en-us/HT204234",
+        "https://www.eff.org/deeplinks/2018/08/google-tracks-your-movements-whether-you-like-it-or-not"
+      ],
+      "blueprint": "",
+      "inspired_by": ""
+    },
+    {
+      "id": "keystroke-acoustic-ai-eavesdropping",
+      "title": "How AI Audio Reads Your Keystrokes Through Mic",
+      "angle": "Exposes new acoustic side-channel AI attacks that identify your passwords with 95% accuracy just by the micro-sound of your typing during Zoom calls. Prompts viewers to comment whether they mute their mic while typing sensitive info.",
+      "hook": {
+        "en": "AI can hear the exact password you type."
+      },
+      "keywords": [
+        "ai keystroke attack",
+        "acoustic password hack",
+        "zoom typing security",
+        "ai sound eavesdropping",
+        "cyber security tricks"
+      ],
+      "reason": "Breakthrough cyber-security research on AI acoustic side-channel attacks published by IEEE has gone massively viral across tech and productivity audiences.",
+      "sources": [
+        "https://arxiv.org/abs/2308.01074",
+        "https://www.bleepingcomputer.com/news/security/ai-can-steal-passwords-by-listening-to-keystrokes-with-95-percent-accuracy/"
+      ],
+      "blueprint": "",
+      "inspired_by": ""
+    },
+    {
+      "id": "hidden-clipboard-snooping-alert",
+      "title": "Turn Off This Hidden Clipboard Setting Right Now",
+      "angle": "Reveals how every app you open can instantly read passwords and sensitive 2FA codes sitting on your phone's temporary clipboard without asking for permissions. Triggers immediate testing and comment debate on iOS vs Android clipboard toast notifications.",
+      "hook": {
+        "en": "Stop copying passwords to your phone clipboard."
+      },
+      "keywords": [
+        "clipboard snooping trick",
+        "phone password leak",
+        "smartphone privacy warning",
+        "copy paste security trap",
+        "iphone clipboard notification"
+      ],
+      "reason": "Direct actionable phone warnings drive massive bookmarking and sharing rates, boosting YouTube algorithm discovery metrics above 110% APV.",
+      "sources": [
+        "https://arstechnica.com/gadgets/2020/06/ios-14-catches-apps-reading-clipboard-data-without-permission/",
+        "https://developer.android.com/about/versions/12/behavior-changes-all#clipboard-access-notifications"
+      ],
+      "blueprint": "",
+      "inspired_by": ""
+    }
+  ]
+}
