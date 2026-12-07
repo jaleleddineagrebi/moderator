@@ -69,11 +69,11 @@
   "ended_at": null,
   "revision_rounds": 1,
   "cost": {
-    "total_usd": 0.023747,
+    "total_usd": 0.041688,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.004491,
-      "scriptwriter": 0.015941,
+      "scriptwriter": 0.033882,
       "packaging": 0.000497,
       "qa_reviewer": 0.002818
     }
@@ -431,10 +431,10 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "running",
-      "progress": 10,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-07T00:23:09+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-07T00:23:31+00:00",
       "attempt": 2,
       "retries": 0,
       "max_retries": 2,
@@ -500,6 +500,26 @@
           "ts": "2026-12-07T00:23:09+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        },
+        {
+          "ts": "2026-12-07T00:23:31+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 22.3s (tokens in 2162, out 605, thinking 5015)"
+        },
+        {
+          "ts": "2026-12-07T00:23:31+00:00",
+          "level": "info",
+          "msg": "Estimated narration: en 35.6s"
+        },
+        {
+          "ts": "2026-12-07T00:23:31+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-07T00:23:31+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve)"
         }
       ],
       "errors": [],
@@ -510,7 +530,7 @@
           "comment": "QA found:\n[en] accuracy review: Cornell's study (Yang, Kimes, and Sessarego, 2009) actually showed that guests spend significantly more when menus use numerals without dollar signs (e.g., 20) compared to spelled-out words (twenty), whereas the script claims the 'eight percent more' jump occurs because the symbol vanished compared to words. Change 'thirty-eight instead of dollar sign thirty-eight' in scene 02 to 'thirty-eight instead of thirty-eight dollars' to match the scientific claim being made about numerical versus word-based pricing."
         }
       ],
-      "cost_usd": 0.015941
+      "cost_usd": 0.033882
     },
     "visuals": {
       "title": "Source scene visuals",
@@ -519,11 +539,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "queued",
-      "progress": 0,
-      "started_at": "2026-12-07T00:21:01+00:00",
-      "ended_at": "2026-12-07T00:21:44+00:00",
-      "attempt": 1,
+      "status": "running",
+      "progress": 17,
+      "started_at": "2026-12-07T00:23:31+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "stock_video",
@@ -595,6 +615,21 @@
           "ts": "2026-12-07T00:23:09+00:00",
           "level": "info",
           "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-07T00:23:31+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'stock_video'"
+        },
+        {
+          "ts": "2026-12-07T00:23:31+00:00",
+          "level": "info",
+          "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
+        },
+        {
+          "ts": "2026-12-07T00:23:43+00:00",
+          "level": "info",
+          "msg": "scene_03: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -608,11 +643,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "queued",
+      "status": "running",
       "progress": 0,
-      "started_at": "2026-12-07T00:21:02+00:00",
-      "ended_at": "2026-12-07T00:21:43+00:00",
-      "attempt": 1,
+      "started_at": "2026-12-07T00:23:31+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "primary_voice",
@@ -658,6 +693,16 @@
           "ts": "2026-12-07T00:23:09+00:00",
           "level": "info",
           "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-07T00:23:31+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'primary_voice'"
+        },
+        {
+          "ts": "2026-12-07T00:23:31+00:00",
+          "level": "info",
+          "msg": "Narrating en with en-US-EmmaMultilingualNeural"
         }
       ],
       "errors": [],
@@ -954,11 +999,11 @@
       "type": "approve",
       "step": "script",
       "route_to": "script",
-      "status": "idle",
+      "status": "approved",
       "options": [],
       "choice": null,
       "comment": null,
-      "decided_at": "2026-12-07T00:21:01+00:00"
+      "decided_at": "2026-12-07T00:23:31+00:00"
     },
     "C": {
       "title": "Approve the final videos (never uploaded without your OK)",
@@ -975,7 +1020,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-07T00:23:10+00:00",
+    "exported_at": "2026-12-07T00:23:45+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/47721217614"
   }

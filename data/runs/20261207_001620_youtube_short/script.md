@@ -1,23 +1,23 @@
 # Why Expensive Restaurants Remove Dollar Signs
-Estimated narration: en 33.1s
+Estimated narration: en 35.6s
 
-## scene_01 · Close-up of elegant hands opening a textured leather menu inside a dimly lit luxury restaurant.
+## scene_01 · Close-up of elegant male hands opening a textured leather menu inside a dimly lit luxury restaurant.
 EN  [CHECK THE MENU ⚠️]  Never order from menus missing this symbol.
 
 ## scene_02 · Macro shot focusing on printed menu card showing plain isolated numbers beside gourmet dishes.
-EN  [WHERE IS THE SIGN?]  Notice how high-end steakhouses write thirty-eight instead of dollar sign thirty-eight?
+EN  [WHERE IS THE SIGN?]  Notice how high-end spots use the number twenty instead of writing twenty dollars?
 
-## scene_03 · Three-dimensional rotating neural scan of a human brain with glowing red neurological pathways.
-EN  [A PSYCHOLOGICAL TRAP]  That is not aesthetic minimalism. It is an aggressive psychological trap.
+## scene_03 · A digital 3D animation of a padlock locking over a rotating human brain.
+EN  [A MENTAL TRAP 🪤]  This isn't about minimalist aesthetics. It's a calculated trap to disconnect you from your money.
 
-## scene_04 · Male scientist wearing glasses leaning over modern laboratory equipment with intense focus.
-EN  [THE CREEPY PART 🧠]  But here is the creepy part scientists discovered.
+## scene_04 · A man looking intensely at a computer screen in a dark room with light reflecting on his face.
+EN  [THE CREEPY PART 🧠]  But here is the creepy part scientists discovered about your brain.
 
-## scene_05 · Male hands rapidly counting through a crisp stack of fifty-dollar bills under cinematic spotlighting.
-EN  [PAIN RECEPTORS TRIGGERED]  Seeing a currency sign activates the literal pain receptors in your brain. Removing it instantly detaches you from your cash.
+## scene_05 · Slow motion shot of a man's hands throwing a large stack of hundred dollar bills into the air.
+EN  [PAIN RECEPTORS ⚡]  Seeing a dollar sign triggers literal pain receptors. Removing it tricks your mind into forgetting the cost.
 
-## scene_06 · Male waiter in an upscale bistro pouring red wine into a glass while customers dine in the background.
-EN  [SPENDING JUMPS EIGHT PERCENT]  Cornell researchers proved diners spend over eight percent more just because that tiny mark vanished.
+## scene_06 · An expensive steak being served by a professional male waiter in an upscale bistro.
+EN  [SPENDING JUMPS 📈]  Cornell researchers proved you will spend over eight percent more just because that tiny mark vanished.
 
-## scene_07 · Man sliding a sleek black credit card across a dark polished marble bar counter.
-EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's mind hack, and comment your last restaurant bill. Always stay vigilant, which is why you must...
+## scene_07 · Extreme close up of a man's hand tapping a black credit card on a sleek payment terminal.
+EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's mind hack and comment your last dining bill. Always stay alert, which is exactly why you...
