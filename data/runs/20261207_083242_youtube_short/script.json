@@ -1,0 +1,145 @@
+{
+  "title": "The Magnetic Finger Glitch",
+  "scenes": [
+    {
+      "vo": {
+        "en": "I’m controlling your hands right now."
+      },
+      "on_screen": {
+        "en": "YOUR HANDS AREN'T YOURS"
+      },
+      "visual": {
+        "description": "Close-up of a man's hands starting to interlace their fingers tightly.",
+        "search_terms": [
+          "intertwined male hands",
+          "clasping hands",
+          "fingers locking"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Glitch Test",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Lock your fingers together tight. Now, extend both index fingers with a tiny gap between them."
+      },
+      "on_screen": {
+        "en": "LOCK THEM TIGHT"
+      },
+      "visual": {
+        "description": "A man's hands demonstrating pointing index fingers outward while other fingers remain locked.",
+        "search_terms": [
+          "pointing fingers gesture",
+          "hand demonstration",
+          "male hands motion"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Stare at that gap. Whatever you do, don't let them touch. Fight the urge to move."
+      },
+      "on_screen": {
+        "en": "DO NOT TOUCH"
+      },
+      "visual": {
+        "description": "Extreme macro shot of two fingers nearly touching with a visible tremble of resistance.",
+        "search_terms": [
+          "macro finger gap",
+          "shaking hand close up",
+          "focusing eyes man"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Here is the creepy part. Even if you resist, your fingers are closing in on their own."
+      },
+      "on_screen": {
+        "en": "THEY ARE MOVING ALONE"
+      },
+      "visual": {
+        "description": "Two metal spheres on a table being pulled together by an unseen magnetic force.",
+        "search_terms": [
+          "magnetic pull",
+          "metal balls attracting",
+          "invisible force motion"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Your brain is falling for the Ideomotor Effect. It's a glitch where your subconscious moves your muscles."
+      },
+      "on_screen": {
+        "en": "BRAIN GLITCH REVEALED"
+      },
+      "visual": {
+        "description": "A glowing digital animation of a human brain with pulses of blue energy firing through neurons.",
+        "search_terms": [
+          "digital brain pulses",
+          "neural network animation",
+          "subconscious mind abstract"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "The tension in your tendons is literally forcing them to snap together like a trap."
+      },
+      "on_screen": {
+        "en": "PHYSICAL TENSION TRAP"
+      },
+      "visual": {
+        "description": "A heavy metal spring being stretched to its limit or mechanical gears grinding under pressure.",
+        "search_terms": [
+          "metal spring tension",
+          "mechanical gears rotating",
+          "industrial machine movement"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for more body hacks and comment TOUCHED if they hit. You cannot resist because"
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A man looking directly into the camera with a look of pure amazement and a slight nod.",
+        "search_terms": [
+          "man amazed face",
+          "surprised male close-up",
+          "man nodding head"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "magnetic-finger-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 37.1
+  }
+}
