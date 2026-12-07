@@ -3,36 +3,36 @@
   "scenes": [
     {
       "vo": {
-        "en": "Airplane mode secretly tracks your exact location."
+        "en": "You are being tracked right now, even in airplane mode."
       },
       "on_screen": {
-        "en": "AIRPLANE MODE STILL TRACKS"
+        "en": "YOU ARE STILL TRACKED"
       },
       "visual": {
-        "description": "Close-up of a man's thumb toggling the airplane mode switch on a smartphone screen in dark moody lighting.",
+        "description": "A man's hand firmly holding a smartphone in a dark room with the screen brightness high.",
         "search_terms": [
-          "hand toggling smartphone",
-          "airplane mode toggle",
-          "phone screen tap"
+          "hand holding smartphone",
+          "phone screen close up",
+          "man using mobile"
         ],
         "prefer": "video"
       },
-      "chapter": "",
+      "chapter": "The Tracking Truth",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "You think flipping that switch cuts all tracking, but it only kills your cellular and Wi-Fi radios."
+        "en": "Flipping that switch kills your cellular data and Wi-Fi, but it doesn't stop the hardware tracking."
       },
       "on_screen": {
         "en": "SIGNALS ARE NOT DEAD"
       },
       "visual": {
-        "description": "High-tech server rack with glowing blue and amber ethernet cables blinking rapidly in a server facility.",
+        "description": "Dynamic animation of signal waves disappearing but a red dot remaining active on a circuit background.",
         "search_terms": [
-          "server rack blinking",
-          "datacenter cables blinking",
-          "network server lights"
+          "radio wave animation",
+          "cellular tower silhouette",
+          "digital signal glitch"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Your phone's GPS is a separate one-way receiver, constantly listening to orbital satellite signals from space."
+        "en": "Your phone’s internal GPS is a separate one-way receiver that stays active and listens to space satellites."
       },
       "on_screen": {
-        "en": "SATELLITES ARE ALWAYS LISTENING"
+        "en": "GPS CHIP NEVER SLEEPS"
       },
       "visual": {
-        "description": "Realistic satellite orbiting high above planet Earth with solar panels catching bright sunlight.",
+        "description": "Macro cinematic shot of a gold-plated microchip on a motherboard with glowing pulses of light.",
         "search_terms": [
-          "satellite orbiting earth",
-          "space satellite orbit",
-          "earth orbit technology"
+          "microchip macro shot",
+          "circuit board electronic",
+          "hardware processor detail"
         ],
         "prefer": "video"
       },
@@ -60,17 +60,17 @@
     },
     {
       "vo": {
-        "en": "Wait until you test this creepy truth yourself."
+        "en": "But here is the creepy part you need to test immediately."
       },
       "on_screen": {
         "en": "TEST THIS CREEPY TRUTH"
       },
       "visual": {
-        "description": "Man in a hooded jacket walking fast down a rain-soaked neon city street at night holding a phone.",
+        "description": "A man in a dark hoodie walking quickly through a busy city street at night under neon lights.",
         "search_terms": [
-          "man walking night city",
-          "hooded man street neon",
-          "fast walking urban"
+          "man walking street",
+          "feet walking pavement",
+          "fast motion city"
         ],
         "prefer": "video"
       },
@@ -79,17 +79,17 @@
     },
     {
       "vo": {
-        "en": "Switch to airplane mode, open offline maps, and watch that blue dot follow every single step."
+        "en": "Open an offline map while in airplane mode and watch your blue dot follow your every move."
       },
       "on_screen": {
         "en": "BLUE DOT STILL MOVES"
       },
       "visual": {
-        "description": "Macro shot of a digital navigation map interface on a mobile device showing a glowing tracking dot.",
+        "description": "Close up of a digital map on a phone screen showing a blue location dot pulsing as it moves.",
         "search_terms": [
-          "gps navigation screen",
-          "digital map interface",
-          "radar screen tracking"
+          "digital map navigation",
+          "gps coordinates screen",
+          "satellite view earth"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Apps quietly log your coordinates in local memory, uploading your movement history the moment you reconnect."
+        "en": "Your phone silently caches these coordinates in local memory, uploading your entire path the moment you reconnect."
       },
       "on_screen": {
-        "en": "COORDINATES SILENTLY SAVED"
+        "en": "LOCATION HISTORY SAVED"
       },
       "visual": {
-        "description": "Microscopic camera zoom into glowing gold computer circuits and a microchip processor storing binary data.",
+        "description": "Abstract visualization of binary data streaming vertically like a waterfall on a dark background.",
         "search_terms": [
-          "microchip macro zoom",
-          "computer motherboard glowing",
-          "processor chip circuitry"
+          "data flow digital",
+          "binary code stream",
+          "uploading progress bar"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's digital privacy hacks and comment if your dot moved, which is exactly why..."
+        "en": "Subscribe to protect your digital privacy and comment YES if your dot moved, which is exactly why..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "Man sitting in a dark room illuminated by multiple glowing monitors displaying encryption telemetry.",
+        "description": "A man sitting at a desk with multiple monitors showing code and security encryption logs.",
         "search_terms": [
-          "man dark computer room",
-          "hacker multiple monitors",
-          "cyber security workstation"
+          "man using computer",
+          "keyboard typing hands",
+          "dark room monitor"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 34.9
+    "en": 38.2
   }
 }
