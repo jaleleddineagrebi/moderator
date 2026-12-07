@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 1,
+  "revision_round": 2,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "37.0s (must be under 60s; target 32-50s)",
+      "detail": "38.5s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "37.0s",
+      "detail": "38.5s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.2 LUFS, peak -2.9 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.4 LUFS, peak -2.2 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "98 words, 37 caption events",
+      "detail": "103 words, 38 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,16 +94,16 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "The Cornell study (Yang, Kimes, Sessarego, 2009) actually showed guests spent significantly more when prices were listed as numerals (e.g., 20) compared to prices with a dollar sign ($20) or prices written in script (twenty dollars). The script currently says writing 'twenty' is the trick, which is factually incorrect according to the study. Fix: Change scene_02 vo to 'Notice how high-end spots use the numeral twenty instead of writing the word twenty or using a dollar sign?'",
+      "detail": "Scene 2 narration claims high-end spots use the 'numeral twenty' instead of the 'word twenty'. Numerals are the numbers (20), while words are 'twenty'. To match the point about removing currency signs, it should say they use the numeral 20 instead of the currency sign $20 or the word. Change 'numeral twenty instead of writing the word twenty' to 'numeral twenty instead of using a currency sign'.",
       "send_to": "script",
       "severity": "blocker"
     },
     {
       "check": "people rule",
       "lang": null,
-      "ok": true,
-      "detail": "no women beyond face close-ups in 7 scenes and 1 thumbnail(s)",
-      "send_to": null,
+      "ok": false,
+      "detail": "scene_05: a group of people hiking on a trail, including several who appear to be women based on their clothing and hair, are visible from behind showing their full bodies. Replace with footage without women (a face-only close-up is the only exception).",
+      "send_to": "visuals",
       "severity": "blocker"
     }
   ]
