@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "36.5s (must be under 60s; target 32-50s)",
+      "detail": "37.0s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "36.5s",
+      "detail": "37.0s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.2 LUFS, peak -2.6 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.2 LUFS, peak -2.9 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "91 words, 33 caption events",
+      "detail": "98 words, 37 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,7 +94,7 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "Cornell's study (Yang, Kimes, and Sessarego, 2009) actually showed that guests spend significantly more when menus use numerals without dollar signs (e.g., 20) compared to spelled-out words (twenty), whereas the script claims the 'eight percent more' jump occurs because the symbol vanished compared to words. Change 'thirty-eight instead of dollar sign thirty-eight' in scene 02 to 'thirty-eight instead of thirty-eight dollars' to match the scientific claim being made about numerical versus word-based pricing.",
+      "detail": "The Cornell study (Yang, Kimes, Sessarego, 2009) actually showed guests spent significantly more when prices were listed as numerals (e.g., 20) compared to prices with a dollar sign ($20) or prices written in script (twenty dollars). The script currently says writing 'twenty' is the trick, which is factually incorrect according to the study. Fix: Change scene_02 vo to 'Notice how high-end spots use the numeral twenty instead of writing the word twenty or using a dollar sign?'",
       "send_to": "script",
       "severity": "blocker"
     },

@@ -1,23 +1,23 @@
 # Why Expensive Restaurants Remove Dollar Signs
-Estimated narration: en 35.6s
+Estimated narration: en 37.5s
 
-## scene_01 · Close-up of elegant male hands opening a textured leather menu inside a dimly lit luxury restaurant.
+## scene_01 · A close-up of a man's hands opening a heavy, high-quality leather-bound menu in a dark, moody restaurant.
 EN  [CHECK THE MENU ⚠️]  Never order from menus missing this symbol.
 
-## scene_02 · Macro shot focusing on printed menu card showing plain isolated numbers beside gourmet dishes.
-EN  [WHERE IS THE SIGN?]  Notice how high-end spots use the number twenty instead of writing twenty dollars?
+## scene_02 · Macro shot of printed numerals on a thick paper menu, focusing on the numbers with no symbols attached.
+EN  [WHERE IS THE SIGN?]  Notice how high-end spots use the numeral twenty instead of writing the word twenty or using a dollar sign?
 
-## scene_03 · A digital 3D animation of a padlock locking over a rotating human brain.
-EN  [A MENTAL TRAP 🪤]  This isn't about minimalist aesthetics. It's a calculated trap to disconnect you from your money.
+## scene_03 · A vintage metal bear trap snapping shut on a wooden floor in slow motion.
+EN  [MENTAL SEVERANCE 💸]  This isn't about minimalist design. It's a calculated psychological severance from your hard-earned cash.
 
-## scene_04 · A man looking intensely at a computer screen in a dark room with light reflecting on his face.
-EN  [THE CREEPY PART 🧠]  But here is the creepy part scientists discovered about your brain.
+## scene_04 · A man looking intensely into the camera in a dark room, illuminated only by a blue light on his face.
+EN  [THE CREEPY PART 🧠]  But here is the creepy part researchers discovered about your literal survival instincts.
 
-## scene_05 · Slow motion shot of a man's hands throwing a large stack of hundred dollar bills into the air.
-EN  [PAIN RECEPTORS ⚡]  Seeing a dollar sign triggers literal pain receptors. Removing it tricks your mind into forgetting the cost.
+## scene_05 · A digital 3D visualization of a human brain with blue electrical pulses firing across the surface.
+EN  [PAIN RECEPTORS ⚡]  Seeing a currency symbol triggers the same pain receptors in your brain as a physical pinch.
 
-## scene_06 · An expensive steak being served by a professional male waiter in an upscale bistro.
-EN  [SPENDING JUMPS 📈]  Cornell researchers proved you will spend over eight percent more just because that tiny mark vanished.
+## scene_06 · A professional male waiter placing a high-end, garnished plate of food onto a white tablecloth.
+EN  [EIGHT PERCENT MORE 📈]  Cornell researchers proved you spend over eight percent more just because that tiny mark vanished.
 
-## scene_07 · Extreme close up of a man's hand tapping a black credit card on a sleek payment terminal.
-EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's mind hack and comment your last dining bill. Always stay alert, which is exactly why you...
+## scene_07 · A man pointing his finger directly at the viewer with an authoritative gesture against a dark background.
+EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's mind hack and comment YES if you've seen this. Stay alert, which is exactly why you...
