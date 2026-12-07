@@ -1,23 +1,23 @@
 # Why Airplane Mode Still Tracks Your Exact Location
-Estimated narration: en 38.2s
+Estimated narration: en 41.8s
 
-## scene_01 · A man's hand firmly holding a smartphone in a dark room with the screen brightness high.
-EN  [YOU ARE STILL TRACKED]  You are being tracked right now, even in airplane mode.
+## scene_01 · Extreme close up of a man's thumb toggling the airplane mode icon on a bright smartphone screen in a dark room.
+EN  [YOU AREN'T INVISIBLE]  You think Airplane Mode stops tracking?
 
-## scene_02 · Dynamic animation of signal waves disappearing but a red dot remaining active on a circuit background.
-EN  [SIGNALS ARE NOT DEAD]  Flipping that switch kills your cellular data and Wi-Fi, but it doesn't stop the hardware tracking.
+## scene_02 · A dark silhouette of a cell tower against a deep blue twilight sky with a single blinking red light.
+EN  [SIGNALS REMAIN ACTIVE]  Flipping that switch cuts your cell signal and Wi-Fi, but it often leaves your location hardware wide open.
 
-## scene_03 · Macro cinematic shot of a gold-plated microchip on a motherboard with glowing pulses of light.
-EN  [GPS CHIP NEVER SLEEPS]  Your phone’s internal GPS is a separate one-way receiver that stays active and listens to space satellites.
+## scene_03 · Cinematic timelapse of a starry night sky with stars rotating around the North Star.
+EN  [GPS CHIP NEVER SLEEPS]  Your GPS chip is a passive receiver. It doesn't need data to hear satellites orbiting twenty thousand kilometers above you.
 
-## scene_04 · A man in a dark hoodie walking quickly through a busy city street at night under neon lights.
-EN  [TEST THIS CREEPY TRUTH]  But here is the creepy part you need to test immediately.
+## scene_04 · A man wearing a dark jacket walking quickly through a foggy urban alleyway at night.
+EN  [TEST THIS NOW]  But here is the creepy part you need to test.
 
-## scene_05 · Close up of a digital map on a phone screen showing a blue location dot pulsing as it moves.
-EN  [BLUE DOT STILL MOVES]  Open an offline map while in airplane mode and watch your blue dot follow your every move.
+## scene_05 · A close-up shot of a car's GPS navigation screen showing a cursor moving through a digital city grid.
+EN  [BLUE DOT IS MOVING]  Open an offline map right now. Your blue dot will follow you across the city even with zero bars.
 
-## scene_06 · Abstract visualization of binary data streaming vertically like a waterfall on a dark background.
-EN  [LOCATION HISTORY SAVED]  Your phone silently caches these coordinates in local memory, uploading your entire path the moment you reconnect.
+## scene_06 · Abstract visualization of glowing green data lines and binary code streaming rapidly downward.
+EN  [YOUR PATH IS LOGGED]  Your phone logs these coordinates locally and syncs your entire travel path the moment you reconnect to the internet.
 
-## scene_07 · A man sitting at a desk with multiple monitors showing code and security encryption logs.
-EN  [SUBSCRIBE 🔔]  Subscribe to protect your digital privacy and comment YES if your dot moved, which is exactly why...
+## scene_07 · A tight close-up of a man's eye reflecting the blue light of a computer monitor in a dark office.
+EN  [SUBSCRIBE 🔔]  Manually toggle Location Services to truly disappear. Subscribe for more privacy secrets and comment YES if your dot moved, which is exactly why...

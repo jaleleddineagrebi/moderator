@@ -3,36 +3,36 @@
   "scenes": [
     {
       "vo": {
-        "en": "You are being tracked right now, even in airplane mode."
+        "en": "You think Airplane Mode stops tracking?"
       },
       "on_screen": {
-        "en": "YOU ARE STILL TRACKED"
+        "en": "YOU AREN'T INVISIBLE"
       },
       "visual": {
-        "description": "A man's hand firmly holding a smartphone in a dark room with the screen brightness high.",
+        "description": "Extreme close up of a man's thumb toggling the airplane mode icon on a bright smartphone screen in a dark room.",
         "search_terms": [
-          "hand holding smartphone",
-          "phone screen close up",
-          "man using mobile"
+          "hand using smartphone",
+          "finger tapping screen",
+          "mobile phone close up"
         ],
         "prefer": "video"
       },
-      "chapter": "The Tracking Truth",
+      "chapter": "The Tracking Myth",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "Flipping that switch kills your cellular data and Wi-Fi, but it doesn't stop the hardware tracking."
+        "en": "Flipping that switch cuts your cell signal and Wi-Fi, but it often leaves your location hardware wide open."
       },
       "on_screen": {
-        "en": "SIGNALS ARE NOT DEAD"
+        "en": "SIGNALS REMAIN ACTIVE"
       },
       "visual": {
-        "description": "Dynamic animation of signal waves disappearing but a red dot remaining active on a circuit background.",
+        "description": "A dark silhouette of a cell tower against a deep blue twilight sky with a single blinking red light.",
         "search_terms": [
-          "radio wave animation",
-          "cellular tower silhouette",
-          "digital signal glitch"
+          "telecommunication tower night",
+          "radio antenna silhouette",
+          "cellular mast dusk"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Your phone’s internal GPS is a separate one-way receiver that stays active and listens to space satellites."
+        "en": "Your GPS chip is a passive receiver. It doesn't need data to hear satellites orbiting twenty thousand kilometers above you."
       },
       "on_screen": {
         "en": "GPS CHIP NEVER SLEEPS"
       },
       "visual": {
-        "description": "Macro cinematic shot of a gold-plated microchip on a motherboard with glowing pulses of light.",
+        "description": "Cinematic timelapse of a starry night sky with stars rotating around the North Star.",
         "search_terms": [
-          "microchip macro shot",
-          "circuit board electronic",
-          "hardware processor detail"
+          "night sky timelapse",
+          "stars rotating galaxy",
+          "astronomy space motion"
         ],
         "prefer": "video"
       },
@@ -60,17 +60,17 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part you need to test immediately."
+        "en": "But here is the creepy part you need to test."
       },
       "on_screen": {
-        "en": "TEST THIS CREEPY TRUTH"
+        "en": "TEST THIS NOW"
       },
       "visual": {
-        "description": "A man in a dark hoodie walking quickly through a busy city street at night under neon lights.",
+        "description": "A man wearing a dark jacket walking quickly through a foggy urban alleyway at night.",
         "search_terms": [
-          "man walking street",
-          "feet walking pavement",
-          "fast motion city"
+          "man walking alley",
+          "mysterious person urban",
+          "shadowy figure motion"
         ],
         "prefer": "video"
       },
@@ -79,17 +79,17 @@
     },
     {
       "vo": {
-        "en": "Open an offline map while in airplane mode and watch your blue dot follow your every move."
+        "en": "Open an offline map right now. Your blue dot will follow you across the city even with zero bars."
       },
       "on_screen": {
-        "en": "BLUE DOT STILL MOVES"
+        "en": "BLUE DOT IS MOVING"
       },
       "visual": {
-        "description": "Close up of a digital map on a phone screen showing a blue location dot pulsing as it moves.",
+        "description": "A close-up shot of a car's GPS navigation screen showing a cursor moving through a digital city grid.",
         "search_terms": [
-          "digital map navigation",
-          "gps coordinates screen",
-          "satellite view earth"
+          "gps navigation map",
+          "digital map screen",
+          "car dashboard display"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Your phone silently caches these coordinates in local memory, uploading your entire path the moment you reconnect."
+        "en": "Your phone logs these coordinates locally and syncs your entire travel path the moment you reconnect to the internet."
       },
       "on_screen": {
-        "en": "LOCATION HISTORY SAVED"
+        "en": "YOUR PATH IS LOGGED"
       },
       "visual": {
-        "description": "Abstract visualization of binary data streaming vertically like a waterfall on a dark background.",
+        "description": "Abstract visualization of glowing green data lines and binary code streaming rapidly downward.",
         "search_terms": [
-          "data flow digital",
-          "binary code stream",
-          "uploading progress bar"
+          "digital data stream",
+          "binary code background",
+          "matrix style motion"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe to protect your digital privacy and comment YES if your dot moved, which is exactly why..."
+        "en": "Manually toggle Location Services to truly disappear. Subscribe for more privacy secrets and comment YES if your dot moved, which is exactly why..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man sitting at a desk with multiple monitors showing code and security encryption logs.",
+        "description": "A tight close-up of a man's eye reflecting the blue light of a computer monitor in a dark office.",
         "search_terms": [
-          "man using computer",
-          "keyboard typing hands",
-          "dark room monitor"
+          "human eye reflection",
+          "man face close-up",
+          "cyber security expert"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 38.2
+    "en": 41.8
   }
 }

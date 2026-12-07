@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "37.5s (must be under 60s; target 32-50s)",
+      "detail": "35.7s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "37.5s",
+      "detail": "35.7s",
       "send_to": null,
       "severity": "minor"
     },
@@ -54,7 +54,7 @@
       "check": "hook timing",
       "lang": "en",
       "ok": true,
-      "detail": "scene_01 spoken in 3.1s (target <= 4s)",
+      "detail": "scene_01 spoken in 3.0s (target <= 4s)",
       "send_to": null,
       "severity": "minor"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "96 words, 36 caption events",
+      "detail": "105 words, 38 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,17 +94,9 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "In scene_03, the narration correctly states GPS is a one-way receiver, but on_screen text states 'SATELLITES ARE ALWAYS LISTENING'. GPS satellites transmit broadcast signals and do not listen to phones. Change on_screen text to 'GPS RECEIVER NEVER SLEEPS' or 'SATELLITES ARE ALWAYS BROADCASTING'.",
+      "detail": "GPS technology is passive and does not track you; apps or the OS track you. More importantly, standard airplane mode on modern iOS and Android devices disables GPS by default. The claim that it 'stays active' universally is factually incorrect and misleading for a privacy tip. Change the script to reflect that location services must be manually toggled off even if airplane mode is on.",
       "send_to": "script",
       "severity": "blocker"
-    },
-    {
-      "check": "accuracy review",
-      "lang": "en",
-      "ok": false,
-      "detail": "In the description metadata, 'Satellites still track your every step in secret' is factually incorrect because satellites only broadcast time signals and do not track or receive signals from user phones. Change to 'Your GPS receiver still tracks your every step.'",
-      "send_to": "packaging",
-      "severity": "minor"
     },
     {
       "check": "people rule",
