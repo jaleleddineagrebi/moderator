@@ -1,0 +1,74 @@
+{
+  "niche": "Mind Hacks, AI Secrets, Bizarre Body Science & Hidden Power Dynamics",
+  "languages": [
+    "en"
+  ],
+  "ideas": [
+    {
+      "id": "menu-currency-symbol-trap",
+      "title": "Why Expensive Restaurants Remove Dollar Signs",
+      "angle": "Reveals the psychological trick where menus remove currency signs ($) and decimal zeros to sever emotional spending pain. Viewers are prompted to check their last dining receipt or favorite menu in the comments.",
+      "hook": {
+        "en": "Never order from menus missing this symbol."
+      },
+      "keywords": [
+        "restaurant psychology",
+        "menu engineering",
+        "consumer mind tricks",
+        "hidden money traps",
+        "spending hacks"
+      ],
+      "reason": "Consumer mind hacks and luxury behavioral economics generate immense viral retention on TikTok and YouTube Shorts. Research from Cornell University confirms diners spend significantly more when currency indicators are removed.",
+      "sources": [
+        "Cornell University Center for Hospitality Research (Sybil Yang, Sheryl Kimes)",
+        "Journal of Consumer Psychology: Numeral Formats and Spending Pain"
+      ],
+      "blueprint": "Hook calling out missing dollar signs -> Show high-end menu visual comparison ($32 vs 32) -> Explain Cornell research showing how removing '$' detaches emotional pain centers in the brain -> Call out how decimals make prices look longer -> Prompt viewer to comment if they've fallen for this.",
+      "inspired_by": ""
+    },
+    {
+      "id": "cart-size-doubling-trap",
+      "title": "Why Grocery Carts Doubled in Size",
+      "angle": "Exposes how retailers intentionally doubled standard shopping cart volume because an empty bottom triggers an instinctive scarcity reflex that makes you buy 40% more. Includes an actionable test for the viewer's next grocery run.",
+      "hook": {
+        "en": "Your shopping cart is deliberately oversized."
+      },
+      "keywords": [
+        "shopping cart psychology",
+        "supermarket traps",
+        "spending psychology",
+        "money secrets",
+        "retail mind tricks"
+      ],
+      "reason": "Everyday retail architecture tricks trigger strong outrage and high shareability. Studies by retail consultant Martin Lindstrom proved doubling cart size increases customer purchases by roughly 40%.",
+      "sources": [
+        "Martin Lindstrom: Brandwashed: Tricks Companies Use to Manipulate Our Minds",
+        "Association for Consumer Research: Visual Spatial Deficit and Shopping Basket Volume"
+      ],
+      "blueprint": "Instant hook on oversized carts -> Compare 1970s cart size vs modern carts -> Explain the visual emptiness reflex that causes anxiety until items fill the bottom -> Share the 40% overspending stat -> Challenge viewer to use hand baskets only on their next trip.",
+      "inspired_by": ""
+    },
+    {
+      "id": "dynamic-surge-pricing-trap",
+      "title": "The Grocery Digital Tag Surge Trap",
+      "angle": "Breaks down how major retailers are installing dynamic Electronic Shelf Labels (ESLs) that secretly alter prices based on store foot traffic and peak rush hours. Triggers viewer outrage and verification debates in the comments.",
+      "hook": {
+        "en": "Check the digital price tags right now."
+      },
+      "keywords": [
+        "electronic shelf labels",
+        "dynamic pricing grocery",
+        "retail surge pricing",
+        "consumer traps",
+        "hidden price increases"
+      ],
+      "reason": "Dynamic surge pricing in grocery stores (Electronic Shelf Labels) is an exploding controversy across US and European news cycles right now, creating unmatched engagement and debate velocity.",
+      "sources": [
+        "Federal Trade Commission (FTC) Inquiry on AI Dynamic Pricing & Surveillance Pricing (2024)",
+        "Harvard Business Review: The Risks and Rewards of Dynamic Retail Pricing"
+      ],
+      "blueprint": "Punchy hook pointing at tiny digital shelf tags -> Reveal they are updated remotely via central server, not manual paper -> Explain how surge pricing algorithms spike prices at 5 PM rush hour -> Give one quick hack to spot dynamic tag changes -> Ask viewers to confirm if their local store switched to digital.",
+      "inspired_by": ""
+    }
+  ]
+}
