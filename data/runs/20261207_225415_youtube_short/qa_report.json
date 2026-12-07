@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 1,
+  "revision_round": 2,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "35.7s (must be under 60s; target 32-50s)",
+      "detail": "40.6s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "35.7s",
+      "detail": "40.6s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.3 LUFS, peak -1.4 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.2 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -54,7 +54,7 @@
       "check": "hook timing",
       "lang": "en",
       "ok": true,
-      "detail": "scene_01 spoken in 3.0s (target <= 4s)",
+      "detail": "scene_01 spoken in 2.4s (target <= 4s)",
       "send_to": null,
       "severity": "minor"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "105 words, 38 caption events",
+      "detail": "115 words, 43 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,16 +94,16 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "GPS technology is passive and does not track you; apps or the OS track you. More importantly, standard airplane mode on modern iOS and Android devices disables GPS by default. The claim that it 'stays active' universally is factually incorrect and misleading for a privacy tip. Change the script to reflect that location services must be manually toggled off even if airplane mode is on.",
+      "detail": "The prompt 'comment YES if your dot moved, which is exactly why...' in scene_07 ends abruptly without completing the thought. Fix: Change to 'comment YES if your dot moved, because you need to...'",
       "send_to": "script",
-      "severity": "blocker"
+      "severity": "minor"
     },
     {
       "check": "people rule",
       "lang": null,
-      "ok": true,
-      "detail": "no women beyond face close-ups in 7 scenes and 1 thumbnail(s)",
-      "send_to": null,
+      "ok": false,
+      "detail": "scene_06: In all three frames, a woman is clearly visible in the second row, wearing a light-colored jacket over a dark top.. Replace with footage without women (a face-only close-up is the only exception).",
+      "send_to": "visuals",
       "severity": "blocker"
     }
   ]
