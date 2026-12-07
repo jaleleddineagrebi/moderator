@@ -1,532 +1,577 @@
 {
   "voice": "en-US-AvaMultilingualNeural",
-  "duration": 36.804059,
+  "duration": 35.028027,
   "scenes": [
     {
       "scene": "scene_01",
       "start": 0.0,
-      "end": 3.12,
+      "end": 3.048,
       "words": [
         {
           "start": 0.083,
-          "end": 0.512,
-          "text": "Airplane"
+          "end": 0.202,
+          "text": "You"
         },
         {
-          "start": 0.524,
-          "end": 0.809,
-          "text": "mode"
+          "start": 0.214,
+          "end": 0.333,
+          "text": "are"
         },
         {
-          "start": 0.821,
-          "end": 1.357,
-          "text": "secretly"
+          "start": 0.345,
+          "end": 0.583,
+          "text": "being"
         },
         {
-          "start": 1.357,
-          "end": 1.762,
-          "text": "tracks"
+          "start": 0.595,
+          "end": 0.976,
+          "text": "tracked"
+        },
+        {
+          "start": 0.988,
+          "end": 1.19,
+          "text": "right"
+        },
+        {
+          "start": 1.202,
+          "end": 1.5,
+          "text": "now"
+        },
+        {
+          "start": 1.524,
+          "end": 1.774,
+          "text": "even"
         },
         {
           "start": 1.774,
-          "end": 1.857,
-          "text": "your"
+          "end": 1.869,
+          "text": "in"
         },
         {
-          "start": 1.869,
-          "end": 2.19,
-          "text": "exact"
+          "start": 1.881,
+          "end": 2.298,
+          "text": "airplane"
         },
         {
-          "start": 2.19,
-          "end": 2.774,
-          "text": "location"
+          "start": 2.31,
+          "end": 2.702,
+          "text": "mode"
         }
       ]
     },
     {
       "scene": "scene_02",
-      "start": 3.21,
-      "end": 8.898,
+      "start": 3.138,
+      "end": 8.514,
       "words": [
         {
-          "start": 3.281,
-          "end": 3.389,
-          "text": "You"
+          "start": 3.269,
+          "end": 3.567,
+          "text": "Flipping"
         },
         {
-          "start": 3.4,
-          "end": 3.615,
-          "text": "think"
-        },
-        {
-          "start": 3.615,
-          "end": 3.912,
-          "text": "flipping"
-        },
-        {
-          "start": 3.924,
-          "end": 4.091,
+          "start": 3.578,
+          "end": 3.745,
           "text": "that"
         },
         {
-          "start": 4.103,
-          "end": 4.46,
+          "start": 3.745,
+          "end": 4.114,
           "text": "switch"
         },
         {
-          "start": 4.46,
-          "end": 4.722,
-          "text": "cuts"
-        },
-        {
-          "start": 4.734,
-          "end": 4.936,
-          "text": "all"
-        },
-        {
-          "start": 4.948,
-          "end": 5.424,
-          "text": "tracking"
-        },
-        {
-          "start": 5.579,
-          "end": 5.769,
-          "text": "but"
-        },
-        {
-          "start": 5.865,
-          "end": 5.96,
-          "text": "it"
-        },
-        {
-          "start": 6.02,
-          "end": 6.27,
-          "text": "only"
-        },
-        {
-          "start": 6.27,
-          "end": 6.555,
+          "start": 4.114,
+          "end": 4.412,
           "text": "kills"
         },
         {
-          "start": 6.567,
-          "end": 6.674,
+          "start": 4.424,
+          "end": 4.519,
           "text": "your"
         },
         {
-          "start": 6.686,
-          "end": 7.258,
+          "start": 4.531,
+          "end": 4.948,
           "text": "cellular"
         },
         {
-          "start": 7.27,
-          "end": 7.436,
+          "start": 4.959,
+          "end": 5.364,
+          "text": "data"
+        },
+        {
+          "start": 5.376,
+          "end": 5.543,
           "text": "and"
         },
         {
-          "start": 7.52,
-          "end": 7.924,
+          "start": 5.555,
+          "end": 6.126,
           "text": "Wi-Fi"
         },
         {
-          "start": 7.936,
-          "end": 8.543,
-          "text": "radios"
+          "start": 6.305,
+          "end": 6.495,
+          "text": "but"
+        },
+        {
+          "start": 6.614,
+          "end": 6.709,
+          "text": "it"
+        },
+        {
+          "start": 6.709,
+          "end": 6.936,
+          "text": "doesn't"
+        },
+        {
+          "start": 6.936,
+          "end": 7.233,
+          "text": "stop"
+        },
+        {
+          "start": 7.245,
+          "end": 7.293,
+          "text": "the"
+        },
+        {
+          "start": 7.305,
+          "end": 7.709,
+          "text": "hardware"
+        },
+        {
+          "start": 7.709,
+          "end": 8.174,
+          "text": "tracking"
         }
       ]
     },
     {
       "scene": "scene_03",
-      "start": 8.988,
-      "end": 15.564,
+      "start": 8.604,
+      "end": 14.844,
       "words": [
         {
-          "start": 9.059,
-          "end": 9.214,
+          "start": 8.687,
+          "end": 8.83,
           "text": "Your"
         },
         {
-          "start": 9.226,
-          "end": 9.607,
-          "text": "phone's"
+          "start": 8.842,
+          "end": 9.187,
+          "text": "phone’s"
         },
         {
-          "start": 9.619,
-          "end": 10.286,
+          "start": 9.199,
+          "end": 9.628,
+          "text": "internal"
+        },
+        {
+          "start": 9.64,
+          "end": 10.294,
           "text": "GPS"
         },
         {
-          "start": 10.381,
-          "end": 10.464,
+          "start": 10.39,
+          "end": 10.485,
           "text": "is"
         },
         {
-          "start": 10.476,
-          "end": 10.536,
+          "start": 10.497,
+          "end": 10.556,
           "text": "a"
         },
         {
-          "start": 10.548,
-          "end": 10.94,
+          "start": 10.568,
+          "end": 10.973,
           "text": "separate"
         },
         {
-          "start": 10.952,
-          "end": 11.286,
+          "start": 10.985,
+          "end": 11.318,
           "text": "one-way"
         },
         {
-          "start": 11.298,
-          "end": 11.809,
+          "start": 11.33,
+          "end": 11.806,
           "text": "receiver"
         },
         {
-          "start": 12.059,
-          "end": 12.571,
-          "text": "constantly"
+          "start": 11.818,
+          "end": 11.997,
+          "text": "that"
         },
         {
-          "start": 12.583,
-          "end": 13.036,
-          "text": "listening"
+          "start": 12.009,
+          "end": 12.33,
+          "text": "stays"
         },
         {
-          "start": 13.048,
-          "end": 13.202,
+          "start": 12.342,
+          "end": 12.794,
+          "text": "active"
+        },
+        {
+          "start": 12.854,
+          "end": 12.997,
+          "text": "and"
+        },
+        {
+          "start": 13.009,
+          "end": 13.39,
+          "text": "listens"
+        },
+        {
+          "start": 13.402,
+          "end": 13.473,
           "text": "to"
         },
         {
-          "start": 13.214,
-          "end": 13.559,
-          "text": "orbital"
-        },
-        {
-          "start": 13.571,
-          "end": 14.036,
-          "text": "satellite"
-        },
-        {
-          "start": 14.048,
-          "end": 14.452,
-          "text": "signals"
-        },
-        {
-          "start": 14.452,
-          "end": 14.619,
-          "text": "from"
-        },
-        {
-          "start": 14.631,
-          "end": 15.214,
+          "start": 13.485,
+          "end": 13.83,
           "text": "space"
+        },
+        {
+          "start": 13.842,
+          "end": 14.509,
+          "text": "satellites"
         }
       ]
     },
     {
       "scene": "scene_04",
-      "start": 15.654,
-      "end": 18.774,
+      "start": 14.934,
+      "end": 17.934,
       "words": [
         {
-          "start": 15.737,
-          "end": 16.059,
-          "text": "Wait"
+          "start": 15.017,
+          "end": 15.196,
+          "text": "But"
         },
         {
-          "start": 16.071,
-          "end": 16.285,
-          "text": "until"
+          "start": 15.208,
+          "end": 15.458,
+          "text": "here"
         },
         {
-          "start": 16.285,
-          "end": 16.416,
-          "text": "you"
+          "start": 15.47,
+          "end": 15.589,
+          "text": "is"
         },
         {
-          "start": 16.416,
-          "end": 16.916,
-          "text": "test"
+          "start": 15.601,
+          "end": 15.684,
+          "text": "the"
         },
         {
-          "start": 16.928,
-          "end": 17.118,
-          "text": "this"
-        },
-        {
-          "start": 17.13,
-          "end": 17.559,
+          "start": 15.696,
+          "end": 16.113,
           "text": "creepy"
         },
         {
-          "start": 17.571,
-          "end": 17.844,
-          "text": "truth"
+          "start": 16.124,
+          "end": 16.351,
+          "text": "part"
         },
         {
-          "start": 17.856,
-          "end": 18.416,
-          "text": "yourself"
+          "start": 16.363,
+          "end": 16.446,
+          "text": "you"
+        },
+        {
+          "start": 16.458,
+          "end": 16.601,
+          "text": "need"
+        },
+        {
+          "start": 16.613,
+          "end": 16.66,
+          "text": "to"
+        },
+        {
+          "start": 16.672,
+          "end": 17.005,
+          "text": "test"
+        },
+        {
+          "start": 17.017,
+          "end": 17.577,
+          "text": "immediately"
         }
       ]
     },
     {
       "scene": "scene_05",
-      "start": 18.864,
-      "end": 25.008,
+      "start": 18.024,
+      "end": 23.04,
       "words": [
         {
-          "start": 18.959,
-          "end": 19.328,
-          "text": "Switch"
+          "start": 18.119,
+          "end": 18.357,
+          "text": "Open"
         },
         {
-          "start": 19.34,
-          "end": 19.435,
-          "text": "to"
+          "start": 18.357,
+          "end": 18.488,
+          "text": "an"
         },
         {
-          "start": 19.447,
-          "end": 19.852,
-          "text": "airplane"
-        },
-        {
-          "start": 19.864,
-          "end": 20.185,
-          "text": "mode"
-        },
-        {
-          "start": 20.614,
-          "end": 20.876,
-          "text": "open"
-        },
-        {
-          "start": 20.888,
-          "end": 21.316,
+          "start": 18.5,
+          "end": 18.941,
           "text": "offline"
         },
         {
-          "start": 21.316,
-          "end": 21.709,
-          "text": "maps"
+          "start": 18.941,
+          "end": 19.238,
+          "text": "map"
         },
         {
-          "start": 21.971,
-          "end": 22.15,
+          "start": 19.298,
+          "end": 19.524,
+          "text": "while"
+        },
+        {
+          "start": 19.536,
+          "end": 19.667,
+          "text": "in"
+        },
+        {
+          "start": 19.679,
+          "end": 20.06,
+          "text": "airplane"
+        },
+        {
+          "start": 20.072,
+          "end": 20.429,
+          "text": "mode"
+        },
+        {
+          "start": 20.5,
+          "end": 20.643,
           "text": "and"
         },
         {
-          "start": 22.185,
-          "end": 22.507,
+          "start": 20.655,
+          "end": 20.881,
           "text": "watch"
         },
         {
-          "start": 22.519,
-          "end": 22.697,
-          "text": "that"
+          "start": 20.893,
+          "end": 21.0,
+          "text": "your"
         },
         {
-          "start": 22.709,
-          "end": 23.043,
+          "start": 21.012,
+          "end": 21.322,
           "text": "blue"
         },
         {
-          "start": 23.043,
-          "end": 23.138,
+          "start": 21.334,
+          "end": 21.453,
           "text": "dot"
         },
         {
-          "start": 23.15,
-          "end": 23.519,
+          "start": 21.464,
+          "end": 21.762,
           "text": "follow"
         },
         {
-          "start": 23.614,
-          "end": 23.935,
+          "start": 21.762,
+          "end": 21.953,
+          "text": "your"
+        },
+        {
+          "start": 22.06,
+          "end": 22.286,
           "text": "every"
         },
         {
-          "start": 23.947,
-          "end": 24.257,
-          "text": "single"
-        },
-        {
-          "start": 24.269,
-          "end": 24.662,
-          "text": "step"
+          "start": 22.298,
+          "end": 22.703,
+          "text": "move"
         }
       ]
     },
     {
       "scene": "scene_06",
-      "start": 25.098,
-      "end": 31.242,
+      "start": 23.13,
+      "end": 29.538,
       "words": [
         {
-          "start": 25.193,
-          "end": 25.527,
-          "text": "Apps"
+          "start": 23.213,
+          "end": 23.368,
+          "text": "Your"
         },
         {
-          "start": 25.527,
-          "end": 26.038,
-          "text": "quietly"
+          "start": 23.38,
+          "end": 23.761,
+          "text": "phone"
         },
         {
-          "start": 26.05,
-          "end": 26.3,
-          "text": "log"
+          "start": 23.773,
+          "end": 24.273,
+          "text": "silently"
         },
         {
-          "start": 26.3,
-          "end": 26.419,
-          "text": "your"
+          "start": 24.285,
+          "end": 24.761,
+          "text": "caches"
         },
         {
-          "start": 26.431,
-          "end": 26.967,
+          "start": 24.773,
+          "end": 24.963,
+          "text": "these"
+        },
+        {
+          "start": 24.975,
+          "end": 25.535,
           "text": "coordinates"
         },
         {
-          "start": 26.979,
-          "end": 27.134,
+          "start": 25.547,
+          "end": 25.713,
           "text": "in"
         },
         {
-          "start": 27.134,
-          "end": 27.396,
+          "start": 25.713,
+          "end": 25.975,
           "text": "local"
         },
         {
-          "start": 27.408,
-          "end": 27.812,
+          "start": 25.987,
+          "end": 26.368,
           "text": "memory"
         },
         {
-          "start": 28.241,
-          "end": 28.622,
+          "start": 26.785,
+          "end": 27.178,
           "text": "uploading"
         },
         {
-          "start": 28.634,
-          "end": 28.741,
+          "start": 27.178,
+          "end": 27.309,
           "text": "your"
         },
         {
-          "start": 28.741,
-          "end": 29.146,
-          "text": "movement"
+          "start": 27.32,
+          "end": 27.761,
+          "text": "entire"
         },
         {
-          "start": 29.312,
-          "end": 29.693,
-          "text": "history"
+          "start": 27.773,
+          "end": 28.047,
+          "text": "path"
         },
         {
-          "start": 29.705,
-          "end": 29.788,
+          "start": 28.059,
+          "end": 28.13,
           "text": "the"
         },
         {
-          "start": 29.8,
-          "end": 30.169,
+          "start": 28.142,
+          "end": 28.475,
           "text": "moment"
         },
         {
-          "start": 30.181,
-          "end": 30.3,
+          "start": 28.475,
+          "end": 28.582,
           "text": "you"
         },
         {
-          "start": 30.312,
-          "end": 30.896,
+          "start": 28.594,
+          "end": 29.19,
           "text": "reconnect"
         }
       ]
     },
     {
       "scene": "scene_07",
-      "start": 31.332,
-      "end": 36.804,
+      "start": 29.628,
+      "end": 35.028,
       "words": [
         {
-          "start": 31.403,
-          "end": 31.903,
+          "start": 29.688,
+          "end": 30.247,
           "text": "Subscribe"
         },
         {
-          "start": 31.915,
-          "end": 32.046,
-          "text": "for"
+          "start": 30.247,
+          "end": 30.33,
+          "text": "to"
         },
         {
-          "start": 32.046,
-          "end": 32.487,
-          "text": "tomorrow's"
+          "start": 30.342,
+          "end": 30.676,
+          "text": "protect"
         },
         {
-          "start": 32.499,
-          "end": 32.772,
-          "text": "digital"
-        },
-        {
-          "start": 32.784,
-          "end": 33.201,
-          "text": "privacy"
-        },
-        {
-          "start": 33.201,
-          "end": 33.57,
-          "text": "hacks"
-        },
-        {
-          "start": 33.582,
-          "end": 33.903,
-          "text": "and"
-        },
-        {
-          "start": 33.915,
-          "end": 34.368,
-          "text": "comment"
-        },
-        {
-          "start": 34.594,
-          "end": 34.689,
-          "text": "if"
-        },
-        {
-          "start": 34.701,
-          "end": 34.784,
+          "start": 30.676,
+          "end": 30.759,
           "text": "your"
         },
         {
-          "start": 34.796,
-          "end": 34.88,
+          "start": 30.771,
+          "end": 31.045,
+          "text": "digital"
+        },
+        {
+          "start": 31.057,
+          "end": 31.664,
+          "text": "privacy"
+        },
+        {
+          "start": 31.723,
+          "end": 31.914,
+          "text": "and"
+        },
+        {
+          "start": 31.926,
+          "end": 32.366,
+          "text": "comment"
+        },
+        {
+          "start": 32.366,
+          "end": 32.664,
+          "text": "YES"
+        },
+        {
+          "start": 32.795,
+          "end": 32.878,
+          "text": "if"
+        },
+        {
+          "start": 32.89,
+          "end": 32.973,
+          "text": "your"
+        },
+        {
+          "start": 32.985,
+          "end": 33.092,
           "text": "dot"
         },
         {
-          "start": 34.892,
-          "end": 35.272,
+          "start": 33.104,
+          "end": 33.509,
           "text": "moved"
         },
         {
-          "start": 35.32,
-          "end": 35.499,
+          "start": 33.533,
+          "end": 33.711,
           "text": "which"
         },
         {
-          "start": 35.511,
-          "end": 35.606,
+          "start": 33.723,
+          "end": 33.819,
           "text": "is"
         },
         {
-          "start": 35.618,
-          "end": 36.07,
+          "start": 33.83,
+          "end": 34.295,
           "text": "exactly"
         },
         {
-          "start": 36.082,
-          "end": 36.451,
+          "start": 34.307,
+          "end": 34.664,
           "text": "why"
         }
       ]
