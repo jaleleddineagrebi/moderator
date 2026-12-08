@@ -69,12 +69,12 @@
   "ended_at": null,
   "revision_rounds": 2,
   "cost": {
-    "total_usd": 0.041724,
+    "total_usd": 0.042204,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.004055,
       "scriptwriter": 0.031079,
-      "packaging": 0.000936,
+      "packaging": 0.001416,
       "qa_reviewer": 0.005653
     }
   },
@@ -913,10 +913,10 @@
         "visuals"
       ],
       "checkpoint": null,
-      "status": "running",
-      "progress": 0,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-08T11:03:15+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-08T11:03:39+00:00",
       "attempt": 3,
       "retries": 0,
       "max_retries": 2,
@@ -1063,11 +1063,31 @@
           "ts": "2026-12-08T11:03:16+00:00",
           "level": "warning",
           "msg": "'gemini-3.5-flash-lite' returned 503; retrying once in 2s"
+        },
+        {
+          "ts": "2026-12-08T11:03:38+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.5-flash-lite) answered in 23.2s (tokens in 521, out 233, thinking 0)"
+        },
+        {
+          "ts": "2026-12-08T11:03:38+00:00",
+          "level": "info",
+          "msg": "Generating 9:16 image with Nano Banana (gemini-nano-banana-2.1)"
+        },
+        {
+          "ts": "2026-12-08T11:03:38+00:00",
+          "level": "warning",
+          "msg": "Nano Banana thumbnail background failed (Gemini API 429: daily quota used up (or model not enabled) for gemini-nano-banana-2.1, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-2.5-flash-image); using scene_01 frame instead"
+        },
+        {
+          "ts": "2026-12-08T11:03:39+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.000936
+      "cost_usd": 0.001416
     },
     "edit": {
       "title": "Edit the final videos",
@@ -1346,7 +1366,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-08T11:03:28+00:00",
+    "exported_at": "2026-12-08T11:03:46+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/48044907120"
   }
