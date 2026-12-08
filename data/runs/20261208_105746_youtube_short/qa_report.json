@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 1,
+  "revision_round": 2,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "37.9s (must be under 60s; target 32-50s)",
+      "detail": "40.7s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "37.9s",
+      "detail": "40.7s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.1 LUFS, peak -1.2 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.2 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "111 words, 41 caption events",
+      "detail": "116 words, 44 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,24 +94,16 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "The script ends mid-sentence in scene 07. Complete the sentence by changing it to 'It is wild how your body works.'",
+      "detail": "The script ends mid-sentence in scene_07. Change narration to 'Subscribe for more brain hacks and comment YES if you are stuck!' and remove 'It is wild how' from the end.",
       "send_to": "script",
       "severity": "blocker"
     },
     {
       "check": "people rule",
       "lang": null,
-      "ok": false,
-      "detail": "scene_02: A woman's hair, shoulders, and arms are visible as she sits behind a desk.. Replace with footage without women (a face-only close-up is the only exception).",
-      "send_to": "visuals",
-      "severity": "blocker"
-    },
-    {
-      "check": "people rule",
-      "lang": null,
-      "ok": false,
-      "detail": "scene_05: The silhouettes of people walking include several clear silhouettes of women.. Replace with footage without women (a face-only close-up is the only exception).",
-      "send_to": "visuals",
+      "ok": true,
+      "detail": "no women beyond face close-ups in 7 scenes and 1 thumbnail(s)",
+      "send_to": null,
       "severity": "blocker"
     }
   ]
