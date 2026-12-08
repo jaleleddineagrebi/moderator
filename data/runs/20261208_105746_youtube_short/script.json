@@ -9,11 +9,11 @@
         "en": "BRAIN LOCK ACTIVATED"
       },
       "visual": {
-        "description": "Macro close-up of a man's hand pointing intensely at the lens with a dark, moody background.",
+        "description": "Macro close-up of a man's hand pointing directly at the camera with a dark, cinematic background.",
         "search_terms": [
           "man hand pointing",
           "close up finger",
-          "macro hand motion"
+          "male hand gesture"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Put your hand flat on a table. Tuck your middle finger under until your knuckle touches the surface."
+        "en": "Press your hand flat on a table. Now, tuck your middle finger under until your knuckle touches the surface."
       },
       "on_screen": {
-        "en": "FOLLOW MY STEPS"
+        "en": "TUCK THE MIDDLE"
       },
       "visual": {
-        "description": "A man's hand being placed firmly on a rustic wooden tabletop, demonstrating the finger tuck.",
+        "description": "A man's hand being placed firmly on a dark wooden desk, demonstrating the middle finger tucking inward.",
         "search_terms": [
           "hand flat table",
-          "wooden desk surface",
-          "man hand tutorial"
+          "fingers pressing surface",
+          "man hand anatomy"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Try to lift your thumb. Easy, right? Now lift your index and pinky. They move perfectly. No issues."
+        "en": "Try lifting your thumb, index, and pinky. Easy, right? They move perfectly because they have independent controls."
       },
       "on_screen": {
-        "en": "TEST THE OTHERS"
+        "en": "TEST YOUR DEXTERITY"
       },
       "visual": {
-        "description": "Close-up of the hand on the table as the thumb and other fingers tap and lift smoothly.",
+        "description": "Close-up of the hand on the table with the other fingers lifting and tapping smoothly while the middle remains tucked.",
         "search_terms": [
           "man tapping fingers",
           "hand motion study",
-          "finger dexterity"
+          "finger dexterity test"
         ],
         "prefer": "video"
       },
@@ -60,17 +60,17 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part. You are about to lose total control of your body."
+        "en": "But here is the creepy part. You are about to lose total control over your own hand."
       },
       "on_screen": {
         "en": "TOTAL BRAIN GLITCH"
       },
       "visual": {
-        "description": "Abstract digital glitch effect with high-contrast yellow and black colors flickering rapidly.",
+        "description": "Abstract cyber glitch effect with bright yellow and black digital noise flickering rapidly.",
         "search_terms": [
-          "cyber glitch effect",
-          "digital noise background",
-          "static interference"
+          "digital glitch noise",
+          "cyber texture loop",
+          "abstract signal interference"
         ],
         "prefer": "video"
       },
@@ -79,17 +79,17 @@
     },
     {
       "vo": {
-        "en": "Try to lift your ring finger. It’s impossible. No matter how hard you strain, that finger is paralyzed."
+        "en": "Now, try to lift your ring finger. It’s impossible. No matter how hard you strain, that finger is paralyzed."
       },
       "on_screen": {
         "en": "FINGER IS FROZEN"
       },
       "visual": {
-        "description": "Macro shot of a man's hand straining, the tendons visible as the ring finger refuses to lift.",
+        "description": "Macro shot of a man's hand on a table, tendons visibly straining as the ring finger fails to move.",
         "search_terms": [
           "strained hand muscle",
-          "anatomy male hand",
-          "hand tension"
+          "human hand tension",
+          "finger struggle movement"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "This glitch happens because those tendons are linked by a single system. By pinning one, you lock the other."
+        "en": "This happens because your ring finger tendons are connected by the same tendon system as the others. Pinning one locks them all."
       },
       "on_screen": {
-        "en": "TENDON SYSTEM LINKED"
+        "en": "CONNECTED SYSTEM"
       },
       "visual": {
-        "description": "Detailed shot of interlocking metal gears and mechanical wiring working in unison.",
+        "description": "High-tech 3D animation of interlocking golden gears and mechanical wires moving in perfect synchronization.",
         "search_terms": [
           "interlocking metal gears",
           "complex machine wiring",
-          "mechanical synchronization"
+          "mechanical synchronization loop"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for the next body hack and comment WORKED if you failed. It is wild how"
+        "en": "Subscribe for more brain hacks and comment YES if you are stuck! It is wild how"
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man pointing up towards a subscription overlay while nodding confidently to the viewer.",
+        "description": "A man using his thumb to scroll and click on a smartphone screen against a blurred office background.",
         "search_terms": [
-          "man clicking button",
+          "man using smartphone",
           "phone screen interaction",
-          "pointing man face"
+          "scrolling mobile app"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 40.4
+    "en": 42.2
   }
 }
