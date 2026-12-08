@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "36.6s (must be under 60s; target 32-50s)",
+      "detail": "37.9s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "36.6s",
+      "detail": "37.9s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.2 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.1 LUFS, peak -1.2 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "103 words, 38 caption events",
+      "detail": "111 words, 41 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,24 +94,24 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "The explanation in scene 06 is inaccurate. The middle finger and ring finger do not share a single tendon. They have independent extensor tendons (extensor digitorum communis), but the ring finger is restricted because its extensor tendons are linked to the adjacent fingers by the connexus intertendineus (fibrous bands). Change 'share a single tendon' to 'are connected by the same tendon system'.",
+      "detail": "The script ends mid-sentence in scene 07. Complete the sentence by changing it to 'It is wild how your body works.'",
       "send_to": "script",
       "severity": "blocker"
     },
     {
-      "check": "grammar review",
-      "lang": "en",
+      "check": "people rule",
+      "lang": null,
       "ok": false,
-      "detail": "In scene 07, the narration ends abruptly mid-sentence after 'It's crazy how'. It should be completed or cut after 'failed' to be a clean sentence. Fix: Remove 'It's crazy how' from the end of the script.",
-      "send_to": "script",
-      "severity": "minor"
+      "detail": "scene_02: A woman's hair, shoulders, and arms are visible as she sits behind a desk.. Replace with footage without women (a face-only close-up is the only exception).",
+      "send_to": "visuals",
+      "severity": "blocker"
     },
     {
       "check": "people rule",
       "lang": null,
-      "ok": true,
-      "detail": "no women beyond face close-ups in 7 scenes and 1 thumbnail(s)",
-      "send_to": null,
+      "ok": false,
+      "detail": "scene_05: The silhouettes of people walking include several clear silhouettes of women.. Replace with footage without women (a face-only close-up is the only exception).",
+      "send_to": "visuals",
       "severity": "blocker"
     }
   ]
