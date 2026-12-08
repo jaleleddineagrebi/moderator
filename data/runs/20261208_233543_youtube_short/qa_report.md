@@ -1,4 +1,4 @@
-# QA report: CHANGES NEEDED
+# QA report: PASSED
 
 - ✅ **length** [en]: 33.8s (must be under 60s; target 32-50s)
 - ✅ **target length** [en]: 33.8s
@@ -12,4 +12,4 @@
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
 - ⚠️ **grammar review** [en]: Scene 7 ends with an awkward, run-on looping setup ('...which is why you must...'). To make the loop smoother and more grammatically natural leading into Scene 1 ('Stop grabbing the shopping cart immediately.'), change scene 7 VO to: 'Subscribe for smarter mind hacks, tell us which you choose, and remember to...'
-- ❌ **people rule**: scene_01: A woman with blonde hair tied back wearing a dark coat/jacket is visible in the background crowd in the upper left of the frame.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ✅ **people rule**: no women beyond face close-ups in 7 scenes and 1 thumbnail(s)
