@@ -1,0 +1,145 @@
+{
+  "title": "The Frozen Pinky Glitch",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Your brain just locked this finger."
+      },
+      "on_screen": {
+        "en": "BRAIN LOCK ACTIVATED"
+      },
+      "visual": {
+        "description": "Macro close-up of a man's hand pointing directly at the camera with high intensity.",
+        "search_terms": [
+          "macro man finger",
+          "pointing finger close-up",
+          "hand pointing camera"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Place your hand flat on a table. Tuck your middle finger underneath until your knuckle touches the wood."
+      },
+      "on_screen": {
+        "en": "FOLLOW THESE STEPS"
+      },
+      "visual": {
+        "description": "A man's hand being placed firmly onto a rustic wooden tabletop.",
+        "search_terms": [
+          "hand flat table",
+          "knuckle touching surface",
+          "man hand desk"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Now try to lift your thumb. Easy. Your index and pinky move perfectly. No problem at all."
+      },
+      "on_screen": {
+        "en": "TEST THE OTHERS"
+      },
+      "visual": {
+        "description": "A close-up of different fingers tapping and lifting easily while the middle finger remains tucked.",
+        "search_terms": [
+          "finger tapping rhythm",
+          "lifting thumb close-up",
+          "hand movement macro"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But here is the creepy part. You're about to lose control of your body."
+      },
+      "on_screen": {
+        "en": "IT GETS CREEPIER"
+      },
+      "visual": {
+        "description": "Abstract digital glitch overlaying a man looking intensely into the lens in a dark room.",
+        "search_terms": [
+          "digital error glitch",
+          "man face shocked",
+          "static noise effect"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Try to lift your ring finger. It won't move. No matter how hard you struggle, it’s paralyzed."
+      },
+      "on_screen": {
+        "en": "FINGER IS PARALYZED"
+      },
+      "visual": {
+        "description": "Extreme close-up of a hand straining, muscles tensing as one finger refuses to lift.",
+        "search_terms": [
+          "muscle strain close-up",
+          "tensed male hand",
+          "strained hand anatomy"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "This glitch exists because those two fingers share a single tendon. By pinning one, you lock both."
+      },
+      "on_screen": {
+        "en": "HARDWARE LIMITATION"
+      },
+      "visual": {
+        "description": "Detailed mechanical gears and clockwork rotating to represent biological machinery.",
+        "search_terms": [
+          "interlocking gears machine",
+          "clockwork mechanism rotating",
+          "complex machine parts"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's brain test and comment GLITCH if you failed. It's crazy how"
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A man nodding and pointing to an on-screen prompt while smiling.",
+        "search_terms": [
+          "man nodding camera",
+          "finger clicking button",
+          "person pointing up"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "frozen-pinky-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 37.5
+  }
+}
