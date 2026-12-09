@@ -9,30 +9,30 @@
         "en": "READING YOUR MIND"
       },
       "visual": {
-        "description": "A man looking directly into the camera with an intense, focused expression and a dark background.",
+        "description": "Close-up of a man staring intensely and confidently directly into the camera lens.",
         "search_terms": [
-          "man staring intently",
-          "male face focus",
-          "serious man looking"
+          "man staring intensely",
+          "serious male face",
+          "determined man gaze"
         ],
         "prefer": "video"
       },
-      "chapter": "The Mental Test",
+      "chapter": "The Mental Calculation",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "Quickly, think of any number between one and ten. Now multiply it by two."
+        "en": "Quickly, think of any number between one and ten. Now multiply that number by two."
       },
       "on_screen": {
         "en": "PICK A NUMBER"
       },
       "visual": {
-        "description": "Close-up of a man's hands gesturing rapidly as if illustrating calculations.",
+        "description": "Close-up of a man's hands moving quickly in the air as if manipulating invisible numbers.",
         "search_terms": [
-          "hands explaining gestures",
-          "finger counting close-up",
-          "gesturing hands motion"
+          "man hands gesturing",
+          "counting fingers movement",
+          "hand motion closeup"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Add eight to that result. Divide the new total by two. Now subtract your original number."
+        "en": "Add eight to that total. Divide the result by two. Now subtract your original number."
       },
       "on_screen": {
         "en": "DO THE MATH"
       },
       "visual": {
-        "description": "Abstract fast-moving mathematical symbols and equations floating in a digital space.",
+        "description": "Fast-paced digital animation of mathematical symbols and glowing numbers floating through a dark space.",
         "search_terms": [
-          "math symbols flying",
-          "digital calculation background",
-          "abstract numbers moving"
+          "mathematical symbols animation",
+          "floating digital numbers",
+          "abstract data motion"
         ],
         "prefer": "video"
       },
@@ -60,36 +60,36 @@
     },
     {
       "vo": {
-        "en": "Stop. Here is the creepy part. You are currently thinking of the number four."
+        "en": "Wait, here is the creepy part. Your current total is exactly four. Keep focusing."
       },
       "on_screen": {
         "en": "YOU HAVE FOUR"
       },
       "visual": {
-        "description": "Extreme close-up of a man's eyes widening in a dark room, lit by a single light source.",
+        "description": "Extreme close-up of a man's eyes widening in shock and realization in a dimly lit room.",
         "search_terms": [
           "man eyes widening",
           "shocked male expression",
-          "surprised face zoom"
+          "reaction face zoom"
         ],
         "prefer": "video"
       },
-      "chapter": "The Reveal",
+      "chapter": "The Creepy Reveal",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "Keep that four in your head. Now, instantly, name a color and a flower."
+        "en": "Your brain is slightly fatigued now. Instantly, name a color and a flower."
       },
       "on_screen": {
         "en": "NAME THEM NOW"
       },
       "visual": {
-        "description": "A fast-paced kaleidoscopic tunnel of colors and light streaks moving toward the camera.",
+        "description": "A high-speed kaleidoscope of flashing colors and geometric light patterns moving toward the viewer.",
         "search_terms": [
           "abstract color tunnel",
           "fast light streaks",
-          "psychedelic motion blur"
+          "kaleidoscope motion blur"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Your brain just glitched. You chose a red rose. Tell me how I knew."
+        "en": "You just glitched and chose a red rose. Tell me how I knew."
       },
       "on_screen": {
         "en": "RED ROSE GLITCH"
       },
       "visual": {
-        "description": "A vibrant red rose blooming in fast-motion against a dark, moody background.",
+        "description": "A high-quality timelapse of a deep red rose blooming against a black background.",
         "search_terms": [
           "red rose blooming",
           "flower opening timelapse",
-          "dark red flower"
+          "dark red rose"
         ],
         "prefer": "video"
       },
@@ -123,11 +123,11 @@
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A close-up of a man's finger pressing a notification bell icon on a smartphone screen.",
+        "description": "Close-up shot of a hand holding a smartphone and tapping on a notification bell icon.",
         "search_terms": [
-          "pressing bell button",
-          "clicking subscribe icon",
-          "notification bell animation"
+          "pressing bell icon",
+          "clicking phone screen",
+          "smartphone interaction hand"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 34.5
+    "en": 33.8
   }
 }
