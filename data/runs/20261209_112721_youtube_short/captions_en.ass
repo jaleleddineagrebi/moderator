@@ -13,46 +13,44 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 1,0:00:00.05,0:00:01.91,Headline,,0,0,0,,{\fad(150,150)}READING YOUR MIND
-Dialogue: 1,0:00:02.01,0:00:06.95,Headline,,0,0,0,,{\fad(150,150)}PICK A NUMBER
-Dialogue: 1,0:00:07.05,0:00:12.80,Headline,,0,0,0,,{\fad(150,150)}DO THE MATH
-Dialogue: 1,0:00:12.90,0:00:17.90,Headline,,0,0,0,,{\fad(150,150)}YOU HAVE FOUR
-Dialogue: 1,0:00:18.00,0:00:22.29,Headline,,0,0,0,,{\fad(150,150)}NAME THEM NOW
-Dialogue: 1,0:00:22.39,0:00:26.75,Headline,,0,0,0,,{\fad(150,150)}RED ROSE GLITCH
-Dialogue: 1,0:00:26.85,0:00:32.85,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 1,0:00:02.01,0:00:07.26,Headline,,0,0,0,,{\fad(150,150)}PICK A NUMBER
+Dialogue: 1,0:00:07.36,0:00:12.84,Headline,,0,0,0,,{\fad(150,150)}DO THE MATH
+Dialogue: 1,0:00:12.94,0:00:18.45,Headline,,0,0,0,,{\fad(150,150)}YOU HAVE FOUR
+Dialogue: 1,0:00:18.55,0:00:23.22,Headline,,0,0,0,,{\fad(150,150)}NAME THEM NOW
+Dialogue: 1,0:00:23.32,0:00:26.99,Headline,,0,0,0,,{\fad(150,150)}RED ROSE GLITCH
+Dialogue: 1,0:00:27.09,0:00:33.09,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
 Dialogue: 0,0:00:00.09,0:00:00.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I bet I
 Dialogue: 0,0:00:00.47,0:00:00.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}can {\c&H0000E5FF&}read{\c&H00FFFFFF&} your
 Dialogue: 0,0:00:00.97,0:00:01.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mind
-Dialogue: 0,0:00:02.06,0:00:03.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Quickly{\c&H00FFFFFF&} think of
-Dialogue: 0,0:00:03.08,0:00:04.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}any number {\c&H0000E5FF&}between{\c&H00FFFFFF&}
-Dialogue: 0,0:00:04.01,0:00:04.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}one and ten
-Dialogue: 0,0:00:05.13,0:00:05.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}multiply{\c&H00FFFFFF&} it
-Dialogue: 0,0:00:05.98,0:00:06.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}by two
-Dialogue: 0,0:00:07.08,0:00:07.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Add {\c&H0000E5FF&}eight{\c&H00FFFFFF&} to
-Dialogue: 0,0:00:07.60,0:00:08.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}that {\c&H0000E5FF&}result{\c&H00FFFFFF&}
-Dialogue: 0,0:00:08.77,0:00:09.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Divide{\c&H00FFFFFF&} the new
-Dialogue: 0,0:00:09.36,0:00:10.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}total{\c&H00FFFFFF&} by two
-Dialogue: 0,0:00:10.62,0:00:11.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}subtract{\c&H00FFFFFF&} your
-Dialogue: 0,0:00:11.50,0:00:12.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}original{\c&H00FFFFFF&} number
-Dialogue: 0,0:00:12.93,0:00:13.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stop
-Dialogue: 0,0:00:13.90,0:00:14.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Here{\c&H00FFFFFF&} is the
-Dialogue: 0,0:00:14.28,0:00:15.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:15.45,0:00:16.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You are {\c&H0000E5FF&}currently{\c&H00FFFFFF&}
-Dialogue: 0,0:00:16.11,0:00:16.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}thinking{\c&H00FFFFFF&} of the
-Dialogue: 0,0:00:16.76,0:00:17.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}number{\c&H00FFFFFF&} four
-Dialogue: 0,0:00:18.03,0:00:18.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Keep{\c&H00FFFFFF&} that four
-Dialogue: 0,0:00:18.66,0:00:19.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in your {\c&H0000E5FF&}head{\c&H00FFFFFF&}
-Dialogue: 0,0:00:19.66,0:00:20.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}instantly{\c&H00FFFFFF&} name
-Dialogue: 0,0:00:20.76,0:00:21.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}color{\c&H00FFFFFF&} and
-Dialogue: 0,0:00:21.31,0:00:21.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}flower{\c&H00FFFFFF&}
-Dialogue: 0,0:00:22.42,0:00:23.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} just
-Dialogue: 0,0:00:23.06,0:00:23.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}glitched
-Dialogue: 0,0:00:23.91,0:00:24.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}chose{\c&H00FFFFFF&} a
-Dialogue: 0,0:00:24.34,0:00:25.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}red {\c&H0000E5FF&}rose{\c&H00FFFFFF&}
-Dialogue: 0,0:00:25.41,0:00:25.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Tell{\c&H00FFFFFF&} me how
-Dialogue: 0,0:00:25.90,0:00:26.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I {\c&H0000E5FF&}knew{\c&H00FFFFFF&}
-Dialogue: 0,0:00:26.88,0:00:28.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
-Dialogue: 0,0:00:28.05,0:00:29.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
-Dialogue: 0,0:00:29.04,0:00:29.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} GOT ME
-Dialogue: 0,0:00:29.72,0:00:30.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if this {\c&H0000E5FF&}worked{\c&H00FFFFFF&}
-Dialogue: 0,0:00:30.66,0:00:31.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
-Dialogue: 0,0:00:31.45,0:00:31.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why
+Dialogue: 0,0:00:02.06,0:00:02.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Quickly{\c&H00FFFFFF&} think of
+Dialogue: 0,0:00:02.93,0:00:03.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}any number {\c&H0000E5FF&}between{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.88,0:00:04.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}one and ten
+Dialogue: 0,0:00:05.04,0:00:06.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}multiply{\c&H00FFFFFF&} that
+Dialogue: 0,0:00:06.01,0:00:06.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}number{\c&H00FFFFFF&} by two
+Dialogue: 0,0:00:07.39,0:00:07.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Add {\c&H0000E5FF&}eight{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:07.92,0:00:08.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}that {\c&H0000E5FF&}total{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.96,0:00:09.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Divide{\c&H00FFFFFF&} the result
+Dialogue: 0,0:00:09.76,0:00:10.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}by two
+Dialogue: 0,0:00:10.70,0:00:11.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}subtract{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:11.56,0:00:12.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}original{\c&H00FFFFFF&} number
+Dialogue: 0,0:00:12.97,0:00:13.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Wait{\c&H00FFFFFF&} here is
+Dialogue: 0,0:00:13.58,0:00:14.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:14.84,0:00:15.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}current{\c&H00FFFFFF&} total
+Dialogue: 0,0:00:15.74,0:00:16.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&} four
+Dialogue: 0,0:00:17.21,0:00:18.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Keep {\c&H0000E5FF&}focusing{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.59,0:00:19.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:19.14,0:00:20.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}slightly{\c&H00FFFFFF&} fatigued now
+Dialogue: 0,0:00:20.73,0:00:21.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Instantly{\c&H00FFFFFF&} name a
+Dialogue: 0,0:00:21.78,0:00:22.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}color{\c&H00FFFFFF&} and a
+Dialogue: 0,0:00:22.31,0:00:22.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}flower
+Dialogue: 0,0:00:23.37,0:00:24.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You just {\c&H0000E5FF&}glitched{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.11,0:00:24.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}chose{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:24.54,0:00:25.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}red {\c&H0000E5FF&}rose{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.65,0:00:26.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Tell{\c&H00FFFFFF&} me how
+Dialogue: 0,0:00:26.13,0:00:26.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I {\c&H0000E5FF&}knew{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.12,0:00:28.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.29,0:00:29.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:29.28,0:00:29.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} GOT ME
+Dialogue: 0,0:00:29.96,0:00:30.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if this {\c&H0000E5FF&}worked{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.90,0:00:31.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.69,0:00:32.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why
