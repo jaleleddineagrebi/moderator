@@ -67,15 +67,15 @@
   },
   "started_at": "2026-12-09T11:27:21+00:00",
   "ended_at": null,
-  "revision_rounds": 1,
+  "revision_rounds": 2,
   "cost": {
-    "total_usd": 0.021965,
+    "total_usd": 0.023854,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.003141,
       "scriptwriter": 0.014491,
       "packaging": 0.000922,
-      "qa_reviewer": 0.003413
+      "qa_reviewer": 0.005302
     }
   },
   "agents": {
@@ -441,11 +441,11 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-12-09T11:29:53+00:00",
-      "ended_at": "2026-12-09T11:30:03+00:00",
-      "attempt": 2,
+      "status": "running",
+      "progress": 10,
+      "started_at": "2026-12-09T11:32:08+00:00",
+      "ended_at": null,
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "default",
@@ -525,6 +525,21 @@
           "ts": "2026-12-09T11:30:03+00:00",
           "level": "info",
           "msg": "Approved by schedule (auto-approve)"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[en] grammar review: The narration in scene_07 ends with 'which is exactly why' leaving the sentence unfinished and nonsensical. Delete 'which is exactly why' to finish on a punchy note."
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'default'"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
         }
       ],
       "errors": [],
@@ -533,6 +548,11 @@
           "ts": "2026-12-09T11:29:53+00:00",
           "from": "qa",
           "comment": "QA found:\n[en] accuracy review: The psychological priming trick is factually incorrect. The most common response to 'name a color and a flower' is 'Red Rose', not 'Blue Rose'. The current script will fail for the vast majority of viewers. Change 'blue rose' to 'red rose'."
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[en] grammar review: The narration in scene_07 ends with 'which is exactly why' leaving the sentence unfinished and nonsensical. Delete 'which is exactly why' to finish on a punchy note."
         }
       ],
       "cost_usd": 0.014491
@@ -544,8 +564,8 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "needs_revision",
+      "progress": 0,
       "started_at": "2026-12-09T11:30:03+00:00",
       "ended_at": "2026-12-09T11:30:52+00:00",
       "attempt": 2,
@@ -670,10 +690,26 @@
           "ts": "2026-12-09T11:30:52+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[all] people rule: scene_04: The second and third frames clearly show a woman in a hijab posing for a photo in front of the Ferris wheel, with her face and torso visible.. Replace with footage without women (a face-only close-up is the only exception)."
         }
       ],
       "errors": [],
-      "feedback": [],
+      "feedback": [
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[all] people rule: scene_04: The second and third frames clearly show a woman in a hijab posing for a photo in front of the Ferris wheel, with her face and torso visible.. Replace with footage without women (a face-only close-up is the only exception)."
+        }
+      ],
       "cost_usd": 0.0
     },
     "audio": {
@@ -683,8 +719,8 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-09T11:30:03+00:00",
       "ended_at": "2026-12-09T11:30:44+00:00",
       "attempt": 2,
@@ -758,6 +794,11 @@
           "ts": "2026-12-09T11:30:44+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [],
@@ -772,8 +813,8 @@
         "visuals"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-09T11:30:52+00:00",
       "ended_at": "2026-12-09T11:30:54+00:00",
       "attempt": 2,
@@ -892,6 +933,16 @@
           "ts": "2026-12-09T11:30:54+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -906,8 +957,8 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-09T11:30:52+00:00",
       "ended_at": "2026-12-09T11:31:30+00:00",
       "attempt": 2,
@@ -973,6 +1024,16 @@
           "ts": "2026-12-09T11:31:30+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -987,10 +1048,10 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-09T11:31:30+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-09T11:32:08+00:00",
       "attempt": 2,
       "retries": 0,
       "max_retries": 2,
@@ -1069,11 +1130,36 @@
           "ts": "2026-12-09T11:31:39+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 28.6s (tokens in 3490, out 48, thinking 0)"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "warning",
+          "msg": "2 blocking issue(s); sending back to: script, visuals"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-09T11:32:08+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.003413
+      "cost_usd": 0.005302
     }
   },
   "checkpoints": {
@@ -1109,7 +1195,7 @@
       "type": "approve",
       "step": "script",
       "route_to": "script",
-      "status": "approved",
+      "status": "idle",
       "options": [],
       "choice": null,
       "comment": null,
@@ -1130,7 +1216,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-09T11:31:58+00:00",
+    "exported_at": "2026-12-09T11:32:15+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/48291442151"
   }

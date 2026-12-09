@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "34.9s (must be under 60s; target 32-50s)",
+      "detail": "32.9s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "34.9s",
+      "detail": "32.9s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.1 LUFS, peak -2.4 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.1 LUFS, peak -1.9 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "101 words, 38 caption events",
+      "detail": "95 words, 37 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -91,19 +91,19 @@
       "severity": "blocker"
     },
     {
-      "check": "accuracy review",
+      "check": "grammar review",
       "lang": "en",
       "ok": false,
-      "detail": "The psychological priming trick is factually incorrect. The most common response to 'name a color and a flower' is 'Red Rose', not 'Blue Rose'. The current script will fail for the vast majority of viewers. Change 'blue rose' to 'red rose'.",
+      "detail": "The narration in scene_07 ends with 'which is exactly why' leaving the sentence unfinished and nonsensical. Delete 'which is exactly why' to finish on a punchy note.",
       "send_to": "script",
       "severity": "blocker"
     },
     {
       "check": "people rule",
       "lang": null,
-      "ok": true,
-      "detail": "no women beyond face close-ups in 7 scenes and 1 thumbnail(s)",
-      "send_to": null,
+      "ok": false,
+      "detail": "scene_04: The second and third frames clearly show a woman in a hijab posing for a photo in front of the Ferris wheel, with her face and torso visible.. Replace with footage without women (a face-only close-up is the only exception).",
+      "send_to": "visuals",
       "severity": "blocker"
     }
   ]
