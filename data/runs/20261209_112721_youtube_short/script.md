@@ -1,23 +1,23 @@
-# The Blue Rose Brain Glitch
-Estimated narration: en 36.7s
+# The Red Rose Brain Glitch
+Estimated narration: en 34.5s
 
-## scene_01 · A man looking directly into the camera with an intense, focused expression.
-EN  [READING YOUR MIND]  I'm about to read your mind.
+## scene_01 · A man looking directly into the camera with an intense, focused expression and a dark background.
+EN  [READING YOUR MIND]  I bet I can read your mind.
 
-## scene_02 · Close-up of a man's hands gesturing as if explaining a complex formula.
-EN  [CHOOSE A NUMBER]  Follow these instructions exactly. Think of any number between one and ten. Now multiply it by two.
+## scene_02 · Close-up of a man's hands gesturing rapidly as if illustrating calculations.
+EN  [PICK A NUMBER]  Quickly, think of any number between one and ten. Now multiply it by two.
 
-## scene_03 · Abstract fast-moving numbers and mathematical symbols floating in a dark space.
-EN  [DO THE MATH]  Now add eight to that result. Divide the new total by two. Then subtract your original number.
+## scene_03 · Abstract fast-moving mathematical symbols and equations floating in a digital space.
+EN  [DO THE MATH]  Add eight to that result. Divide the new total by two. Now subtract your original number.
 
-## scene_04 · A man looking shocked and pointing toward the viewer with a surprised face.
-EN  [YOU HAVE FOUR]  Wait, here is the creepy part. You are currently thinking of the number four.
+## scene_04 · Extreme close-up of a man's eyes widening in a dark room, lit by a single light source.
+EN  [YOU HAVE FOUR]  Stop. Here is the creepy part. You are currently thinking of the number four.
 
-## scene_05 · Time-lapse of a fast-growing plant or a flower opening quickly in nature.
-EN  [PICK A COLOR]  Keep that number four in your head. Instantly, I want you to name a color and a flower.
+## scene_05 · A fast-paced kaleidoscopic tunnel of colors and light streaks moving toward the camera.
+EN  [NAME THEM NOW]  Keep that four in your head. Now, instantly, name a color and a flower.
 
-## scene_06 · A beautiful blue rose swaying gently in the wind under soft lighting.
-EN  [BLUE ROSE GLITCH]  Your brain just glitched. You chose a blue rose. Tell me how I knew.
+## scene_06 · A vibrant red rose blooming in fast-motion against a dark, moody background.
+EN  [RED ROSE GLITCH]  Your brain just glitched. You chose a red rose. Tell me how I knew.
 
-## scene_07 · A close-up of a finger pressing a notification bell icon on a screen.
-EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's brain test and comment YES if this worked, which is exactly why...
+## scene_07 · A close-up of a man's finger pressing a notification bell icon on a smartphone screen.
+EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's brain test and comment GOT ME if this worked, which is exactly why
