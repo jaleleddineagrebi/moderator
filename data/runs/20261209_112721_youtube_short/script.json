@@ -1,0 +1,145 @@
+{
+  "title": "The Blue Rose Brain Glitch",
+  "scenes": [
+    {
+      "vo": {
+        "en": "I'm about to read your mind."
+      },
+      "on_screen": {
+        "en": "READING YOUR MIND"
+      },
+      "visual": {
+        "description": "A man looking directly into the camera with an intense, focused expression.",
+        "search_terms": [
+          "man staring intensely",
+          "male face focus",
+          "man looking camera"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Mental Challenge",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Follow these instructions exactly. Think of any number between one and ten. Now multiply it by two."
+      },
+      "on_screen": {
+        "en": "CHOOSE A NUMBER"
+      },
+      "visual": {
+        "description": "Close-up of a man's hands gesturing as if explaining a complex formula.",
+        "search_terms": [
+          "hands explaining gestures",
+          "counting fingers close-up",
+          "man gesturing hands"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Now add eight to that result. Divide the new total by two. Then subtract your original number."
+      },
+      "on_screen": {
+        "en": "DO THE MATH"
+      },
+      "visual": {
+        "description": "Abstract fast-moving numbers and mathematical symbols floating in a dark space.",
+        "search_terms": [
+          "digital math animation",
+          "flying numbers abstract",
+          "calculating graphics"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Wait, here is the creepy part. You are currently thinking of the number four."
+      },
+      "on_screen": {
+        "en": "YOU HAVE FOUR"
+      },
+      "visual": {
+        "description": "A man looking shocked and pointing toward the viewer with a surprised face.",
+        "search_terms": [
+          "man shocked face",
+          "pointing at camera",
+          "surprised male expression"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Glitch Reveal",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Keep that number four in your head. Instantly, I want you to name a color and a flower."
+      },
+      "on_screen": {
+        "en": "PICK A COLOR"
+      },
+      "visual": {
+        "description": "Time-lapse of a fast-growing plant or a flower opening quickly in nature.",
+        "search_terms": [
+          "flower blooming timelapse",
+          "plant growing fast",
+          "nature time lapse"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Your brain just glitched. You chose a blue rose. Tell me how I knew."
+      },
+      "on_screen": {
+        "en": "BLUE ROSE GLITCH"
+      },
+      "visual": {
+        "description": "A beautiful blue rose swaying gently in the wind under soft lighting.",
+        "search_terms": [
+          "blue rose close-up",
+          "rare blue flower",
+          "mysterious blue rose"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's brain test and comment YES if this worked, which is exactly why..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A close-up of a finger pressing a notification bell icon on a screen.",
+        "search_terms": [
+          "pressing bell button",
+          "clicking subscribe icon",
+          "notification bell animation"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "interactive-blue-flower-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 36.7
+  }
+}
