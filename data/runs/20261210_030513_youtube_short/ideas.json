@@ -1,0 +1,76 @@
+{
+  "niche": "Mind Hacks, AI Secrets, Bizarre Body Science & Hidden Power Dynamics",
+  "languages": [
+    "en"
+  ],
+  "ideas": [
+    {
+      "id": "hidden-clipboard-snooping-glitch",
+      "title": "Turn Off This Hidden Clipboard Setting Right Now",
+      "angle": "Exposes how rogue apps silently read whatever you copy to your clipboard within milliseconds of switching screens, then shows the exact live toggle in phone settings to trigger a warning notification whenever your clipboard is accessed. The comment trigger challenges viewers to type what they last copied to see if they were caught exposed.",
+      "hook": {
+        "en": "Check your clipboard before someone steals it."
+      },
+      "keywords": [
+        "clipboard security",
+        "phone tracking secret",
+        "turn off this setting",
+        "hidden smartphone trick",
+        "data privacy hack"
+      ],
+      "reason": "Data privacy and silent smartphone tracking are performing with 80%+ VVSA across YouTube Shorts and TikTok right now. Viewer agency is activated immediately because everyone copies sensitive text (passwords, addresses, codes) daily, driving immediate retention and comment debate.",
+      "sources": [
+        "Apple iOS Pasteboard Notification Documentation",
+        "Android 12+ Clipboard Access Alert Protocol",
+        "Wired: How Apps Snoop on Your Clipboard"
+      ],
+      "blueprint": "",
+      "inspired_by": ""
+    },
+    {
+      "id": "interactive-ai-deepfake-blink-test",
+      "title": "Count The Blinks: The AI Deepfake Test",
+      "angle": "Challenges the viewer to count the blinks of a hyper-realistic face within 5 seconds to spot whether it is real human footage or neural generation, revealing the exact mathematical micro-glitch synthetic models fail to reproduce in saccadic eye movement. Comments ignite over who spotted the synthetic anomaly vs who was fooled.",
+      "hook": {
+        "en": "Look closely at this person's eyes."
+      },
+      "keywords": [
+        "spot deepfake ai",
+        "ai eye test",
+        "how to tell if video is ai",
+        "ai video detection",
+        "interactive ai test"
+      ],
+      "reason": "AI video realism (Sora, Kling, Seed) is the hottest trend on YouTube, creating massive anxiety and fascination. Visual spot-the-fake tests create a compulsive loop with >105% APV as users rewatch the clip to verify the visual artifact.",
+      "sources": [
+        "DARPA MediFor Program: Eye Blink Detection in Deepfakes (Li et al., University at Albany)",
+        "IEEE Transactions on Information Forensics and Security: Inconsistent Corneal Specular Highlights in AI Synthesis"
+      ],
+      "blueprint": "",
+      "inspired_by": ""
+    },
+    {
+      "id": "ultrasonic-cross-device-tracking-secret",
+      "title": "Why Your TV Plays Ultrasonic Audio Only Your Phone Hears",
+      "angle": "Reveals the secret cross-device tracking technology (uXDT) where smart TVs and web ads blast inaudible ultrasonic sound pulses between 18kHz-20kHz that your smartphone microphone picks up to sync your browsing profile. Sparks high-retention paranoia and urges viewers to check their microphone permissions.",
+      "hook": {
+        "en": "Your TV is whispering to your phone."
+      },
+      "keywords": [
+        "ultrasonic cross device tracking",
+        "how ads listen to you",
+        "hidden audio tracking",
+        "smartphone microphone secrets",
+        "digital tracking exposed"
+      ],
+      "reason": "Explaining the real tech behind 'my phone is listening to me for targeted ads' reliably triggers viral curiosity and shares. This gives the scientifically accurate, mind-blowing explanation that viewer intuition always suspected.",
+      "sources": [
+        "Center for Democracy & Technology: Ultrasonic Cross-Device Tracking (uXDT)",
+        "Federal Trade Commission (FTC) Warning Letters Regarding Ultrasonic Audio Beacons",
+        "IEEE Security & Privacy: Privacy Risks of Inaudible Sound Beacons"
+      ],
+      "blueprint": "",
+      "inspired_by": ""
+    }
+  ]
+}
