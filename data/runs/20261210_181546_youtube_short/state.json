@@ -1086,6 +1086,11 @@
           "ts": "2026-12-10T18:21:06+00:00",
           "level": "info",
           "msg": "Gemini (gemini-3-flash-preview) answered in 1.5s (tokens in 1261, out 94, thinking 0)"
+        },
+        {
+          "ts": "2026-12-10T18:21:13+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
         }
       ],
       "errors": [],
@@ -1147,7 +1152,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-10T18:21:11+00:00",
+    "exported_at": "2026-12-10T18:21:29+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/48613997531"
   }
