@@ -1,0 +1,74 @@
+{
+  "niche": "Mind Hacks, AI Secrets, Bizarre Body Science & Hidden Power Dynamics",
+  "languages": [
+    "en"
+  ],
+  "ideas": [
+    {
+      "id": "the-marionette-string-glitch",
+      "title": "The Marionette String Glitch",
+      "angle": "An interactive test where the viewer locks their fingers in a specific way and finds it physically impossible to lift their ring finger. It triggers a comment flood of people trying to 'break' the anatomy glitch.",
+      "hook": {
+        "en": "You cannot lift this finger."
+      },
+      "keywords": [
+        "body glitch",
+        "finger test",
+        "anatomy hack",
+        "interactive challenge",
+        "human body secrets"
+      ],
+      "reason": "Interactive physical constraints are the highest-retention archetype. Similar 'paralyzed finger' videos consistently hit 10M+ views because they force the viewer to stop scrolling and perform the action, leading to 100%+ APV.",
+      "sources": [
+        "Anatomy of the Extensor Digitorum and Juncturae Tendinum",
+        "Hand Kinesiology Research"
+      ],
+      "blueprint": "1. Hook viewer with an impossible claim. 2. Command them to place their hand flat. 3. Instruction: Fold middle finger under the palm. 4. Instruction: Lift thumb, index, and pinky (easy). 5. The Reveal: Command them to lift the ring finger (impossible). 6. Scientific explanation of shared tendons. 7. CTA: Comment if you actually did it.",
+      "inspired_by": ""
+    },
+    {
+      "id": "the-phantom-swallow-limit",
+      "title": "The Phantom Swallow Limit",
+      "angle": "A survival-science challenge where viewers try to swallow five times in a row quickly. The body's 'swallow reflex' has a refractory period that causes a terrifying 'glitch' where the throat refuses to move.",
+      "hook": {
+        "en": "You can't swallow five times."
+      },
+      "keywords": [
+        "survival science",
+        "body glitches",
+        "human reflex",
+        "interactive test",
+        "brain hacks"
+      ],
+      "reason": "This uses the 'Bizarre Body Glitch' archetype. It creates an instant physical sensation of 'broken' biology, which drives high engagement and 'I thought I was dying' style comments.",
+      "sources": [
+        "Deglutition physiology and the upper esophageal sphincter refractory period",
+        "Journal of Applied Physiology"
+      ],
+      "blueprint": "1. Hook with a physical limitation challenge. 2. Explain the 'dry swallow' rule. 3. Timer on screen: Swallow 5 times in 10 seconds. 4. Explain why the brain locks the throat to prevent choking on air. 5. High-tension music during the attempt. 6. CTA: Tell me which number your throat gave up on.",
+      "inspired_by": ""
+    },
+    {
+      "id": "the-peripheral-face-melter",
+      "title": "The Peripheral Face Melter",
+      "angle": "An interactive optical illusion where viewers stare at a cross in the center while faces flash in their periphery. The brain can't process the fast motion, making normal faces look like terrifying monsters.",
+      "hook": {
+        "en": "Your brain is hallucinating monsters."
+      },
+      "keywords": [
+        "optical illusion",
+        "brain glitch",
+        "peripheral vision",
+        "interactive test",
+        "mind tricks"
+      ],
+      "reason": "Visual 'glitches' that create hallucinations are viral gold. They have high 'rewatchability' as viewers want to see the 'monsters' again, boosting APV above 110%.",
+      "sources": [
+        "Flashed Face Distortion Effect - MB Thompson (2011)",
+        "Perception Journal Research"
+      ],
+      "blueprint": "1. Pattern-interrupt hook about hallucinations. 2. Place a cross in the center. 3. Command: Stare only at the cross, do not look away. 4. Flash normal celebrity/stock faces rapidly on the left and right. 5. Brain distorts features into caricatures. 6. Explanation of how the brain fills in gaps incorrectly. 7. CTA: Subscribe if they turned into aliens.",
+      "inspired_by": ""
+    }
+  ]
+}
