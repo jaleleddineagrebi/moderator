@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "38.4s (must be under 60s; target 32-50s)",
+      "detail": "38.9s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "38.4s",
+      "detail": "38.9s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.4 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.2 LUFS, peak -1.1 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "107 words, 42 caption events",
+      "detail": "109 words, 40 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,17 +94,9 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "The claim that you are 'paralyzed' is medically inaccurate and sensationalized. Change 'You are paralyzed' to 'You're stuck' or 'It's locked'.",
+      "detail": "The claim that the ring and middle fingers share the exact same extensor tendon is factually incorrect. While they are connected by the juncturae tendinum, they have individual tendons. Change 'share the exact same extensor tendon' to 'are connected by the same tendon group' or 'are linked by a bridge of tissue'.",
       "send_to": "script",
       "severity": "blocker"
-    },
-    {
-      "check": "accuracy review",
-      "lang": "en",
-      "ok": false,
-      "detail": "The claim that the middle and ring finger share the exact same extensor tendon is slightly inaccurate. They share the extensor digitorum communis, but the other fingers also share parts of this; the ring finger lacks its own independent extensor like the index and pinky do. Change 'share the exact same extensor tendon' to 'are connected by the same tendon system'.",
-      "send_to": "script",
-      "severity": "minor"
     },
     {
       "check": "people rule",
