@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 1,
+  "revision_round": 2,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "38.9s (must be under 60s; target 32-50s)",
+      "detail": "35.1s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "38.9s",
+      "detail": "35.1s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.2 LUFS, peak -1.1 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.4 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "109 words, 40 caption events",
+      "detail": "95 words, 38 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -91,11 +91,19 @@
       "severity": "blocker"
     },
     {
-      "check": "accuracy review",
+      "check": "visual_fit review",
       "lang": "en",
       "ok": false,
-      "detail": "The claim that the ring and middle fingers share the exact same extensor tendon is factually incorrect. While they are connected by the juncturae tendinum, they have individual tendons. Change 'share the exact same extensor tendon' to 'are connected by the same tendon group' or 'are linked by a bridge of tissue'.",
-      "send_to": "script",
+      "detail": "The visual query 'rope bridge swaying' in scene_05 is too literal and confusing for a video about hand anatomy. Change query to 'human hand tendon diagram' to show the physical connection described in the narration.",
+      "send_to": "visuals",
+      "severity": "blocker"
+    },
+    {
+      "check": "visual_fit review",
+      "lang": "en",
+      "ok": false,
+      "detail": "The visual query 'industrial pulley system' in scene_06 is disconnected from the biological context of the script. Change query to 'close up of finger moving' or 'extensor tendon animation' to match the explanation.",
+      "send_to": "visuals",
       "severity": "blocker"
     },
     {
