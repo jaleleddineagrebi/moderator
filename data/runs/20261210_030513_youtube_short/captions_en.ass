@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.54,Headline,,0,0,0,,{\fad(150,150)}CHECK YOUR CLIPBOARD NOW
+Dialogue: 1,0:00:02.64,0:00:09.03,Headline,,0,0,0,,{\fad(150,150)}ROGUE APPS SNOOP DAILY
+Dialogue: 1,0:00:09.13,0:00:16.16,Headline,,0,0,0,,{\fad(150,150)}SILENT DATA HARVESTING
+Dialogue: 1,0:00:16.26,0:00:22.97,Headline,,0,0,0,,{\fad(150,150)}CATCH THEM RED-HANDED
+Dialogue: 1,0:00:23.07,0:00:29.01,Headline,,0,0,0,,{\fad(150,150)}TURN ON THIS SETTING
+Dialogue: 1,0:00:29.11,0:00:34.98,Headline,,0,0,0,,{\fad(150,150)}LIVE POP-UP WARNING
+Dialogue: 1,0:00:35.08,0:00:42.11,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.10,0:00:00.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Check your {\c&H0000E5FF&}clipboard{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.98,0:00:01.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} now
+Dialogue: 0,0:00:02.69,0:00:03.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Whenever{\c&H00FFFFFF&} you copy
+Dialogue: 0,0:00:03.51,0:00:04.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}password{\c&H00FFFFFF&} private
+Dialogue: 0,0:00:04.67,0:00:06.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}address or {\c&H0000E5FF&}two-factor{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.05,0:00:07.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}code {\c&H0000E5FF&}rogue{\c&H00FFFFFF&} apps
+Dialogue: 0,0:00:07.16,0:00:08.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}silently{\c&H00FFFFFF&} steal it
+Dialogue: 0,0:00:09.18,0:00:10.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}The exact {\c&H0000E5FF&}millisecond{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.31,0:00:11.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you switch {\c&H0000E5FF&}between{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.08,0:00:12.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}screens {\c&H0000E5FF&}background{\c&H00FFFFFF&} trackers
+Dialogue: 0,0:00:12.61,0:00:13.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}can {\c&H0000E5FF&}harvest{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:13.28,0:00:14.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}data {\c&H0000E5FF&}without{\c&H00FFFFFF&} ever
+Dialogue: 0,0:00:14.30,0:00:15.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}asking for {\c&H0000E5FF&}permission{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.31,0:00:16.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Here{\c&H00FFFFFF&} is the
+Dialogue: 0,0:00:16.87,0:00:17.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:18.55,0:00:19.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Millions{\c&H00FFFFFF&} of people
+Dialogue: 0,0:00:19.45,0:00:20.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}are {\c&H0000E5FF&}tracked{\c&H00FFFFFF&} daily
+Dialogue: 0,0:00:20.33,0:00:20.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}but your {\c&H0000E5FF&}phone{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.90,0:00:21.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}can {\c&H0000E5FF&}expose{\c&H00FFFFFF&} them
+Dialogue: 0,0:00:21.58,0:00:22.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}instantly
+Dialogue: 0,0:00:23.12,0:00:23.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Open your {\c&H0000E5FF&}phone{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.89,0:00:25.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Settings{\c&H00FFFFFF&} head straight
+Dialogue: 0,0:00:25.03,0:00:25.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}Privacy{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:25.87,0:00:26.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}turn on {\c&H0000E5FF&}Clipboard{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.70,0:00:27.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Access{\c&H00FFFFFF&} Alerts right
+Dialogue: 0,0:00:27.78,0:00:28.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}now
+Dialogue: 0,0:00:29.16,0:00:29.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}The {\c&H0000E5FF&}moment{\c&H00FFFFFF&} any
+Dialogue: 0,0:00:29.82,0:00:30.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}rogue{\c&H00FFFFFF&} app tries
+Dialogue: 0,0:00:30.61,0:00:31.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}snooping{\c&H00FFFFFF&} on your
+Dialogue: 0,0:00:31.24,0:00:32.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}copied{\c&H00FFFFFF&} text a
+Dialogue: 0,0:00:32.16,0:00:33.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}bright {\c&H0000E5FF&}warning{\c&H00FFFFFF&} banner
+Dialogue: 0,0:00:33.09,0:00:34.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}flashes{\c&H00FFFFFF&} on screen
+Dialogue: 0,0:00:35.13,0:00:36.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for daily
+Dialogue: 0,0:00:36.14,0:00:37.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}privacy{\c&H00FFFFFF&} shields and
+Dialogue: 0,0:00:37.30,0:00:37.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}dare to {\c&H0000E5FF&}paste{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.93,0:00:38.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your last {\c&H0000E5FF&}copied{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.71,0:00:39.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}text{\c&H00FFFFFF&} in the
+Dialogue: 0,0:00:39.15,0:00:40.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comments{\c&H00FFFFFF&} which is
+Dialogue: 0,0:00:40.06,0:00:40.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why you
