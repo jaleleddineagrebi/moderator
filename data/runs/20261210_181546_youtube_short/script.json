@@ -1,0 +1,145 @@
+{
+  "title": "The Marionette String Glitch",
+  "scenes": [
+    {
+      "vo": {
+        "en": "You cannot lift this finger."
+      },
+      "on_screen": {
+        "en": "YOU CANNOT LIFT THIS"
+      },
+      "visual": {
+        "description": "A close-up of a man's hand resting flat on a dark wooden table.",
+        "search_terms": [
+          "man hand wood",
+          "fingers spread",
+          "hand on table"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Glitch Setup",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Place your hand flat on a desk. Now, tuck your middle finger all the way under your palm just like this."
+      },
+      "on_screen": {
+        "en": "TUCK YOUR MIDDLE FINGER"
+      },
+      "visual": {
+        "description": "The camera zooms in as the middle finger is folded underneath the palm while others stay flat.",
+        "search_terms": [
+          "folding middle finger",
+          "hand palm flat",
+          "knuckles pressed"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Press your knuckles down firmly. Try lifting your thumb. Easy? Now try your index finger. Simple, right?"
+      },
+      "on_screen": {
+        "en": "TRY THE OTHER FINGERS"
+      },
+      "visual": {
+        "description": "The thumb and index finger lift easily while the rest of the hand remains pressed down.",
+        "search_terms": [
+          "thumb up close",
+          "index finger lifting",
+          "hand mobility"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But here is the creepy part. Try to lift your ring finger without moving any other part of your hand."
+      },
+      "on_screen": {
+        "en": "THE CREEPY PART..."
+      },
+      "visual": {
+        "description": "A man's hand struggling intensely to move the ring finger, which remains stuck to the table.",
+        "search_terms": [
+          "struggling fingers",
+          "hand tension",
+          "fingers shaking"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Physical Lock",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "It is physically impossible. You are paralyzed. Your ring and middle fingers actually share the exact same extensor tendon."
+      },
+      "on_screen": {
+        "en": "YOU ARE LITERALLY PARALYZED"
+      },
+      "visual": {
+        "description": "A cinematic shot of marionette strings being pulled, transitioning to a 3D hand anatomy model.",
+        "search_terms": [
+          "marionette strings",
+          "abstract tendons",
+          "human anatomy muscle"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "When the middle finger is locked, the ring finger is trapped. Subscribe for more brain tests—comment STUCK if you failed!"
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A man looking at his hand in total disbelief, then glancing at his phone screen.",
+        "search_terms": [
+          "man surprised face",
+          "typing on phone",
+          "man looking shocked"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "This biological glitch is..."
+      },
+      "on_screen": {
+        "en": "THE REASON WHY..."
+      },
+      "visual": {
+        "description": "A hand reaching out toward the camera lens in slow motion against a dark background.",
+        "search_terms": [
+          "shadowy hand reach",
+          "motion blur hand",
+          "macro palm"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "the-marionette-string-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 38.5
+  }
+}
