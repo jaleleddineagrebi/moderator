@@ -1,23 +1,23 @@
 # The Marionette String Glitch
-Estimated narration: en 38.5s
+Estimated narration: en 39.3s
 
-## scene_01 · A close-up of a man's hand resting flat on a dark wooden table.
-EN  [YOU CANNOT LIFT THIS]  You cannot lift this finger.
+## scene_01 · A close-up shot of a man's hand placed flat on a dark, rustic wooden surface with fingers spread wide.
+EN  [YOU CAN'T LIFT THIS]  You cannot lift this finger.
 
-## scene_02 · The camera zooms in as the middle finger is folded underneath the palm while others stay flat.
-EN  [TUCK YOUR MIDDLE FINGER]  Place your hand flat on a desk. Now, tuck your middle finger all the way under your palm just like this.
+## scene_02 · Macro shot of a man's middle finger folding inward toward the palm while the other fingers remain flat.
+EN  [FOLD YOUR MIDDLE FINGER]  Put your hand flat. Fold your middle finger under like this, pressing your knuckle hard against the table.
 
-## scene_03 · The thumb and index finger lift easily while the rest of the hand remains pressed down.
-EN  [TRY THE OTHER FINGERS]  Press your knuckles down firmly. Try lifting your thumb. Easy? Now try your index finger. Simple, right?
+## scene_03 · The hand moves rhythmically, lifting the thumb and index finger high while the rest stay pinned.
+EN  [TEST THE OTHERS]  Lift your thumb. Easy. Now your index finger. No problem, right? You're in total control.
 
-## scene_04 · A man's hand struggling intensely to move the ring finger, which remains stuck to the table.
-EN  [THE CREEPY PART...]  But here is the creepy part. Try to lift your ring finger without moving any other part of your hand.
+## scene_04 · The camera zooms in tight as a ring finger twitches and strains but remains completely stuck to the surface.
+EN  [THE CREEPY PART...]  But here is the creepy part. Try to lift your ring finger without moving anything else.
 
-## scene_05 · A cinematic shot of marionette strings being pulled, transitioning to a 3D hand anatomy model.
-EN  [YOU ARE LITERALLY PARALYZED]  It is physically impossible. You are paralyzed. Your ring and middle fingers actually share the exact same extensor tendon.
+## scene_05 · Abstract shot of thick wooden marionette strings being jerked around in a dark theater setting.
+EN  [YOU ARE LOCKED]  It’s impossible. You’re locked. Your ring and middle fingers share the exact same extensor tendon, like strings on a puppet.
 
-## scene_06 · A man looking at his hand in total disbelief, then glancing at his phone screen.
-EN  [SUBSCRIBE 🔔]  When the middle finger is locked, the ring finger is trapped. Subscribe for more brain tests—comment STUCK if you failed!
+## scene_06 · Macro footage of heavy industrial gears and metal cables tightening under extreme tension.
+EN  [ZERO SLACK]  When that middle joint is pinned, the 'puppet string' for your ring finger has zero slack to pull.
 
-## scene_07 · A hand reaching out toward the camera lens in slow motion against a dark background.
-EN  [THE REASON WHY...]  This biological glitch is...
+## scene_07 · A man staring at his hand in total disbelief, then quickly typing on a smartphone screen.
+EN  [SUBSCRIBE 🔔]  Subscribe for more brain tests—and comment 'STUCK' if this worked on you. This biological glitch is...

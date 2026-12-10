@@ -6,14 +6,14 @@
         "en": "You cannot lift this finger."
       },
       "on_screen": {
-        "en": "YOU CANNOT LIFT THIS"
+        "en": "YOU CAN'T LIFT THIS"
       },
       "visual": {
-        "description": "A close-up of a man's hand resting flat on a dark wooden table.",
+        "description": "A close-up shot of a man's hand placed flat on a dark, rustic wooden surface with fingers spread wide.",
         "search_terms": [
-          "man hand wood",
-          "fingers spread",
-          "hand on table"
+          "hand on table",
+          "fingers spread macro",
+          "palm down wood"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Place your hand flat on a desk. Now, tuck your middle finger all the way under your palm just like this."
+        "en": "Put your hand flat. Fold your middle finger under like this, pressing your knuckle hard against the table."
       },
       "on_screen": {
-        "en": "TUCK YOUR MIDDLE FINGER"
+        "en": "FOLD YOUR MIDDLE FINGER"
       },
       "visual": {
-        "description": "The camera zooms in as the middle finger is folded underneath the palm while others stay flat.",
+        "description": "Macro shot of a man's middle finger folding inward toward the palm while the other fingers remain flat.",
         "search_terms": [
           "folding middle finger",
-          "hand palm flat",
-          "knuckles pressed"
+          "hand knuckle press",
+          "finger flexibility"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Press your knuckles down firmly. Try lifting your thumb. Easy? Now try your index finger. Simple, right?"
+        "en": "Lift your thumb. Easy. Now your index finger. No problem, right? You're in total control."
       },
       "on_screen": {
-        "en": "TRY THE OTHER FINGERS"
+        "en": "TEST THE OTHERS"
       },
       "visual": {
-        "description": "The thumb and index finger lift easily while the rest of the hand remains pressed down.",
+        "description": "The hand moves rhythmically, lifting the thumb and index finger high while the rest stay pinned.",
         "search_terms": [
-          "thumb up close",
-          "index finger lifting",
-          "hand mobility"
+          "lifting thumb",
+          "index finger movement",
+          "hand coordination"
         ],
         "prefer": "video"
       },
@@ -60,17 +60,17 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part. Try to lift your ring finger without moving any other part of your hand."
+        "en": "But here is the creepy part. Try to lift your ring finger without moving anything else."
       },
       "on_screen": {
         "en": "THE CREEPY PART..."
       },
       "visual": {
-        "description": "A man's hand struggling intensely to move the ring finger, which remains stuck to the table.",
+        "description": "The camera zooms in tight as a ring finger twitches and strains but remains completely stuck to the surface.",
         "search_terms": [
-          "struggling fingers",
-          "hand tension",
-          "fingers shaking"
+          "struggling hand",
+          "finger tension",
+          "hand twitching"
         ],
         "prefer": "video"
       },
@@ -79,17 +79,17 @@
     },
     {
       "vo": {
-        "en": "It is physically impossible. You are paralyzed. Your ring and middle fingers actually share the exact same extensor tendon."
+        "en": "It’s impossible. You’re locked. Your ring and middle fingers share the exact same extensor tendon, like strings on a puppet."
       },
       "on_screen": {
-        "en": "YOU ARE LITERALLY PARALYZED"
+        "en": "YOU ARE LOCKED"
       },
       "visual": {
-        "description": "A cinematic shot of marionette strings being pulled, transitioning to a 3D hand anatomy model.",
+        "description": "Abstract shot of thick wooden marionette strings being jerked around in a dark theater setting.",
         "search_terms": [
-          "marionette strings",
-          "abstract tendons",
-          "human anatomy muscle"
+          "marionette strings motion",
+          "puppet control",
+          "string tension"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "When the middle finger is locked, the ring finger is trapped. Subscribe for more brain tests—comment STUCK if you failed!"
+        "en": "When that middle joint is pinned, the 'puppet string' for your ring finger has zero slack to pull."
       },
       "on_screen": {
-        "en": "SUBSCRIBE 🔔"
+        "en": "ZERO SLACK"
       },
       "visual": {
-        "description": "A man looking at his hand in total disbelief, then glancing at his phone screen.",
+        "description": "Macro footage of heavy industrial gears and metal cables tightening under extreme tension.",
         "search_terms": [
-          "man surprised face",
-          "typing on phone",
-          "man looking shocked"
+          "mechanical gears turning",
+          "cable tension",
+          "machinery moving"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "This biological glitch is..."
+        "en": "Subscribe for more brain tests—and comment 'STUCK' if this worked on you. This biological glitch is..."
       },
       "on_screen": {
-        "en": "THE REASON WHY..."
+        "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A hand reaching out toward the camera lens in slow motion against a dark background.",
+        "description": "A man staring at his hand in total disbelief, then quickly typing on a smartphone screen.",
         "search_terms": [
-          "shadowy hand reach",
-          "motion blur hand",
-          "macro palm"
+          "man shocked face",
+          "typing phone screen",
+          "disbelief expression"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 38.5
+    "en": 39.3
   }
 }
