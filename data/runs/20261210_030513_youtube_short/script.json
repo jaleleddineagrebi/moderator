@@ -1,0 +1,138 @@
+{
+  "title": "Turn Off This Hidden Clipboard Setting Right Now",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Check your clipboard right now."
+      },
+      "on_screen": {
+        "en": "CHECK YOUR CLIPBOARD NOW"
+      },
+      "visual": {
+        "description": "Extreme close-up of a man's thumb rapidly tapping on a glowing smartphone display in low light.",
+        "search_terms": [
+          "smartphone screen tapping",
+          "thumb scrolling phone",
+          "dark room mobile"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Whenever you copy a password, private address, or two-factor code, rogue apps silently steal it."
+      },
+      "on_screen": {
+        "en": "ROGUE APPS SNOOP DAILY"
+      },
+      "visual": {
+        "description": "Dark server room racks with pulsating green and red ethernet indicator cables blinking rapidly.",
+        "search_terms": [
+          "server rack blinking",
+          "cyber data stream",
+          "dark server room"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "The exact millisecond you switch between screens, background trackers can harvest your data without ever asking for permission."
+      },
+      "on_screen": {
+        "en": "SILENT DATA HARVESTING"
+      },
+      "visual": {
+        "description": "Overhead motorized CCTV security camera pivoting abruptly inside a moody concrete passageway.",
+        "search_terms": [
+          "security camera panning",
+          "cctv surveillance urban",
+          "surveillance system motion"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Here is the creepy part. Millions of people are tracked daily, but your phone can expose them instantly."
+      },
+      "on_screen": {
+        "en": "CATCH THEM RED-HANDED"
+      },
+      "visual": {
+        "description": "High-tech metallic padlock snapping shut tightly over glowing circuit board pathways.",
+        "search_terms": [
+          "digital padlock closing",
+          "cyber security lock",
+          "macro circuit board"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Open your phone Settings, head straight to Privacy, and turn on Clipboard Access Alerts right now."
+      },
+      "on_screen": {
+        "en": "TURN ON THIS SETTING"
+      },
+      "visual": {
+        "description": "Close-up of a man's finger flipping an illuminated toggle switch on a brushed steel control board.",
+        "search_terms": [
+          "switching toggle control",
+          "fingers flipping switch",
+          "console dashboard button"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "The moment any rogue app tries snooping on your copied text, a bright warning banner flashes on screen."
+      },
+      "on_screen": {
+        "en": "LIVE POP-UP WARNING"
+      },
+      "visual": {
+        "description": "Vibrant red emergency strobe siren spinning and reflecting across dark industrial corridor walls.",
+        "search_terms": [
+          "flashing hazard light",
+          "industrial alarm rotating",
+          "red emergency beacon"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for daily privacy shields, and dare to paste your last copied text in the comments, which is why you..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Man's hands typing at breakneck speed on a mechanical backlit keyboard in a dark gaming setup.",
+        "search_terms": [
+          "mechanical keyboard typing",
+          "hands typing keyboard",
+          "backlit keyboard fast"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "hidden-clipboard-snooping-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 40.0
+  }
+}
