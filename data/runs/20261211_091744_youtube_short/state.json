@@ -67,7 +67,7 @@
   },
   "started_at": "2026-12-11T09:17:44+00:00",
   "ended_at": null,
-  "revision_rounds": 0,
+  "revision_rounds": 1,
   "cost": {
     "total_usd": 0.012549,
     "budget_usd": 1.0,
@@ -745,11 +745,11 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-12-11T09:18:48+00:00",
-      "ended_at": "2026-12-11T09:19:20+00:00",
-      "attempt": 1,
+      "status": "running",
+      "progress": 0,
+      "started_at": "2026-12-11T09:21:49+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "transitions",
@@ -792,10 +792,36 @@
           "ts": "2026-12-11T09:19:20+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-11T09:21:49+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[en] accuracy review: In scene_03, the script claims a number was flashed on the screen for a split second, but there is no instruction for the editor to include this frame. Add a brief visual of the number 52 to scene_03."
+        },
+        {
+          "ts": "2026-12-11T09:21:49+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'transitions'"
+        },
+        {
+          "ts": "2026-12-11T09:21:49+00:00",
+          "level": "info",
+          "msg": "Revision feedback: QA found:\n[en] accuracy review: In scene_03, the script claims a number was flashed on the screen for a split second, but there is no instruction for the editor to include this frame. Add a brief visual of the number 52 to scene_03."
+        },
+        {
+          "ts": "2026-12-11T09:21:49+00:00",
+          "level": "info",
+          "msg": "Rendering en: 7 scenes, 36.5s, xfade transitions"
         }
       ],
       "errors": [],
-      "feedback": [],
+      "feedback": [
+        {
+          "ts": "2026-12-11T09:21:49+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[en] accuracy review: In scene_03, the script claims a number was flashed on the screen for a split second, but there is no instruction for the editor to include this frame. Add a brief visual of the number 52 to scene_03."
+        }
+      ],
       "cost_usd": 0.0
     },
     "qa": {
@@ -806,10 +832,10 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-11T09:19:20+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-11T09:21:49+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -823,7 +849,11 @@
         ],
         "metadata": "metadata.json"
       },
-      "outputs": {},
+      "outputs": {
+        "report": "qa_report.md",
+        "data": "qa_report.json",
+        "thumbnail_en": "thumbnail_en.png"
+      },
       "logs": [
         {
           "ts": "2026-12-11T09:19:20+00:00",
@@ -879,6 +909,21 @@
           "ts": "2026-12-11T09:21:19+00:00",
           "level": "warning",
           "msg": "Model 'gemini-3.7-flash' returned 503; falling back to 'gemini-3.6-flash'"
+        },
+        {
+          "ts": "2026-12-11T09:21:49+00:00",
+          "level": "warning",
+          "msg": "1 blocking issue(s); sending back to: edit"
+        },
+        {
+          "ts": "2026-12-11T09:21:49+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-11T09:21:49+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'edit' is being revised"
         }
       ],
       "errors": [],
@@ -940,7 +985,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-11T09:21:35+00:00",
+    "exported_at": "2026-12-11T09:21:53+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/48752644206"
   }
