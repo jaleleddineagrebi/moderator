@@ -1,0 +1,145 @@
+{
+  "title": "The First Number Trap",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Think of a number right now."
+      },
+      "on_screen": {
+        "en": "PICK A NUMBER"
+      },
+      "visual": {
+        "description": "Extreme close-up of a man's eyes narrowing in deep concentration.",
+        "search_terms": [
+          "man intense eyes",
+          "focus face",
+          "thinking hard"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Trap",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Keep it in your head. Is it between one and one hundred?"
+      },
+      "on_screen": {
+        "en": "STAY FOCUSED"
+      },
+      "visual": {
+        "description": "A man's hand scribbling a question mark on a piece of paper.",
+        "search_terms": [
+          "hand writing paper",
+          "scribbling note",
+          "pen on notepad"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Most of you chose a number near fifty. Why? Because I just flashed fifty-two on your screen for a split second."
+      },
+      "on_screen": {
+        "en": "I CAUGHT YOU"
+      },
+      "visual": {
+        "description": "Fast-paced digital counter spinning and stopping suddenly on a number.",
+        "search_terms": [
+          "digital numbers",
+          "fast counter",
+          "scrolling digits"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But here is the creepy part: your brain is already being hacked. This is the Anchoring Effect."
+      },
+      "on_screen": {
+        "en": "BRAIN HACKED"
+      },
+      "visual": {
+        "description": "Abstract blue neural network glowing and pulsing with electrical signals.",
+        "search_terms": [
+          "brain neurons firing",
+          "neural network",
+          "digital brain"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "Psychological Warfare",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Car salesmen use this to make a cheap car look like a steal after showing you a massive price first."
+      },
+      "on_screen": {
+        "en": "MONEY TRAP"
+      },
+      "visual": {
+        "description": "Close-up of a man shaking hands in front of a row of vehicles at a dealership.",
+        "search_terms": [
+          "car dealership",
+          "men shaking hands",
+          "auto sales"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "It’s the secret weapon tech giants use to make high prices feel normal. You’re being manipulated every single day."
+      },
+      "on_screen": {
+        "en": "HIDDEN TRICKS"
+      },
+      "visual": {
+        "description": "A man looking at a high-end smartphone screen in a dimly lit store.",
+        "search_terms": [
+          "luxury electronics store",
+          "man using phone",
+          "price tag neon"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow’s brain test and comment your number if I caught you. This happens whenever you..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A finger tapping a subscribe icon on a glass surface with a neon glow.",
+        "search_terms": [
+          "tapping screen",
+          "hand clicking button",
+          "subscribe icon"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "anchoring-number-trap",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 40.7
+  }
+}
