@@ -12,4 +12,4 @@
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
 - ❌ **accuracy review** [en]: In scene_03, the script claims a number was flashed on the screen for a split second, but there is no instruction for the editor to include this frame. Add a brief visual of the number 52 to scene_03. → sent to edit
-- ⚠️ **people rule**: could not check images (ReadTimeout: ); check manually
+- ❌ **people rule**: scene_06: Crowd where women are clearly visible on several floors of the shopping center.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals

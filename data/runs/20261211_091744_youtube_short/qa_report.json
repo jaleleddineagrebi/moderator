@@ -1,6 +1,6 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
@@ -102,9 +102,9 @@
       "check": "people rule",
       "lang": null,
       "ok": false,
-      "detail": "could not check images (ReadTimeout: ); check manually",
-      "send_to": null,
-      "severity": "minor"
+      "detail": "scene_06: Crowd where women are clearly visible on several floors of the shopping center.. Replace with footage without women (a face-only close-up is the only exception).",
+      "send_to": "visuals",
+      "severity": "blocker"
     }
   ]
 }
