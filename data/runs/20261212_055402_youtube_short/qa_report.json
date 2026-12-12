@@ -1,12 +1,12 @@
 {
-  "passed": false,
-  "revision_round": 0,
+  "passed": true,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "43.0s (must be under 60s; target 32-50s)",
+      "detail": "34.2s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "43.0s",
+      "detail": "34.2s",
       "send_to": null,
       "severity": "minor"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "119 words, 46 caption events",
+      "detail": "96 words, 35 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,9 +94,9 @@
       "check": "grammar review",
       "lang": "en",
       "ok": false,
-      "detail": "Scene 07 ends with an incomplete sentence: 'which is exactly why'. This creates an awkward cut. Delete 'which is exactly why' from the end of the script.",
+      "detail": "The script ends mid-sentence in scene_07 with 'which is why'. Delete the phrase 'which is why' to ensure a clean loop or conclusion.",
       "send_to": "script",
-      "severity": "blocker"
+      "severity": "minor"
     },
     {
       "check": "people rule",
