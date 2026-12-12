@@ -1,0 +1,600 @@
+{
+  "voice": "en-US-EmmaMultilingualNeural",
+  "duration": 43.236054,
+  "scenes": [
+    {
+      "scene": "scene_01",
+      "start": 0.0,
+      "end": 2.16,
+      "words": [
+        {
+          "start": 0.083,
+          "end": 0.214,
+          "text": "Your"
+        },
+        {
+          "start": 0.226,
+          "end": 0.476,
+          "text": "phone"
+        },
+        {
+          "start": 0.488,
+          "end": 0.774,
+          "text": "hears"
+        },
+        {
+          "start": 0.786,
+          "end": 1.107,
+          "text": "sounds"
+        },
+        {
+          "start": 1.119,
+          "end": 1.202,
+          "text": "you"
+        },
+        {
+          "start": 1.214,
+          "end": 1.798,
+          "text": "cannot"
+        }
+      ]
+    },
+    {
+      "scene": "scene_02",
+      "start": 2.25,
+      "end": 11.01,
+      "words": [
+        {
+          "start": 2.345,
+          "end": 2.595,
+          "text": "Ever"
+        },
+        {
+          "start": 2.607,
+          "end": 2.905,
+          "text": "wonder"
+        },
+        {
+          "start": 2.917,
+          "end": 3.036,
+          "text": "why"
+        },
+        {
+          "start": 3.048,
+          "end": 3.202,
+          "text": "you"
+        },
+        {
+          "start": 3.214,
+          "end": 3.393,
+          "text": "see"
+        },
+        {
+          "start": 3.405,
+          "end": 3.536,
+          "text": "an"
+        },
+        {
+          "start": 3.548,
+          "end": 3.762,
+          "text": "ad"
+        },
+        {
+          "start": 3.774,
+          "end": 4.274,
+          "text": "seconds"
+        },
+        {
+          "start": 4.286,
+          "end": 4.559,
+          "text": "after"
+        },
+        {
+          "start": 4.571,
+          "end": 4.917,
+          "text": "watching"
+        },
+        {
+          "start": 4.929,
+          "end": 4.988,
+          "text": "a"
+        },
+        {
+          "start": 5.0,
+          "end": 5.286,
+          "text": "TV"
+        },
+        {
+          "start": 5.298,
+          "end": 5.929,
+          "text": "commercial"
+        },
+        {
+          "start": 6.321,
+          "end": 6.988,
+          "text": "Televisions"
+        },
+        {
+          "start": 7.0,
+          "end": 7.274,
+          "text": "emit"
+        },
+        {
+          "start": 7.286,
+          "end": 7.726,
+          "text": "silent"
+        },
+        {
+          "start": 7.738,
+          "end": 8.393,
+          "text": "ultrasonic"
+        },
+        {
+          "start": 8.405,
+          "end": 8.786,
+          "text": "tones"
+        },
+        {
+          "start": 8.798,
+          "end": 8.941,
+          "text": "that"
+        },
+        {
+          "start": 8.952,
+          "end": 9.298,
+          "text": "human"
+        },
+        {
+          "start": 9.31,
+          "end": 9.607,
+          "text": "ears"
+        },
+        {
+          "start": 9.619,
+          "end": 9.798,
+          "text": "can"
+        },
+        {
+          "start": 9.81,
+          "end": 10.071,
+          "text": "never"
+        },
+        {
+          "start": 10.083,
+          "end": 10.321,
+          "text": "pick"
+        },
+        {
+          "start": 10.333,
+          "end": 10.655,
+          "text": "up"
+        }
+      ]
+    },
+    {
+      "scene": "scene_03",
+      "start": 11.1,
+      "end": 18.588,
+      "words": [
+        {
+          "start": 11.195,
+          "end": 11.671,
+          "text": "Background"
+        },
+        {
+          "start": 11.683,
+          "end": 11.957,
+          "text": "code"
+        },
+        {
+          "start": 11.969,
+          "end": 12.409,
+          "text": "inside"
+        },
+        {
+          "start": 12.421,
+          "end": 12.814,
+          "text": "innocent"
+        },
+        {
+          "start": 12.826,
+          "end": 13.207,
+          "text": "games"
+        },
+        {
+          "start": 13.219,
+          "end": 13.338,
+          "text": "and"
+        },
+        {
+          "start": 13.35,
+          "end": 13.779,
+          "text": "shopping"
+        },
+        {
+          "start": 13.79,
+          "end": 14.052,
+          "text": "apps"
+        },
+        {
+          "start": 14.064,
+          "end": 14.552,
+          "text": "quietly"
+        },
+        {
+          "start": 14.564,
+          "end": 15.04,
+          "text": "listens"
+        },
+        {
+          "start": 15.052,
+          "end": 15.183,
+          "text": "for"
+        },
+        {
+          "start": 15.195,
+          "end": 15.398,
+          "text": "these"
+        },
+        {
+          "start": 15.41,
+          "end": 15.945,
+          "text": "inaudible"
+        },
+        {
+          "start": 15.957,
+          "end": 16.707,
+          "text": "frequencies"
+        },
+        {
+          "start": 16.862,
+          "end": 16.993,
+          "text": "through"
+        },
+        {
+          "start": 17.005,
+          "end": 17.148,
+          "text": "your"
+        },
+        {
+          "start": 17.16,
+          "end": 17.517,
+          "text": "phone's"
+        },
+        {
+          "start": 17.529,
+          "end": 18.231,
+          "text": "microphone"
+        }
+      ]
+    },
+    {
+      "scene": "scene_04",
+      "start": 18.678,
+      "end": 20.814,
+      "words": [
+        {
+          "start": 18.773,
+          "end": 18.964,
+          "text": "Here"
+        },
+        {
+          "start": 18.976,
+          "end": 19.083,
+          "text": "is"
+        },
+        {
+          "start": 19.095,
+          "end": 19.202,
+          "text": "the"
+        },
+        {
+          "start": 19.214,
+          "end": 19.595,
+          "text": "truly"
+        },
+        {
+          "start": 19.607,
+          "end": 19.976,
+          "text": "creepy"
+        },
+        {
+          "start": 19.988,
+          "end": 20.452,
+          "text": "part"
+        }
+      ]
+    },
+    {
+      "scene": "scene_05",
+      "start": 20.904,
+      "end": 30.456,
+      "words": [
+        {
+          "start": 20.987,
+          "end": 21.761,
+          "text": "Advertisers"
+        },
+        {
+          "start": 21.773,
+          "end": 21.952,
+          "text": "use"
+        },
+        {
+          "start": 21.964,
+          "end": 22.202,
+          "text": "those"
+        },
+        {
+          "start": 22.214,
+          "end": 22.916,
+          "text": "ultrasonic"
+        },
+        {
+          "start": 22.928,
+          "end": 23.392,
+          "text": "signals"
+        },
+        {
+          "start": 23.404,
+          "end": 23.523,
+          "text": "to"
+        },
+        {
+          "start": 23.535,
+          "end": 24.047,
+          "text": "instantly"
+        },
+        {
+          "start": 24.059,
+          "end": 24.297,
+          "text": "map"
+        },
+        {
+          "start": 24.309,
+          "end": 24.44,
+          "text": "your"
+        },
+        {
+          "start": 24.452,
+          "end": 24.797,
+          "text": "home"
+        },
+        {
+          "start": 25.309,
+          "end": 25.666,
+          "text": "linking"
+        },
+        {
+          "start": 25.678,
+          "end": 25.916,
+          "text": "every"
+        },
+        {
+          "start": 25.928,
+          "end": 26.535,
+          "text": "computer"
+        },
+        {
+          "start": 26.785,
+          "end": 27.464,
+          "text": "television"
+        },
+        {
+          "start": 27.642,
+          "end": 27.773,
+          "text": "and"
+        },
+        {
+          "start": 27.785,
+          "end": 28.083,
+          "text": "mobile"
+        },
+        {
+          "start": 28.094,
+          "end": 28.487,
+          "text": "device"
+        },
+        {
+          "start": 28.499,
+          "end": 28.952,
+          "text": "together"
+        },
+        {
+          "start": 28.964,
+          "end": 29.214,
+          "text": "into"
+        },
+        {
+          "start": 29.225,
+          "end": 29.428,
+          "text": "one"
+        },
+        {
+          "start": 29.44,
+          "end": 30.094,
+          "text": "profile"
+        }
+      ]
+    },
+    {
+      "scene": "scene_06",
+      "start": 30.546,
+      "end": 36.642,
+      "words": [
+        {
+          "start": 30.629,
+          "end": 30.713,
+          "text": "To"
+        },
+        {
+          "start": 30.725,
+          "end": 31.034,
+          "text": "block"
+        },
+        {
+          "start": 31.046,
+          "end": 31.284,
+          "text": "it"
+        },
+        {
+          "start": 31.57,
+          "end": 31.736,
+          "text": "go"
+        },
+        {
+          "start": 31.748,
+          "end": 31.951,
+          "text": "into"
+        },
+        {
+          "start": 31.963,
+          "end": 32.082,
+          "text": "your"
+        },
+        {
+          "start": 32.094,
+          "end": 32.487,
+          "text": "settings"
+        },
+        {
+          "start": 32.498,
+          "end": 33.165,
+          "text": "immediately"
+        },
+        {
+          "start": 33.177,
+          "end": 33.32,
+          "text": "and"
+        },
+        {
+          "start": 33.332,
+          "end": 33.629,
+          "text": "strip"
+        },
+        {
+          "start": 33.641,
+          "end": 34.177,
+          "text": "microphone"
+        },
+        {
+          "start": 34.189,
+          "end": 34.653,
+          "text": "access"
+        },
+        {
+          "start": 34.665,
+          "end": 34.867,
+          "text": "from"
+        },
+        {
+          "start": 34.939,
+          "end": 35.201,
+          "text": "every"
+        },
+        {
+          "start": 35.213,
+          "end": 35.927,
+          "text": "non-essential"
+        },
+        {
+          "start": 35.939,
+          "end": 36.296,
+          "text": "app."
+        }
+      ]
+    },
+    {
+      "scene": "scene_07",
+      "start": 36.732,
+      "end": 43.236,
+      "words": [
+        {
+          "start": 36.815,
+          "end": 37.411,
+          "text": "Subscribe"
+        },
+        {
+          "start": 37.422,
+          "end": 37.577,
+          "text": "for"
+        },
+        {
+          "start": 37.589,
+          "end": 37.911,
+          "text": "daily"
+        },
+        {
+          "start": 37.922,
+          "end": 38.339,
+          "text": "digital"
+        },
+        {
+          "start": 38.351,
+          "end": 38.851,
+          "text": "survival"
+        },
+        {
+          "start": 38.863,
+          "end": 39.387,
+          "text": "secrets"
+        },
+        {
+          "start": 39.399,
+          "end": 39.518,
+          "text": "and"
+        },
+        {
+          "start": 39.53,
+          "end": 40.006,
+          "text": "comment"
+        },
+        {
+          "start": 40.077,
+          "end": 40.184,
+          "text": "if"
+        },
+        {
+          "start": 40.196,
+          "end": 40.292,
+          "text": "you"
+        },
+        {
+          "start": 40.303,
+          "end": 40.672,
+          "text": "noticed"
+        },
+        {
+          "start": 40.684,
+          "end": 40.815,
+          "text": "this"
+        },
+        {
+          "start": 40.827,
+          "end": 41.363,
+          "text": "happening"
+        },
+        {
+          "start": 41.661,
+          "end": 41.851,
+          "text": "which"
+        },
+        {
+          "start": 41.863,
+          "end": 41.97,
+          "text": "is"
+        },
+        {
+          "start": 41.982,
+          "end": 42.506,
+          "text": "exactly"
+        },
+        {
+          "start": 42.518,
+          "end": 42.887,
+          "text": "why"
+        }
+      ]
+    }
+  ]
+}
