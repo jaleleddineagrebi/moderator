@@ -1,0 +1,138 @@
+{
+  "title": "Why Your Phone Listens To Inaudible Sounds",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Your phone hears sounds you cannot."
+      },
+      "on_screen": {
+        "en": "YOUR PHONE IS LISTENING"
+      },
+      "visual": {
+        "description": "Close-up shot of a modern smartphone resting on a dark desk, vibrating with abstract cyan soundwaves pulsing outward.",
+        "search_terms": [
+          "smartphone vibrating desk",
+          "sound wave animation",
+          "phone notification glowing"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Ever wonder why you see an ad seconds after watching a TV commercial? Televisions emit silent ultrasonic tones that human ears can never pick up."
+      },
+      "on_screen": {
+        "en": "INAUDIBLE TV SIGNALS"
+      },
+      "visual": {
+        "description": "A large flatscreen television playing in a dark living room, with atmospheric dust motes floating in front of speaker grilles.",
+        "search_terms": [
+          "smart tv living room",
+          "speaker subwoofer vibration",
+          "glowing television screen"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Background code inside innocent games and shopping apps quietly listens for these inaudible frequencies through your phone's microphone."
+      },
+      "on_screen": {
+        "en": "APPS SPYING ON YOU"
+      },
+      "visual": {
+        "description": "A man's hands rapidly swiping across a mobile phone screen displaying application icons and digital tracking overlays.",
+        "search_terms": [
+          "man using smartphone",
+          "mobile app interface",
+          "digital cybersecurity matrix"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Here is the truly creepy part."
+      },
+      "on_screen": {
+        "en": "THE CREEPY REALITY"
+      },
+      "visual": {
+        "description": "A man in a dark hoodie looking at glowing multi-screen computer monitors in an eerie high-tech room.",
+        "search_terms": [
+          "man dark room computer",
+          "surveillance operator screens",
+          "dim server room"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Advertisers use those ultrasonic signals to instantly map your home, linking every computer, television, and mobile device together into one profile."
+      },
+      "on_screen": {
+        "en": "TOTAL DEVICE LINK"
+      },
+      "visual": {
+        "description": "A high-speed 3D motion graphic showing glowing network lines connecting a laptop, tablet, and smart speaker together.",
+        "search_terms": [
+          "connected devices 3d",
+          "network data transfer",
+          "digital connectivity grid"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "To block it, go into your settings immediately and strip microphone access from every non-essential app."
+      },
+      "on_screen": {
+        "en": "KILL MICROPHONE ACCESS"
+      },
+      "visual": {
+        "description": "Macro close-up of a person's thumb toggling off a green permission switch on a phone settings menu.",
+        "search_terms": [
+          "finger tapping screen",
+          "privacy settings interface",
+          "smartphone toggle switch"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for daily digital survival secrets and comment if you noticed this happening, which is exactly why..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A spinning digital globe overlaid with pulsing radar circles and encrypted signal transmission lines.",
+        "search_terms": [
+          "digital globe hologram",
+          "radar signal pulse",
+          "encrypted cyber world"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "ultrasonic-cross-device-tracking-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 39.6
+  }
+}
