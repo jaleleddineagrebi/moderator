@@ -1,0 +1,145 @@
+{
+  "title": "The Three-Second Red Hammer Brain Blindness",
+  "scenes": [
+    {
+      "vo": {
+        "en": "I am going to read your mind right now."
+      },
+      "on_screen": {
+        "en": "READING YOUR MIND"
+      },
+      "visual": {
+        "description": "A glowing, neon blue brain pulse against a dark background with digital data streams.",
+        "search_terms": [
+          "neon brain pulse",
+          "digital neural network",
+          "cyberpunk data stream"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Challenge",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Quickly solve these math problems in your head. Do not pause. What is two plus two?"
+      },
+      "on_screen": {
+        "en": "MATH SPEED TEST"
+      },
+      "visual": {
+        "description": "A close-up of a man's face looking intensely focused with sweat on his brow.",
+        "search_terms": [
+          "man focusing intense",
+          "sweating man face",
+          "extreme close up eye"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Now four plus four? Eight plus eight? Sixteen plus sixteen? Keep that pace, do not stop thinking!"
+      },
+      "on_screen": {
+        "en": "DON'T STOP NOW"
+      },
+      "visual": {
+        "description": "Fast-moving digital numbers flying past the camera in a dark tunnel effect.",
+        "search_terms": [
+          "digital numbers tunnel",
+          "fast data transition",
+          "matrix code falling"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Now pick a whole number between five and twelve. Got it? Hold it. But here is the creepy part."
+      },
+      "on_screen": {
+        "en": "THE CREEPY PART..."
+      },
+      "visual": {
+        "description": "A glitchy television screen flickering with static and strange geometric symbols.",
+        "search_terms": [
+          "vhs glitch static",
+          "distorted screen effect",
+          "abstract glitch motion"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Glitch",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Statistically, you just picked seven. Now, name a basic tool and a color in your head. FAST!"
+      },
+      "on_screen": {
+        "en": "PICK A TOOL"
+      },
+      "visual": {
+        "description": "A hand reaching out and grabbing a floating light bulb in a dark room.",
+        "search_terms": [
+          "hand grabbing bulb",
+          "floating object reach",
+          "man hands dark"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Was it a Red Hammer? Your brain just defaulted to its most accessible subconscious patterns during high-speed processing."
+      },
+      "on_screen": {
+        "en": "RED HAMMER?"
+      },
+      "visual": {
+        "description": "A heavy metal hammer hitting a surface in slow motion with sparks flying.",
+        "search_terms": [
+          "hammer hitting sparks",
+          "industrial tool motion",
+          "red metal close up"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow’s brain test and comment 'SCARY' if I got you. You are stuck in a mental loop, which is exactly why"
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Large mechanical clock gears turning and interlocking perfectly.",
+        "search_terms": [
+          "mechanical gears turning",
+          "clockwork machinery",
+          "infinite loop gears"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "interactive-red-hammer-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 43.3
+  }
+}
