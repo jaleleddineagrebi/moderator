@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.20,Headline,,0,0,0,,{\fad(150,150)}YOUR PHONE IS LISTENING
+Dialogue: 1,0:00:02.30,0:00:11.05,Headline,,0,0,0,,{\fad(150,150)}INAUDIBLE TV SIGNALS
+Dialogue: 1,0:00:11.15,0:00:18.63,Headline,,0,0,0,,{\fad(150,150)}APPS SPYING ON YOU
+Dialogue: 1,0:00:18.73,0:00:20.85,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY REALITY
+Dialogue: 1,0:00:20.95,0:00:30.50,Headline,,0,0,0,,{\fad(150,150)}TOTAL DEVICE LINK
+Dialogue: 1,0:00:30.60,0:00:36.68,Headline,,0,0,0,,{\fad(150,150)}KILL MICROPHONE ACCESS
+Dialogue: 1,0:00:36.78,0:00:43.89,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:00.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}phone{\c&H00FFFFFF&} hears
+Dialogue: 0,0:00:00.79,0:00:01.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}sounds{\c&H00FFFFFF&} you cannot
+Dialogue: 0,0:00:02.35,0:00:03.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Ever {\c&H0000E5FF&}wonder{\c&H00FFFFFF&} why
+Dialogue: 0,0:00:03.05,0:00:03.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you see an
+Dialogue: 0,0:00:03.55,0:00:04.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ad {\c&H0000E5FF&}seconds{\c&H00FFFFFF&} after
+Dialogue: 0,0:00:04.57,0:00:05.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}watching{\c&H00FFFFFF&} a TV
+Dialogue: 0,0:00:05.30,0:00:05.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}commercial
+Dialogue: 0,0:00:06.32,0:00:07.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Televisions{\c&H00FFFFFF&} emit silent
+Dialogue: 0,0:00:07.74,0:00:08.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}ultrasonic{\c&H00FFFFFF&} tones that
+Dialogue: 0,0:00:08.95,0:00:09.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}human{\c&H00FFFFFF&} ears can
+Dialogue: 0,0:00:09.81,0:00:10.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}never{\c&H00FFFFFF&} pick up
+Dialogue: 0,0:00:11.20,0:00:12.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Background{\c&H00FFFFFF&} code inside
+Dialogue: 0,0:00:12.42,0:00:13.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}innocent{\c&H00FFFFFF&} games and
+Dialogue: 0,0:00:13.35,0:00:14.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}shopping{\c&H00FFFFFF&} apps quietly
+Dialogue: 0,0:00:14.56,0:00:15.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}listens{\c&H00FFFFFF&} for these
+Dialogue: 0,0:00:15.41,0:00:16.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}inaudible {\c&H0000E5FF&}frequencies{\c&H00FFFFFF&} through
+Dialogue: 0,0:00:17.00,0:00:18.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your phone's {\c&H0000E5FF&}microphone{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.77,0:00:19.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Here{\c&H00FFFFFF&} is the
+Dialogue: 0,0:00:19.21,0:00:20.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}truly {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:20.99,0:00:22.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Advertisers{\c&H00FFFFFF&} use those
+Dialogue: 0,0:00:22.21,0:00:23.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}ultrasonic{\c&H00FFFFFF&} signals to
+Dialogue: 0,0:00:23.54,0:00:24.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}instantly{\c&H00FFFFFF&} map your
+Dialogue: 0,0:00:24.45,0:00:24.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}home
+Dialogue: 0,0:00:25.31,0:00:26.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}linking every {\c&H0000E5FF&}computer{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.79,0:00:28.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}television{\c&H00FFFFFF&} and mobile
+Dialogue: 0,0:00:28.09,0:00:29.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}device {\c&H0000E5FF&}together{\c&H00FFFFFF&} into
+Dialogue: 0,0:00:29.23,0:00:30.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}one {\c&H0000E5FF&}profile{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.63,0:00:31.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}To {\c&H0000E5FF&}block{\c&H00FFFFFF&} it
+Dialogue: 0,0:00:31.57,0:00:32.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}go into your
+Dialogue: 0,0:00:32.09,0:00:33.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}settings {\c&H0000E5FF&}immediately{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:33.33,0:00:34.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}strip {\c&H0000E5FF&}microphone{\c&H00FFFFFF&} access
+Dialogue: 0,0:00:34.66,0:00:35.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}from every {\c&H0000E5FF&}non-essential{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.94,0:00:36.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}app.
+Dialogue: 0,0:00:36.81,0:00:37.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for daily
+Dialogue: 0,0:00:37.92,0:00:39.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}digital {\c&H0000E5FF&}survival{\c&H00FFFFFF&} secrets
+Dialogue: 0,0:00:39.40,0:00:40.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} if
+Dialogue: 0,0:00:40.20,0:00:40.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}noticed{\c&H00FFFFFF&} this
+Dialogue: 0,0:00:40.83,0:00:41.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}happening{\c&H00FFFFFF&} which is
+Dialogue: 0,0:00:41.98,0:00:42.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
