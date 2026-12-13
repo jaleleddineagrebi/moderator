@@ -540,7 +540,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 41,
+      "progress": 66,
       "started_at": "2026-12-13T13:39:41+00:00",
       "ended_at": null,
       "attempt": 2,
@@ -640,6 +640,16 @@
           "ts": "2026-12-13T13:40:14+00:00",
           "level": "info",
           "msg": "scene_03: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-13T13:40:32+00:00",
+          "level": "info",
+          "msg": "scene_05: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-13T13:40:34+00:00",
+          "level": "info",
+          "msg": "scene_04: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -653,10 +663,10 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "running",
-      "progress": 80,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-13T13:39:41+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-13T13:40:16+00:00",
       "attempt": 2,
       "retries": 0,
       "max_retries": 2,
@@ -723,6 +733,11 @@
           "ts": "2026-12-13T13:39:55+00:00",
           "level": "info",
           "msg": "Generating an ambient music bed (no library tracks): progression #6, transpose +2, 5s chords"
+        },
+        {
+          "ts": "2026-12-13T13:40:16+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
@@ -1030,7 +1045,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-13T13:40:16+00:00",
+    "exported_at": "2026-12-13T13:40:40+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/49115596878"
   }
