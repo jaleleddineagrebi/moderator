@@ -1,12 +1,12 @@
 {
-  "passed": false,
-  "revision_round": 0,
+  "passed": true,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "39.3s (must be under 60s; target 32-50s)",
+      "detail": "38.0s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "39.3s",
+      "detail": "38.0s",
       "send_to": null,
       "severity": "minor"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "100 words, 36 caption events",
+      "detail": "95 words, 35 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -91,18 +91,18 @@
       "severity": "blocker"
     },
     {
-      "check": "grammar review",
+      "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "In scene_07, the sentence abruptly cuts off at 'right before you...'. Change the narration to a complete thought, such as: 'Subscribe for daily body glitches, and comment which side unlocked for you.'",
+      "detail": "Raising an eyebrow is voluntary motor control, not a reflex. In scene_01 on_screen text, change 'TEST YOUR REFLEX' to 'TEST YOUR BRAIN' or 'TEST YOUR CONTROL'.",
       "send_to": "script",
-      "severity": "blocker"
+      "severity": "minor"
     },
     {
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "In scene_01 on-screen text, raising one eyebrow is a motor control/coordination task rather than a reflex. Change 'TEST YOUR REFLEX' to 'TEST YOUR CONTROL' or 'TEST YOUR BRAIN'.",
+      "detail": "Describing unilateral eyebrow raising as developing an 'isolated nerve bypass' is pseudoscientific. In scene_05 vo, change 'Only a rare thirty percent develop an isolated nerve bypass that can control a single frontalis muscle.' to 'Only around thirty percent develop the independent cortical control needed to move just one frontalis muscle.'",
       "send_to": "script",
       "severity": "minor"
     },
