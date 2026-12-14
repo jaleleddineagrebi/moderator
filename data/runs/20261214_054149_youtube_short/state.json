@@ -2,7 +2,7 @@
   "run_id": "20261214_054149_youtube_short",
   "workflow": "youtube_short",
   "workflow_title": "YouTube Short",
-  "status": "running",
+  "status": "done",
   "params": {
     "languages": [
       "en"
@@ -66,16 +66,16 @@
     "llm": "gemini"
   },
   "started_at": "2026-12-14T05:41:49+00:00",
-  "ended_at": null,
+  "ended_at": "2026-12-14T05:46:42+00:00",
   "revision_rounds": 0,
   "cost": {
-    "total_usd": 0.016911,
+    "total_usd": 0.020372,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.003967,
       "scriptwriter": 0.011527,
       "packaging": 0.000476,
-      "qa_reviewer": 0.000941
+      "qa_reviewer": 0.004402
     }
   },
   "agents": {
@@ -595,6 +595,7 @@
         }
       },
       "outputs": {
+        "voiceover_en": "voiceover_en.mp3",
         "timings_en": "timings_en.json"
       },
       "logs": [
@@ -787,6 +788,7 @@
         "strategy": "transitions"
       },
       "outputs": {
+        "video_en": "final_short_en.mp4",
         "captions_en": "captions_en.ass"
       },
       "logs": [
@@ -818,10 +820,10 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-14T05:44:00+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-14T05:46:30+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -835,7 +837,12 @@
         ],
         "metadata": "metadata.json"
       },
-      "outputs": {},
+      "outputs": {
+        "report": "qa_report.md",
+        "data": "qa_report.json",
+        "video_en": "final_short_en.mp4",
+        "thumbnail_en": "thumbnail_en.png"
+      },
       "logs": [
         {
           "ts": "2026-12-14T05:44:00+00:00",
@@ -861,11 +868,26 @@
           "ts": "2026-12-14T05:45:34+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-14T05:46:30+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.8-flash) answered in 56.8s (tokens in 3490, out 9, thinking 216)"
+        },
+        {
+          "ts": "2026-12-14T05:46:30+00:00",
+          "level": "info",
+          "msg": "All checks passed"
+        },
+        {
+          "ts": "2026-12-14T05:46:30+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.000941
+      "cost_usd": 0.004402
     }
   },
   "checkpoints": {
@@ -912,18 +934,50 @@
       "type": "approve",
       "step": "qa",
       "route_to": "edit",
-      "status": "idle",
+      "status": "approved",
       "options": [],
       "choice": null,
-      "comment": null,
-      "decided_at": null
+      "comment": "approved by auto-publish",
+      "decided_at": "2026-12-14T05:46:42+00:00"
     }
   },
-  "notifications": [],
+  "notifications": [
+    {
+      "ts": "2026-12-14T05:46:30+00:00",
+      "level": "action",
+      "msg": "Approval needed: Approve the final videos (never uploaded without your OK)",
+      "step": "qa"
+    },
+    {
+      "ts": "2026-12-14T05:46:47+00:00",
+      "level": "success",
+      "msg": "Uploaded en to 'Mind Decoder' as public: https://youtube.com/shorts/nchV_HxgOtY",
+      "step": null
+    }
+  ],
+  "uploads": [
+    {
+      "lang": "en",
+      "id": "nchV_HxgOtY",
+      "url": "https://youtube.com/shorts/nchV_HxgOtY",
+      "privacy": "public",
+      "channel": "Mind Decoder",
+      "thumbnail": "set"
+    }
+  ],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-14T05:45:37+00:00",
-    "uploads": [],
+    "exported_at": "2026-12-14T05:46:48+00:00",
+    "uploads": [
+      {
+        "lang": "en",
+        "id": "nchV_HxgOtY",
+        "url": "https://youtube.com/shorts/nchV_HxgOtY",
+        "privacy": "public",
+        "channel": "Mind Decoder",
+        "thumbnail": "set"
+      }
+    ],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/49221302921"
   }
 }
