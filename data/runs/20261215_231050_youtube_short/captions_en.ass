@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:01.91,Headline,,0,0,0,,{\fad(150,150)}TOUCH THE DOT
+Dialogue: 1,0:00:02.01,0:00:08.10,Headline,,0,0,0,,{\fad(150,150)}PHONE READS MINDS
+Dialogue: 1,0:00:08.20,0:00:15.82,Headline,,0,0,0,,{\fad(150,150)}AI PREDICTS MOTION
+Dialogue: 1,0:00:15.92,0:00:22.27,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
+Dialogue: 1,0:00:22.37,0:00:28.55,Headline,,0,0,0,,{\fad(150,150)}CALCULATED GUESSES
+Dialogue: 1,0:00:28.65,0:00:34.75,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.07,0:00:00.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Try to {\c&H0000E5FF&}touch{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.74,0:00:01.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this dot
+Dialogue: 0,0:00:02.02,0:00:02.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Missed{\c&H00FFFFFF&} it
+Dialogue: 0,0:00:02.95,0:00:03.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}That’s {\c&H0000E5FF&}because{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:03.68,0:00:05.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}smartphone{\c&H00FFFFFF&} is literally
+Dialogue: 0,0:00:05.02,0:00:05.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}reading{\c&H00FFFFFF&} your mind
+Dialogue: 0,0:00:06.26,0:00:07.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It’s called {\c&H0000E5FF&}Predictive{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.22,0:00:07.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Touch
+Dialogue: 0,0:00:08.23,0:00:08.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Instead{\c&H00FFFFFF&} of waiting
+Dialogue: 0,0:00:08.99,0:00:09.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}for your tap
+Dialogue: 0,0:00:10.17,0:00:11.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}advanced AI {\c&H0000E5FF&}algorithms{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.64,0:00:12.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}calculate{\c&H00FFFFFF&} your finger's
+Dialogue: 0,0:00:12.76,0:00:14.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}trajectory {\c&H0000E5FF&}milliseconds{\c&H00FFFFFF&} before
+Dialogue: 0,0:00:14.43,0:00:15.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}actually{\c&H00FFFFFF&} land
+Dialogue: 0,0:00:15.95,0:00:16.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:16.50,0:00:17.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:17.93,0:00:18.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}phone{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:18.58,0:00:19.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}constantly {\c&H0000E5FF&}hallucinating{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:19.91,0:00:20.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}next{\c&H00FFFFFF&} move just
+Dialogue: 0,0:00:20.83,0:00:21.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to hide {\c&H0000E5FF&}system{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.55,0:00:21.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}lag
+Dialogue: 0,0:00:22.40,0:00:23.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Every{\c&H00FFFFFF&} swipe and
+Dialogue: 0,0:00:23.20,0:00:24.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}scroll{\c&H00FFFFFF&} you make
+Dialogue: 0,0:00:24.07,0:00:24.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is a {\c&H0000E5FF&}calculated{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.90,0:00:25.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}guess{\c&H00FFFFFF&} by a
+Dialogue: 0,0:00:25.51,0:00:26.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}processor{\c&H00FFFFFF&} trying to
+Dialogue: 0,0:00:26.51,0:00:27.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}stay {\c&H0000E5FF&}ahead{\c&H00FFFFFF&} of
+Dialogue: 0,0:00:27.32,0:00:28.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}consciousness{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.68,0:00:29.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Comment your {\c&H0000E5FF&}Reaction{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.72,0:00:30.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}MS {\c&H0000E5FF&}score{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:30.52,0:00:31.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.77,0:00:32.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mind hack {\c&H0000E5FF&}because{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.89,0:00:33.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it {\c&H0000E5FF&}knows{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:33.42,0:00:33.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}will
