@@ -11,4 +11,4 @@
 - ✅ **visual licenses**: 7 assets: pixabay
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
-- ❌ **people rule**: scene_03: Full-body silhouettes of pedestrians walking away, including a woman visible in the third frame.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ❌ **people rule**: scene_03: The large digital billboard on the building displays an image of a woman with visible shoulders/upper body in the third frame.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals

@@ -1,6 +1,6 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
@@ -94,7 +94,7 @@
       "check": "people rule",
       "lang": null,
       "ok": false,
-      "detail": "scene_03: Full-body silhouettes of pedestrians walking away, including a woman visible in the third frame.. Replace with footage without women (a face-only close-up is the only exception).",
+      "detail": "scene_03: The large digital billboard on the building displays an image of a woman with visible shoulders/upper body in the third frame.. Replace with footage without women (a face-only close-up is the only exception).",
       "send_to": "visuals",
       "severity": "blocker"
     }
