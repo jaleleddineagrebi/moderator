@@ -1,4 +1,4 @@
-# QA report: CHANGES NEEDED
+# QA report: PASSED
 
 - ✅ **length** [en]: 34.8s (must be under 60s; target 32-50s)
 - ✅ **target length** [en]: 34.8s
@@ -12,4 +12,4 @@
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
 - ⚠️ **grammar review** [en]: Change 'Reaction MS score' to 'Reaction Time score' or 'Reaction score in ms' for better clarity, as 'MS' is commonly understood as a unit of measurement (milliseconds) but not typically used as part of the noun phrase 'Reaction MS score'.
-- ❌ **people rule**: scene_05: a woman is clearly visible on a large outdoor screen in the third frame (rightmost), shown from the chest up alongside a man.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ✅ **people rule**: no women beyond face close-ups in 6 scenes and 1 thumbnail(s)
