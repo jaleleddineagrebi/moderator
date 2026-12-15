@@ -1,0 +1,490 @@
+{
+  "voice": "en-US-AvaMultilingualNeural",
+  "duration": 33.900068,
+  "scenes": [
+    {
+      "scene": "scene_01",
+      "start": 0.0,
+      "end": 1.872,
+      "words": [
+        {
+          "start": 0.069,
+          "end": 0.162,
+          "text": "Do"
+        },
+        {
+          "start": 0.174,
+          "end": 0.428,
+          "text": "not"
+        },
+        {
+          "start": 0.428,
+          "end": 0.648,
+          "text": "say"
+        },
+        {
+          "start": 0.648,
+          "end": 0.984,
+          "text": "dog"
+        },
+        {
+          "start": 0.995,
+          "end": 1.123,
+          "text": "or"
+        },
+        {
+          "start": 1.134,
+          "end": 1.539,
+          "text": "cat"
+        }
+      ]
+    },
+    {
+      "scene": "scene_02",
+      "start": 1.962,
+      "end": 7.458,
+      "words": [
+        {
+          "start": 2.043,
+          "end": 2.413,
+          "text": "Quick"
+        },
+        {
+          "start": 2.633,
+          "end": 3.143,
+          "text": "calculate"
+        },
+        {
+          "start": 3.143,
+          "end": 3.328,
+          "text": "this"
+        },
+        {
+          "start": 3.339,
+          "end": 3.513,
+          "text": "right"
+        },
+        {
+          "start": 3.524,
+          "end": 3.93,
+          "text": "now"
+        },
+        {
+          "start": 4.265,
+          "end": 4.462,
+          "text": "Double"
+        },
+        {
+          "start": 4.474,
+          "end": 4.531,
+          "text": "the"
+        },
+        {
+          "start": 4.543,
+          "end": 4.798,
+          "text": "number"
+        },
+        {
+          "start": 4.798,
+          "end": 5.237,
+          "text": "four"
+        },
+        {
+          "start": 5.434,
+          "end": 5.619,
+          "text": "add"
+        },
+        {
+          "start": 5.643,
+          "end": 5.955,
+          "text": "eight"
+        },
+        {
+          "start": 6.14,
+          "end": 6.349,
+          "text": "and"
+        },
+        {
+          "start": 6.349,
+          "end": 6.534,
+          "text": "cut"
+        },
+        {
+          "start": 6.545,
+          "end": 6.603,
+          "text": "it"
+        },
+        {
+          "start": 6.603,
+          "end": 6.684,
+          "text": "in"
+        },
+        {
+          "start": 6.696,
+          "end": 7.112,
+          "text": "half"
+        }
+      ]
+    },
+    {
+      "scene": "scene_03",
+      "start": 7.548,
+      "end": 13.956,
+      "words": [
+        {
+          "start": 7.629,
+          "end": 7.942,
+          "text": "Now"
+        },
+        {
+          "start": 7.953,
+          "end": 8.497,
+          "text": "subtract"
+        },
+        {
+          "start": 8.497,
+          "end": 8.879,
+          "text": "three"
+        },
+        {
+          "start": 9.307,
+          "end": 9.701,
+          "text": "Three"
+        },
+        {
+          "start": 10.187,
+          "end": 10.523,
+          "text": "two"
+        },
+        {
+          "start": 10.534,
+          "end": 10.823,
+          "text": "one"
+        },
+        {
+          "start": 11.356,
+          "end": 11.784,
+          "text": "instantly"
+        },
+        {
+          "start": 11.796,
+          "end": 12.12,
+          "text": "name"
+        },
+        {
+          "start": 12.293,
+          "end": 12.513,
+          "text": "any"
+        },
+        {
+          "start": 12.525,
+          "end": 13.15,
+          "text": "four-legged"
+        },
+        {
+          "start": 13.161,
+          "end": 13.624,
+          "text": "animal"
+        }
+      ]
+    },
+    {
+      "scene": "scene_04",
+      "start": 14.046,
+      "end": 18.054,
+      "words": [
+        {
+          "start": 14.127,
+          "end": 14.625,
+          "text": "Wait"
+        },
+        {
+          "start": 14.787,
+          "end": 15.157,
+          "text": "because"
+        },
+        {
+          "start": 15.215,
+          "end": 15.435,
+          "text": "over"
+        },
+        {
+          "start": 15.435,
+          "end": 16.095,
+          "text": "seventy-five"
+        },
+        {
+          "start": 16.106,
+          "end": 16.453,
+          "text": "percent"
+        },
+        {
+          "start": 16.465,
+          "end": 16.546,
+          "text": "of"
+        },
+        {
+          "start": 16.558,
+          "end": 16.835,
+          "text": "people"
+        },
+        {
+          "start": 16.847,
+          "end": 17.194,
+          "text": "fail"
+        },
+        {
+          "start": 17.206,
+          "end": 17.356,
+          "text": "right"
+        },
+        {
+          "start": 17.368,
+          "end": 17.738,
+          "text": "here"
+        }
+      ]
+    },
+    {
+      "scene": "scene_05",
+      "start": 18.144,
+      "end": 22.032,
+      "words": [
+        {
+          "start": 18.213,
+          "end": 18.329,
+          "text": "Your"
+        },
+        {
+          "start": 18.341,
+          "end": 18.676,
+          "text": "brain"
+        },
+        {
+          "start": 18.688,
+          "end": 19.082,
+          "text": "panicked"
+        },
+        {
+          "start": 19.093,
+          "end": 19.255,
+          "text": "under"
+        },
+        {
+          "start": 19.267,
+          "end": 19.73,
+          "text": "pressure"
+        },
+        {
+          "start": 19.741,
+          "end": 19.892,
+          "text": "and"
+        },
+        {
+          "start": 19.903,
+          "end": 20.112,
+          "text": "picked"
+        },
+        {
+          "start": 20.123,
+          "end": 20.169,
+          "text": "a"
+        },
+        {
+          "start": 20.169,
+          "end": 20.528,
+          "text": "dog"
+        },
+        {
+          "start": 20.713,
+          "end": 20.945,
+          "text": "or"
+        },
+        {
+          "start": 20.956,
+          "end": 21.223,
+          "text": "maybe"
+        },
+        {
+          "start": 21.234,
+          "end": 21.281,
+          "text": "a"
+        },
+        {
+          "start": 21.292,
+          "end": 21.686,
+          "text": "cat"
+        }
+      ]
+    },
+    {
+      "scene": "scene_06",
+      "start": 22.122,
+      "end": 28.578,
+      "words": [
+        {
+          "start": 22.226,
+          "end": 22.469,
+          "text": "Heavy"
+        },
+        {
+          "start": 22.469,
+          "end": 22.805,
+          "text": "mental"
+        },
+        {
+          "start": 22.816,
+          "end": 23.106,
+          "text": "math"
+        },
+        {
+          "start": 23.164,
+          "end": 23.627,
+          "text": "instantly"
+        },
+        {
+          "start": 23.627,
+          "end": 24.078,
+          "text": "drains"
+        },
+        {
+          "start": 24.09,
+          "end": 24.437,
+          "text": "working"
+        },
+        {
+          "start": 24.448,
+          "end": 24.819,
+          "text": "memory"
+        },
+        {
+          "start": 25.247,
+          "end": 25.606,
+          "text": "forcing"
+        },
+        {
+          "start": 25.617,
+          "end": 25.733,
+          "text": "your"
+        },
+        {
+          "start": 25.745,
+          "end": 26.404,
+          "text": "subconscious"
+        },
+        {
+          "start": 26.416,
+          "end": 26.509,
+          "text": "to"
+        },
+        {
+          "start": 26.509,
+          "end": 26.867,
+          "text": "spit"
+        },
+        {
+          "start": 26.879,
+          "end": 27.018,
+          "text": "out"
+        },
+        {
+          "start": 27.029,
+          "end": 27.099,
+          "text": "the"
+        },
+        {
+          "start": 27.203,
+          "end": 27.678,
+          "text": "easiest"
+        },
+        {
+          "start": 27.678,
+          "end": 28.233,
+          "text": "prototype"
+        }
+      ]
+    },
+    {
+      "scene": "scene_07",
+      "start": 28.668,
+      "end": 33.9,
+      "words": [
+        {
+          "start": 28.737,
+          "end": 29.235,
+          "text": "Subscribe"
+        },
+        {
+          "start": 29.247,
+          "end": 29.351,
+          "text": "for"
+        },
+        {
+          "start": 29.362,
+          "end": 29.779,
+          "text": "tomorrow's"
+        },
+        {
+          "start": 29.791,
+          "end": 30.08,
+          "text": "mind"
+        },
+        {
+          "start": 30.092,
+          "end": 30.497,
+          "text": "test"
+        },
+        {
+          "start": 30.809,
+          "end": 31.029,
+          "text": "and"
+        },
+        {
+          "start": 31.041,
+          "end": 31.423,
+          "text": "comment"
+        },
+        {
+          "start": 31.434,
+          "end": 31.619,
+          "text": "your"
+        },
+        {
+          "start": 31.631,
+          "end": 31.897,
+          "text": "animal"
+        },
+        {
+          "start": 31.909,
+          "end": 32.279,
+          "text": "below"
+        },
+        {
+          "start": 32.568,
+          "end": 32.719,
+          "text": "which"
+        },
+        {
+          "start": 32.73,
+          "end": 32.846,
+          "text": "is"
+        },
+        {
+          "start": 32.846,
+          "end": 33.066,
+          "text": "why"
+        },
+        {
+          "start": 33.078,
+          "end": 33.17,
+          "text": "I"
+        },
+        {
+          "start": 33.182,
+          "end": 33.564,
+          "text": "said"
+        }
+      ]
+    }
+  ]
+}
