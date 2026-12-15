@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:01.91,Headline,,0,0,0,,{\fad(150,150)}DO NOT SAY IT!
+Dialogue: 1,0:00:02.01,0:00:07.50,Headline,,0,0,0,,{\fad(150,150)}SOLVE THIS QUICK!
+Dialogue: 1,0:00:07.60,0:00:14.00,Headline,,0,0,0,,{\fad(150,150)}NAME AN ANIMAL!
+Dialogue: 1,0:00:14.10,0:00:18.09,Headline,,0,0,0,,{\fad(150,150)}YOU JUST FAILED!
+Dialogue: 1,0:00:18.19,0:00:22.07,Headline,,0,0,0,,{\fad(150,150)}DOG OR CAT?
+Dialogue: 1,0:00:22.17,0:00:28.62,Headline,,0,0,0,,{\fad(150,150)}BRAIN GLITCH EXPLAINED
+Dialogue: 1,0:00:28.72,0:00:34.55,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.07,0:00:00.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Do not say
+Dialogue: 0,0:00:00.65,0:00:01.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}dog or cat
+Dialogue: 0,0:00:02.04,0:00:03.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Quick {\c&H0000E5FF&}calculate{\c&H00FFFFFF&} this
+Dialogue: 0,0:00:03.34,0:00:04.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}right now {\c&H0000E5FF&}Double{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.47,0:00:05.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}number{\c&H00FFFFFF&} four
+Dialogue: 0,0:00:05.43,0:00:06.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}add {\c&H0000E5FF&}eight{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:06.35,0:00:06.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}cut it in
+Dialogue: 0,0:00:06.70,0:00:07.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}half
+Dialogue: 0,0:00:07.63,0:00:08.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}subtract{\c&H00FFFFFF&} three
+Dialogue: 0,0:00:09.31,0:00:09.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Three
+Dialogue: 0,0:00:10.19,0:00:10.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}two one
+Dialogue: 0,0:00:11.36,0:00:12.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}instantly{\c&H00FFFFFF&} name any
+Dialogue: 0,0:00:12.53,0:00:13.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}four-legged{\c&H00FFFFFF&} animal
+Dialogue: 0,0:00:14.13,0:00:15.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}because{\c&H00FFFFFF&} over
+Dialogue: 0,0:00:15.44,0:00:16.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}seventy-five{\c&H00FFFFFF&} percent of
+Dialogue: 0,0:00:16.56,0:00:17.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}people{\c&H00FFFFFF&} fail right
+Dialogue: 0,0:00:17.37,0:00:17.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}here
+Dialogue: 0,0:00:18.21,0:00:19.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your brain {\c&H0000E5FF&}panicked{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.09,0:00:19.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}under {\c&H0000E5FF&}pressure{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:19.90,0:00:20.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}picked{\c&H00FFFFFF&} a dog
+Dialogue: 0,0:00:20.71,0:00:21.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}or {\c&H0000E5FF&}maybe{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:21.29,0:00:21.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}cat
+Dialogue: 0,0:00:22.23,0:00:23.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Heavy {\c&H0000E5FF&}mental{\c&H00FFFFFF&} math
+Dialogue: 0,0:00:23.16,0:00:24.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}instantly{\c&H00FFFFFF&} drains working
+Dialogue: 0,0:00:24.45,0:00:24.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}memory
+Dialogue: 0,0:00:25.25,0:00:26.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}forcing your {\c&H0000E5FF&}subconscious{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.42,0:00:27.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}spit{\c&H00FFFFFF&} out
+Dialogue: 0,0:00:27.03,0:00:28.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the easiest {\c&H0000E5FF&}prototype{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.74,0:00:29.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.79,0:00:31.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}mind{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:31.04,0:00:31.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} your animal
+Dialogue: 0,0:00:31.91,0:00:32.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}below{\c&H00FFFFFF&} which is
+Dialogue: 0,0:00:32.85,0:00:33.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why I {\c&H0000E5FF&}said{\c&H00FFFFFF&}
