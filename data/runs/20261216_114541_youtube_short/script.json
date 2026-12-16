@@ -1,0 +1,145 @@
+{
+  "title": "The Floating Sausage Finger Glitch",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Touch your two index fingers now."
+      },
+      "on_screen": {
+        "en": "TOUCH YOUR FINGERS"
+      },
+      "visual": {
+        "description": "Macro shot of a man's hands bringing his two index fingers together against a neutral background.",
+        "search_terms": [
+          "man hands pointing",
+          "fingers touching",
+          "male hands close"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Finger Glitch",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Hold them horizontally, four inches from your eyes. Leave a tiny gap between the tips."
+      },
+      "on_screen": {
+        "en": "LEAVE A GAP"
+      },
+      "visual": {
+        "description": "Side profile of a man holding his hands up to his face level, measuring a small distance.",
+        "search_terms": [
+          "man profile face",
+          "holding hands up",
+          "measuring distance"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Now, don't look at your hands. Focus on the wall far behind them and wait."
+      },
+      "on_screen": {
+        "en": "LOOK PAST THEM"
+      },
+      "visual": {
+        "description": "The camera focus shifts from the foreground fingers to a textured brick wall in the background.",
+        "search_terms": [
+          "blurred hands background",
+          "wall texture",
+          "depth of field"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Wait, here is the creepy part. A third double-ended sausage finger should be floating in mid-air."
+      },
+      "on_screen": {
+        "en": "THE GHOST FINGER"
+      },
+      "visual": {
+        "description": "An abstract visual representation of double vision or a phantom silhouette overlapping.",
+        "search_terms": [
+          "optical illusion light",
+          "blurry vision",
+          "phantom motion"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Your brain is struggling to merge two conflicting images from your eyes, creating a physical glitch."
+      },
+      "on_screen": {
+        "en": "BRAIN IS FAILING"
+      },
+      "visual": {
+        "description": "A high-tech digital glitch effect overlaying a 3D model of a human brain.",
+        "search_terms": [
+          "digital glitch texture",
+          "brain neural network",
+          "system error"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "This is binocular disparity. It proves your mind literally invents reality when it gets confused."
+      },
+      "on_screen": {
+        "en": "INVENTING REALITY"
+      },
+      "visual": {
+        "description": "A man looking through a pair of vintage binoculars, showing a split perspective view.",
+        "search_terms": [
+          "man using binoculars",
+          "split screen vision",
+          "perspective shift"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Did you see one fingernail or two? Subscribe for more body hacks and comment your result, then..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A man’s hand scrolling through a phone screen and tapping the screen quickly.",
+        "search_terms": [
+          "smartphone user",
+          "typing fingers",
+          "social media interaction"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "floating-sausage-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 36.4
+  }
+}
