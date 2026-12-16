@@ -1,6 +1,6 @@
 {
   "passed": false,
-  "revision_round": 1,
+  "revision_round": 2,
   "checks": [
     {
       "check": "length",
@@ -94,7 +94,7 @@
       "check": "people rule",
       "lang": null,
       "ok": false,
-      "detail": "scene_02: Crowd of pedestrians on a shopping street where women are clearly visible. Replace with footage without women (a face-only close-up is the only exception).",
+      "detail": "scene_02: Overhead view of a shopping mall crowd with multiple clearly visible women.. Replace with footage without women (a face-only close-up is the only exception).",
       "send_to": "visuals",
       "severity": "blocker"
     }

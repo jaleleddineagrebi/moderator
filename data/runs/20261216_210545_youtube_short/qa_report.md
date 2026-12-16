@@ -11,4 +11,4 @@
 - ✅ **visual licenses**: 7 assets: pixabay
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
-- ❌ **people rule**: scene_02: Crowd of pedestrians on a shopping street where women are clearly visible. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ❌ **people rule**: scene_02: Overhead view of a shopping mall crowd with multiple clearly visible women.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
