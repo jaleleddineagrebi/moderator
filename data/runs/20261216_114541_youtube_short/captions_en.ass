@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.22,Headline,,0,0,0,,{\fad(150,150)}TOUCH YOUR FINGERS
+Dialogue: 1,0:00:02.32,0:00:07.64,Headline,,0,0,0,,{\fad(150,150)}LEAVE A GAP
+Dialogue: 1,0:00:07.74,0:00:12.24,Headline,,0,0,0,,{\fad(150,150)}LOOK PAST THEM
+Dialogue: 1,0:00:12.34,0:00:17.71,Headline,,0,0,0,,{\fad(150,150)}THE GHOST FINGER
+Dialogue: 1,0:00:17.81,0:00:23.30,Headline,,0,0,0,,{\fad(150,150)}BRAIN IS FAILING
+Dialogue: 1,0:00:23.40,0:00:29.41,Headline,,0,0,0,,{\fad(150,150)}INVENTING REALITY
+Dialogue: 1,0:00:29.51,0:00:35.82,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.07,0:00:00.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Touch{\c&H00FFFFFF&} your two
+Dialogue: 0,0:00:00.63,0:00:01.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}index {\c&H0000E5FF&}fingers{\c&H00FFFFFF&} now
+Dialogue: 0,0:00:02.37,0:00:03.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Hold them {\c&H0000E5FF&}horizontally{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.79,0:00:04.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}four {\c&H0000E5FF&}inches{\c&H00FFFFFF&} from
+Dialogue: 0,0:00:04.50,0:00:05.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}eyes{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.51,0:00:06.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Leave{\c&H00FFFFFF&} a tiny
+Dialogue: 0,0:00:06.09,0:00:06.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}gap {\c&H0000E5FF&}between{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:06.78,0:00:07.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}tips
+Dialogue: 0,0:00:07.78,0:00:08.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}don't{\c&H00FFFFFF&} look
+Dialogue: 0,0:00:08.43,0:00:09.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}at your {\c&H0000E5FF&}hands{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.60,0:00:10.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Focus{\c&H00FFFFFF&} on the
+Dialogue: 0,0:00:10.25,0:00:11.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}wall far {\c&H0000E5FF&}behind{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.13,0:00:11.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}them{\c&H00FFFFFF&} and wait
+Dialogue: 0,0:00:12.39,0:00:12.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Wait{\c&H00FFFFFF&} here is
+Dialogue: 0,0:00:12.97,0:00:13.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:14.23,0:00:15.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}A third {\c&H0000E5FF&}double-ended{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.18,0:00:16.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}sausage{\c&H00FFFFFF&} finger should
+Dialogue: 0,0:00:16.20,0:00:16.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}be {\c&H0000E5FF&}floating{\c&H00FFFFFF&} in
+Dialogue: 0,0:00:16.84,0:00:17.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mid-air
+Dialogue: 0,0:00:17.84,0:00:18.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:18.39,0:00:19.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}struggling{\c&H00FFFFFF&} to merge
+Dialogue: 0,0:00:19.32,0:00:20.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}two {\c&H0000E5FF&}conflicting{\c&H00FFFFFF&} images
+Dialogue: 0,0:00:20.54,0:00:21.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}from your {\c&H0000E5FF&}eyes{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.53,0:00:22.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}creating{\c&H00FFFFFF&} a physical
+Dialogue: 0,0:00:22.43,0:00:22.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}glitch
+Dialogue: 0,0:00:23.43,0:00:24.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This is {\c&H0000E5FF&}binocular{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.38,0:00:25.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}disparity
+Dialogue: 0,0:00:25.48,0:00:26.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It {\c&H0000E5FF&}proves{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:26.05,0:00:27.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mind {\c&H0000E5FF&}literally{\c&H00FFFFFF&} invents
+Dialogue: 0,0:00:27.26,0:00:28.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}reality{\c&H00FFFFFF&} when it
+Dialogue: 0,0:00:28.06,0:00:29.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}gets {\c&H0000E5FF&}confused{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.54,0:00:29.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Did you see
+Dialogue: 0,0:00:29.98,0:00:30.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}one {\c&H0000E5FF&}fingernail{\c&H00FFFFFF&} or
+Dialogue: 0,0:00:30.95,0:00:31.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}two
+Dialogue: 0,0:00:31.67,0:00:32.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:32.53,0:00:33.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}body {\c&H0000E5FF&}hacks{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:33.35,0:00:34.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} your result
+Dialogue: 0,0:00:34.56,0:00:34.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}then
