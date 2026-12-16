@@ -11,5 +11,4 @@
 - ✅ **visual licenses**: 7 assets: pixabay
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
-- ❌ **people rule**: scene_02: Crowd in a shopping mall with visible women walking and on escalators across all frames. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
-- ❌ **people rule**: scene_03: Overhead view of people walking in an open hall where multiple women are clearly visible. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ❌ **people rule**: scene_02: Crowd of pedestrians on a shopping street where women are clearly visible. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals

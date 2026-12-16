@@ -1,6 +1,6 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
@@ -94,15 +94,7 @@
       "check": "people rule",
       "lang": null,
       "ok": false,
-      "detail": "scene_02: Crowd in a shopping mall with visible women walking and on escalators across all frames. Replace with footage without women (a face-only close-up is the only exception).",
-      "send_to": "visuals",
-      "severity": "blocker"
-    },
-    {
-      "check": "people rule",
-      "lang": null,
-      "ok": false,
-      "detail": "scene_03: Overhead view of people walking in an open hall where multiple women are clearly visible. Replace with footage without women (a face-only close-up is the only exception).",
+      "detail": "scene_02: Crowd of pedestrians on a shopping street where women are clearly visible. Replace with footage without women (a face-only close-up is the only exception).",
       "send_to": "visuals",
       "severity": "blocker"
     }
