@@ -9,11 +9,11 @@
         "en": "SPIN YOUR FOOT CLOCKWISE"
       },
       "visual": {
-        "description": "Close-up shot of a man's shoe lifted slightly off a polished wooden floor, rotating in a deliberate circle.",
+        "description": "Close-up shot of a man's leather shoe rotating clockwise just above a dark studio floor.",
         "search_terms": [
-          "sneakers wood floor",
+          "leather shoe rotating",
           "man foot tapping",
-          "shoes close up motion"
+          "dress shoe movement"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Keep spinning it smoothly, and now draw the number six in the air using your right index finger."
+        "en": "Keep making smooth, steady circles off the ground, and raise your right index finger."
       },
       "on_screen": {
-        "en": "NOW DRAW A SIX"
+        "en": "RAISE YOUR INDEX FINGER"
       },
       "visual": {
-        "description": "Tight shot of a man's hand tracing an invisible number six in mid-air against a dark cybernetic background.",
+        "description": "First-person point of view shot of a male hand lifting an index finger against a dimly lit neon workshop.",
         "search_terms": [
-          "hand tracing air",
-          "finger pointing motion",
-          "gesturing hand closeup"
+          "hand pointing finger",
+          "finger drawing air",
+          "male hand gesture"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Look down. Your foot instantly stopped and reversed direction, completely hijacking your control."
+        "en": "While your foot is spinning, carefully draw a large number six in the air."
       },
       "on_screen": {
-        "en": "FOOT REVERSED DIRECTION!"
+        "en": "DRAW A NUMBER SIX"
       },
       "visual": {
-        "description": "Low-angle shot tracking a man's shoes suddenly stuttering and switching rotational direction abruptly.",
+        "description": "Glowing light-trail exposure tracing a curved circular trajectory in front of a concrete wall.",
         "search_terms": [
-          "feet pivoting floor",
-          "shoes shuffling movement",
-          "legs walking abruptly"
+          "light trail motion",
+          "long exposure light",
+          "glowing particle trace"
         ],
         "prefer": "video"
       },
@@ -60,17 +60,17 @@
     },
     {
       "vo": {
-        "en": "Here is the creepy part. Even when you consciously try to stop it, your body physically refuses to obey."
+        "en": "Here is the creepy part: look down. Your foot just reversed direction completely on its own."
       },
       "on_screen": {
-        "en": "YOU CANNOT STOP IT"
+        "en": "YOUR FOOT REVERSED!"
       },
       "visual": {
-        "description": "Dynamic 3D medical animation of a glowing human brain highlighting synaptic overload in the motor cortex.",
+        "description": "High-angle shot of sneakers on pavement suddenly stumbling and shifting movement counter-clockwise.",
         "search_terms": [
-          "human brain hologram",
-          "neural network pulsing",
-          "synaptic firing animation"
+          "sneakers pivoting asphalt",
+          "feet shuffling floor",
+          "legs turning suddenly"
         ],
         "prefer": "video"
       },
@@ -79,22 +79,60 @@
     },
     {
       "vo": {
-        "en": "Your brain's motor cortex cannot send opposing circular commands to the same side of your body simultaneously. It forces both limbs into sync, triggering an instant neurological glitch. Subscribe for daily body science, and comment if your foot failed, daring yourself to..."
+        "en": "Even when you concentrate with all your willpower, your body physically refuses to obey your commands."
       },
       "on_screen": {
-        "en": "SUBSCRIBE 🔔"
+        "en": "YOU CANNOT STOP IT"
       },
       "visual": {
-        "description": "Rapid digital glitch overlays transitioning over a high-tech anatomical model of the human nervous system.",
+        "description": "Extreme close-up shot of a man's focused eye dilating with slight twitching in dramatic chiaroscuro lighting.",
         "search_terms": [
-          "digital glitch overlay",
-          "nervous system model",
-          "hud futuristic interface"
+          "macro eye pupil",
+          "man eye blinking",
+          "intense stare closeup"
         ],
         "prefer": "video"
       },
       "chapter": "",
       "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Your brain's motor cortex cannot transmit opposing rotational signals to the same side of your body simultaneously."
+      },
+      "on_screen": {
+        "en": "BRAIN MOTOR OVERLOAD"
+      },
+      "visual": {
+        "description": "3D holographic rendering of a human brain with blue synaptic flashes firing across the motor cortex hemisphere.",
+        "search_terms": [
+          "neural network glowing",
+          "brain synapse animation",
+          "cerebral cortex scan"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "It violently forces your limbs into sync, proving your subconscious is in total control. Subscribe for daily body science, and comment below if your foot failed."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Rapid glitch transition revealing an intricate brass clockwork mechanism spinning with interlocking gears.",
+        "search_terms": [
+          "clockwork gears spinning",
+          "mechanical watch interior",
+          "brass cogs turning"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
     }
   ],
   "idea_id": "paralyzed-foot-circle-glitch",
@@ -102,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 35.3
+    "en": 39.3
   }
 }

@@ -1,17 +1,23 @@
 # The Impossible Clockwise Foot Brain Glitch
-Estimated narration: en 35.3s
+Estimated narration: en 39.3s
 
-## scene_01 · Close-up shot of a man's shoe lifted slightly off a polished wooden floor, rotating in a deliberate circle.
+## scene_01 · Close-up shot of a man's leather shoe rotating clockwise just above a dark studio floor.
 EN  [SPIN YOUR FOOT CLOCKWISE]  Spin your right foot clockwise.
 
-## scene_02 · Tight shot of a man's hand tracing an invisible number six in mid-air against a dark cybernetic background.
-EN  [NOW DRAW A SIX]  Keep spinning it smoothly, and now draw the number six in the air using your right index finger.
+## scene_02 · First-person point of view shot of a male hand lifting an index finger against a dimly lit neon workshop.
+EN  [RAISE YOUR INDEX FINGER]  Keep making smooth, steady circles off the ground, and raise your right index finger.
 
-## scene_03 · Low-angle shot tracking a man's shoes suddenly stuttering and switching rotational direction abruptly.
-EN  [FOOT REVERSED DIRECTION!]  Look down. Your foot instantly stopped and reversed direction, completely hijacking your control.
+## scene_03 · Glowing light-trail exposure tracing a curved circular trajectory in front of a concrete wall.
+EN  [DRAW A NUMBER SIX]  While your foot is spinning, carefully draw a large number six in the air.
 
-## scene_04 · Dynamic 3D medical animation of a glowing human brain highlighting synaptic overload in the motor cortex.
-EN  [YOU CANNOT STOP IT]  Here is the creepy part. Even when you consciously try to stop it, your body physically refuses to obey.
+## scene_04 · High-angle shot of sneakers on pavement suddenly stumbling and shifting movement counter-clockwise.
+EN  [YOUR FOOT REVERSED!]  Here is the creepy part: look down. Your foot just reversed direction completely on its own.
 
-## scene_05 · Rapid digital glitch overlays transitioning over a high-tech anatomical model of the human nervous system.
-EN  [SUBSCRIBE 🔔]  Your brain's motor cortex cannot send opposing circular commands to the same side of your body simultaneously. It forces both limbs into sync, triggering an instant neurological glitch. Subscribe for daily body science, and comment if your foot failed, daring yourself to...
+## scene_05 · Extreme close-up shot of a man's focused eye dilating with slight twitching in dramatic chiaroscuro lighting.
+EN  [YOU CANNOT STOP IT]  Even when you concentrate with all your willpower, your body physically refuses to obey your commands.
+
+## scene_06 · 3D holographic rendering of a human brain with blue synaptic flashes firing across the motor cortex hemisphere.
+EN  [BRAIN MOTOR OVERLOAD]  Your brain's motor cortex cannot transmit opposing rotational signals to the same side of your body simultaneously.
+
+## scene_07 · Rapid glitch transition revealing an intricate brass clockwork mechanism spinning with interlocking gears.
+EN  [SUBSCRIBE 🔔]  It violently forces your limbs into sync, proving your subconscious is in total control. Subscribe for daily body science, and comment below if your foot failed.
