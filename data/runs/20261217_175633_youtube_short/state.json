@@ -435,12 +435,12 @@
       "checkpoint": "B",
       "status": "running",
       "progress": 10,
-      "started_at": "2026-12-17T18:16:41+00:00",
+      "started_at": "2026-12-17T18:26:48+00:00",
       "ended_at": null,
-      "attempt": 2,
-      "retries": 1,
+      "attempt": 3,
+      "retries": 2,
       "max_retries": 2,
-      "strategy": "tighter_word_budget",
+      "strategy": "simpler_structure",
       "inputs": {
         "idea": "The Impossible Clockwise Foot Brain Glitch",
         "languages": [
@@ -479,6 +479,26 @@
           "ts": "2026-12-17T18:16:44+00:00",
           "level": "warning",
           "msg": "'gemini-3.8-flash' returned 503; retrying once in 2s"
+        },
+        {
+          "ts": "2026-12-17T18:26:46+00:00",
+          "level": "error",
+          "msg": "ReadTimeout: "
+        },
+        {
+          "ts": "2026-12-17T18:26:48+00:00",
+          "level": "info",
+          "msg": "Attempt 3/3, strategy 'simpler_structure'"
+        },
+        {
+          "ts": "2026-12-17T18:26:48+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        },
+        {
+          "ts": "2026-12-17T18:26:48+00:00",
+          "level": "warning",
+          "msg": "'gemini-3.8-flash' returned 503; retrying once in 2s"
         }
       ],
       "errors": [
@@ -486,6 +506,12 @@
           "ts": "2026-12-17T18:16:40+00:00",
           "attempt": 1,
           "strategy": "default",
+          "error": "ReadTimeout: "
+        },
+        {
+          "ts": "2026-12-17T18:26:46+00:00",
+          "attempt": 2,
+          "strategy": "tighter_word_budget",
           "error": "ReadTimeout: "
         }
       ],
@@ -660,7 +686,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-17T18:17:02+00:00",
+    "exported_at": "2026-12-17T18:26:49+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/50119729022"
   }
