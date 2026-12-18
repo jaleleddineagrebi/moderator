@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.82,Headline,,0,0,0,,{\fad(150,150)}THINK OF AN ANIMAL
+Dialogue: 1,0:00:02.92,0:00:09.39,Headline,,0,0,0,,{\fad(150,150)}LOCK IN THE COLORS
+Dialogue: 1,0:00:09.49,0:00:15.68,Headline,,0,0,0,,{\fad(150,150)}PICTURE A KING
+Dialogue: 1,0:00:15.78,0:00:19.85,Headline,,0,0,0,,{\fad(150,150)}DO NOT CHANGE IT
+Dialogue: 1,0:00:19.95,0:00:26.82,Headline,,0,0,0,,{\fad(150,150)}YOUR MIND WAS PRIMED
+Dialogue: 1,0:00:26.92,0:00:33.03,Headline,,0,0,0,,{\fad(150,150)}YOU CHOSE A LION
+Dialogue: 1,0:00:33.13,0:00:39.57,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.10,0:00:00.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Think{\c&H00FFFFFF&} of any
+Dialogue: 0,0:00:00.68,0:00:01.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}wild {\c&H0000E5FF&}animal{\c&H00FFFFFF&} right
+Dialogue: 0,0:00:01.61,0:00:02.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}now
+Dialogue: 0,0:00:02.97,0:00:03.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Lock{\c&H00FFFFFF&} it into
+Dialogue: 0,0:00:03.58,0:00:04.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}memory{\c&H00FFFFFF&} fast
+Dialogue: 0,0:00:05.44,0:00:06.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Picture{\c&H00FFFFFF&} the blazing
+Dialogue: 0,0:00:06.29,0:00:07.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}bright{\c&H00FFFFFF&} sun then
+Dialogue: 0,0:00:07.24,0:00:08.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}imagine{\c&H00FFFFFF&} pure golden
+Dialogue: 0,0:00:08.23,0:00:08.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}honey
+Dialogue: 0,0:00:09.54,0:00:10.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}picture{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:10.19,0:00:11.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}royal king {\c&H0000E5FF&}ruling{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.07,0:00:12.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}majestic{\c&H00FFFFFF&} empire
+Dialogue: 0,0:00:12.92,0:00:14.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Three{\c&H00FFFFFF&} two one
+Dialogue: 0,0:00:14.40,0:00:14.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}stop
+Dialogue: 0,0:00:15.82,0:00:16.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Wait{\c&H00FFFFFF&} do not
+Dialogue: 0,0:00:16.68,0:00:17.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}change{\c&H00FFFFFF&} your pick
+Dialogue: 0,0:00:17.51,0:00:18.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}because your {\c&H0000E5FF&}thoughts{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.29,0:00:19.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}were just {\c&H0000E5FF&}hacked{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.99,0:00:20.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}By {\c&H0000E5FF&}priming{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:20.69,0:00:21.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}subconscious{\c&H00FFFFFF&} with gold
+Dialogue: 0,0:00:21.93,0:00:23.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}royalty{\c&H00FFFFFF&} and savanna
+Dialogue: 0,0:00:23.01,0:00:23.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}colors{\c&H00FFFFFF&} your brain
+Dialogue: 0,0:00:23.98,0:00:24.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}funneled{\c&H00FFFFFF&} straight into
+Dialogue: 0,0:00:24.91,0:00:25.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}one apex {\c&H0000E5FF&}predator{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.97,0:00:27.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}chose{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:27.46,0:00:27.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}lion
+Dialogue: 0,0:00:28.71,0:00:29.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Over {\c&H0000E5FF&}eighty-five{\c&H00FFFFFF&} percent
+Dialogue: 0,0:00:29.84,0:00:30.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of {\c&H0000E5FF&}people{\c&H00FFFFFF&} fall
+Dialogue: 0,0:00:30.48,0:00:31.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}into this {\c&H0000E5FF&}exact{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.31,0:00:32.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}cognitive{\c&H00FFFFFF&} funnel
+Dialogue: 0,0:00:33.18,0:00:34.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.31,0:00:35.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:35.01,0:00:35.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES if
+Dialogue: 0,0:00:35.76,0:00:36.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}worked{\c&H00FFFFFF&} on
+Dialogue: 0,0:00:36.42,0:00:37.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you which {\c&H0000E5FF&}automatically{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.53,0:00:38.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}makes{\c&H00FFFFFF&} you
