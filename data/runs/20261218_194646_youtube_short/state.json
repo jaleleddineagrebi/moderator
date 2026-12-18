@@ -2,7 +2,7 @@
   "run_id": "20261218_194646_youtube_short",
   "workflow": "youtube_short",
   "workflow_title": "YouTube Short",
-  "status": "running",
+  "status": "done",
   "params": {
     "languages": [
       "en"
@@ -66,7 +66,7 @@
     "llm": "gemini"
   },
   "started_at": "2026-12-18T19:46:46+00:00",
-  "ended_at": null,
+  "ended_at": "2026-12-18T19:57:12+00:00",
   "revision_rounds": 0,
   "cost": {
     "total_usd": 0.027004,
@@ -595,6 +595,7 @@
         }
       },
       "outputs": {
+        "voiceover_en": "voiceover_en.mp3",
         "timings_en": "timings_en.json"
       },
       "logs": [
@@ -765,6 +766,7 @@
         "strategy": "transitions"
       },
       "outputs": {
+        "video_en": "final_short_en.mp4",
         "captions_en": "captions_en.ass"
       },
       "logs": [
@@ -796,7 +798,7 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "waiting_for_approval",
+      "status": "done",
       "progress": 100,
       "started_at": "2026-12-18T19:54:01+00:00",
       "ended_at": "2026-12-18T19:57:03+00:00",
@@ -816,6 +818,7 @@
       "outputs": {
         "report": "qa_report.md",
         "data": "qa_report.json",
+        "video_en": "final_short_en.mp4",
         "thumbnail_en": "thumbnail_en.png"
       },
       "logs": [
@@ -914,11 +917,11 @@
       "type": "approve",
       "step": "qa",
       "route_to": "edit",
-      "status": "pending",
+      "status": "approved",
       "options": [],
       "choice": null,
-      "comment": null,
-      "decided_at": null
+      "comment": "approved by auto-publish",
+      "decided_at": "2026-12-18T19:57:12+00:00"
     }
   },
   "notifications": [
@@ -927,12 +930,37 @@
       "level": "action",
       "msg": "Approval needed: Approve the final videos (never uploaded without your OK)",
       "step": "qa"
+    },
+    {
+      "ts": "2026-12-18T19:57:17+00:00",
+      "level": "success",
+      "msg": "Uploaded en to 'Mind Decoder' as public: https://youtube.com/shorts/O_uK6ANjLkY",
+      "step": null
+    }
+  ],
+  "uploads": [
+    {
+      "lang": "en",
+      "id": "O_uK6ANjLkY",
+      "url": "https://youtube.com/shorts/O_uK6ANjLkY",
+      "privacy": "public",
+      "channel": "Mind Decoder",
+      "thumbnail": "set"
     }
   ],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-18T19:57:04+00:00",
-    "uploads": [],
+    "exported_at": "2026-12-18T19:57:19+00:00",
+    "uploads": [
+      {
+        "lang": "en",
+        "id": "O_uK6ANjLkY",
+        "url": "https://youtube.com/shorts/O_uK6ANjLkY",
+        "privacy": "public",
+        "channel": "Mind Decoder",
+        "thumbnail": "set"
+      }
+    ],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/50374852497"
   }
 }
