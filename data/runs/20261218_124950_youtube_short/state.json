@@ -838,7 +838,7 @@
       ],
       "checkpoint": "C",
       "status": "running",
-      "progress": 0,
+      "progress": 60,
       "started_at": "2026-12-18T12:55:22+00:00",
       "ended_at": null,
       "attempt": 1,
@@ -860,6 +860,16 @@
           "ts": "2026-12-18T12:55:22+00:00",
           "level": "info",
           "msg": "Attempt 1/3, strategy 'full_review'"
+        },
+        {
+          "ts": "2026-12-18T12:55:26+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-18T12:55:40+00:00",
+          "level": "warning",
+          "msg": "'gemini-3-flash-preview' returned 503; retrying once in 2s"
         }
       ],
       "errors": [],
@@ -921,7 +931,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-18T12:55:24+00:00",
+    "exported_at": "2026-12-18T12:55:42+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/50298658270"
   }
