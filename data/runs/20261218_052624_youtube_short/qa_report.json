@@ -1,12 +1,12 @@
 {
-  "passed": false,
-  "revision_round": 0,
+  "passed": true,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "39.6s (must be under 60s; target 32-50s)",
+      "detail": "41.8s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "39.6s",
+      "detail": "41.8s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.1 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.0 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "98 words, 36 caption events",
+      "detail": "98 words, 37 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -91,12 +91,12 @@
       "severity": "blocker"
     },
     {
-      "check": "grammar review",
+      "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "Scene 07 cuts off abruptly with an unfinished sentence ('...which automatically makes you...'). Complete the sentence or end cleanly: change the VO to 'Subscribe for tomorrow's brain test and comment YES if this worked on you!'",
+      "detail": "The narration in scene 07 ends with 'It works because you...' which is an unfinished sentence. Delete the phrase 'It works because you...' to make the ending clean.",
       "send_to": "script",
-      "severity": "blocker"
+      "severity": "minor"
     },
     {
       "check": "people rule",
