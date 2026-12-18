@@ -1,0 +1,138 @@
+{
+  "title": "Think of a Wild Animal in 3 Seconds",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Think of any wild animal right now."
+      },
+      "on_screen": {
+        "en": "THINK OF AN ANIMAL"
+      },
+      "visual": {
+        "description": "Macro visualization of a glowing human brain with pulsing synaptic sparks lighting up neural pathways in real time.",
+        "search_terms": [
+          "human brain glowing",
+          "digital neural network",
+          "synapse firing abstract"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Lock it into your memory fast. Picture the blazing bright sun, then imagine pure golden honey."
+      },
+      "on_screen": {
+        "en": "LOCK IN THE COLORS"
+      },
+      "visual": {
+        "description": "Fast-paced cut between a brilliant golden sun setting over rolling sand dunes and slow-motion honey dripping from a wooden dipper.",
+        "search_terms": [
+          "golden sun desert timelapse",
+          "honey dipper dripping",
+          "bright sunlight lens flare"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Now picture a royal king ruling a majestic empire. Three, two, one, stop."
+      },
+      "on_screen": {
+        "en": "PICTURE A KING"
+      },
+      "visual": {
+        "description": "Dramatic low-angle cinematic shot of a golden chess king piece standing firmly under sharp dramatic studio lighting.",
+        "search_terms": [
+          "chess king piece falling",
+          "golden crown dark velvet",
+          "monarch throne room"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Wait, do not change your pick, because your thoughts were just hacked."
+      },
+      "on_screen": {
+        "en": "DO NOT CHANGE IT"
+      },
+      "visual": {
+        "description": "Sudden digital glitch burst across a cyber security interface with an alert icon flashing red and yellow.",
+        "search_terms": [
+          "cyber glitch security screen",
+          "digital lock opening animation",
+          "hacker interface code running"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "By priming your subconscious with gold, royalty, and savanna colors, your brain funneled straight into one apex predator."
+      },
+      "on_screen": {
+        "en": "YOUR MIND WAS PRIMED"
+      },
+      "visual": {
+        "description": "Glowing nodes activating across an intricate digital semantic tree, showing branching electrical currents collapsing into a single focal point.",
+        "search_terms": [
+          "data network spreading nodes",
+          "flowing golden particle stream",
+          "circuit board electricity moving"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "You chose a lion. Over eighty-five percent of people fall into this exact cognitive funnel."
+      },
+      "on_screen": {
+        "en": "YOU CHOSE A LION"
+      },
+      "visual": {
+        "description": "Intense close-up of a magnificent male lion with a massive dark mane staring directly into the camera on the open African savanna.",
+        "search_terms": [
+          "male lion roaring closeup",
+          "lion amber eyes looking",
+          "predator savanna wildlife"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's brain test and comment YES if this worked on you, which automatically makes you..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Close-up of a person's hands holding a modern smartphone, double tapping the screen as glowing notification particles burst upward.",
+        "search_terms": [
+          "person tapping smartphone screen",
+          "neon bell animation glowing",
+          "hands holding phone scrolling"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "interactive-stroop-animal-test",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 35.6
+  }
+}
