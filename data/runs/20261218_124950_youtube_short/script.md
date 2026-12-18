@@ -1,23 +1,23 @@
 # Turn Off This Hidden Camera Setting Immediately
-Estimated narration: en 41.8s
+Estimated narration: en 40.4s
 
-## scene_01 · A close-up of a man's face looking startled as his phone screen glows in a dark room.
-EN  [YOUR ADDRESS IS LEAKING]  Every photo you text leaks your address.
+## scene_01 · A close-up of a man's face illuminated by the harsh blue glow of his phone in a dark room.
+EN  [YOUR ADDRESS IS EXPOSED]  You are broadcasting your home address.
 
-## scene_02 · High-tech digital interface overlaying a world map with coordinates flickering rapidly.
-EN  [HIDDEN GPS TRACKING]  Look at this. When you snap a picture, your phone silently embeds the exact latitude and longitude inside the file.
+## scene_02 · A high-tech digital world map with red glowing coordinate points flickering and pulsing.
+EN  [HIDDEN GPS TAGS]  Whenever you snap a picture, your phone invisibly tags it with your precise latitude and longitude.
 
-## scene_03 · Macro shot of binary code flowing across a screen, transitioning to an apartment building exterior at night.
-EN  [EXIF DATA REVEALED]  It’s called EXIF data. Sending a casual snap to a stranger actually hands them your apartment floor number.
+## scene_03 · A slow drone shot rising past the windows of a modern high-rise apartment building at night.
+EN  [SECRET EXIF DATA]  This is EXIF metadata. It stores the date, the time, and even the exact floor of your apartment.
 
-## scene_04 · A man's eye reflected in a computer monitor, blinking as numbers scroll by.
-EN  [THE CREEPY PART...]  But here is the creepy part. Even unedited screenshots can carry this invisible tracking code to anyone you message.
+## scene_04 · A macro extreme close-up of a high-end camera lens aperture opening and closing rapidly.
+EN  [THE CREEPY PART...]  But here is the creepy part. While social media hides it, files shared via email or cloud links expose everything.
 
-## scene_05 · A hooded figure standing in a dark hallway, only their silhouette visible.
-EN  [DIGITAL BREADCRUMB TRAIL]  It’s a digital breadcrumb trail. Predators don't need to follow you; you're inviting them right to your door.
+## scene_05 · Close-up of hands typing rapidly on a mechanical keyboard in a dimly lit office environment.
+EN  [ANYONE CAN TRACK YOU]  Anyone with a free online tool can extract your coordinates in seconds without you ever knowing.
 
-## scene_06 · Close-up of a thumb sliding a toggle switch from green to gray on a smartphone interface.
-EN  [TURN THIS OFF]  Open settings, hit privacy, and disable camera location tags immediately to stop the leak for good.
+## scene_06 · A thumb interacting with a smartphone screen, sliding a green toggle switch to the gray 'off' position.
+EN  [DISABLE THIS NOW]  Go to your camera settings, tap privacy, and disable location tags right now to stay invisible.
 
-## scene_07 · A man looking directly at the camera with a serious expression and giving a brief nod.
-EN  [SUBSCRIBE 🔔]  Subscribe for more security hacks and comment SAFE if yours was already off, which is exactly why...
+## scene_07 · A man in a tech-style studio looking directly into the camera with a confident, knowing nod.
+EN  [SUBSCRIBE 🔔]  Subscribe for daily tech survival hacks and comment 'OFF' if your GPS tag is disabled, which is exactly why...

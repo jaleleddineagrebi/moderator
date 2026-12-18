@@ -3,17 +3,17 @@
   "scenes": [
     {
       "vo": {
-        "en": "Every photo you text leaks your address."
+        "en": "You are broadcasting your home address."
       },
       "on_screen": {
-        "en": "YOUR ADDRESS IS LEAKING"
+        "en": "YOUR ADDRESS IS EXPOSED"
       },
       "visual": {
-        "description": "A close-up of a man's face looking startled as his phone screen glows in a dark room.",
+        "description": "A close-up of a man's face illuminated by the harsh blue glow of his phone in a dark room.",
         "search_terms": [
-          "man shocked phone",
-          "smartphone screen glow",
-          "face looking down"
+          "man phone face glow",
+          "smartphone user dark",
+          "staring at screen"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Look at this. When you snap a picture, your phone silently embeds the exact latitude and longitude inside the file."
+        "en": "Whenever you snap a picture, your phone invisibly tags it with your precise latitude and longitude."
       },
       "on_screen": {
-        "en": "HIDDEN GPS TRACKING"
+        "en": "HIDDEN GPS TAGS"
       },
       "visual": {
-        "description": "High-tech digital interface overlaying a world map with coordinates flickering rapidly.",
+        "description": "A high-tech digital world map with red glowing coordinate points flickering and pulsing.",
         "search_terms": [
-          "digital map navigation",
-          "gps coordinates interface",
-          "cyber map data"
+          "digital world map",
+          "gps signal animation",
+          "cyber navigation data"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "It’s called EXIF data. Sending a casual snap to a stranger actually hands them your apartment floor number."
+        "en": "This is EXIF metadata. It stores the date, the time, and even the exact floor of your apartment."
       },
       "on_screen": {
-        "en": "EXIF DATA REVEALED"
+        "en": "SECRET EXIF DATA"
       },
       "visual": {
-        "description": "Macro shot of binary code flowing across a screen, transitioning to an apartment building exterior at night.",
+        "description": "A slow drone shot rising past the windows of a modern high-rise apartment building at night.",
         "search_terms": [
           "city apartment night",
-          "binary data stream",
-          "hacker terminal code"
+          "skyscraper windows drone",
+          "urban residential building"
         ],
         "prefer": "video"
       },
@@ -60,36 +60,36 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part. Even unedited screenshots can carry this invisible tracking code to anyone you message."
+        "en": "But here is the creepy part. While social media hides it, files shared via email or cloud links expose everything."
       },
       "on_screen": {
         "en": "THE CREEPY PART..."
       },
       "visual": {
-        "description": "A man's eye reflected in a computer monitor, blinking as numbers scroll by.",
+        "description": "A macro extreme close-up of a high-end camera lens aperture opening and closing rapidly.",
         "search_terms": [
-          "eye macro screen",
-          "human pupil reflection",
-          "staring at screen"
+          "camera lens iris",
+          "photographic lens macro",
+          "shutter mechanism"
         ],
         "prefer": "video"
       },
-      "chapter": "Invisible Breadcrumbs",
+      "chapter": "Where it Leaks",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "It’s a digital breadcrumb trail. Predators don't need to follow you; you're inviting them right to your door."
+        "en": "Anyone with a free online tool can extract your coordinates in seconds without you ever knowing."
       },
       "on_screen": {
-        "en": "DIGITAL BREADCRUMB TRAIL"
+        "en": "ANYONE CAN TRACK YOU"
       },
       "visual": {
-        "description": "A hooded figure standing in a dark hallway, only their silhouette visible.",
+        "description": "Close-up of hands typing rapidly on a mechanical keyboard in a dimly lit office environment.",
         "search_terms": [
-          "man walking shadow",
-          "mysterious silhouette hallway",
-          "urban night street"
+          "hands typing keyboard",
+          "hacker desk darkness",
+          "fast typing fingers"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Open settings, hit privacy, and disable camera location tags immediately to stop the leak for good."
+        "en": "Go to your camera settings, tap privacy, and disable location tags right now to stay invisible."
       },
       "on_screen": {
-        "en": "TURN THIS OFF"
+        "en": "DISABLE THIS NOW"
       },
       "visual": {
-        "description": "Close-up of a thumb sliding a toggle switch from green to gray on a smartphone interface.",
+        "description": "A thumb interacting with a smartphone screen, sliding a green toggle switch to the gray 'off' position.",
         "search_terms": [
-          "phone settings toggle",
-          "hand tapping screen",
-          "smartphone interface close"
+          "smartphone settings toggle",
+          "hand tapping phone",
+          "interface animation mobile"
         ],
         "prefer": "video"
       },
@@ -117,16 +117,16 @@
     },
     {
       "vo": {
-        "en": "Subscribe for more security hacks and comment SAFE if yours was already off, which is exactly why..."
+        "en": "Subscribe for daily tech survival hacks and comment 'OFF' if your GPS tag is disabled, which is exactly why..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man looking directly at the camera with a serious expression and giving a brief nod.",
+        "description": "A man in a tech-style studio looking directly into the camera with a confident, knowing nod.",
         "search_terms": [
           "man nodding camera",
-          "serious male face",
+          "confident male face",
           "tech expert portrait"
         ],
         "prefer": "video"
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 41.8
+    "en": 40.4
   }
 }
