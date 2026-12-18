@@ -1,23 +1,23 @@
 # Turn Off This Hidden Camera Setting Immediately
-Estimated narration: en 40.4s
+Estimated narration: en 39.3s
 
-## scene_01 · A close-up of a man's face illuminated by the harsh blue glow of his phone in a dark room.
-EN  [YOUR ADDRESS IS EXPOSED]  You are broadcasting your home address.
+## scene_01 · A close-up of a man's face illuminated by a harsh blue phone glow in a dark room.
+EN  [YOUR ADDRESS IS EXPOSED]  You're broadcasting your home address.
 
-## scene_02 · A high-tech digital world map with red glowing coordinate points flickering and pulsing.
-EN  [HIDDEN GPS TAGS]  Whenever you snap a picture, your phone invisibly tags it with your precise latitude and longitude.
+## scene_02 · Abstract digital data stream with binary code scrolling rapidly across the screen.
+EN  [HIDDEN DIGITAL FINGERPRINT]  Every photo you share via email or direct cloud links hides a digital fingerprint called EXIF metadata.
 
-## scene_03 · A slow drone shot rising past the windows of a modern high-rise apartment building at night.
-EN  [SECRET EXIF DATA]  This is EXIF metadata. It stores the date, the time, and even the exact floor of your apartment.
+## scene_03 · A high-tech digital map zooming into a specific building with pulsing GPS coordinates.
+EN  [EXACT COORDINATES STORED]  It records your precise latitude, longitude, and even the specific floor of your high-rise apartment.
 
-## scene_04 · A macro extreme close-up of a high-end camera lens aperture opening and closing rapidly.
-EN  [THE CREEPY PART...]  But here is the creepy part. While social media hides it, files shared via email or cloud links expose everything.
+## scene_04 · Macro extreme close-up of a camera lens iris opening and closing quickly.
+EN  [STALKERS USE THIS]  But here is the creepy part. Anyone with a free online tool can pinpoint your location without you ever knowing.
 
-## scene_05 · Close-up of hands typing rapidly on a mechanical keyboard in a dimly lit office environment.
-EN  [ANYONE CAN TRACK YOU]  Anyone with a free online tool can extract your coordinates in seconds without you ever knowing.
+## scene_05 · A man's hands typing rapidly on a mechanical keyboard in a dimly lit office.
+EN  [THEY SEE EVERYTHING]  They see exactly where you live and sleep, just by downloading a single unedited picture you sent.
 
-## scene_06 · A thumb interacting with a smartphone screen, sliding a green toggle switch to the gray 'off' position.
-EN  [DISABLE THIS NOW]  Go to your camera settings, tap privacy, and disable location tags right now to stay invisible.
+## scene_06 · A thumb interacting with a smartphone screen, sliding a toggle switch from green to gray.
+EN  [DISABLE THIS NOW]  To stop this, go to camera settings, tap privacy, and toggle 'Location Tags' to off right now.
 
-## scene_07 · A man in a tech-style studio looking directly into the camera with a confident, knowing nod.
-EN  [SUBSCRIBE 🔔]  Subscribe for daily tech survival hacks and comment 'OFF' if your GPS tag is disabled, which is exactly why...
+## scene_07 · A man in a modern studio looking directly into the lens with a sharp, knowing nod.
+EN  [SUBSCRIBE 🔔]  Subscribe for more tech survival hacks and comment 'OFF' if your GPS tag is already disabled, because...

@@ -3,36 +3,36 @@
   "scenes": [
     {
       "vo": {
-        "en": "You are broadcasting your home address."
+        "en": "You're broadcasting your home address."
       },
       "on_screen": {
         "en": "YOUR ADDRESS IS EXPOSED"
       },
       "visual": {
-        "description": "A close-up of a man's face illuminated by the harsh blue glow of his phone in a dark room.",
+        "description": "A close-up of a man's face illuminated by a harsh blue phone glow in a dark room.",
         "search_terms": [
-          "man phone face glow",
-          "smartphone user dark",
-          "staring at screen"
+          "man phone face",
+          "blue light screen",
+          "smartphone user dark"
         ],
         "prefer": "video"
       },
-      "chapter": "The Hidden Leak",
+      "chapter": "The Metadata Leak",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "Whenever you snap a picture, your phone invisibly tags it with your precise latitude and longitude."
+        "en": "Every photo you share via email or direct cloud links hides a digital fingerprint called EXIF metadata."
       },
       "on_screen": {
-        "en": "HIDDEN GPS TAGS"
+        "en": "HIDDEN DIGITAL FINGERPRINT"
       },
       "visual": {
-        "description": "A high-tech digital world map with red glowing coordinate points flickering and pulsing.",
+        "description": "Abstract digital data stream with binary code scrolling rapidly across the screen.",
         "search_terms": [
-          "digital world map",
-          "gps signal animation",
-          "cyber navigation data"
+          "digital data code",
+          "binary stream motion",
+          "encryption background"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "This is EXIF metadata. It stores the date, the time, and even the exact floor of your apartment."
+        "en": "It records your precise latitude, longitude, and even the specific floor of your high-rise apartment."
       },
       "on_screen": {
-        "en": "SECRET EXIF DATA"
+        "en": "EXACT COORDINATES STORED"
       },
       "visual": {
-        "description": "A slow drone shot rising past the windows of a modern high-rise apartment building at night.",
+        "description": "A high-tech digital map zooming into a specific building with pulsing GPS coordinates.",
         "search_terms": [
-          "city apartment night",
-          "skyscraper windows drone",
-          "urban residential building"
+          "gps navigation map",
+          "satellite city zoom",
+          "digital location pin"
         ],
         "prefer": "video"
       },
@@ -60,35 +60,35 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part. While social media hides it, files shared via email or cloud links expose everything."
+        "en": "But here is the creepy part. Anyone with a free online tool can pinpoint your location without you ever knowing."
       },
       "on_screen": {
-        "en": "THE CREEPY PART..."
+        "en": "STALKERS USE THIS"
       },
       "visual": {
-        "description": "A macro extreme close-up of a high-end camera lens aperture opening and closing rapidly.",
+        "description": "Macro extreme close-up of a camera lens iris opening and closing quickly.",
         "search_terms": [
-          "camera lens iris",
-          "photographic lens macro",
-          "shutter mechanism"
+          "camera lens macro",
+          "shutter iris motion",
+          "photographic lens"
         ],
         "prefer": "video"
       },
-      "chapter": "Where it Leaks",
+      "chapter": "The Tracking Danger",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "Anyone with a free online tool can extract your coordinates in seconds without you ever knowing."
+        "en": "They see exactly where you live and sleep, just by downloading a single unedited picture you sent."
       },
       "on_screen": {
-        "en": "ANYONE CAN TRACK YOU"
+        "en": "THEY SEE EVERYTHING"
       },
       "visual": {
-        "description": "Close-up of hands typing rapidly on a mechanical keyboard in a dimly lit office environment.",
+        "description": "A man's hands typing rapidly on a mechanical keyboard in a dimly lit office.",
         "search_terms": [
           "hands typing keyboard",
-          "hacker desk darkness",
+          "hacker desk laptop",
           "fast typing fingers"
         ],
         "prefer": "video"
@@ -98,36 +98,36 @@
     },
     {
       "vo": {
-        "en": "Go to your camera settings, tap privacy, and disable location tags right now to stay invisible."
+        "en": "To stop this, go to camera settings, tap privacy, and toggle 'Location Tags' to off right now."
       },
       "on_screen": {
         "en": "DISABLE THIS NOW"
       },
       "visual": {
-        "description": "A thumb interacting with a smartphone screen, sliding a green toggle switch to the gray 'off' position.",
+        "description": "A thumb interacting with a smartphone screen, sliding a toggle switch from green to gray.",
         "search_terms": [
-          "smartphone settings toggle",
-          "hand tapping phone",
-          "interface animation mobile"
+          "phone settings toggle",
+          "hand mobile interface",
+          "touch screen button"
         ],
         "prefer": "video"
       },
-      "chapter": "How to Fix",
+      "chapter": "How to Stay Safe",
       "id": "scene_06"
     },
     {
       "vo": {
-        "en": "Subscribe for daily tech survival hacks and comment 'OFF' if your GPS tag is disabled, which is exactly why..."
+        "en": "Subscribe for more tech survival hacks and comment 'OFF' if your GPS tag is already disabled, because..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man in a tech-style studio looking directly into the camera with a confident, knowing nod.",
+        "description": "A man in a modern studio looking directly into the lens with a sharp, knowing nod.",
         "search_terms": [
           "man nodding camera",
-          "confident male face",
-          "tech expert portrait"
+          "serious male portrait",
+          "confident expert face"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 40.4
+    "en": 39.3
   }
 }

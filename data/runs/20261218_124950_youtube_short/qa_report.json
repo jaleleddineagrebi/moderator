@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "42.2s (must be under 60s; target 32-50s)",
+      "detail": "41.8s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "42.2s",
+      "detail": "41.8s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.1 LUFS, peak -1.4 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.2 LUFS, peak -1.4 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -54,7 +54,7 @@
       "check": "hook timing",
       "lang": "en",
       "ok": true,
-      "detail": "scene_01 spoken in 2.8s (target <= 4s)",
+      "detail": "scene_01 spoken in 2.0s (target <= 4s)",
       "send_to": null,
       "severity": "minor"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "115 words, 43 caption events",
+      "detail": "111 words, 41 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -91,18 +91,10 @@
       "severity": "blocker"
     },
     {
-      "check": "accuracy review",
+      "check": "grammar review",
       "lang": "en",
       "ok": false,
-      "detail": "Screenshots do not typically contain EXIF metadata from the original image shown on the screen; they create a new file with its own metadata (often empty or just the capture time). Change 'Even unedited screenshots can carry this invisible tracking code' to 'Even a simple photo of your surroundings can carry this invisible tracking code'.",
-      "send_to": "script",
-      "severity": "blocker"
-    },
-    {
-      "check": "accuracy review",
-      "lang": "en",
-      "ok": false,
-      "detail": "Most major messaging platforms (like iMessage, WhatsApp, and Telegram) and social media sites automatically strip EXIF data before sending/uploading to protect privacy. Saying every photo you text 'leaks your address' is misleading. Change to 'Photos you share online or via email can leak your address.'",
+      "detail": "The script ends with a dangling clause 'which is exactly why...' that is never finished. Fix: Remove 'which is exactly why...' from the end of scene_07.",
       "send_to": "script",
       "severity": "blocker"
     },
