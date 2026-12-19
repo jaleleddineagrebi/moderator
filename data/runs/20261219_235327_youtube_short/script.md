@@ -1,23 +1,23 @@
 # The First Number Trap
-Estimated narration: en 35.6s
+Estimated narration: en 34.5s
 
-## scene_01 · Fast-moving digital glitch effects with lines of binary code scrolling vertically.
-EN  [YOU ARE BEING PROGRAMMED]  You're being programmed right now.
+## scene_01 · Fast-paced digital glitch patterns with electric blue and cyber yellow data lines.
+EN  [YOU ARE PROGRAMMED]  You're being programmed right now.
 
-## scene_02 · A man's hand writing the number 9,700 in bold black marker on a white surface.
-EN  [9,700]  Look at this random number: nine-thousand-seven-hundred. Stare at it for a second.
+## scene_02 · A digital flip-clock style display rapidly counting up and stopping at 9,700.
+EN  [9,700]  Look at this number: nine-thousand-seven-hundred. Let it sink in.
 
-## scene_03 · Extreme close-up of the internal mechanical gears of an expensive watch ticking.
-EN  [GUESS THE PRICE]  Now, quickly: guess the price of this designer watch. What is the first number in your head?
+## scene_03 · Extreme close-up of a high-end mechanical watch with visible gold gears ticking.
+EN  [GUESS THE PRICE]  Now, quickly—how much does this luxury watch cost? Shout the first price that hits your brain.
 
-## scene_04 · Close-up of a man's eye dilating as he stares intensely into the camera lens.
-EN  [BRAIN TRAPPED]  But here is the creepy part: you are likely guessing way too high.
+## scene_04 · Close-up of a man looking intensely into the camera with a shocked expression.
+EN  [MIND CONTROLLED]  But here is the creepy part: you just fell for a trap.
 
-## scene_05 · A massive metal ship anchor being dropped and sinking rapidly through dark blue water.
-EN  [ANCHORING EFFECT]  This is the Anchoring Effect. Your brain locks onto the first number it sees, making everything else feel cheap.
+## scene_05 · A heavy industrial metal anchor dropping quickly into dark blue ocean water.
+EN  [ANCHORING EFFECT]  This is the Anchoring Effect. That random high number skewed your judgment, making any subsequent price look like a bargain.
 
-## scene_06 · Blurry hands counting a large stack of hundred-dollar bills very quickly.
-EN  [MARKETING TRAP]  Marketers use this to drain your wallet before you even realize you have been manipulated.
+## scene_06 · Close-up of a man's hands sliding a credit card into a payment terminal.
+EN  [RETAIL TRAP]  Stores use this to manipulate your reality and trick you into overspending on things you don't need.
 
-## scene_07 · A person's finger tapping the subscribe button and notification bell on a smartphone screen.
-EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's brain test and comment your guess below to see if you were trapped, because...
+## scene_07 · A finger tapping a smartphone screen repeatedly to like and subscribe.
+EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's brain test and comment your guess below to see if it worked, because...

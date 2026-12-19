@@ -6,14 +6,14 @@
         "en": "You're being programmed right now."
       },
       "on_screen": {
-        "en": "YOU ARE BEING PROGRAMMED"
+        "en": "YOU ARE PROGRAMMED"
       },
       "visual": {
-        "description": "Fast-moving digital glitch effects with lines of binary code scrolling vertically.",
+        "description": "Fast-paced digital glitch patterns with electric blue and cyber yellow data lines.",
         "search_terms": [
-          "digital glitch code",
-          "binary data stream",
-          "cyber dynamic background"
+          "digital glitch noise",
+          "cyber dynamic background",
+          "data stream motion"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Look at this random number: nine-thousand-seven-hundred. Stare at it for a second."
+        "en": "Look at this number: nine-thousand-seven-hundred. Let it sink in."
       },
       "on_screen": {
         "en": "9,700"
       },
       "visual": {
-        "description": "A man's hand writing the number 9,700 in bold black marker on a white surface.",
+        "description": "A digital flip-clock style display rapidly counting up and stopping at 9,700.",
         "search_terms": [
-          "writing numbers whiteboard",
-          "hand holding marker",
-          "drawing numbers"
+          "digital clock counting",
+          "neon numbers glowing",
+          "electronic scoreboard"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Now, quickly: guess the price of this designer watch. What is the first number in your head?"
+        "en": "Now, quickly—how much does this luxury watch cost? Shout the first price that hits your brain."
       },
       "on_screen": {
         "en": "GUESS THE PRICE"
       },
       "visual": {
-        "description": "Extreme close-up of the internal mechanical gears of an expensive watch ticking.",
+        "description": "Extreme close-up of a high-end mechanical watch with visible gold gears ticking.",
         "search_terms": [
-          "watch movement gears",
-          "luxury watch ticking",
-          "mechanical watch macro"
+          "luxury watch macro",
+          "watch gears turning",
+          "expensive timepiece ticking"
         ],
         "prefer": "video"
       },
@@ -60,17 +60,17 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part: you are likely guessing way too high."
+        "en": "But here is the creepy part: you just fell for a trap."
       },
       "on_screen": {
-        "en": "BRAIN TRAPPED"
+        "en": "MIND CONTROLLED"
       },
       "visual": {
-        "description": "Close-up of a man's eye dilating as he stares intensely into the camera lens.",
+        "description": "Close-up of a man looking intensely into the camera with a shocked expression.",
         "search_terms": [
-          "male eye dilating",
-          "pupil close up",
-          "surprised eye"
+          "man face shock",
+          "intense man gaze",
+          "surprised male face"
         ],
         "prefer": "video"
       },
@@ -79,17 +79,17 @@
     },
     {
       "vo": {
-        "en": "This is the Anchoring Effect. Your brain locks onto the first number it sees, making everything else feel cheap."
+        "en": "This is the Anchoring Effect. That random high number skewed your judgment, making any subsequent price look like a bargain."
       },
       "on_screen": {
         "en": "ANCHORING EFFECT"
       },
       "visual": {
-        "description": "A massive metal ship anchor being dropped and sinking rapidly through dark blue water.",
+        "description": "A heavy industrial metal anchor dropping quickly into dark blue ocean water.",
         "search_terms": [
-          "ship anchor sinking",
-          "underwater anchor dropping",
-          "heavy metal chain"
+          "heavy anchor sinking",
+          "metal chain falling",
+          "underwater anchor drop"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Marketers use this to drain your wallet before you even realize you have been manipulated."
+        "en": "Stores use this to manipulate your reality and trick you into overspending on things you don't need."
       },
       "on_screen": {
-        "en": "MARKETING TRAP"
+        "en": "RETAIL TRAP"
       },
       "visual": {
-        "description": "Blurry hands counting a large stack of hundred-dollar bills very quickly.",
+        "description": "Close-up of a man's hands sliding a credit card into a payment terminal.",
         "search_terms": [
-          "hands counting cash",
-          "money flying fast",
-          "stack of dollars"
+          "hand credit card",
+          "payment terminal close",
+          "spending money fast"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's brain test and comment your guess below to see if you were trapped, because..."
+        "en": "Subscribe for tomorrow's brain test and comment your guess below to see if it worked, because..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A person's finger tapping the subscribe button and notification bell on a smartphone screen.",
+        "description": "A finger tapping a smartphone screen repeatedly to like and subscribe.",
         "search_terms": [
-          "phone screen tap",
-          "finger clicking mobile",
-          "touchscreen interaction"
+          "tapping phone screen",
+          "hand using smartphone",
+          "mobile app interaction"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 35.6
+    "en": 34.5
   }
 }
