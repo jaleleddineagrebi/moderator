@@ -69,12 +69,13 @@
   "ended_at": null,
   "revision_rounds": 0,
   "cost": {
-    "total_usd": 0.011644,
+    "total_usd": 0.012686,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.002936,
       "scriptwriter": 0.008235,
-      "packaging": 0.000473
+      "packaging": 0.000473,
+      "qa_reviewer": 0.001042
     }
   },
   "agents": {
@@ -739,10 +740,10 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "running",
-      "progress": 0,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-19T23:54:43+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-19T23:55:33+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -768,7 +769,9 @@
         ],
         "strategy": "transitions"
       },
-      "outputs": {},
+      "outputs": {
+        "captions_en": "captions_en.ass"
+      },
       "logs": [
         {
           "ts": "2026-12-19T23:54:43+00:00",
@@ -779,6 +782,11 @@
           "ts": "2026-12-19T23:54:43+00:00",
           "level": "info",
           "msg": "Rendering en: 7 scenes, 33.6s, xfade transitions"
+        },
+        {
+          "ts": "2026-12-19T23:55:33+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
@@ -793,20 +801,44 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "queued",
-      "progress": 0,
-      "started_at": null,
+      "status": "running",
+      "progress": 60,
+      "started_at": "2026-12-19T23:55:33+00:00",
       "ended_at": null,
-      "attempt": 0,
+      "attempt": 1,
       "retries": 0,
       "max_retries": 2,
-      "strategy": null,
-      "inputs": {},
+      "strategy": "full_review",
+      "inputs": {
+        "videos": {
+          "en": "final_short_en.mp4"
+        },
+        "languages": [
+          "en"
+        ],
+        "metadata": "metadata.json"
+      },
       "outputs": {},
-      "logs": [],
+      "logs": [
+        {
+          "ts": "2026-12-19T23:55:33+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'full_review'"
+        },
+        {
+          "ts": "2026-12-19T23:55:36+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-19T23:55:37+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 1.3s (tokens in 1238, out 141, thinking 0)"
+        }
+      ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.0
+      "cost_usd": 0.001042
     }
   },
   "checkpoints": {
@@ -863,7 +895,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-19T23:54:50+00:00",
+    "exported_at": "2026-12-19T23:55:38+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/50556141864"
   }
