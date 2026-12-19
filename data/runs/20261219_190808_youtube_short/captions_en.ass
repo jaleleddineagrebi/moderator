@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:01.91,Headline,,0,0,0,,{\fad(150,150)}CHECK YOUR PULSE NOW
+Dialogue: 1,0:00:02.01,0:00:07.71,Headline,,0,0,0,,{\fad(150,150)}CRASH YOUR HEART RATE
+Dialogue: 1,0:00:07.81,0:00:14.76,Headline,,0,0,0,,{\fad(150,150)}MAMMALIAN DIVE REFLEX
+Dialogue: 1,0:00:14.86,0:00:17.81,Headline,,0,0,0,,{\fad(150,150)}WAIT FOR BLOOD SHIFT
+Dialogue: 1,0:00:17.91,0:00:23.87,Headline,,0,0,0,,{\fad(150,150)}VAGUS NERVE HIJACK
+Dialogue: 1,0:00:23.97,0:00:29.10,Headline,,0,0,0,,{\fad(150,150)}MILITARY PANIC HACK
+Dialogue: 1,0:00:29.20,0:00:35.73,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:00.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Check{\c&H00FFFFFF&} your pulse
+Dialogue: 0,0:00:00.89,0:00:01.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} now
+Dialogue: 0,0:00:02.04,0:00:02.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Press an {\c&H0000E5FF&}ice-cold{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.98,0:00:03.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}towel {\c&H0000E5FF&}against{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:03.71,0:00:04.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}eyes{\c&H00FFFFFF&} and your
+Dialogue: 0,0:00:04.54,0:00:05.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}heart rate {\c&H0000E5FF&}crashes{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.49,0:00:06.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}by {\c&H0000E5FF&}twenty-five{\c&H00FFFFFF&} percent
+Dialogue: 0,0:00:06.71,0:00:07.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in {\c&H0000E5FF&}seconds{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.81,0:00:08.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It's {\c&H0000E5FF&}called{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:08.26,0:00:09.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}mammalian{\c&H00FFFFFF&} dive reflex
+Dialogue: 0,0:00:10.14,0:00:11.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Freezing{\c&H00FFFFFF&} water hitting
+Dialogue: 0,0:00:11.15,0:00:11.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}facial{\c&H00FFFFFF&} nerves
+Dialogue: 0,0:00:12.03,0:00:13.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}instantly{\c&H00FFFFFF&} triggers ancient
+Dialogue: 0,0:00:13.51,0:00:14.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}survival{\c&H00FFFFFF&} mode
+Dialogue: 0,0:00:14.89,0:00:15.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:15.51,0:00:16.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}see how {\c&H0000E5FF&}radically{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.60,0:00:17.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your blood {\c&H0000E5FF&}shifts{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.95,0:00:18.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}vagus{\c&H00FFFFFF&} nerve
+Dialogue: 0,0:00:18.90,0:00:19.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}shocks{\c&H00FFFFFF&} your system
+Dialogue: 0,0:00:20.06,0:00:21.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}constricting{\c&H00FFFFFF&} peripheral vessels
+Dialogue: 0,0:00:21.47,0:00:22.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}pump{\c&H00FFFFFF&} pure
+Dialogue: 0,0:00:22.09,0:00:22.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}oxygen {\c&H0000E5FF&}straight{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:22.97,0:00:23.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}brain{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.00,0:00:25.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Elite {\c&H0000E5FF&}military{\c&H00FFFFFF&} divers
+Dialogue: 0,0:00:25.21,0:00:26.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exploit{\c&H00FFFFFF&} this exact
+Dialogue: 0,0:00:26.30,0:00:27.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}biological{\c&H00FFFFFF&} cheat code
+Dialogue: 0,0:00:27.64,0:00:28.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}eliminate{\c&H00FFFFFF&} panic
+Dialogue: 0,0:00:29.23,0:00:30.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for daily
+Dialogue: 0,0:00:30.19,0:00:31.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}body {\c&H0000E5FF&}science{\c&H00FFFFFF&} drop
+Dialogue: 0,0:00:31.30,0:00:31.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your bpm in
+Dialogue: 0,0:00:31.83,0:00:32.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}comments{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:32.77,0:00:33.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}test{\c&H00FFFFFF&} this hack
+Dialogue: 0,0:00:33.75,0:00:34.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}which{\c&H00FFFFFF&} is why
+Dialogue: 0,0:00:34.18,0:00:34.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}must{\c&H00FFFFFF&}
