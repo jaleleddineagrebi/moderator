@@ -1,4 +1,4 @@
-# QA report: CHANGES NEEDED
+# QA report: PASSED
 
 - ✅ **length** [en]: 35.8s (must be under 60s; target 32-50s)
 - ✅ **target length** [en]: 35.8s
@@ -12,4 +12,4 @@
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
 - ⚠️ **accuracy review** [en]: Blood carries oxygen, not 'pure oxygen'. Change 'to pump pure oxygen straight to your brain' to 'to direct oxygen-rich blood straight to your brain'.
-- ❌ **people rule**: scene_07: A woman in a grey hoodie, jeans, and helmet is visible from the side/back (full figure) in the middle frame.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ✅ **people rule**: no women beyond face close-ups in 7 scenes and 1 thumbnail(s)
