@@ -1,0 +1,145 @@
+{
+  "title": "The First Number Trap",
+  "scenes": [
+    {
+      "vo": {
+        "en": "You're being programmed right now."
+      },
+      "on_screen": {
+        "en": "YOU ARE BEING PROGRAMMED"
+      },
+      "visual": {
+        "description": "Fast-moving digital glitch effects with lines of binary code scrolling vertically.",
+        "search_terms": [
+          "digital glitch code",
+          "binary data stream",
+          "cyber dynamic background"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Programming Hook",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Look at this random number: nine-thousand-seven-hundred. Stare at it for a second."
+      },
+      "on_screen": {
+        "en": "9,700"
+      },
+      "visual": {
+        "description": "A man's hand writing the number 9,700 in bold black marker on a white surface.",
+        "search_terms": [
+          "writing numbers whiteboard",
+          "hand holding marker",
+          "drawing numbers"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Now, quickly: guess the price of this designer watch. What is the first number in your head?"
+      },
+      "on_screen": {
+        "en": "GUESS THE PRICE"
+      },
+      "visual": {
+        "description": "Extreme close-up of the internal mechanical gears of an expensive watch ticking.",
+        "search_terms": [
+          "watch movement gears",
+          "luxury watch ticking",
+          "mechanical watch macro"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But here is the creepy part: you are likely guessing way too high."
+      },
+      "on_screen": {
+        "en": "BRAIN TRAPPED"
+      },
+      "visual": {
+        "description": "Close-up of a man's eye dilating as he stares intensely into the camera lens.",
+        "search_terms": [
+          "male eye dilating",
+          "pupil close up",
+          "surprised eye"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Hidden Truth",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "This is the Anchoring Effect. Your brain locks onto the first number it sees, making everything else feel cheap."
+      },
+      "on_screen": {
+        "en": "ANCHORING EFFECT"
+      },
+      "visual": {
+        "description": "A massive metal ship anchor being dropped and sinking rapidly through dark blue water.",
+        "search_terms": [
+          "ship anchor sinking",
+          "underwater anchor dropping",
+          "heavy metal chain"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Marketers use this to drain your wallet before you even realize you have been manipulated."
+      },
+      "on_screen": {
+        "en": "MARKETING TRAP"
+      },
+      "visual": {
+        "description": "Blurry hands counting a large stack of hundred-dollar bills very quickly.",
+        "search_terms": [
+          "hands counting cash",
+          "money flying fast",
+          "stack of dollars"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's brain test and comment your guess below to see if you were trapped, because..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A person's finger tapping the subscribe button and notification bell on a smartphone screen.",
+        "search_terms": [
+          "phone screen tap",
+          "finger clicking mobile",
+          "touchscreen interaction"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "anchoring-high-low-trick",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 35.6
+  }
+}
