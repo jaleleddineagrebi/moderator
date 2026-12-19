@@ -1,12 +1,12 @@
 {
-  "passed": false,
-  "revision_round": 0,
+  "passed": true,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "33.6s (must be under 60s; target 32-50s)",
+      "detail": "34.3s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "33.6s",
+      "detail": "34.3s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.5 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.3 LUFS, peak -1.4 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "98 words, 36 caption events",
+      "detail": "96 words, 36 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -91,12 +91,12 @@
       "severity": "blocker"
     },
     {
-      "check": "accuracy review",
+      "check": "grammar review",
       "lang": "en",
       "ok": false,
-      "detail": "In scene_05, the script says the anchoring effect makes 'everything else feel cheap' but scene_04 says the viewer is 'guessing way too high'. An anchor of 9,700 would make a cheaper watch feel more expensive if it's high, but the anchoring effect actually makes subsequent numbers seem relative to the anchor. Usually, a high anchor makes a price seem cheaper by comparison. Fix scene_05 narration to: 'making everything else feel like a deal' or clarify the direction.",
-      "send_to": "script",
-      "severity": "blocker"
+      "detail": "The on-screen text in scene_01 'YOU ARE PROGRAMMED' is missing the 'BEING' present in the narration, which changes the meaning slightly. Fix to 'YOU ARE BEING PROGRAMMED' to match the VO.",
+      "send_to": "edit",
+      "severity": "minor"
     },
     {
       "check": "people rule",
