@@ -12,46 +12,46 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.05,0:00:01.91,Headline,,0,0,0,,{\fad(150,150)}YOU ARE BEING PROGRAMMED
-Dialogue: 1,0:00:02.01,0:00:06.87,Headline,,0,0,0,,{\fad(150,150)}9,700
-Dialogue: 1,0:00:06.97,0:00:12.20,Headline,,0,0,0,,{\fad(150,150)}GUESS THE PRICE
-Dialogue: 1,0:00:12.30,0:00:16.10,Headline,,0,0,0,,{\fad(150,150)}BRAIN TRAPPED
-Dialogue: 1,0:00:16.20,0:00:22.79,Headline,,0,0,0,,{\fad(150,150)}ANCHORING EFFECT
-Dialogue: 1,0:00:22.89,0:00:27.30,Headline,,0,0,0,,{\fad(150,150)}MARKETING TRAP
-Dialogue: 1,0:00:27.40,0:00:33.57,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 1,0:00:00.05,0:00:01.91,Headline,,0,0,0,,{\fad(150,150)}YOU ARE PROGRAMMED
+Dialogue: 1,0:00:02.01,0:00:05.91,Headline,,0,0,0,,{\fad(150,150)}9,700
+Dialogue: 1,0:00:06.01,0:00:12.17,Headline,,0,0,0,,{\fad(150,150)}GUESS THE PRICE
+Dialogue: 1,0:00:12.27,0:00:15.69,Headline,,0,0,0,,{\fad(150,150)}MIND CONTROLLED
+Dialogue: 1,0:00:15.79,0:00:22.91,Headline,,0,0,0,,{\fad(150,150)}ANCHORING EFFECT
+Dialogue: 1,0:00:23.01,0:00:28.52,Headline,,0,0,0,,{\fad(150,150)}RETAIL TRAP
+Dialogue: 1,0:00:28.62,0:00:34.29,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
 Dialogue: 0,0:00:00.06,0:00:00.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You're being {\c&H0000E5FF&}programmed{\c&H00FFFFFF&}
 Dialogue: 0,0:00:00.98,0:00:01.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} now
-Dialogue: 0,0:00:02.03,0:00:02.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Look{\c&H00FFFFFF&} at this
-Dialogue: 0,0:00:02.47,0:00:03.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}random{\c&H00FFFFFF&} number
-Dialogue: 0,0:00:03.64,0:00:04.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}nine-thousand-seven-hundred
-Dialogue: 0,0:00:05.35,0:00:05.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Stare{\c&H00FFFFFF&} at it
-Dialogue: 0,0:00:05.90,0:00:06.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}for a {\c&H0000E5FF&}second{\c&H00FFFFFF&}
-Dialogue: 0,0:00:07.00,0:00:07.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}quickly{\c&H00FFFFFF&}
-Dialogue: 0,0:00:08.27,0:00:08.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}guess{\c&H00FFFFFF&} the price
-Dialogue: 0,0:00:08.92,0:00:09.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of this {\c&H0000E5FF&}designer{\c&H00FFFFFF&}
-Dialogue: 0,0:00:09.57,0:00:10.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}watch{\c&H00FFFFFF&} What is
-Dialogue: 0,0:00:10.59,0:00:11.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the first {\c&H0000E5FF&}number{\c&H00FFFFFF&}
-Dialogue: 0,0:00:11.25,0:00:11.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in your {\c&H0000E5FF&}head{\c&H00FFFFFF&}
-Dialogue: 0,0:00:12.32,0:00:12.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:12.79,0:00:13.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:14.26,0:00:14.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you are {\c&H0000E5FF&}likely{\c&H00FFFFFF&}
-Dialogue: 0,0:00:14.72,0:00:15.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}guessing{\c&H00FFFFFF&} way too
-Dialogue: 0,0:00:15.37,0:00:15.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}high
-Dialogue: 0,0:00:16.21,0:00:16.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This is the
-Dialogue: 0,0:00:16.95,0:00:17.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Anchoring{\c&H00FFFFFF&} Effect
-Dialogue: 0,0:00:18.23,0:00:19.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} locks
-Dialogue: 0,0:00:19.12,0:00:19.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}onto the {\c&H0000E5FF&}first{\c&H00FFFFFF&}
-Dialogue: 0,0:00:19.76,0:00:20.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}number{\c&H00FFFFFF&} it sees
-Dialogue: 0,0:00:20.76,0:00:21.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}making {\c&H0000E5FF&}everything{\c&H00FFFFFF&} else
-Dialogue: 0,0:00:21.80,0:00:22.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}feel {\c&H0000E5FF&}cheap{\c&H00FFFFFF&}
-Dialogue: 0,0:00:22.94,0:00:23.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Marketers{\c&H00FFFFFF&} use this
-Dialogue: 0,0:00:23.82,0:00:24.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}drain{\c&H00FFFFFF&} your
-Dialogue: 0,0:00:24.34,0:00:25.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}wallet{\c&H00FFFFFF&} before you
-Dialogue: 0,0:00:25.11,0:00:25.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}even {\c&H0000E5FF&}realize{\c&H00FFFFFF&} you
-Dialogue: 0,0:00:25.95,0:00:26.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}have been {\c&H0000E5FF&}manipulated{\c&H00FFFFFF&}
-Dialogue: 0,0:00:27.42,0:00:28.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
-Dialogue: 0,0:00:28.49,0:00:29.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
-Dialogue: 0,0:00:29.79,0:00:30.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} your guess
-Dialogue: 0,0:00:30.52,0:00:31.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}below{\c&H00FFFFFF&} to see
-Dialogue: 0,0:00:31.25,0:00:31.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if you were
-Dialogue: 0,0:00:31.53,0:00:32.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}trapped{\c&H00FFFFFF&} because
+Dialogue: 0,0:00:02.03,0:00:02.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Look{\c&H00FFFFFF&} at this
+Dialogue: 0,0:00:02.46,0:00:04.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}number {\c&H0000E5FF&}nine-thousand-seven-hundred{\c&H00FFFFFF&} Let
+Dialogue: 0,0:00:04.82,0:00:05.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it {\c&H0000E5FF&}sink{\c&H00FFFFFF&} in
+Dialogue: 0,0:00:06.05,0:00:06.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}quickly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.43,0:00:07.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}how {\c&H0000E5FF&}much{\c&H00FFFFFF&} does
+Dialogue: 0,0:00:07.95,0:00:08.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}luxury{\c&H00FFFFFF&} watch
+Dialogue: 0,0:00:08.87,0:00:09.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}cost
+Dialogue: 0,0:00:09.74,0:00:10.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Shout{\c&H00FFFFFF&} the first
+Dialogue: 0,0:00:10.45,0:00:11.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}price{\c&H00FFFFFF&} that hits
+Dialogue: 0,0:00:11.23,0:00:11.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}brain{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.30,0:00:12.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:12.86,0:00:13.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:14.20,0:00:14.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}just{\c&H00FFFFFF&} fell
+Dialogue: 0,0:00:14.77,0:00:15.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}for a {\c&H0000E5FF&}trap{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.79,0:00:16.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This is the
+Dialogue: 0,0:00:16.53,0:00:17.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Anchoring{\c&H00FFFFFF&} Effect
+Dialogue: 0,0:00:17.78,0:00:18.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}That {\c&H0000E5FF&}random{\c&H00FFFFFF&} high
+Dialogue: 0,0:00:18.57,0:00:19.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}number{\c&H00FFFFFF&} skewed your
+Dialogue: 0,0:00:19.34,0:00:19.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}judgment
+Dialogue: 0,0:00:20.31,0:00:21.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}making any {\c&H0000E5FF&}subsequent{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.30,0:00:21.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}price{\c&H00FFFFFF&} look like
+Dialogue: 0,0:00:21.99,0:00:22.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}bargain{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.06,0:00:23.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Stores{\c&H00FFFFFF&} use this
+Dialogue: 0,0:00:23.92,0:00:24.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}manipulate{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:24.64,0:00:26.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}reality{\c&H00FFFFFF&} and trick
+Dialogue: 0,0:00:26.03,0:00:27.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you into {\c&H0000E5FF&}overspending{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.04,0:00:27.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}on {\c&H0000E5FF&}things{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:27.56,0:00:28.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}don't{\c&H00FFFFFF&} need
+Dialogue: 0,0:00:28.66,0:00:29.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.73,0:00:30.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:30.94,0:00:31.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} your guess
+Dialogue: 0,0:00:31.64,0:00:32.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}below{\c&H00FFFFFF&} to see
+Dialogue: 0,0:00:32.31,0:00:32.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if it {\c&H0000E5FF&}worked{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.85,0:00:33.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}because
