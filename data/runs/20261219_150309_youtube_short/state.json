@@ -67,15 +67,15 @@
   },
   "started_at": "2026-12-19T15:03:09+00:00",
   "ended_at": null,
-  "revision_rounds": 0,
+  "revision_rounds": 1,
   "cost": {
-    "total_usd": 0.020656,
+    "total_usd": 0.024417,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.003976,
       "scriptwriter": 0.014396,
       "packaging": 0.000448,
-      "qa_reviewer": 0.001837
+      "qa_reviewer": 0.005598
     }
   },
   "agents": {
@@ -431,11 +431,11 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-12-19T15:04:59+00:00",
-      "ended_at": "2026-12-19T15:07:09+00:00",
-      "attempt": 1,
+      "status": "running",
+      "progress": 10,
+      "started_at": "2026-12-19T15:11:23+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "default",
@@ -485,10 +485,31 @@
           "ts": "2026-12-19T15:07:09+00:00",
           "level": "info",
           "msg": "Approved by schedule (auto-approve)"
+        },
+        {
+          "ts": "2026-12-19T15:11:23+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[en] accuracy review: The script claims 'Every website you visit can secretly read your exact charge percentage' in the present tense. Modern browsers (Firefox, Chrome, Safari, WebKit) removed or heavily restricted the Battery Status API years ago precisely to prevent fingerprinting. Update scene_02 to clarify past tense or specific context, e.g.: 'Websites used to be able to secretly read your exact charge percentage and drain speed without asking for any permission.' or note that older browsers or specific APIs allowed this."
+        },
+        {
+          "ts": "2026-12-19T15:11:23+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'default'"
+        },
+        {
+          "ts": "2026-12-19T15:11:23+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
         }
       ],
       "errors": [],
-      "feedback": [],
+      "feedback": [
+        {
+          "ts": "2026-12-19T15:11:23+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[en] accuracy review: The script claims 'Every website you visit can secretly read your exact charge percentage' in the present tense. Modern browsers (Firefox, Chrome, Safari, WebKit) removed or heavily restricted the Battery Status API years ago precisely to prevent fingerprinting. Update scene_02 to clarify past tense or specific context, e.g.: 'Websites used to be able to secretly read your exact charge percentage and drain speed without asking for any permission.' or note that older browsers or specific APIs allowed this."
+        }
+      ],
       "cost_usd": 0.014396
     },
     "visuals": {
@@ -498,8 +519,8 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-19T15:07:10+00:00",
       "ended_at": "2026-12-19T15:08:00+00:00",
       "attempt": 1,
@@ -564,6 +585,11 @@
           "ts": "2026-12-19T15:08:00+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-19T15:11:23+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [],
@@ -577,8 +603,8 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-19T15:07:10+00:00",
       "ended_at": "2026-12-19T15:07:36+00:00",
       "attempt": 1,
@@ -622,6 +648,11 @@
           "ts": "2026-12-19T15:07:36+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-19T15:11:23+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [],
@@ -636,8 +667,8 @@
         "visuals"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-19T15:08:00+00:00",
       "ended_at": "2026-12-19T15:08:02+00:00",
       "attempt": 1,
@@ -721,6 +752,11 @@
           "ts": "2026-12-19T15:08:02+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-19T15:11:23+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [],
@@ -735,8 +771,8 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-19T15:08:00+00:00",
       "ended_at": "2026-12-19T15:08:48+00:00",
       "attempt": 1,
@@ -781,6 +817,11 @@
           "ts": "2026-12-19T15:08:48+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-19T15:11:23+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [],
@@ -795,10 +836,10 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-19T15:08:48+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-19T15:11:23+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -812,7 +853,11 @@
         ],
         "metadata": "metadata.json"
       },
-      "outputs": {},
+      "outputs": {
+        "report": "qa_report.md",
+        "data": "qa_report.json",
+        "thumbnail_en": "thumbnail_en.png"
+      },
       "logs": [
         {
           "ts": "2026-12-19T15:08:48+00:00",
@@ -833,11 +878,31 @@
           "ts": "2026-12-19T15:10:19+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-19T15:11:23+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.8-flash) answered in 63.8s (tokens in 3499, out 9, thinking 294)"
+        },
+        {
+          "ts": "2026-12-19T15:11:23+00:00",
+          "level": "warning",
+          "msg": "1 blocking issue(s); sending back to: script"
+        },
+        {
+          "ts": "2026-12-19T15:11:23+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-19T15:11:23+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.001837
+      "cost_usd": 0.005598
     }
   },
   "checkpoints": {
@@ -873,7 +938,7 @@
       "type": "approve",
       "step": "script",
       "route_to": "script",
-      "status": "approved",
+      "status": "idle",
       "options": [],
       "choice": null,
       "comment": null,
@@ -894,7 +959,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-19T15:10:25+00:00",
+    "exported_at": "2026-12-19T15:11:28+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/50502347962"
   }
