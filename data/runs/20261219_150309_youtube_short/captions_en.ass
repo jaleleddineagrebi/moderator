@@ -12,43 +12,47 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.05,0:00:02.66,Headline,,0,0,0,,{\fad(150,150)}CHECK YOUR BATTERY
-Dialogue: 1,0:00:02.76,0:00:09.44,Headline,,0,0,0,,{\fad(150,150)}ZERO PERMISSION NEEDED
-Dialogue: 1,0:00:09.54,0:00:16.78,Headline,,0,0,0,,{\fad(150,150)}YOUR HIDDEN FINGERPRINT
-Dialogue: 1,0:00:16.88,0:00:20.66,Headline,,0,0,0,,{\fad(150,150)}THE TERRIFYING PART
-Dialogue: 1,0:00:20.76,0:00:30.06,Headline,,0,0,0,,{\fad(150,150)}INCOGNITO CANNOT HIDE
-Dialogue: 1,0:00:30.16,0:00:37.65,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 1,0:00:00.05,0:00:02.85,Headline,,0,0,0,,{\fad(150,150)}CHECK YOUR BATTERY
+Dialogue: 1,0:00:02.95,0:00:09.71,Headline,,0,0,0,,{\fad(150,150)}TRACKED WITHOUT PERMISSION
+Dialogue: 1,0:00:09.81,0:00:17.02,Headline,,0,0,0,,{\fad(150,150)}YOUR DIGITAL FINGERPRINT
+Dialogue: 1,0:00:17.12,0:00:19.99,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
+Dialogue: 1,0:00:20.09,0:00:28.96,Headline,,0,0,0,,{\fad(150,150)}INCOGNITO CAN'T HIDE
+Dialogue: 1,0:00:29.06,0:00:34.93,Headline,,0,0,0,,{\fad(150,150)}THEY STILL TRACK
+Dialogue: 1,0:00:35.03,0:00:42.23,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
 Dialogue: 0,0:00:00.10,0:00:00.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Check your {\c&H0000E5FF&}battery{\c&H00FFFFFF&}
-Dialogue: 0,0:00:00.88,0:00:01.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}level{\c&H00FFFFFF&} right now
-Dialogue: 0,0:00:02.80,0:00:03.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Every {\c&H0000E5FF&}website{\c&H00FFFFFF&} you
-Dialogue: 0,0:00:03.64,0:00:04.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}visit can {\c&H0000E5FF&}secretly{\c&H00FFFFFF&}
-Dialogue: 0,0:00:04.60,0:00:05.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}read your {\c&H0000E5FF&}exact{\c&H00FFFFFF&}
-Dialogue: 0,0:00:05.40,0:00:06.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}charge {\c&H0000E5FF&}percentage{\c&H00FFFFFF&} and
-Dialogue: 0,0:00:06.39,0:00:07.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}drain speed {\c&H0000E5FF&}without{\c&H00FFFFFF&}
-Dialogue: 0,0:00:07.38,0:00:08.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}asking{\c&H00FFFFFF&} for any
-Dialogue: 0,0:00:08.09,0:00:08.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}permission
-Dialogue: 0,0:00:09.59,0:00:11.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Cybersecurity{\c&H00FFFFFF&} researchers discovered
-Dialogue: 0,0:00:11.46,0:00:12.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}that {\c&H0000E5FF&}these{\c&H00FFFFFF&} tiny
-Dialogue: 0,0:00:12.15,0:00:13.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}decimal{\c&H00FFFFFF&} numbers create
-Dialogue: 0,0:00:13.26,0:00:14.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}temporary{\c&H00FFFFFF&} digital
-Dialogue: 0,0:00:14.15,0:00:15.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}fingerprint{\c&H00FFFFFF&} unique to
-Dialogue: 0,0:00:15.16,0:00:15.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}device{\c&H00FFFFFF&}
-Dialogue: 0,0:00:16.93,0:00:17.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:17.49,0:00:18.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the truly {\c&H0000E5FF&}terrifying{\c&H00FFFFFF&}
-Dialogue: 0,0:00:18.57,0:00:19.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}part you {\c&H0000E5FF&}never{\c&H00FFFFFF&}
-Dialogue: 0,0:00:19.19,0:00:19.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}noticed
-Dialogue: 0,0:00:20.81,0:00:21.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Private {\c&H0000E5FF&}browsing{\c&H00FFFFFF&} will
-Dialogue: 0,0:00:21.79,0:00:22.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}not {\c&H0000E5FF&}protect{\c&H00FFFFFF&} you
-Dialogue: 0,0:00:23.50,0:00:24.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}When you {\c&H0000E5FF&}open{\c&H00FFFFFF&}
-Dialogue: 0,0:00:24.08,0:00:25.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}an {\c&H0000E5FF&}incognito{\c&H00FFFFFF&} window
-Dialogue: 0,0:00:25.37,0:00:26.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ad trackers {\c&H0000E5FF&}instantly{\c&H00FFFFFF&}
-Dialogue: 0,0:00:26.41,0:00:27.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}relink your {\c&H0000E5FF&}identity{\c&H00FFFFFF&}
-Dialogue: 0,0:00:27.52,0:00:28.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}using{\c&H00FFFFFF&} that exact
-Dialogue: 0,0:00:28.38,0:00:29.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}battery{\c&H00FFFFFF&} data
-Dialogue: 0,0:00:30.21,0:00:31.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Comment{\c&H00FFFFFF&} your exact
-Dialogue: 0,0:00:31.10,0:00:32.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}battery {\c&H0000E5FF&}percentage{\c&H00FFFFFF&} to
-Dialogue: 0,0:00:32.05,0:00:32.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}find your {\c&H0000E5FF&}battery{\c&H00FFFFFF&}
-Dialogue: 0,0:00:32.89,0:00:34.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}twin and {\c&H0000E5FF&}subscribe{\c&H00FFFFFF&}
-Dialogue: 0,0:00:34.06,0:00:34.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}for {\c&H0000E5FF&}daily{\c&H00FFFFFF&} tech
-Dialogue: 0,0:00:34.72,0:00:35.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}secrets{\c&H00FFFFFF&} which is
-Dialogue: 0,0:00:35.63,0:00:36.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why you
+Dialogue: 0,0:00:00.88,0:00:01.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}percentage{\c&H00FFFFFF&} right now
+Dialogue: 0,0:00:03.00,0:00:04.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}For years {\c&H0000E5FF&}browsers{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.16,0:00:05.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}let {\c&H0000E5FF&}websites{\c&H00FFFFFF&} read
+Dialogue: 0,0:00:05.13,0:00:06.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your exact {\c&H0000E5FF&}battery{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.01,0:00:06.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}level{\c&H00FFFFFF&} down to
+Dialogue: 0,0:00:06.64,0:00:07.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the decimal {\c&H0000E5FF&}completely{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.82,0:00:08.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}without your {\c&H0000E5FF&}permission{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.85,0:00:11.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Princeton {\c&H0000E5FF&}researchers{\c&H00FFFFFF&} exposed
+Dialogue: 0,0:00:11.27,0:00:12.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}how tracking {\c&H0000E5FF&}companies{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.23,0:00:13.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}converted{\c&H00FFFFFF&} those tiny
+Dialogue: 0,0:00:13.34,0:00:14.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}charge {\c&H0000E5FF&}numbers{\c&H00FFFFFF&} into
+Dialogue: 0,0:00:14.37,0:00:15.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}an {\c&H0000E5FF&}unavoidable{\c&H00FFFFFF&} digital
+Dialogue: 0,0:00:15.50,0:00:16.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}fingerprint
+Dialogue: 0,0:00:17.17,0:00:17.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:17.87,0:00:18.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hear the {\c&H0000E5FF&}creepiest{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.69,0:00:19.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}part
+Dialogue: 0,0:00:20.14,0:00:21.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Incognito{\c&H00FFFFFF&} mode could
+Dialogue: 0,0:00:21.23,0:00:22.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}not {\c&H0000E5FF&}save{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:22.87,0:00:23.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Opening{\c&H00FFFFFF&} a private
+Dialogue: 0,0:00:23.70,0:00:24.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}window {\c&H0000E5FF&}instantly{\c&H00FFFFFF&} relinked
+Dialogue: 0,0:00:24.97,0:00:25.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}identity{\c&H00FFFFFF&} back
+Dialogue: 0,0:00:25.91,0:00:26.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to ad {\c&H0000E5FF&}networks{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.75,0:00:27.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}using{\c&H00FFFFFF&} that power
+Dialogue: 0,0:00:27.50,0:00:28.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}signature
+Dialogue: 0,0:00:29.11,0:00:30.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Browsers finally {\c&H0000E5FF&}restricted{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.48,0:00:31.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it but {\c&H0000E5FF&}trackers{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.31,0:00:32.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}still {\c&H0000E5FF&}invent{\c&H00FFFFFF&} sneaky
+Dialogue: 0,0:00:32.30,0:00:33.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}hardware{\c&H00FFFFFF&} tricks every
+Dialogue: 0,0:00:33.33,0:00:34.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}single{\c&H00FFFFFF&} day
+Dialogue: 0,0:00:35.08,0:00:35.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Comment{\c&H00FFFFFF&} your exact
+Dialogue: 0,0:00:35.95,0:00:36.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}battery{\c&H00FFFFFF&} number to
+Dialogue: 0,0:00:36.66,0:00:37.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}find{\c&H00FFFFFF&} your twin
+Dialogue: 0,0:00:37.57,0:00:38.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}subscribe{\c&H00FFFFFF&} for
+Dialogue: 0,0:00:38.38,0:00:39.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}daily{\c&H00FFFFFF&} mind hacks
+Dialogue: 0,0:00:39.52,0:00:40.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}so stop {\c&H0000E5FF&}scrolling{\c&H00FFFFFF&}
+Dialogue: 0,0:00:40.45,0:00:40.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and
