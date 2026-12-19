@@ -69,11 +69,11 @@
   "ended_at": null,
   "revision_rounds": 1,
   "cost": {
-    "total_usd": 0.024417,
+    "total_usd": 0.040989,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.003976,
-      "scriptwriter": 0.014396,
+      "scriptwriter": 0.030968,
       "packaging": 0.000448,
       "qa_reviewer": 0.005598
     }
@@ -431,10 +431,10 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "running",
-      "progress": 10,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-19T15:11:23+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-19T15:12:24+00:00",
       "attempt": 2,
       "retries": 0,
       "max_retries": 2,
@@ -500,6 +500,26 @@
           "ts": "2026-12-19T15:11:23+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        },
+        {
+          "ts": "2026-12-19T15:12:24+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.8-flash) answered in 61.5s (tokens in 2016, out 1008, thinking 3008)"
+        },
+        {
+          "ts": "2026-12-19T15:12:24+00:00",
+          "level": "info",
+          "msg": "Estimated narration: en 37.1s"
+        },
+        {
+          "ts": "2026-12-19T15:12:24+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-19T15:12:24+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve)"
         }
       ],
       "errors": [],
@@ -510,7 +530,7 @@
           "comment": "QA found:\n[en] accuracy review: The script claims 'Every website you visit can secretly read your exact charge percentage' in the present tense. Modern browsers (Firefox, Chrome, Safari, WebKit) removed or heavily restricted the Battery Status API years ago precisely to prevent fingerprinting. Update scene_02 to clarify past tense or specific context, e.g.: 'Websites used to be able to secretly read your exact charge percentage and drain speed without asking for any permission.' or note that older browsers or specific APIs allowed this."
         }
       ],
-      "cost_usd": 0.014396
+      "cost_usd": 0.030968
     },
     "visuals": {
       "title": "Source scene visuals",
@@ -519,11 +539,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "queued",
+      "status": "running",
       "progress": 0,
-      "started_at": "2026-12-19T15:07:10+00:00",
-      "ended_at": "2026-12-19T15:08:00+00:00",
-      "attempt": 1,
+      "started_at": "2026-12-19T15:12:24+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "stock_video",
@@ -590,6 +610,16 @@
           "ts": "2026-12-19T15:11:23+00:00",
           "level": "info",
           "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-19T15:12:24+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'stock_video'"
+        },
+        {
+          "ts": "2026-12-19T15:12:24+00:00",
+          "level": "info",
+          "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
         }
       ],
       "errors": [],
@@ -603,11 +633,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "queued",
+      "status": "running",
       "progress": 0,
-      "started_at": "2026-12-19T15:07:10+00:00",
-      "ended_at": "2026-12-19T15:07:36+00:00",
-      "attempt": 1,
+      "started_at": "2026-12-19T15:12:24+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "primary_voice",
@@ -653,6 +683,16 @@
           "ts": "2026-12-19T15:11:23+00:00",
           "level": "info",
           "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-19T15:12:24+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'primary_voice'"
+        },
+        {
+          "ts": "2026-12-19T15:12:24+00:00",
+          "level": "info",
+          "msg": "Narrating en with en-GB-RyanNeural"
         }
       ],
       "errors": [],
@@ -938,11 +978,11 @@
       "type": "approve",
       "step": "script",
       "route_to": "script",
-      "status": "idle",
+      "status": "approved",
       "options": [],
       "choice": null,
       "comment": null,
-      "decided_at": "2026-12-19T15:07:09+00:00"
+      "decided_at": "2026-12-19T15:12:24+00:00"
     },
     "C": {
       "title": "Approve the final videos (never uploaded without your OK)",
@@ -959,7 +999,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-19T15:11:28+00:00",
+    "exported_at": "2026-12-19T15:12:35+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/50502347962"
   }
