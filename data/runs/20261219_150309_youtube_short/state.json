@@ -497,7 +497,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 0,
+      "progress": 48,
       "started_at": "2026-12-19T15:07:10+00:00",
       "ended_at": null,
       "attempt": 1,
@@ -524,6 +524,21 @@
           "ts": "2026-12-19T15:07:10+00:00",
           "level": "info",
           "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
+        },
+        {
+          "ts": "2026-12-19T15:07:30+00:00",
+          "level": "info",
+          "msg": "scene_02: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-19T15:07:32+00:00",
+          "level": "info",
+          "msg": "scene_01: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-19T15:07:36+00:00",
+          "level": "info",
+          "msg": "scene_03: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -537,10 +552,10 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "running",
-      "progress": 0,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-19T15:07:10+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-19T15:07:36+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -554,7 +569,9 @@
           "en": "en-GB-RyanNeural"
         }
       },
-      "outputs": {},
+      "outputs": {
+        "timings_en": "timings_en.json"
+      },
       "logs": [
         {
           "ts": "2026-12-19T15:07:10+00:00",
@@ -565,6 +582,21 @@
           "ts": "2026-12-19T15:07:10+00:00",
           "level": "info",
           "msg": "Narrating en with en-GB-RyanNeural"
+        },
+        {
+          "ts": "2026-12-19T15:07:23+00:00",
+          "level": "info",
+          "msg": "en voiceover: 37.0s"
+        },
+        {
+          "ts": "2026-12-19T15:07:23+00:00",
+          "level": "info",
+          "msg": "Generating an ambient music bed (no library tracks): progression #3, transpose +1, 5s chords"
+        },
+        {
+          "ts": "2026-12-19T15:07:36+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
@@ -695,7 +727,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-19T15:07:16+00:00",
+    "exported_at": "2026-12-19T15:07:39+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/50502347962"
   }
