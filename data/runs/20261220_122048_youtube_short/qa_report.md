@@ -12,4 +12,4 @@
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
 - ⚠️ **accuracy review** [en]: In the referenced 2023 research paper on acoustic side-channel attacks, the model achieved 95% accuracy using a smartphone microphone, but 93% accuracy over a Zoom call. Change 'ninety-five percent accuracy' to 'ninety-three percent accuracy' in the VO and '93 PERCENT ACCURACY' on screen.
-- ❌ **people rule**: scene_07: Multiple women are visible sitting and working at their desks in an office setting.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ❌ **people rule**: scene_07: A woman is shown sitting in a park using a laptop, showing her upper body and legs rather than a tight face-only close-up.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
