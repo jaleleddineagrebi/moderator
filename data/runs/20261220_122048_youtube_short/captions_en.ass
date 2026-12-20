@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.01,Headline,,0,0,0,,{\fad(150,150)}MUTE YOUR MIC NOW
+Dialogue: 1,0:00:02.11,0:00:08.48,Headline,,0,0,0,,{\fad(150,150)}AI HEARS YOUR PASSWORDS
+Dialogue: 1,0:00:08.58,0:00:14.67,Headline,,0,0,0,,{\fad(150,150)}95 PERCENT ACCURACY
+Dialogue: 1,0:00:14.77,0:00:16.94,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
+Dialogue: 1,0:00:17.04,0:00:24.69,Headline,,0,0,0,,{\fad(150,150)}UNIQUE ACOUSTIC SIGNATURES
+Dialogue: 1,0:00:24.79,0:00:30.61,Headline,,0,0,0,,{\fad(150,150)}YOUR ACCOUNTS EXPOSED
+Dialogue: 1,0:00:30.71,0:00:39.78,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:01.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Mute your {\c&H0000E5FF&}microphone{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.01,0:00:01.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} now
+Dialogue: 0,0:00:02.14,0:00:03.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Security {\c&H0000E5FF&}researchers{\c&H00FFFFFF&} just
+Dialogue: 0,0:00:03.61,0:00:04.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}trained an {\c&H0000E5FF&}artificial{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.61,0:00:05.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}intelligence{\c&H00FFFFFF&} to steal
+Dialogue: 0,0:00:05.77,0:00:06.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your private {\c&H0000E5FF&}passwords{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.93,0:00:08.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}purely by {\c&H0000E5FF&}listening{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.62,0:00:09.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Even through {\c&H0000E5FF&}low-quality{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.72,0:00:10.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Zoom {\c&H0000E5FF&}audio{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:10.82,0:00:12.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}model decoded {\c&H0000E5FF&}keystrokes{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.32,0:00:13.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}with {\c&H0000E5FF&}ninety-five{\c&H00FFFFFF&} percent
+Dialogue: 0,0:00:13.57,0:00:14.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}accuracy
+Dialogue: 0,0:00:14.81,0:00:15.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Wait{\c&H00FFFFFF&} here is
+Dialogue: 0,0:00:15.61,0:00:16.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:17.09,0:00:17.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Every {\c&H0000E5FF&}single{\c&H00FFFFFF&} key
+Dialogue: 0,0:00:17.98,0:00:18.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}has a {\c&H0000E5FF&}distinct{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.72,0:00:19.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}acoustic{\c&H00FFFFFF&} wave
+Dialogue: 0,0:00:20.05,0:00:21.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}The {\c&H0000E5FF&}algorithm{\c&H00FFFFFF&} maps
+Dialogue: 0,0:00:21.14,0:00:22.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}those subtle {\c&H0000E5FF&}micro-clicks{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.44,0:00:23.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}directly{\c&H00FFFFFF&} to letters
+Dialogue: 0,0:00:23.50,0:00:24.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}symbols{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.83,0:00:25.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}If you {\c&H0000E5FF&}casually{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.64,0:00:26.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}enter bank {\c&H0000E5FF&}logins{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.68,0:00:27.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}while {\c&H0000E5FF&}chatting{\c&H00FFFFFF&} on
+Dialogue: 0,0:00:27.33,0:00:28.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}an {\c&H0000E5FF&}unmuted{\c&H00FFFFFF&} work
+Dialogue: 0,0:00:28.18,0:00:29.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}call your {\c&H0000E5FF&}accounts{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.37,0:00:30.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}are {\c&H0000E5FF&}exposed{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.74,0:00:32.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.02,0:00:33.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}AI {\c&H0000E5FF&}defense{\c&H00FFFFFF&} hack
+Dialogue: 0,0:00:33.30,0:00:33.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} if
+Dialogue: 0,0:00:33.96,0:00:34.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you type {\c&H0000E5FF&}during{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.59,0:00:36.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}calls {\c&H0000E5FF&}because{\c&H00FFFFFF&} digital
+Dialogue: 0,0:00:36.11,0:00:37.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}eavesdroppers{\c&H00FFFFFF&} are everywhere
+Dialogue: 0,0:00:37.76,0:00:38.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}which{\c&H00FFFFFF&} is why
+Dialogue: 0,0:00:38.22,0:00:38.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}must{\c&H00FFFFFF&}
