@@ -12,48 +12,49 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.05,0:00:02.20,Headline,,0,0,0,,{\fad(150,150)}PICK A NUMBER 5-12
-Dialogue: 1,0:00:02.30,0:00:08.58,Headline,,0,0,0,,{\fad(150,150)}DO MATH FAST ⚡
-Dialogue: 1,0:00:08.68,0:00:13.92,Headline,,0,0,0,,{\fad(150,150)}DON'T STOP NOW 🧠
-Dialogue: 1,0:00:14.02,0:00:18.98,Headline,,0,0,0,,{\fad(150,150)}I ALREADY KNEW IT 👁️
-Dialogue: 1,0:00:19.08,0:00:23.94,Headline,,0,0,0,,{\fad(150,150)}BRAIN UNDER PRESSURE ⚡
-Dialogue: 1,0:00:24.04,0:00:28.79,Headline,,0,0,0,,{\fad(150,150)}IT WAS SEVEN 🎯
-Dialogue: 1,0:00:28.89,0:00:34.43,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
-Dialogue: 0,0:00:00.07,0:00:00.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Pick a {\c&H0000E5FF&}number{\c&H00FFFFFF&}
-Dialogue: 0,0:00:00.65,0:00:01.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}from {\c&H0000E5FF&}five{\c&H00FFFFFF&} to
-Dialogue: 0,0:00:01.30,0:00:01.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}twelve
-Dialogue: 0,0:00:02.30,0:00:02.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now do this
-Dialogue: 0,0:00:02.96,0:00:04.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}fast{\c&H00FFFFFF&} Add two
-Dialogue: 0,0:00:04.10,0:00:04.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}plus two
-Dialogue: 0,0:00:05.09,0:00:05.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Got it
-Dialogue: 0,0:00:05.92,0:00:06.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Add {\c&H0000E5FF&}four{\c&H00FFFFFF&} plus
-Dialogue: 0,0:00:06.57,0:00:07.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}four{\c&H00FFFFFF&} Keep that
-Dialogue: 0,0:00:07.78,0:00:08.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}rhythm
-Dialogue: 0,0:00:08.68,0:00:09.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Add {\c&H0000E5FF&}eight{\c&H00FFFFFF&} plus
-Dialogue: 0,0:00:09.38,0:00:10.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}eight Now {\c&H0000E5FF&}subtract{\c&H00FFFFFF&}
-Dialogue: 0,0:00:10.82,0:00:11.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}one
-Dialogue: 0,0:00:11.50,0:00:12.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:12.18,0:00:12.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}racing{\c&H00FFFFFF&} to keep
-Dialogue: 0,0:00:12.93,0:00:13.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}up with me
-Dialogue: 0,0:00:14.04,0:00:14.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:14.66,0:00:15.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:15.89,0:00:16.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I {\c&H0000E5FF&}already{\c&H00FFFFFF&} knew
-Dialogue: 0,0:00:16.58,0:00:17.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}what you’d {\c&H0000E5FF&}choose{\c&H00FFFFFF&}
-Dialogue: 0,0:00:17.33,0:00:18.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}before{\c&H00FFFFFF&} we even
-Dialogue: 0,0:00:18.05,0:00:18.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}started
-Dialogue: 0,0:00:19.12,0:00:20.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}subconscious{\c&H00FFFFFF&} mind
-Dialogue: 0,0:00:20.26,0:00:21.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}predictable{\c&H00FFFFFF&} when
-Dialogue: 0,0:00:21.30,0:00:22.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it’s under {\c&H0000E5FF&}pressure{\c&H00FFFFFF&}
-Dialogue: 0,0:00:22.23,0:00:22.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}forced{\c&H00FFFFFF&} to
-Dialogue: 0,0:00:22.77,0:00:23.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}choose{\c&H00FFFFFF&} a digit
-Dialogue: 0,0:00:24.07,0:00:24.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You’re {\c&H0000E5FF&}thinking{\c&H00FFFFFF&} of
-Dialogue: 0,0:00:24.79,0:00:25.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}number{\c&H00FFFFFF&} seven
-Dialogue: 0,0:00:25.97,0:00:26.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I {\c&H0000E5FF&}just{\c&H00FFFFFF&} read
-Dialogue: 0,0:00:26.54,0:00:27.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your mind {\c&H0000E5FF&}using{\c&H00FFFFFF&}
-Dialogue: 0,0:00:27.48,0:00:28.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}simple{\c&H00FFFFFF&} glitch
-Dialogue: 0,0:00:28.88,0:00:30.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
-Dialogue: 0,0:00:30.04,0:00:30.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
-Dialogue: 0,0:00:30.80,0:00:31.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES if
-Dialogue: 0,0:00:31.58,0:00:32.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I {\c&H0000E5FF&}caught{\c&H00FFFFFF&} you
-Dialogue: 0,0:00:32.38,0:00:33.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which {\c&H0000E5FF&}starts{\c&H00FFFFFF&} when
-Dialogue: 0,0:00:33.16,0:00:33.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you
+Dialogue: 1,0:00:00.05,0:00:03.86,Headline,,0,0,0,,{\fad(150,150)}PICK A NUMBER 5-12
+Dialogue: 1,0:00:03.96,0:00:10.79,Headline,,0,0,0,,{\fad(150,150)}THINK FAST ⚡
+Dialogue: 1,0:00:10.89,0:00:15.84,Headline,,0,0,0,,{\fad(150,150)}DON'T STOP 🧠
+Dialogue: 1,0:00:15.94,0:00:21.19,Headline,,0,0,0,,{\fad(150,150)}I KNEW IT 👁️
+Dialogue: 1,0:00:21.29,0:00:27.40,Headline,,0,0,0,,{\fad(150,150)}BRAIN GLITCH ⚡
+Dialogue: 1,0:00:27.50,0:00:32.77,Headline,,0,0,0,,{\fad(150,150)}IT WAS SEVEN 🎯
+Dialogue: 1,0:00:32.87,0:00:38.32,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.06,0:00:00.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Pick a {\c&H0000E5FF&}number{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.61,0:00:01.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}from {\c&H0000E5FF&}five{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:01.26,0:00:02.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}twelve{\c&H00FFFFFF&} right now
+Dialogue: 0,0:00:02.56,0:00:03.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Keep it {\c&H0000E5FF&}secret{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.95,0:00:05.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now let’s {\c&H0000E5FF&}overload{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.06,0:00:06.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your logic {\c&H0000E5FF&}Answer{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.49,0:00:06.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}fast
+Dialogue: 0,0:00:07.32,0:00:08.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Two plus two
+Dialogue: 0,0:00:08.50,0:00:09.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Four{\c&H00FFFFFF&} plus four
+Dialogue: 0,0:00:09.59,0:00:10.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Eight{\c&H00FFFFFF&} plus eight
+Dialogue: 0,0:00:10.88,0:00:11.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subtract{\c&H00FFFFFF&} one
+Dialogue: 0,0:00:12.09,0:00:12.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:12.75,0:00:13.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}scrambling{\c&H00FFFFFF&} to keep
+Dialogue: 0,0:00:13.74,0:00:14.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}up with the
+Dialogue: 0,0:00:14.23,0:00:14.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}rhythm{\c&H00FFFFFF&} of these
+Dialogue: 0,0:00:14.88,0:00:15.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}questions
+Dialogue: 0,0:00:15.96,0:00:16.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:16.58,0:00:17.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:17.82,0:00:18.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I’ve already {\c&H0000E5FF&}predicted{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.71,0:00:19.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}choice{\c&H00FFFFFF&} before
+Dialogue: 0,0:00:19.64,0:00:20.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you even {\c&H0000E5FF&}realized{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.56,0:00:20.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it
+Dialogue: 0,0:00:21.32,0:00:22.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Most people {\c&H0000E5FF&}subconsciously{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.64,0:00:23.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}ignore{\c&H00FFFFFF&} the even
+Dialogue: 0,0:00:23.44,0:00:24.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}numbers{\c&H00FFFFFF&} and the
+Dialogue: 0,0:00:24.13,0:00:25.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}edges {\c&H0000E5FF&}landing{\c&H00FFFFFF&} on
+Dialogue: 0,0:00:25.58,0:00:26.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}one {\c&H0000E5FF&}specific{\c&H00FFFFFF&} prime
+Dialogue: 0,0:00:26.60,0:00:27.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}digit
+Dialogue: 0,0:00:27.53,0:00:28.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You’re {\c&H0000E5FF&}thinking{\c&H00FFFFFF&} of
+Dialogue: 0,0:00:28.26,0:00:29.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}number{\c&H00FFFFFF&} seven
+Dialogue: 0,0:00:29.53,0:00:30.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I {\c&H0000E5FF&}just{\c&H00FFFFFF&} read
+Dialogue: 0,0:00:30.15,0:00:31.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your mind {\c&H0000E5FF&}using{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.14,0:00:32.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}biological{\c&H00FFFFFF&} glitch
+Dialogue: 0,0:00:32.87,0:00:34.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.06,0:00:34.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:34.85,0:00:35.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES if
+Dialogue: 0,0:00:35.62,0:00:36.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I {\c&H0000E5FF&}caught{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:36.17,0:00:36.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.94,0:00:37.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why
