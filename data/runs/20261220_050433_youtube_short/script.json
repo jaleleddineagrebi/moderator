@@ -3,17 +3,17 @@
   "scenes": [
     {
       "vo": {
-        "en": "Pick a number from five to twelve."
+        "en": "Pick a number from five to twelve right now. Keep it secret."
       },
       "on_screen": {
         "en": "PICK A NUMBER 5-12"
       },
       "visual": {
-        "description": "A close-up of a man's hand counting on his fingers against a dark, moody background with neon accents.",
+        "description": "A man's hand appearing out of darkness, gesturing toward the camera with intense focus.",
         "search_terms": [
-          "counting fingers hand",
-          "man pointing fingers",
-          "dark studio portrait"
+          "hand counting",
+          "pointing man",
+          "shadow studio"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Now, do this fast. Add two plus two. Got it? Add four plus four. Keep that rhythm."
+        "en": "Now, let’s overload your logic. Answer fast. Two plus two? Four plus four? Eight plus eight?"
       },
       "on_screen": {
-        "en": "DO MATH FAST ⚡"
+        "en": "THINK FAST ⚡"
       },
       "visual": {
-        "description": "A rapid montage of a digital calculator screen with glowing blue digits changing at high speed.",
+        "description": "A rapid-fire digital display of binary code and glowing numbers cascading down a screen.",
         "search_terms": [
-          "calculator display fast",
-          "typing fingers keyboard",
-          "glowing neon numbers"
+          "binary code",
+          "fast scrolling",
+          "digital screen"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Add eight plus eight. Now subtract one. Your brain is racing to keep up with me."
+        "en": "Subtract one. Your brain is scrambling to keep up with the rhythm of these questions."
       },
       "on_screen": {
-        "en": "DON'T STOP NOW 🧠"
+        "en": "DON'T STOP 🧠"
       },
       "visual": {
-        "description": "Macro shot of mechanical clock gears spinning rapidly, shedding tiny metallic sparks.",
+        "description": "Close-up of a vintage mechanical clock with rapidly spinning gears and gold accents.",
         "search_terms": [
-          "spinning clock gears",
-          "rusty metal machinery",
-          "sand timer hourglass"
+          "clock gears",
+          "hourglass sand",
+          "mechanical clock"
         ],
         "prefer": "video"
       },
@@ -60,17 +60,17 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part. I already knew what you’d choose before we even started."
+        "en": "But here is the creepy part. I’ve already predicted your choice before you even realized it."
       },
       "on_screen": {
-        "en": "I ALREADY KNEW IT 👁️"
+        "en": "I KNEW IT 👁️"
       },
       "visual": {
-        "description": "A dramatic digital glitch effect overlaying a man’s face in deep shadow, revealing glowing eyes.",
+        "description": "A dark, moody silhouette of a man behind a glass panel with digital glitch effects.",
         "search_terms": [
-          "tv static glitch",
-          "distorted face shadow",
-          "blue lightning strike"
+          "glitch effect",
+          "mysterious shadow",
+          "static signal"
         ],
         "prefer": "video"
       },
@@ -79,36 +79,36 @@
     },
     {
       "vo": {
-        "en": "Your subconscious mind is predictable when it’s under pressure and forced to choose a digit."
+        "en": "Most people subconsciously ignore the even numbers and the edges, landing on one specific prime digit."
       },
       "on_screen": {
-        "en": "BRAIN UNDER PRESSURE ⚡"
+        "en": "BRAIN GLITCH ⚡"
       },
       "visual": {
-        "description": "An abstract 3D animation of a neural network pulsing with golden energy waves.",
+        "description": "An abstract 3D visualization of a neural network pulsing with golden energy and light.",
         "search_terms": [
-          "neural network glowing",
-          "abstract data flow",
-          "human brain pulse"
+          "neural network",
+          "energy pulse",
+          "abstract connection"
         ],
         "prefer": "video"
       },
-      "chapter": "",
+      "chapter": "The Reveal",
       "id": "scene_05"
     },
     {
       "vo": {
-        "en": "You’re thinking of number seven. I just read your mind using a simple glitch."
+        "en": "You’re thinking of the number seven. I just read your mind using a biological glitch."
       },
       "on_screen": {
         "en": "IT WAS SEVEN 🎯"
       },
       "visual": {
-        "description": "A cinematic reveal of a giant, glowing golden number seven appearing through thick smoke.",
+        "description": "A massive, glowing neon number seven illuminating a dark, smoky room.",
         "search_terms": [
-          "shining gold seven",
-          "magician hands spark",
-          "glowing digit seven"
+          "neon seven",
+          "sparkler fire",
+          "glowing digit"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's brain test and comment YES if I caught you, which starts when you"
+        "en": "Subscribe for tomorrow's brain test and comment YES if I caught you, which is exactly why"
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man looking directly into the lens, nodding confidently while holding a smartphone with a glowing screen.",
+        "description": "A man's hand holding a sleek smartphone, tapping the screen to trigger a glowing notification.",
         "search_terms": [
-          "phone screen tap",
-          "man nodding head",
-          "neon subscribe icon"
+          "phone tap",
+          "hand touch",
+          "neon bell"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 36.7
+    "en": 38.5
   }
 }

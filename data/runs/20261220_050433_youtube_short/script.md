@@ -1,23 +1,23 @@
 # The Interactive Number Seven Mind Trap
-Estimated narration: en 36.7s
+Estimated narration: en 38.5s
 
-## scene_01 · A close-up of a man's hand counting on his fingers against a dark, moody background with neon accents.
-EN  [PICK A NUMBER 5-12]  Pick a number from five to twelve.
+## scene_01 · A man's hand appearing out of darkness, gesturing toward the camera with intense focus.
+EN  [PICK A NUMBER 5-12]  Pick a number from five to twelve right now. Keep it secret.
 
-## scene_02 · A rapid montage of a digital calculator screen with glowing blue digits changing at high speed.
-EN  [DO MATH FAST ⚡]  Now, do this fast. Add two plus two. Got it? Add four plus four. Keep that rhythm.
+## scene_02 · A rapid-fire digital display of binary code and glowing numbers cascading down a screen.
+EN  [THINK FAST ⚡]  Now, let’s overload your logic. Answer fast. Two plus two? Four plus four? Eight plus eight?
 
-## scene_03 · Macro shot of mechanical clock gears spinning rapidly, shedding tiny metallic sparks.
-EN  [DON'T STOP NOW 🧠]  Add eight plus eight. Now subtract one. Your brain is racing to keep up with me.
+## scene_03 · Close-up of a vintage mechanical clock with rapidly spinning gears and gold accents.
+EN  [DON'T STOP 🧠]  Subtract one. Your brain is scrambling to keep up with the rhythm of these questions.
 
-## scene_04 · A dramatic digital glitch effect overlaying a man’s face in deep shadow, revealing glowing eyes.
-EN  [I ALREADY KNEW IT 👁️]  But here is the creepy part. I already knew what you’d choose before we even started.
+## scene_04 · A dark, moody silhouette of a man behind a glass panel with digital glitch effects.
+EN  [I KNEW IT 👁️]  But here is the creepy part. I’ve already predicted your choice before you even realized it.
 
-## scene_05 · An abstract 3D animation of a neural network pulsing with golden energy waves.
-EN  [BRAIN UNDER PRESSURE ⚡]  Your subconscious mind is predictable when it’s under pressure and forced to choose a digit.
+## scene_05 · An abstract 3D visualization of a neural network pulsing with golden energy and light.
+EN  [BRAIN GLITCH ⚡]  Most people subconsciously ignore the even numbers and the edges, landing on one specific prime digit.
 
-## scene_06 · A cinematic reveal of a giant, glowing golden number seven appearing through thick smoke.
-EN  [IT WAS SEVEN 🎯]  You’re thinking of number seven. I just read your mind using a simple glitch.
+## scene_06 · A massive, glowing neon number seven illuminating a dark, smoky room.
+EN  [IT WAS SEVEN 🎯]  You’re thinking of the number seven. I just read your mind using a biological glitch.
 
-## scene_07 · A man looking directly into the lens, nodding confidently while holding a smartphone with a glowing screen.
-EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's brain test and comment YES if I caught you, which starts when you
+## scene_07 · A man's hand holding a sleek smartphone, tapping the screen to trigger a glowing notification.
+EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow's brain test and comment YES if I caught you, which is exactly why
