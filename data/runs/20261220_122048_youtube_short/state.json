@@ -67,15 +67,15 @@
   },
   "started_at": "2026-12-20T12:20:48+00:00",
   "ended_at": null,
-  "revision_rounds": 0,
+  "revision_rounds": 1,
   "cost": {
-    "total_usd": 0.039148,
+    "total_usd": 0.042868,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.019645,
       "scriptwriter": 0.015632,
       "packaging": 0.000487,
-      "qa_reviewer": 0.003384
+      "qa_reviewer": 0.007104
     }
   },
   "agents": {
@@ -525,11 +525,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-12-20T12:25:11+00:00",
-      "ended_at": "2026-12-20T12:26:15+00:00",
-      "attempt": 1,
+      "status": "running",
+      "progress": 90,
+      "started_at": "2026-12-20T12:33:09+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "stock_video",
@@ -596,10 +596,46 @@
           "ts": "2026-12-20T12:26:15+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-20T12:33:09+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[all] people rule: scene_07: A woman is shown sitting in a park using a laptop, showing her upper body and legs rather than a tight face-only close-up.. Replace with footage without women (a face-only close-up is the only exception)."
+        },
+        {
+          "ts": "2026-12-20T12:33:09+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'stock_video'"
+        },
+        {
+          "ts": "2026-12-20T12:33:09+00:00",
+          "level": "info",
+          "msg": "Revision feedback: QA found:\n[all] people rule: scene_07: A woman is shown sitting in a park using a laptop, showing her upper body and legs rather than a tight face-only close-up.. Replace with footage without women (a face-only close-up is the only exception)."
+        },
+        {
+          "ts": "2026-12-20T12:33:09+00:00",
+          "level": "info",
+          "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
+        },
+        {
+          "ts": "2026-12-20T12:33:09+00:00",
+          "level": "info",
+          "msg": "Replacing scene_07; keeping 6 unchanged scene(s)"
+        },
+        {
+          "ts": "2026-12-20T12:33:16+00:00",
+          "level": "info",
+          "msg": "scene_07: stock_video (pixabay)"
         }
       ],
       "errors": [],
-      "feedback": [],
+      "feedback": [
+        {
+          "ts": "2026-12-20T12:33:09+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[all] people rule: scene_07: A woman is shown sitting in a park using a laptop, showing her upper body and legs rather than a tight face-only close-up.. Replace with footage without women (a face-only close-up is the only exception)."
+        }
+      ],
       "cost_usd": 0.0
     },
     "audio": {
@@ -668,8 +704,8 @@
         "visuals"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-20T12:26:15+00:00",
       "ended_at": "2026-12-20T12:26:19+00:00",
       "attempt": 1,
@@ -753,6 +789,11 @@
           "ts": "2026-12-20T12:26:19+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-20T12:33:09+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -767,8 +808,8 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-20T12:26:15+00:00",
       "ended_at": "2026-12-20T12:27:08+00:00",
       "attempt": 1,
@@ -814,6 +855,11 @@
           "ts": "2026-12-20T12:27:08+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-20T12:33:09+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -828,10 +874,10 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-20T12:27:08+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-20T12:33:09+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -845,7 +891,11 @@
         ],
         "metadata": "metadata.json"
       },
-      "outputs": {},
+      "outputs": {
+        "report": "qa_report.md",
+        "data": "qa_report.json",
+        "thumbnail_en": "thumbnail_en.png"
+      },
       "logs": [
         {
           "ts": "2026-12-20T12:27:08+00:00",
@@ -871,11 +921,31 @@
           "ts": "2026-12-20T12:28:46+00:00",
           "level": "warning",
           "msg": "'gemini-3.8-flash' returned 503; retrying once in 2s"
+        },
+        {
+          "ts": "2026-12-20T12:33:09+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.8-flash) answered in 266.3s (tokens in 3490, out 64, thinking 230)"
+        },
+        {
+          "ts": "2026-12-20T12:33:09+00:00",
+          "level": "warning",
+          "msg": "1 blocking issue(s); sending back to: visuals"
+        },
+        {
+          "ts": "2026-12-20T12:33:09+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-20T12:33:09+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.003384
+      "cost_usd": 0.007104
     }
   },
   "checkpoints": {
@@ -932,7 +1002,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-20T12:28:57+00:00",
+    "exported_at": "2026-12-20T12:33:16+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/50624324834"
   }
