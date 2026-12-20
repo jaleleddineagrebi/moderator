@@ -6,14 +6,14 @@
         "en": "Pick a number from five to twelve."
       },
       "on_screen": {
-        "en": "PICK A NUMBER 🔢"
+        "en": "PICK A NUMBER 5-12"
       },
       "visual": {
-        "description": "A man's hand points directly at the camera in a dark studio while neon numbers float in the background.",
+        "description": "A close-up of a man's hand counting on his fingers against a dark, moody background with neon accents.",
         "search_terms": [
-          "man finger pointing",
-          "neon digit countdown",
-          "dark mystery studio"
+          "counting fingers hand",
+          "man pointing fingers",
+          "dark studio portrait"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Don’t think, just react. Add two plus two. Good. Now, four plus four."
+        "en": "Now, do this fast. Add two plus two. Got it? Add four plus four. Keep that rhythm."
       },
       "on_screen": {
-        "en": "DO IT FAST ⚡"
+        "en": "DO MATH FAST ⚡"
       },
       "visual": {
-        "description": "An antique stopwatch ticks rapidly as a man's fingers tap a wooden table in fast motion.",
+        "description": "A rapid montage of a digital calculator screen with glowing blue digits changing at high speed.",
         "search_terms": [
-          "antique stopwatch ticking",
-          "man counting fingers",
-          "spinning clock gears"
+          "calculator display fast",
+          "typing fingers keyboard",
+          "glowing neon numbers"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Next, eight plus eight. Now subtract one. Keep that rhythm going in your mind."
+        "en": "Add eight plus eight. Now subtract one. Your brain is racing to keep up with me."
       },
       "on_screen": {
-        "en": "KEEP CALCULATING 🧠"
+        "en": "DON'T STOP NOW 🧠"
       },
       "visual": {
-        "description": "A man writes complex equations on a large chalkboard with chalk dust flying through the air.",
+        "description": "Macro shot of mechanical clock gears spinning rapidly, shedding tiny metallic sparks.",
         "search_terms": [
-          "man writing chalkboard",
-          "mathematical formulas floating",
-          "flipping textbook pages"
+          "spinning clock gears",
+          "rusty metal machinery",
+          "sand timer hourglass"
         ],
         "prefer": "video"
       },
@@ -60,17 +60,17 @@
     },
     {
       "vo": {
-        "en": "Wait, here is the creepy part. Your subconscious has already been hijacked."
+        "en": "But here is the creepy part. I already knew what you’d choose before we even started."
       },
       "on_screen": {
-        "en": "BRAIN IS TRAPPED 🕸️"
+        "en": "I ALREADY KNEW IT 👁️"
       },
       "visual": {
-        "description": "A digital glitch effect distorts the screen, revealing a man looking visibly stunned and confused.",
+        "description": "A dramatic digital glitch effect overlaying a man’s face in deep shadow, revealing glowing eyes.",
         "search_terms": [
-          "digital static glitch",
-          "man shocked face",
-          "thunderstorm lightning bolt"
+          "tv static glitch",
+          "distorted face shadow",
+          "blue lightning strike"
         ],
         "prefer": "video"
       },
@@ -79,17 +79,17 @@
     },
     {
       "vo": {
-        "en": "Go back to that first number you picked earlier. Visualize it glowing in the dark."
+        "en": "Your subconscious mind is predictable when it’s under pressure and forced to choose a digit."
       },
       "on_screen": {
-        "en": "VISUALIZE IT NOW 👁️"
+        "en": "BRAIN UNDER PRESSURE ⚡"
       },
       "visual": {
-        "description": "An extreme close-up of a human eye iris pulsing followed by a glowing blue neural network animation.",
+        "description": "An abstract 3D animation of a neural network pulsing with golden energy waves.",
         "search_terms": [
-          "macro eye iris",
-          "pulsing blue brain",
-          "infinite star galaxy"
+          "neural network glowing",
+          "abstract data flow",
+          "human brain pulse"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "You are thinking of the number seven. I just read your mind completely."
+        "en": "You’re thinking of number seven. I just read your mind using a simple glitch."
       },
       "on_screen": {
-        "en": "WAS IT SEVEN? 🎯"
+        "en": "IT WAS SEVEN 🎯"
       },
       "visual": {
-        "description": "A large glowing number seven appears out of a burst of golden sparks held by a magician's hands.",
+        "description": "A cinematic reveal of a giant, glowing golden number seven appearing through thick smoke.",
         "search_terms": [
-          "shining number seven",
-          "magician hand trick",
-          "golden light burst"
+          "shining gold seven",
+          "magician hands spark",
+          "glowing digit seven"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's brain test and comment YES if I caught you, because you must"
+        "en": "Subscribe for tomorrow's brain test and comment YES if I caught you, which starts when you"
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man smiles and nods while typing on a smartphone that glows with neon light icons.",
+        "description": "A man looking directly into the lens, nodding confidently while holding a smartphone with a glowing screen.",
         "search_terms": [
-          "typing smartphone screen",
-          "man nodding smiling",
-          "neon social icon"
+          "phone screen tap",
+          "man nodding head",
+          "neon subscribe icon"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 32.4
+    "en": 36.7
   }
 }
