@@ -1,6 +1,6 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
@@ -102,7 +102,7 @@
       "check": "people rule",
       "lang": null,
       "ok": false,
-      "detail": "scene_07: A woman is shown sitting in a park using a laptop, showing her upper body and legs rather than a tight face-only close-up.. Replace with footage without women (a face-only close-up is the only exception).",
+      "detail": "scene_07: Multiple women are visible sitting and working at their desks in an office setting.. Replace with footage without women (a face-only close-up is the only exception).",
       "send_to": "visuals",
       "severity": "blocker"
     }
