@@ -69,9 +69,11 @@
   "ended_at": null,
   "revision_rounds": 0,
   "cost": {
-    "total_usd": 0.0,
+    "total_usd": 0.004318,
     "budget_usd": 1.0,
-    "by_agent": {}
+    "by_agent": {
+      "trend_researcher": 0.004318
+    }
   },
   "agents": {
     "viral_scout": {
@@ -344,10 +346,10 @@
         "scout"
       ],
       "checkpoint": "A",
-      "status": "running",
-      "progress": 25,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-21T00:24:42+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-21T00:26:47+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -359,7 +361,10 @@
           "en"
         ]
       },
-      "outputs": {},
+      "outputs": {
+        "ideas": "ideas.md",
+        "data": "ideas.json"
+      },
       "logs": [
         {
           "ts": "2026-12-21T00:24:42+00:00",
@@ -395,11 +400,26 @@
           "ts": "2026-12-21T00:25:13+00:00",
           "level": "warning",
           "msg": "Gemini connection timed out on default route; retrying over IPv4"
+        },
+        {
+          "ts": "2026-12-21T00:26:47+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.8-flash) answered in 124.3s (tokens in 1407, out 870, thinking 0)"
+        },
+        {
+          "ts": "2026-12-21T00:26:47+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-21T00:26:47+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve) (choice: why-fast-food-uses-red-yellow)"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.0
+      "cost_usd": 0.004318
     },
     "script": {
       "title": "Write the script",
@@ -408,17 +428,34 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "queued",
-      "progress": 0,
-      "started_at": null,
+      "status": "running",
+      "progress": 10,
+      "started_at": "2026-12-21T00:26:47+00:00",
       "ended_at": null,
-      "attempt": 0,
+      "attempt": 1,
       "retries": 0,
       "max_retries": 2,
-      "strategy": null,
-      "inputs": {},
+      "strategy": "default",
+      "inputs": {
+        "idea": "Why Fast Food Chains Never Use Blue",
+        "languages": [
+          "en"
+        ],
+        "comment_at_selection": null
+      },
       "outputs": {},
-      "logs": [],
+      "logs": [
+        {
+          "ts": "2026-12-21T00:26:47+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'default'"
+        },
+        {
+          "ts": "2026-12-21T00:26:47+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        }
+      ],
       "errors": [],
       "feedback": [],
       "cost_usd": 0.0
@@ -543,11 +580,27 @@
       "type": "choice",
       "step": "research",
       "route_to": "research",
-      "status": "idle",
-      "options": [],
-      "choice": null,
+      "status": "approved",
+      "options": [
+        {
+          "id": "why-fast-food-uses-red-yellow",
+          "label": "1. Why Fast Food Chains Never Use Blue",
+          "detail": "Explains the psychological phenomenon known as the Ketchup and Mustard Theory: red triggers primal hunger and urgency, while yellow sparks fast dopamine and optimism, secretly forcing you to eat faster and leave. Built-in comment trigger asks viewers to name a single fast food logo that is solid blue.\nHook (en): Fast food logos are hacking your stomach.\nWhy: Color psychology videos consistently hit multi-million view thresholds because viewers can instantly cross-verify the pattern in real life (McDonald's, Burger King, In-N-Out, Wendy's) which triggers an instant comment debate over exceptions."
+        },
+        {
+          "id": "the-middle-shelf-eye-level-trap",
+          "label": "2. Why Supermarkets Hide the Best Deals at Your Feet",
+          "detail": "Reveals the 'eye-level is buy-level' planogram strategy where brands pay massive slotting fees to place overpriced items directly between 4 to 5 feet off the ground, while identical generic items sit by your ankles. Comment trigger dares viewers to guess how much companies pay just for center-shelf positioning.\nHook (en): Never look at the middle supermarket shelf.\nWhy: Consumer budget awareness and anti-inflation hacks are peaking across Shorts and TikTok; revealing corporate planogram tricks gives viewers actionable immediate savings and drives saves/shares."
+        },
+        {
+          "id": "the-framing-subscription-trap",
+          "label": "3. The $1 a Day Pricing Lie Hacking Your Brain",
+          "detail": "Exposes 'Pennies-a-Day' mental framing where subscriptions break down massive annual fees into 'less than a cup of coffee per day', exploiting your brain's cognitive inability to aggregate micro-costs into real wealth drains. Built-in comment trigger challenges viewers to calculate how many recurring auto-renews they actually have running.\nHook (en): This sneaky daily pricing trick robs you.\nWhy: With subscription fatigue at an all-time high, exposing the psychological framing that keeps consumers paying for unused services creates instant emotional resonance and aggressive comment participation."
+        }
+      ],
+      "choice": "why-fast-food-uses-red-yellow",
       "comment": null,
-      "decided_at": null
+      "decided_at": "2026-12-21T00:26:47+00:00"
     },
     "B": {
       "title": "Approve the script",
@@ -575,7 +628,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-21T00:25:23+00:00",
+    "exported_at": "2026-12-21T00:26:56+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/50700592505"
   }
