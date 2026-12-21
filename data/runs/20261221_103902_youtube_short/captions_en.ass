@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.44,Headline,,0,0,0,,{\fad(150,150)}SAY SILK 5 TIMES
+Dialogue: 1,0:00:02.54,0:00:09.49,Headline,,0,0,0,,{\fad(150,150)}DON'T OVERTHINK THIS
+Dialogue: 1,0:00:09.59,0:00:13.20,Headline,,0,0,0,,{\fad(150,150)}WHAT DO COWS DRINK?
+Dialogue: 1,0:00:13.30,0:00:18.74,Headline,,0,0,0,,{\fad(150,150)}DID YOU SAY MILK?
+Dialogue: 1,0:00:18.84,0:00:25.43,Headline,,0,0,0,,{\fad(150,150)}COWS DRINK WATER!
+Dialogue: 1,0:00:25.53,0:00:32.17,Headline,,0,0,0,,{\fad(150,150)}COGNITIVE PRIMING HACK
+Dialogue: 1,0:00:32.27,0:00:38.49,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.06,0:00:00.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Say the {\c&H0000E5FF&}word{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.78,0:00:02.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}silk five {\c&H0000E5FF&}times{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.57,0:00:03.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Out {\c&H0000E5FF&}loud{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.53,0:00:05.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}silk{\c&H00FFFFFF&} silk silk
+Dialogue: 0,0:00:05.36,0:00:06.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}silk{\c&H00FFFFFF&} silk
+Dialogue: 0,0:00:06.82,0:00:07.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now keep {\c&H0000E5FF&}focused{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.94,0:00:09.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and answer {\c&H0000E5FF&}immediately{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.60,0:00:10.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}What do {\c&H0000E5FF&}cows{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.29,0:00:10.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}drink
+Dialogue: 0,0:00:11.01,0:00:11.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Shout your {\c&H0000E5FF&}answer{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.79,0:00:12.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}out loud {\c&H0000E5FF&}right{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.42,0:00:12.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}now
+Dialogue: 0,0:00:13.32,0:00:14.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Wait{\c&H00FFFFFF&} did you
+Dialogue: 0,0:00:14.13,0:00:14.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}just{\c&H00FFFFFF&} say milk
+Dialogue: 0,0:00:15.22,0:00:16.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Don't{\c&H00FFFFFF&} lie over
+Dialogue: 0,0:00:16.39,0:00:17.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}eighty {\c&H0000E5FF&}percent{\c&H00FFFFFF&} fail
+Dialogue: 0,0:00:17.37,0:00:18.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}exact{\c&H00FFFFFF&} test
+Dialogue: 0,0:00:18.87,0:00:20.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Cows {\c&H0000E5FF&}drink{\c&H00FFFFFF&} water
+Dialogue: 0,0:00:20.35,0:00:21.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}subconscious{\c&H00FFFFFF&} was
+Dialogue: 0,0:00:21.40,0:00:22.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}completely{\c&H00FFFFFF&} hijacked by
+Dialogue: 0,0:00:22.67,0:00:23.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}psychological{\c&H00FFFFFF&} glitch
+Dialogue: 0,0:00:23.77,0:00:25.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}called {\c&H0000E5FF&}cognitive{\c&H00FFFFFF&} priming
+Dialogue: 0,0:00:25.56,0:00:26.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}By {\c&H0000E5FF&}repeating{\c&H00FFFFFF&} that
+Dialogue: 0,0:00:26.37,0:00:27.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}rhyming{\c&H00FFFFFF&} sound
+Dialogue: 0,0:00:27.53,0:00:28.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}auditory{\c&H00FFFFFF&} cortex
+Dialogue: 0,0:00:28.73,0:00:29.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}forced{\c&H00FFFFFF&} your memory
+Dialogue: 0,0:00:29.64,0:00:30.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}retrieve{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:30.39,0:00:31.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}familiar{\c&H00FFFFFF&} white liquid
+Dialogue: 0,0:00:32.30,0:00:33.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.28,0:00:34.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} hack and
+Dialogue: 0,0:00:34.18,0:00:34.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} if I
+Dialogue: 0,0:00:34.87,0:00:35.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}caught you {\c&H0000E5FF&}because{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.63,0:00:36.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your brain {\c&H0000E5FF&}short-circuits{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.86,0:00:37.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}every{\c&H00FFFFFF&} time you
