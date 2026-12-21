@@ -13,43 +13,46 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 1,0:00:00.05,0:00:02.94,Headline,,0,0,0,,{\fad(150,150)}TYPE *#21# NOW
-Dialogue: 1,0:00:03.04,0:00:09.97,Headline,,0,0,0,,{\fad(150,150)}STOP UNSEEN TRACKING
-Dialogue: 1,0:00:10.07,0:00:16.76,Headline,,0,0,0,,{\fad(150,150)}SILENT DATA HIJACK
-Dialogue: 1,0:00:16.86,0:00:22.53,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY TRUTH
-Dialogue: 1,0:00:22.63,0:00:30.18,Headline,,0,0,0,,{\fad(150,150)}IS IT FORWARDED?
-Dialogue: 1,0:00:30.28,0:00:36.14,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 1,0:00:03.04,0:00:11.03,Headline,,0,0,0,,{\fad(150,150)}STOP UNSEEN TRACKING
+Dialogue: 1,0:00:11.13,0:00:17.72,Headline,,0,0,0,,{\fad(150,150)}SILENT DATA HIJACK
+Dialogue: 1,0:00:17.82,0:00:23.78,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY TRUTH
+Dialogue: 1,0:00:23.88,0:00:31.62,Headline,,0,0,0,,{\fad(150,150)}IS IT FORWARDED?
+Dialogue: 1,0:00:31.72,0:00:38.25,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
 Dialogue: 0,0:00:00.07,0:00:01.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Type star {\c&H0000E5FF&}pound{\c&H00FFFFFF&}
 Dialogue: 0,0:00:01.05,0:00:02.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}twenty-one{\c&H00FFFFFF&} pound right
 Dialogue: 0,0:00:02.18,0:00:02.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}now
-Dialogue: 0,0:00:03.08,0:00:04.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}secret{\c&H00FFFFFF&} MMI
-Dialogue: 0,0:00:04.09,0:00:04.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}code {\c&H0000E5FF&}reveals{\c&H00FFFFFF&} if
-Dialogue: 0,0:00:04.96,0:00:06.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}someone is {\c&H0000E5FF&}intercepting{\c&H00FFFFFF&}
-Dialogue: 0,0:00:06.12,0:00:06.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}calls{\c&H00FFFFFF&}
-Dialogue: 0,0:00:07.23,0:00:08.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}texts{\c&H00FFFFFF&} or data
-Dialogue: 0,0:00:08.53,0:00:09.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}without{\c&H00FFFFFF&} you ever
-Dialogue: 0,0:00:09.20,0:00:09.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}knowing
-Dialogue: 0,0:00:10.10,0:00:11.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Cyber-stalkers{\c&H00FFFFFF&} and SIM-swappers
-Dialogue: 0,0:00:11.88,0:00:12.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}use silent {\c&H0000E5FF&}forwarding{\c&H00FFFFFF&}
-Dialogue: 0,0:00:12.98,0:00:13.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}hijack{\c&H00FFFFFF&} your
-Dialogue: 0,0:00:13.70,0:00:14.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}bank {\c&H0000E5FF&}codes{\c&H00FFFFFF&} and
-Dialogue: 0,0:00:14.56,0:00:15.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}private {\c&H0000E5FF&}conversations{\c&H00FFFFFF&} in
-Dialogue: 0,0:00:15.85,0:00:16.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}real-time
-Dialogue: 0,0:00:16.89,0:00:17.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:17.47,0:00:18.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:18.89,0:00:19.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}won't{\c&H00FFFFFF&} see
-Dialogue: 0,0:00:19.50,0:00:20.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a single {\c&H0000E5FF&}notification{\c&H00FFFFFF&}
-Dialogue: 0,0:00:20.66,0:00:21.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}while{\c&H00FFFFFF&} they watch
-Dialogue: 0,0:00:21.28,0:00:22.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}every{\c&H00FFFFFF&} move
-Dialogue: 0,0:00:22.67,0:00:23.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}If any {\c&H0000E5FF&}category{\c&H00FFFFFF&}
-Dialogue: 0,0:00:23.61,0:00:24.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}says
-Dialogue: 0,0:00:24.38,0:00:24.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Forwarded
-Dialogue: 0,0:00:25.51,0:00:26.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}privacy{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:26.46,0:00:27.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}compromised{\c&H00FFFFFF&} It must
-Dialogue: 0,0:00:27.93,0:00:29.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}say Not {\c&H0000E5FF&}Forwarded{\c&H00FFFFFF&}
-Dialogue: 0,0:00:29.07,0:00:29.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to be {\c&H0000E5FF&}safe{\c&H00FFFFFF&}
-Dialogue: 0,0:00:30.28,0:00:31.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
-Dialogue: 0,0:00:31.21,0:00:32.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}tech {\c&H0000E5FF&}secrets{\c&H00FFFFFF&} and
-Dialogue: 0,0:00:32.04,0:00:32.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} SAFE if
-Dialogue: 0,0:00:32.96,0:00:33.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}passed{\c&H00FFFFFF&} the
-Dialogue: 0,0:00:33.44,0:00:34.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}test {\c&H0000E5FF&}which{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:34.16,0:00:35.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
+Dialogue: 0,0:00:03.08,0:00:04.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}secret{\c&H00FFFFFF&} MMI
+Dialogue: 0,0:00:04.14,0:00:05.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}code {\c&H0000E5FF&}exposes{\c&H00FFFFFF&} if
+Dialogue: 0,0:00:05.17,0:00:06.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}someone is {\c&H0000E5FF&}silently{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.26,0:00:07.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}intercepting{\c&H00FFFFFF&} your calls
+Dialogue: 0,0:00:07.95,0:00:08.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}texts
+Dialogue: 0,0:00:08.78,0:00:09.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}or {\c&H0000E5FF&}private{\c&H00FFFFFF&} data
+Dialogue: 0,0:00:09.59,0:00:10.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}without{\c&H00FFFFFF&} you ever
+Dialogue: 0,0:00:10.27,0:00:10.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}knowing
+Dialogue: 0,0:00:11.16,0:00:12.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Cyber-stalkers{\c&H00FFFFFF&} and SIM-swappers
+Dialogue: 0,0:00:12.97,0:00:13.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}use these {\c&H0000E5FF&}silent{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.83,0:00:14.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}diversions{\c&H00FFFFFF&} to hijack
+Dialogue: 0,0:00:14.95,0:00:15.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your bank {\c&H0000E5FF&}codes{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.74,0:00:16.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}private{\c&H00FFFFFF&} chats
+Dialogue: 0,0:00:16.61,0:00:17.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in {\c&H0000E5FF&}real-time{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.85,0:00:18.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:18.59,0:00:19.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}see the {\c&H0000E5FF&}result{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.74,0:00:20.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}because{\c&H00FFFFFF&} they can
+Dialogue: 0,0:00:20.34,0:00:21.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}watch{\c&H00FFFFFF&} your every
+Dialogue: 0,0:00:21.11,0:00:22.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}move {\c&H0000E5FF&}without{\c&H00FFFFFF&} sending
+Dialogue: 0,0:00:22.21,0:00:23.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a single {\c&H0000E5FF&}notification{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.89,0:00:24.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}If any {\c&H0000E5FF&}category{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.74,0:00:25.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}says {\c&H0000E5FF&}Forwarded{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.28,0:00:27.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}privacy{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:27.14,0:00:27.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}gone
+Dialogue: 0,0:00:27.93,0:00:28.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}For total {\c&H0000E5FF&}safety{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.87,0:00:29.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it {\c&H0000E5FF&}must{\c&H00FFFFFF&} say
+Dialogue: 0,0:00:29.49,0:00:30.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Not {\c&H0000E5FF&}Forwarded{\c&H00FFFFFF&} across
+Dialogue: 0,0:00:30.73,0:00:31.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}board{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.72,0:00:32.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:32.65,0:00:33.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}hidden{\c&H00FFFFFF&} tech hacks
+Dialogue: 0,0:00:33.50,0:00:34.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} SAFE
+Dialogue: 0,0:00:34.29,0:00:34.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if your {\c&H0000E5FF&}phone{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.85,0:00:35.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}passed{\c&H00FFFFFF&} the test
+Dialogue: 0,0:00:35.95,0:00:36.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.81,0:00:37.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why
