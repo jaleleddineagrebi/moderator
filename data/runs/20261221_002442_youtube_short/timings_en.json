@@ -1,0 +1,520 @@
+{
+  "voice": "en-US-AvaMultilingualNeural",
+  "duration": 35.316077,
+  "scenes": [
+    {
+      "scene": "scene_01",
+      "start": 0.0,
+      "end": 1.872,
+      "words": [
+        {
+          "start": 0.083,
+          "end": 0.224,
+          "text": "You"
+        },
+        {
+          "start": 0.236,
+          "end": 0.531,
+          "text": "never"
+        },
+        {
+          "start": 0.542,
+          "end": 0.825,
+          "text": "choose"
+        },
+        {
+          "start": 0.837,
+          "end": 0.943,
+          "text": "your"
+        },
+        {
+          "start": 0.955,
+          "end": 1.333,
+          "text": "food"
+        }
+      ]
+    },
+    {
+      "scene": "scene_02",
+      "start": 1.962,
+      "end": 7.314,
+      "words": [
+        {
+          "start": 2.045,
+          "end": 2.174,
+          "text": "Take"
+        },
+        {
+          "start": 2.186,
+          "end": 2.245,
+          "text": "a"
+        },
+        {
+          "start": 2.257,
+          "end": 2.575,
+          "text": "close"
+        },
+        {
+          "start": 2.587,
+          "end": 2.776,
+          "text": "look"
+        },
+        {
+          "start": 2.835,
+          "end": 2.917,
+          "text": "at"
+        },
+        {
+          "start": 2.929,
+          "end": 3.33,
+          "text": "almost"
+        },
+        {
+          "start": 3.507,
+          "end": 3.754,
+          "text": "every"
+        },
+        {
+          "start": 3.754,
+          "end": 4.026,
+          "text": "major"
+        },
+        {
+          "start": 4.026,
+          "end": 4.58,
+          "text": "drive-thru"
+        },
+        {
+          "start": 5.099,
+          "end": 5.394,
+          "text": "red"
+        },
+        {
+          "start": 5.464,
+          "end": 5.641,
+          "text": "and"
+        },
+        {
+          "start": 5.641,
+          "end": 5.936,
+          "text": "yellow"
+        },
+        {
+          "start": 5.948,
+          "end": 6.384,
+          "text": "dominate"
+        },
+        {
+          "start": 6.396,
+          "end": 6.962,
+          "text": "everywhere"
+        }
+      ]
+    },
+    {
+      "scene": "scene_03",
+      "start": 7.404,
+      "end": 12.972,
+      "words": [
+        {
+          "start": 7.475,
+          "end": 7.545,
+          "text": "It"
+        },
+        {
+          "start": 7.545,
+          "end": 7.675,
+          "text": "is"
+        },
+        {
+          "start": 7.687,
+          "end": 7.982,
+          "text": "called"
+        },
+        {
+          "start": 7.994,
+          "end": 8.076,
+          "text": "the"
+        },
+        {
+          "start": 8.076,
+          "end": 8.583,
+          "text": "Ketchup"
+        },
+        {
+          "start": 8.642,
+          "end": 8.76,
+          "text": "and"
+        },
+        {
+          "start": 8.76,
+          "end": 9.102,
+          "text": "Mustard"
+        },
+        {
+          "start": 9.114,
+          "end": 9.515,
+          "text": "Theory"
+        },
+        {
+          "start": 9.892,
+          "end": 10.116,
+          "text": "Red"
+        },
+        {
+          "start": 10.128,
+          "end": 10.505,
+          "text": "spikes"
+        },
+        {
+          "start": 10.517,
+          "end": 10.612,
+          "text": "your"
+        },
+        {
+          "start": 10.623,
+          "end": 11.012,
+          "text": "pulse"
+        },
+        {
+          "start": 11.119,
+          "end": 11.366,
+          "text": "and"
+        },
+        {
+          "start": 11.378,
+          "end": 11.862,
+          "text": "triggers"
+        },
+        {
+          "start": 11.873,
+          "end": 12.227,
+          "text": "primal"
+        },
+        {
+          "start": 12.239,
+          "end": 12.64,
+          "text": "hunger"
+        }
+      ]
+    },
+    {
+      "scene": "scene_04",
+      "start": 13.062,
+      "end": 15.462,
+      "words": [
+        {
+          "start": 13.156,
+          "end": 13.475,
+          "text": "Wait"
+        },
+        {
+          "start": 13.487,
+          "end": 13.734,
+          "text": "until"
+        },
+        {
+          "start": 13.746,
+          "end": 13.935,
+          "text": "you"
+        },
+        {
+          "start": 13.946,
+          "end": 14.182,
+          "text": "see"
+        },
+        {
+          "start": 14.194,
+          "end": 14.3,
+          "text": "the"
+        },
+        {
+          "start": 14.312,
+          "end": 14.725,
+          "text": "sinister"
+        },
+        {
+          "start": 14.737,
+          "end": 15.137,
+          "text": "half"
+        }
+      ]
+    },
+    {
+      "scene": "scene_05",
+      "start": 15.552,
+      "end": 22.704,
+      "words": [
+        {
+          "start": 15.623,
+          "end": 15.929,
+          "text": "Yellow"
+        },
+        {
+          "start": 15.941,
+          "end": 16.401,
+          "text": "sparks"
+        },
+        {
+          "start": 16.46,
+          "end": 16.873,
+          "text": "instant"
+        },
+        {
+          "start": 16.873,
+          "end": 17.439,
+          "text": "dopamine"
+        },
+        {
+          "start": 17.451,
+          "end": 17.616,
+          "text": "and"
+        },
+        {
+          "start": 17.627,
+          "end": 18.182,
+          "text": "urgency"
+        },
+        {
+          "start": 18.547,
+          "end": 19.255,
+          "text": "subconsciously"
+        },
+        {
+          "start": 19.267,
+          "end": 19.632,
+          "text": "forcing"
+        },
+        {
+          "start": 19.644,
+          "end": 19.785,
+          "text": "you"
+        },
+        {
+          "start": 19.786,
+          "end": 19.892,
+          "text": "to"
+        },
+        {
+          "start": 19.903,
+          "end": 20.222,
+          "text": "chew"
+        },
+        {
+          "start": 20.234,
+          "end": 20.764,
+          "text": "faster"
+        },
+        {
+          "start": 21.0,
+          "end": 21.413,
+          "text": "pay"
+        },
+        {
+          "start": 21.767,
+          "end": 21.92,
+          "text": "and"
+        },
+        {
+          "start": 21.932,
+          "end": 22.38,
+          "text": "leave"
+        }
+      ]
+    },
+    {
+      "scene": "scene_06",
+      "start": 22.794,
+      "end": 29.73,
+      "words": [
+        {
+          "start": 22.877,
+          "end": 22.983,
+          "text": "They"
+        },
+        {
+          "start": 22.994,
+          "end": 23.443,
+          "text": "strictly"
+        },
+        {
+          "start": 23.454,
+          "end": 23.808,
+          "text": "banish"
+        },
+        {
+          "start": 23.808,
+          "end": 24.091,
+          "text": "blue"
+        },
+        {
+          "start": 24.103,
+          "end": 24.386,
+          "text": "because"
+        },
+        {
+          "start": 24.398,
+          "end": 24.693,
+          "text": "human"
+        },
+        {
+          "start": 24.693,
+          "end": 25.282,
+          "text": "biology"
+        },
+        {
+          "start": 25.294,
+          "end": 25.766,
+          "text": "connects"
+        },
+        {
+          "start": 25.777,
+          "end": 26.096,
+          "text": "blue"
+        },
+        {
+          "start": 26.108,
+          "end": 26.473,
+          "text": "food"
+        },
+        {
+          "start": 26.485,
+          "end": 26.627,
+          "text": "with"
+        },
+        {
+          "start": 26.638,
+          "end": 27.086,
+          "text": "toxic"
+        },
+        {
+          "start": 27.098,
+          "end": 27.381,
+          "text": "rot"
+        },
+        {
+          "start": 27.782,
+          "end": 27.983,
+          "text": "which"
+        },
+        {
+          "start": 28.089,
+          "end": 28.49,
+          "text": "instantly"
+        },
+        {
+          "start": 28.49,
+          "end": 28.808,
+          "text": "kills"
+        },
+        {
+          "start": 28.808,
+          "end": 29.374,
+          "text": "appetite"
+        }
+      ]
+    },
+    {
+      "scene": "scene_07",
+      "start": 29.82,
+      "end": 35.316,
+      "words": [
+        {
+          "start": 29.879,
+          "end": 30.374,
+          "text": "Subscribe"
+        },
+        {
+          "start": 30.386,
+          "end": 30.492,
+          "text": "for"
+        },
+        {
+          "start": 30.504,
+          "end": 30.893,
+          "text": "tomorrow's"
+        },
+        {
+          "start": 30.905,
+          "end": 31.129,
+          "text": "mind"
+        },
+        {
+          "start": 31.141,
+          "end": 31.565,
+          "text": "hacks"
+        },
+        {
+          "start": 31.577,
+          "end": 31.836,
+          "text": "and"
+        },
+        {
+          "start": 31.848,
+          "end": 32.285,
+          "text": "comment"
+        },
+        {
+          "start": 32.296,
+          "end": 32.556,
+          "text": "one"
+        },
+        {
+          "start": 32.568,
+          "end": 32.792,
+          "text": "blue"
+        },
+        {
+          "start": 32.803,
+          "end": 33.275,
+          "text": "fast-food"
+        },
+        {
+          "start": 33.287,
+          "end": 33.605,
+          "text": "logo"
+        },
+        {
+          "start": 33.617,
+          "end": 33.711,
+          "text": "if"
+        },
+        {
+          "start": 33.723,
+          "end": 33.794,
+          "text": "you"
+        },
+        {
+          "start": 33.794,
+          "end": 33.9,
+          "text": "can"
+        },
+        {
+          "start": 33.9,
+          "end": 34.101,
+          "text": "name"
+        },
+        {
+          "start": 34.112,
+          "end": 34.336,
+          "text": "one"
+        },
+        {
+          "start": 34.348,
+          "end": 34.502,
+          "text": "which"
+        },
+        {
+          "start": 34.502,
+          "end": 34.596,
+          "text": "is"
+        },
+        {
+          "start": 34.596,
+          "end": 34.95,
+          "text": "why"
+        }
+      ]
+    }
+  ]
+}
