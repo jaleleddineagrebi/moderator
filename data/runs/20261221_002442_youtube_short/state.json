@@ -986,6 +986,11 @@
           "ts": "2026-12-21T00:33:14+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-21T00:34:19+00:00",
+          "level": "warning",
+          "msg": "'gemini-3.8-flash' returned 503; retrying once in 2s"
         }
       ],
       "errors": [],
@@ -1047,7 +1052,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-21T00:33:17+00:00",
+    "exported_at": "2026-12-21T00:34:19+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/50700592505"
   }
