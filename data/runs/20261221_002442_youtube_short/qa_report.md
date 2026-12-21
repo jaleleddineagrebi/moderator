@@ -12,4 +12,4 @@
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
 - ⚠️ **grammar review** [en]: In scene_06 narration, change 'which instantly kills appetite' to 'which instantly kills your appetite' for natural spoken English phrasing.
-- ❌ **people rule**: scene_02: Crowd scene showing multiple women walking with their upper bodies and full figures clearly visible across all frames.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ❌ **people rule**: scene_02: Crowd scene on a street showing women clearly visible with full bodies/clothing.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals

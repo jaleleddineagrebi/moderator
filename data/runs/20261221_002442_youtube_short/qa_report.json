@@ -1,6 +1,6 @@
 {
   "passed": false,
-  "revision_round": 1,
+  "revision_round": 2,
   "checks": [
     {
       "check": "length",
@@ -102,7 +102,7 @@
       "check": "people rule",
       "lang": null,
       "ok": false,
-      "detail": "scene_02: Crowd scene showing multiple women walking with their upper bodies and full figures clearly visible across all frames.. Replace with footage without women (a face-only close-up is the only exception).",
+      "detail": "scene_02: Crowd scene on a street showing women clearly visible with full bodies/clothing.. Replace with footage without women (a face-only close-up is the only exception).",
       "send_to": "visuals",
       "severity": "blocker"
     }
