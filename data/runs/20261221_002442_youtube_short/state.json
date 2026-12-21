@@ -67,15 +67,15 @@
   },
   "started_at": "2026-12-21T00:24:42+00:00",
   "ended_at": null,
-  "revision_rounds": 1,
+  "revision_rounds": 2,
   "cost": {
-    "total_usd": 0.031778,
+    "total_usd": 0.036154,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.004318,
       "scriptwriter": 0.018766,
       "packaging": 0.000505,
-      "qa_reviewer": 0.008189
+      "qa_reviewer": 0.012565
     }
   },
   "agents": {
@@ -493,11 +493,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-12-21T00:32:19+00:00",
-      "ended_at": "2026-12-21T00:32:29+00:00",
-      "attempt": 2,
+      "status": "running",
+      "progress": 0,
+      "started_at": "2026-12-21T00:35:49+00:00",
+      "ended_at": null,
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "stock_video",
@@ -599,6 +599,31 @@
           "ts": "2026-12-21T00:32:29+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-21T00:35:49+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[all] people rule: scene_02: Crowd scene showing multiple women walking with their upper bodies and full figures clearly visible across all frames.. Replace with footage without women (a face-only close-up is the only exception)."
+        },
+        {
+          "ts": "2026-12-21T00:35:49+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'stock_video'"
+        },
+        {
+          "ts": "2026-12-21T00:35:49+00:00",
+          "level": "info",
+          "msg": "Revision feedback: QA found:\n[all] people rule: scene_02: Crowd scene showing multiple women walking with their upper bodies and full figures clearly visible across all frames.. Replace with footage without women (a face-only close-up is the only exception)."
+        },
+        {
+          "ts": "2026-12-21T00:35:49+00:00",
+          "level": "info",
+          "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
+        },
+        {
+          "ts": "2026-12-21T00:35:49+00:00",
+          "level": "info",
+          "msg": "Replacing scene_02; keeping 6 unchanged scene(s)"
         }
       ],
       "errors": [],
@@ -607,6 +632,11 @@
           "ts": "2026-12-21T00:32:19+00:00",
           "from": "qa",
           "comment": "QA found:\n[all] people rule: scene_02: Crowd scene on a street showing women clearly visible with full bodies/clothing.. Replace with footage without women (a face-only close-up is the only exception)."
+        },
+        {
+          "ts": "2026-12-21T00:35:49+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[all] people rule: scene_02: Crowd scene showing multiple women walking with their upper bodies and full figures clearly visible across all frames.. Replace with footage without women (a face-only close-up is the only exception)."
         }
       ],
       "cost_usd": 0.0
@@ -699,8 +729,8 @@
         "visuals"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-21T00:32:29+00:00",
       "ended_at": "2026-12-21T00:32:29+00:00",
       "attempt": 2,
@@ -814,6 +844,11 @@
           "ts": "2026-12-21T00:32:29+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-21T00:35:49+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -828,8 +863,8 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-21T00:32:29+00:00",
       "ended_at": "2026-12-21T00:33:06+00:00",
       "attempt": 2,
@@ -895,6 +930,11 @@
           "ts": "2026-12-21T00:33:06+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-21T00:35:49+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -909,10 +949,10 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-21T00:33:06+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-21T00:35:49+00:00",
       "attempt": 2,
       "retries": 0,
       "max_retries": 2,
@@ -991,11 +1031,31 @@
           "ts": "2026-12-21T00:34:19+00:00",
           "level": "warning",
           "msg": "'gemini-3.8-flash' returned 503; retrying once in 2s"
+        },
+        {
+          "ts": "2026-12-21T00:35:49+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.8-flash) answered in 155.4s (tokens in 3490, out 55, thinking 414)"
+        },
+        {
+          "ts": "2026-12-21T00:35:49+00:00",
+          "level": "warning",
+          "msg": "1 blocking issue(s); sending back to: visuals"
+        },
+        {
+          "ts": "2026-12-21T00:35:49+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-21T00:35:49+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.008189
+      "cost_usd": 0.012565
     }
   },
   "checkpoints": {
@@ -1052,7 +1112,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-21T00:34:19+00:00",
+    "exported_at": "2026-12-21T00:35:53+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/50700592505"
   }
