@@ -1,4 +1,4 @@
-# QA report: CHANGES NEEDED
+# QA report: PASSED
 
 - ✅ **length** [en]: 35.8s (must be under 60s; target 32-50s)
 - ✅ **target length** [en]: 35.8s
@@ -12,4 +12,4 @@
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
 - ⚠️ **accuracy review** [en]: The semantic priming trick described usually results in 'Red Hammer' as a common response, but in scene_06 the narration claims 'You thought of a Red Hammer' as a certainty. It is more accurate to say 'You probably thought of a Red Hammer' or 'Did you think of a Red Hammer?' to avoid alienating users who didn't.
-- ❌ **people rule**: scene_07: On the phone screen in the middle and end frames, there are profile pictures and video thumbnails clearly showing women.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ✅ **people rule**: no women beyond face close-ups in 7 scenes and 1 thumbnail(s)
