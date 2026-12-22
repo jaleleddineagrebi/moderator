@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.54,Headline,,0,0,0,,{\fad(150,150)}FREE $50?
+Dialogue: 1,0:00:02.64,0:00:09.20,Headline,,0,0,0,,{\fad(150,150)}COIN FLIP BET
+Dialogue: 1,0:00:09.30,0:00:13.20,Headline,,0,0,0,,{\fad(150,150)}DON'T BE SCARED
+Dialogue: 1,0:00:13.30,0:00:17.09,Headline,,0,0,0,,{\fad(150,150)}YOU ARE GLITCHING
+Dialogue: 1,0:00:17.19,0:00:22.67,Headline,,0,0,0,,{\fad(150,150)}LOSS AVERSION
+Dialogue: 1,0:00:22.77,0:00:28.02,Headline,,0,0,0,,{\fad(150,150)}WEALTH SECRETS
+Dialogue: 1,0:00:28.12,0:00:35.85,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.10,0:00:00.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}I'll{\c&H00FFFFFF&} give you
+Dialogue: 0,0:00:00.62,0:00:01.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}fifty {\c&H0000E5FF&}dollars{\c&H00FFFFFF&} now
+Dialogue: 0,0:00:02.68,0:00:03.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}We {\c&H0000E5FF&}flip{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:03.19,0:00:03.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}coin
+Dialogue: 0,0:00:04.45,0:00:05.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Tails{\c&H00FFFFFF&} you lose
+Dialogue: 0,0:00:05.43,0:00:05.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}fifty
+Dialogue: 0,0:00:06.69,0:00:07.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Heads{\c&H00FFFFFF&} you win
+Dialogue: 0,0:00:07.66,0:00:08.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}one {\c&H0000E5FF&}hundred{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.35,0:00:09.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}The {\c&H0000E5FF&}math{\c&H00FFFFFF&} says
+Dialogue: 0,0:00:09.94,0:00:10.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}play {\c&H0000E5FF&}every{\c&H00FFFFFF&} time
+Dialogue: 0,0:00:11.00,0:00:11.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}yet your gut
+Dialogue: 0,0:00:11.49,0:00:12.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}screaming{\c&H00FFFFFF&} no
+Dialogue: 0,0:00:13.35,0:00:13.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:14.00,0:00:14.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}see how your
+Dialogue: 0,0:00:14.61,0:00:15.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}brain is {\c&H0000E5FF&}glitching{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.43,0:00:15.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}keep{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:15.86,0:00:16.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}poor
+Dialogue: 0,0:00:17.23,0:00:18.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It’s Loss {\c&H0000E5FF&}Aversion{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.99,0:00:19.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}The {\c&H0000E5FF&}pain{\c&H00FFFFFF&} of
+Dialogue: 0,0:00:19.47,0:00:20.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}losing{\c&H00FFFFFF&} is twice
+Dialogue: 0,0:00:20.33,0:00:20.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}as {\c&H0000E5FF&}strong{\c&H00FFFFFF&} as
+Dialogue: 0,0:00:20.90,0:00:21.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the joy of
+Dialogue: 0,0:00:21.41,0:00:21.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}winning
+Dialogue: 0,0:00:22.82,0:00:23.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Billionaires{\c&H00FFFFFF&} exploit this
+Dialogue: 0,0:00:23.93,0:00:24.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}glitch{\c&H00FFFFFF&} making you
+Dialogue: 0,0:00:24.85,0:00:25.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}choose{\c&H00FFFFFF&} safety while
+Dialogue: 0,0:00:25.70,0:00:26.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}they take {\c&H0000E5FF&}math-backed{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.64,0:00:27.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}risks
+Dialogue: 0,0:00:28.16,0:00:29.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.32,0:00:30.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:30.05,0:00:30.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} PLAY if
+Dialogue: 0,0:00:30.81,0:00:31.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}you'd{\c&H00FFFFFF&} take the
+Dialogue: 0,0:00:31.31,0:00:31.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}bet
+Dialogue: 0,0:00:32.48,0:00:33.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stop being {\c&H0000E5FF&}afraid{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.73,0:00:34.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}because
