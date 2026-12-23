@@ -150,6 +150,11 @@ def main() -> None:
     opt_p.add_argument("--client-secret", type=Path, default=ROOT / "client_secret.json")
     opt_p.add_argument("--reauth", action="store_true", help="force fresh OAuth consent with channel-management scope")
     opt_p.add_argument("--dry-run", action="store_true", help="render the banner and print the planned changes without writing to YouTube")
+    wopt_p = sub.add_parser("weekly-optimize", help="read weekly YouTube metrics, update channel_playbook.json + channel.yaml + weekly_report.md")
+    wopt_p.add_argument("--days", type=int, default=7, help="lookback window in days (default: 7)")
+    wopt_p.add_argument("--lang", default="en", help="language code for YouTube token lookup (default: en)")
+    wopt_p.add_argument("--report-json", type=Path, default=None, help="optional offline JSON report fixture instead of calling YouTube API")
+    wopt_p.add_argument("--dry-run", action="store_true", help="analyze and print recommendations without writing files")
     pages_p = sub.add_parser("export-pages", help="export static dashboard & run snapshots for GitHub Pages")
     pages_p.add_argument("site_dir", type=Path, help="output folder (e.g. a gh-pages worktree)")
     pages_p.add_argument("--repo", default=None, help="GitHub owner/repo slug")
@@ -285,6 +290,23 @@ def main() -> None:
             print(f"  Shorts playlist: {res['playlist_url']}")
             print(f"  Optimized videos: {len(res['updated_videos'])} ({', '.join(res['updated_videos']) or 'none needed'})")
         print(f"  Tip: {res['studio_tip']}")
+        return
+    if args.cmd == "weekly-optimize":
+        from .tools import channel_playbook
+        res = channel_playbook.run_weekly_optimization(
+            days=args.days,
+            lang=args.lang,
+            report_json=args.report_json,
+            dry_run=args.dry_run,
+        )
+        pb = res["playbook"]
+        m = pb["metrics"]
+        sys.stdout.reconfigure(encoding="utf-8")
+        prefix = "DRY RUN " if res["dry_run"] else ""
+        print(f"{prefix}Weekly optimization ({pb['report_date']}): {m['subscribers']} subs, {m['total_views_window']} views / {m['videos_analyzed']} video(s), winning pillar={pb.get('winning_pillar')}, channel.yaml updated={res['channel_updated']}")
+        if not res["dry_run"]:
+            print(f"  Playbook: {res['playbook_path']}")
+            print(f"  Report:   {res['report_path']}")
         return
     if args.cmd == "summary":
         from .publish import review_summary

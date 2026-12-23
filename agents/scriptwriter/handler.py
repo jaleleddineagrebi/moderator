@@ -2,6 +2,7 @@ import json
 
 from moderator.engine.agent import Agent, StepContext
 from moderator.tools import history
+from moderator.tools.channel_playbook import format_playbook_prompt
 from moderator.tools.visual_rules import PEOPLE_RULE
 from moderator.tools.languages import LANGS, describe, lang_schema, names, normalize_langs
 
@@ -126,6 +127,8 @@ Rules:
 - Facts must be accurate. No medical, financial or religious claims that could mislead.
 
 {previous}
+
+{format_playbook_prompt("script")}
 
 {ctx.revision_notes()}"""
         ctx.progress(10)
