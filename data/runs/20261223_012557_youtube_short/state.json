@@ -585,7 +585,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 41,
+      "progress": 78,
       "started_at": "2026-12-23T01:30:47+00:00",
       "ended_at": null,
       "attempt": 3,
@@ -740,6 +740,21 @@
           "ts": "2026-12-23T01:31:05+00:00",
           "level": "info",
           "msg": "scene_03: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-23T01:31:06+00:00",
+          "level": "info",
+          "msg": "scene_04: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-23T01:31:19+00:00",
+          "level": "info",
+          "msg": "scene_06: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-23T01:31:20+00:00",
+          "level": "info",
+          "msg": "scene_05: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -753,10 +768,10 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "running",
-      "progress": 0,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-23T01:30:47+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-23T01:31:19+00:00",
       "attempt": 3,
       "retries": 0,
       "max_retries": 2,
@@ -843,6 +858,21 @@
           "ts": "2026-12-23T01:30:47+00:00",
           "level": "info",
           "msg": "Narrating en with en-US-AvaMultilingualNeural"
+        },
+        {
+          "ts": "2026-12-23T01:31:07+00:00",
+          "level": "info",
+          "msg": "en voiceover: 33.0s"
+        },
+        {
+          "ts": "2026-12-23T01:31:07+00:00",
+          "level": "info",
+          "msg": "Generating an ambient music bed (no library tracks): progression #3, transpose -1, 4s chords"
+        },
+        {
+          "ts": "2026-12-23T01:31:19+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
@@ -1250,7 +1280,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-23T01:31:05+00:00",
+    "exported_at": "2026-12-23T01:31:24+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/51218119032"
   }
