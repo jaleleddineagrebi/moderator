@@ -142,3 +142,20 @@ def test_film_to_shorts_workflow_discovery():
     assert [s.id for s in wf.steps] == ["fetch", "split", "render", "enqueue"]
     for agent_name in ("film_fetcher", "sequence_splitter", "clip_renderer", "queue_enqueue"):
         assert agent_name in registry.specs
+
+
+def test_select_film_candidate_skips_used_live_and_short():
+    from agents.film_fetcher.handler import select_film_candidate
+
+    candidates = [
+        {"id": "already1", "title": "Already Queued", "duration": 3600},
+        {"id": "short1", "title": "Too Short Clip", "duration": 180},
+        {"id": "live1", "title": "Live Stream", "duration": 5000, "is_live": True},
+        {"id": "good1", "title": "Classic Film (1940)", "duration": 4200, "url": "https://www.youtube.com/watch?v=good1"},
+    ]
+    picked = select_film_candidate(candidates, used_source_ids={"already1"})
+    assert picked is not None
+    assert picked["id"] == "good1"
+    assert picked["url"] == "https://www.youtube.com/watch?v=good1"
+    assert select_film_candidate(candidates, used_source_ids={"already1", "good1"}) is None
+
