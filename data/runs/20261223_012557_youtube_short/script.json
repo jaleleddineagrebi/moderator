@@ -1,0 +1,145 @@
+{
+  "title": "The Secret Dialer Code for Phone Surveillance",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Type this into your phone immediately."
+      },
+      "on_screen": {
+        "en": "CHECK YOUR PHONE"
+      },
+      "visual": {
+        "description": "Close-up of a man's thumb hovering over a smartphone screen in a dimly lit room.",
+        "search_terms": [
+          "smartphone screen close",
+          "finger touching phone",
+          "hand holding mobile"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Secret Code",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "You might think your calls are private, but hackers use hidden redirects to steal your incoming data."
+      },
+      "on_screen": {
+        "en": "PRIVACY AT RISK"
+      },
+      "visual": {
+        "description": "A man in a hoodie sitting in front of multiple computer monitors in a dark garage.",
+        "search_terms": [
+          "man hacker dark",
+          "cyber security expert",
+          "person using computer"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Open your keypad and dial star-hash-sixty-two-hash. This reveals exactly where your calls go when you are unreachable."
+      },
+      "on_screen": {
+        "en": "DIAL *#62#"
+      },
+      "visual": {
+        "description": "Macro shot of fingers quickly typing numbers on a mechanical numeric keypad.",
+        "search_terms": [
+          "typing on keypad",
+          "dialing phone close",
+          "fingers pressing buttons"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Wait until you see the result, because if a random number pops up, you are in serious trouble."
+      },
+      "on_screen": {
+        "en": "THE CREEPY PART"
+      },
+      "visual": {
+        "description": "Extreme close-up of a man's eyes widening in surprise as they reflect a screen's light.",
+        "search_terms": [
+          "man eyes close",
+          "surprised face man",
+          "staring at screen"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "Are You Targetted?",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "That unknown number could be a ghost listener capturing your private texts and voicemails without you ever knowing."
+      },
+      "on_screen": {
+        "en": "GHOST LISTENERS"
+      },
+      "visual": {
+        "description": "A dark, blurry silhouette of a man walking through a foggy urban alleyway at night.",
+        "search_terms": [
+          "mysterious man silhouette",
+          "shadowy figure walking",
+          "dark alley atmosphere"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "To wipe them out, dial hash-hash-zero-zero-two-hash right now to erase every single unauthorized diversion on your line."
+      },
+      "on_screen": {
+        "en": "ERASE EVERYTHING"
+      },
+      "visual": {
+        "description": "A man’s hand pressing a large red emergency stop button on an industrial panel.",
+        "search_terms": [
+          "pressing red button",
+          "emergency stop hand",
+          "resetting system"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for more privacy hacks and comment SAFE if your results were clear, because you should always"
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Abstract digital lines and data symbols moving across a dark blue background.",
+        "search_terms": [
+          "digital network data",
+          "cyber security abstract",
+          "blue light connection"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "imei-surveillance-code",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 40.0
+  }
+}
