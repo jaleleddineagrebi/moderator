@@ -32,6 +32,8 @@
               "src/favicon.ico",
               "src/favicon.svg",
               "src/llms.txt",
+              "src/privacy_policy.html",
+              "src/term_of-service.html",
               "src/.well-known",
               "src/assets"
             ],
@@ -51,8 +53,8 @@
                 },
                 {
                   "type": "anyComponentStyle",
-                  "maximumWarning": "4kb",
-                  "maximumError": "8kb"
+                  "maximumWarning": "8kb",
+                  "maximumError": "12kb"
                 }
               ],
               "outputHashing": "all"

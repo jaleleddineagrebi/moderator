@@ -1,0 +1,8 @@
+title: Viral Scout
+role: Finds Shorts from other channels that got far more views than their channel size predicts, and turns each into a blueprint (hook pattern, beats, why it works) so we can make our own original version of the idea.
+inputs: [niche, pillar, languages, optional topic]
+outputs: [references.json, references.md]
+tools: [YouTube Data API (needs YOUTUBE_API_KEY), Gemini Flash]
+strategies: [default]
+timeout_s: 600
+complexity: medium
