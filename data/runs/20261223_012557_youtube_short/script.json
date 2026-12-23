@@ -9,11 +9,11 @@
         "en": "CHECK YOUR PHONE"
       },
       "visual": {
-        "description": "Close-up of a man's thumb hovering over a smartphone screen in a dimly lit room.",
+        "description": "Extreme close-up of a man's thumb hovering over a glowing smartphone screen in a dark room.",
         "search_terms": [
-          "smartphone screen close",
-          "finger touching phone",
-          "hand holding mobile"
+          "smartphone screen glow",
+          "hand holding mobile",
+          "finger touching screen"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "You might think your calls are private, but hackers use hidden redirects to steal your incoming data."
+        "en": "Your private calls might be heading somewhere you didn't choose. Scammers use silent forwarding to siphon off your personal data."
       },
       "on_screen": {
-        "en": "PRIVACY AT RISK"
+        "en": "SIPPING YOUR DATA"
       },
       "visual": {
-        "description": "A man in a hoodie sitting in front of multiple computer monitors in a dark garage.",
+        "description": "Digital data streams flowing like liquid into a dark, mysterious server rack.",
         "search_terms": [
-          "man hacker dark",
-          "cyber security expert",
-          "person using computer"
+          "data transfer visual",
+          "server room dark",
+          "digital information stream"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Open your keypad and dial star-hash-sixty-two-hash. This reveals exactly where your calls go when you are unreachable."
+        "en": "Open your keypad and dial star-hash-sixty-two-hash. This command reveals exactly where your calls go when you're out of reach."
       },
       "on_screen": {
         "en": "DIAL *#62#"
       },
       "visual": {
-        "description": "Macro shot of fingers quickly typing numbers on a mechanical numeric keypad.",
+        "description": "A man's hand quickly typing numbers on a classic telephone keypad interface.",
         "search_terms": [
-          "typing on keypad",
-          "dialing phone close",
-          "fingers pressing buttons"
+          "dialing phone keypad",
+          "fingers pressing buttons",
+          "mobile phone dialer"
         ],
         "prefer": "video"
       },
@@ -60,36 +60,36 @@
     },
     {
       "vo": {
-        "en": "Wait until you see the result, because if a random number pops up, you are in serious trouble."
+        "en": "Now for the creepy part. You’ll see a number. Usually, it's just voicemail, but if it's a random mobile line, someone is watching."
       },
       "on_screen": {
-        "en": "THE CREEPY PART"
+        "en": "WHO IS WATCHING?"
       },
       "visual": {
-        "description": "Extreme close-up of a man's eyes widening in surprise as they reflect a screen's light.",
+        "description": "Macro shot of a man's eye widening in the reflection of a blue computer monitor.",
         "search_terms": [
-          "man eyes close",
-          "surprised face man",
-          "staring at screen"
+          "man eye reflection",
+          "surprised face macro",
+          "human eye looking"
         ],
         "prefer": "video"
       },
-      "chapter": "Are You Targetted?",
+      "chapter": "Is it a Hacker?",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "That unknown number could be a ghost listener capturing your private texts and voicemails without you ever knowing."
+        "en": "That unknown number could be a ghost capturing your private texts and voicemails without you ever knowing."
       },
       "on_screen": {
-        "en": "GHOST LISTENERS"
+        "en": "GHOST LISTENER"
       },
       "visual": {
-        "description": "A dark, blurry silhouette of a man walking through a foggy urban alleyway at night.",
+        "description": "A shadowy figure of a man standing in a rain-slicked city alley at night.",
         "search_terms": [
-          "mysterious man silhouette",
-          "shadowy figure walking",
-          "dark alley atmosphere"
+          "man silhouette alley",
+          "mysterious shadow city",
+          "dark cinematic mood"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "To wipe them out, dial hash-hash-zero-zero-two-hash right now to erase every single unauthorized diversion on your line."
+        "en": "To reset everything, dial hash-hash-zero-zero-two-hash right now. It forces your phone to delete every unauthorized redirect instantly."
       },
       "on_screen": {
-        "en": "ERASE EVERYTHING"
+        "en": "ERASE ALL REDIRECTS"
       },
       "visual": {
-        "description": "A man’s hand pressing a large red emergency stop button on an industrial panel.",
+        "description": "A gloved hand slamming a large industrial emergency reset button.",
         "search_terms": [
-          "pressing red button",
-          "emergency stop hand",
-          "resetting system"
+          "emergency stop button",
+          "reset system hand",
+          "red button press"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for more privacy hacks and comment SAFE if your results were clear, because you should always"
+        "en": "Subscribe for more daily privacy hacks and comment SAFE if your results were clear, because you should always"
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "Abstract digital lines and data symbols moving across a dark blue background.",
+        "description": "Fast-moving abstract digital particles connecting in a network against a black background.",
         "search_terms": [
-          "digital network data",
-          "cyber security abstract",
-          "blue light connection"
+          "abstract network particles",
+          "cyber security background",
+          "digital connection motion"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 40.0
+    "en": 43.6
   }
 }
