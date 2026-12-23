@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.25,Headline,,0,0,0,,{\fad(150,150)}CHECK YOUR PHONE
+Dialogue: 1,0:00:02.35,0:00:07.55,Headline,,0,0,0,,{\fad(150,150)}PRIVACY AT RISK
+Dialogue: 1,0:00:07.65,0:00:14.84,Headline,,0,0,0,,{\fad(150,150)}DIAL *#62#
+Dialogue: 1,0:00:14.94,0:00:20.16,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
+Dialogue: 1,0:00:20.26,0:00:26.32,Headline,,0,0,0,,{\fad(150,150)}GHOST LISTENERS
+Dialogue: 1,0:00:26.42,0:00:33.37,Headline,,0,0,0,,{\fad(150,150)}ERASE EVERYTHING
+Dialogue: 1,0:00:33.47,0:00:39.57,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:00.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Type{\c&H00FFFFFF&} this into
+Dialogue: 0,0:00:00.73,0:00:01.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your phone {\c&H0000E5FF&}immediately{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.38,0:00:02.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}might{\c&H00FFFFFF&} think
+Dialogue: 0,0:00:02.87,0:00:03.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}calls{\c&H00FFFFFF&} are
+Dialogue: 0,0:00:03.39,0:00:04.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}private{\c&H00FFFFFF&} but hackers
+Dialogue: 0,0:00:04.67,0:00:05.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}use hidden {\c&H0000E5FF&}redirects{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.66,0:00:06.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}steal{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:06.31,0:00:07.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}incoming{\c&H00FFFFFF&} data
+Dialogue: 0,0:00:07.69,0:00:08.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Open your {\c&H0000E5FF&}keypad{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.83,0:00:10.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and dial {\c&H0000E5FF&}star-hash-sixty-two-hash{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.07,0:00:12.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}reveals{\c&H00FFFFFF&} exactly
+Dialogue: 0,0:00:12.42,0:00:13.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}where{\c&H00FFFFFF&} your calls
+Dialogue: 0,0:00:13.00,0:00:13.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}go when you
+Dialogue: 0,0:00:13.63,0:00:14.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}are {\c&H0000E5FF&}unreachable{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.98,0:00:15.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:15.60,0:00:16.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}see the {\c&H0000E5FF&}result{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.32,0:00:16.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}because{\c&H00FFFFFF&} if a
+Dialogue: 0,0:00:16.85,0:00:17.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}random{\c&H00FFFFFF&} number pops
+Dialogue: 0,0:00:17.79,0:00:18.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}up you are
+Dialogue: 0,0:00:18.55,0:00:19.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in {\c&H0000E5FF&}serious{\c&H00FFFFFF&} trouble
+Dialogue: 0,0:00:20.30,0:00:21.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}That {\c&H0000E5FF&}unknown{\c&H00FFFFFF&} number
+Dialogue: 0,0:00:21.55,0:00:21.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}could{\c&H00FFFFFF&} be a
+Dialogue: 0,0:00:21.95,0:00:23.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ghost listener {\c&H0000E5FF&}capturing{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.02,0:00:23.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}private{\c&H00FFFFFF&} texts
+Dialogue: 0,0:00:23.85,0:00:25.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}voicemails{\c&H00FFFFFF&} without
+Dialogue: 0,0:00:25.07,0:00:25.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you ever {\c&H0000E5FF&}knowing{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.46,0:00:26.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}To {\c&H0000E5FF&}wipe{\c&H00FFFFFF&} them
+Dialogue: 0,0:00:26.98,0:00:29.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}out dial {\c&H0000E5FF&}hash-hash-zero-zero-two-hash{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.35,0:00:29.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} now to
+Dialogue: 0,0:00:29.95,0:00:31.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}erase every {\c&H0000E5FF&}single{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.31,0:00:32.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}unauthorized{\c&H00FFFFFF&} diversion on
+Dialogue: 0,0:00:32.51,0:00:32.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}line{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.49,0:00:34.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:34.28,0:00:35.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}privacy{\c&H00FFFFFF&} hacks and
+Dialogue: 0,0:00:35.47,0:00:36.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} SAFE if
+Dialogue: 0,0:00:36.38,0:00:36.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}results{\c&H00FFFFFF&} were
+Dialogue: 0,0:00:36.93,0:00:37.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}clear {\c&H0000E5FF&}because{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:37.67,0:00:38.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}should{\c&H00FFFFFF&} always
