@@ -4,11 +4,14 @@ from __future__ import annotations
 
 import asyncio
 import json
+import os
 import re
 import shutil
 import subprocess
 from pathlib import Path
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, quote, urlparse
+
+import httpx
 
 from moderator.engine.agent import Agent, StepContext
 from moderator.tools import ffmpeg
@@ -21,6 +24,8 @@ from moderator.tools.film_queue import (
 from moderator.tools.subtitles import parse_subtitle_file
 
 DEFAULT_FILM_QUERY = "full movie english public domain"
+ARCHIVE_SEARCH_URL = "https://archive.org/advancedsearch.php"
+ARCHIVE_META_URL = "https://archive.org/metadata"
 MIN_FILM_DURATION_S = 600.0     # >= 10 minutes
 MAX_FILM_DURATION_S = 10800.0   # <= 3 hours
 
@@ -137,6 +142,131 @@ async def search_english_film(
     return chosen
 
 
+def select_archive_org_film(docs: list[dict], used_source_ids: set[str]) -> dict | None:
+    """Pick the first unqueued public-domain English feature film from Archive.org search docs."""
+    for doc in docs:
+        ident = str(doc.get("identifier") or "").strip()
+        if not ident or ident in used_source_ids:
+            continue
+        title = str(doc.get("title") or ident).strip()
+        return {
+            "id": ident,
+            "title": title,
+            "url": f"https://archive.org/details/{ident}",
+        }
+    return None
+
+
+def _pick_archive_files(metadata: dict) -> tuple[str | None, str | None]:
+    """Return (mp4_filename, subtitle_filename) from Archive.org item metadata."""
+    files = metadata.get("files") or []
+    mp4s: list[tuple[int, str]] = []
+    subs: list[str] = []
+    for f in files:
+        name = str(f.get("name") or "")
+        low = name.lower()
+        if low.endswith(".srt") or low.endswith(".vtt"):
+            subs.append(name)
+        elif low.endswith(".mp4") and not low.endswith(".ia.mp4"):
+            size = int(f.get("size") or 0)
+            # Prefer moderately sized H.264 MP4s (fast CI download, great 9:16 quality)
+            mp4s.append((size, name))
+    if not mp4s:
+        for f in files:
+            name = str(f.get("name") or "")
+            if name.lower().endswith(".mp4"):
+                mp4s.append((int(f.get("size") or 0), name))
+    mp4_name = None
+    if mp4s:
+        # Prefer smallest file >= 20 MB so CI downloads finish quickly; fallback to smallest overall
+        reasonable = [m for m in mp4s if 20_000_000 <= m[0] <= 1_500_000_000]
+        pool = reasonable or mp4s
+        pool.sort(key=lambda x: x[0])
+        mp4_name = pool[0][1]
+    sub_name = sorted(subs, key=lambda n: (0 if n.lower().endswith(".srt") else 1, n))[0] if subs else None
+    return mp4_name, sub_name
+
+
+async def search_archive_org_film(query: str, used_source_ids: set[str], max_results: int = 25) -> dict:
+    """Search Internet Archive public-domain English feature films (no bot check / no API key)."""
+    # Strip generic noise words from default YouTube query so Archive.org matches widely
+    clean_terms = [
+        w for w in re.findall(r"[A-Za-z0-9]+", query.lower())
+        if w not in {"full", "movie", "english", "public", "domain", "film", "films", "youtube"}
+    ]
+    base_q = "collection:(feature_films) AND mediatype:(movies) AND language:(eng OR english)"
+    if clean_terms:
+        extra = " ".join(clean_terms[:5])
+        full_q = f"({base_q}) AND ({extra})"
+    else:
+        full_q = base_q
+
+    params = {
+        "q": full_q,
+        "fl[]": ["identifier", "title", "downloads"],
+        "sort[]": "downloads desc",
+        "rows": str(max_results),
+        "page": "1",
+        "output": "json",
+    }
+    async with httpx.AsyncClient(timeout=30, follow_redirects=True) as client:
+        resp = await client.get(ARCHIVE_SEARCH_URL, params=params)
+        resp.raise_for_status()
+        docs = (resp.json().get("response") or {}).get("docs") or []
+    chosen = select_archive_org_film(docs, used_source_ids)
+    if not chosen:
+        raise RuntimeError(
+            f"No unqueued Archive.org public-domain English film found for query {query!r} "
+            f"(checked {len(docs)} result(s))."
+        )
+    return chosen
+
+
+def _extract_archive_id(url: str) -> str | None:
+    parsed = urlparse(url)
+    if "archive.org" not in parsed.netloc.lower():
+        return None
+    parts = [p for p in parsed.path.split("/") if p]
+    if len(parts) >= 2 and parts[0] in ("details", "download"):
+        return parts[1]
+    return None
+
+
+async def _download_stream(url: str, dest: Path) -> None:
+    async with httpx.AsyncClient(timeout=httpx.Timeout(600.0, connect=30.0), follow_redirects=True) as client:
+        async with client.stream("GET", url) as resp:
+            resp.raise_for_status()
+            with dest.open("wb") as fh:
+                async for chunk in resp.aiter_bytes(chunk_size=1 << 20):
+                    fh.write(chunk)
+
+
+async def fetch_archive_org_item(ident: str, source_dir: Path) -> tuple[Path, Path | None, str]:
+    """Download an Archive.org item's MP4 (and optional SRT/VTT) into `source_dir`."""
+    async with httpx.AsyncClient(timeout=30, follow_redirects=True) as client:
+        resp = await client.get(f"{ARCHIVE_META_URL}/{quote(ident)}")
+        resp.raise_for_status()
+        meta = resp.json()
+    mp4_name, sub_name = _pick_archive_files(meta)
+    if not mp4_name:
+        raise RuntimeError(f"Archive.org item '{ident}' has no downloadable MP4 file.")
+    title = str((meta.get("metadata") or {}).get("title") or ident)
+    video_dest = source_dir / "film.mp4"
+    mp4_url = f"https://archive.org/download/{quote(ident)}/{quote(mp4_name)}"
+    await _download_stream(mp4_url, video_dest)
+
+    sub_dest: Path | None = None
+    if sub_name:
+        cand_dest = source_dir / Path(sub_name).name
+        sub_url = f"https://archive.org/download/{quote(ident)}/{quote(sub_name)}"
+        try:
+            await _download_stream(sub_url, cand_dest)
+            sub_dest = cand_dest
+        except Exception:  # noqa: BLE001 - subtitles are optional
+            sub_dest = None
+    return video_dest, sub_dest, title
+
+
 class Handler(Agent):
     async def run(self, ctx: StepContext) -> dict[str, str]:
         raw_source = ctx.params.get("source")
@@ -161,27 +291,30 @@ class Handler(Agent):
                     "(finish splitting before searching a new film)."
                 )
             else:
-                ytdlp = shutil.which("yt-dlp")
-                if not ytdlp:
-                    raise RuntimeError(
-                        "yt-dlp is required to search/download English films from YouTube, but it was not found on PATH.\n"
-                        "Install it with one of:\n"
-                        "  pip install yt-dlp\n"
-                        "  brew install yt-dlp\n"
-                        "  uv tool install yt-dlp"
-                    )
                 used_ids = get_completed_source_ids() | {
                     str(r.get("source_id")) for r in load_queue(DEFAULT_QUEUE_PATH) if r.get("source_id")
                 }
-                ctx.log(f"No active unfinished film; searching YouTube for English film: {query!r}...")
+                ctx.log(f"No active unfinished film; searching Internet Archive for public-domain English film: {query!r}...")
                 ctx.progress(5)
-                chosen = await search_english_film(ytdlp, query, ctx.run_dir, used_ids)
-                source = chosen["url"]
-                discovered_from_query = query
-                ctx.log(f"Selected new film: {chosen['title']} ({source})")
+                try:
+                    chosen = await search_archive_org_film(query, used_ids)
+                    source = chosen["url"]
+                    discovered_from_query = query
+                    ctx.log(f"Selected Archive.org public-domain film: {chosen['title']} ({source})")
+                except Exception as arch_err:  # noqa: BLE001
+                    ctx.log(f"Archive.org search failed ({arch_err}); falling back to YouTube yt-dlp search...", "warning")
+                    ytdlp = shutil.which("yt-dlp")
+                    if not ytdlp:
+                        raise RuntimeError(
+                            "Archive.org search failed and yt-dlp is not installed on PATH."
+                        ) from arch_err
+                    chosen = await search_english_film(ytdlp, query, ctx.run_dir, used_ids)
+                    source = chosen["url"]
+                    discovered_from_query = query
+                    ctx.log(f"Selected new YouTube film: {chosen['title']} ({source})")
         else:
             active = get_active_film()
-            if active and (active.get("source") == source or active.get("source_id") == _extract_yt_id(source)):
+            if active and (active.get("source") == source or active.get("source_id") in (_extract_yt_id(source), _extract_archive_id(source))):
                 resume_from_s = float(active.get("next_start_s") or 0.0)
                 ctx.log(f"Resuming specified active film from {resume_from_s:.1f}s.")
 
@@ -194,7 +327,14 @@ class Handler(Agent):
         title = ""
         source_id = ""
 
-        if _is_url(source):
+        archive_id = _extract_archive_id(source) if _is_url(source) else None
+        if archive_id:
+            ctx.log(f"Downloading public-domain film '{archive_id}' from Internet Archive...")
+            ctx.progress(10)
+            video_path, sub_path, title = await fetch_archive_org_item(archive_id, source_dir)
+            source_id = archive_id
+            ctx.progress(75)
+        elif _is_url(source):
             ytdlp = shutil.which("yt-dlp")
             if not ytdlp:
                 raise RuntimeError(
@@ -208,48 +348,58 @@ class Handler(Agent):
             ctx.progress(10)
             out_tmpl = str(source_dir / "film.%(ext)s")
             extra_args = ["--extractor-args", "youtube:player_client=android,web"] if ctx.strategy == "auto_captions" else []
-            cmd = [
-                ytdlp,
-                "--no-playlist",
-                "--no-warnings",
-                *extra_args,
-                "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080][ext=mp4]/b[height<=1080]/best",
-                "--merge-output-format", "mp4",
-                "--write-subs",
-                "--write-auto-subs",
-                "--sub-langs", f"{lang}.*,{lang}",
-                "--sub-format", "srt/vtt/best",
-                "--write-info-json",
-                "-o", out_tmpl,
-                source,
-            ]
-            proc = await asyncio.to_thread(
-                subprocess.run, cmd, cwd=ctx.run_dir, capture_output=True, text=True,
-                encoding="utf-8", errors="replace", timeout=3600,
-            )
-            # If captions failed (e.g., HTTP 429 on timedtext) but the video can be fetched without them, retry video-only
-            if proc.returncode != 0 and not sorted(source_dir.glob("film*.mp4")):
-                ctx.log(
-                    f"yt-dlp with subtitles failed ({proc.stderr.strip()[-300:]}); retrying video download without subtitles...",
-                    "warning",
-                )
-                cmd_no_subs = [
+            cookie_file: Path | None = None
+            raw_cookies = os.environ.get("YOUTUBE_COOKIES", "").strip()
+            if raw_cookies:
+                cookie_file = source_dir / "yt_cookies.txt"
+                cookie_file.write_text(raw_cookies + "\n", encoding="utf-8")
+                extra_args = ["--cookies", str(cookie_file), *extra_args]
+            try:
+                cmd = [
                     ytdlp,
                     "--no-playlist",
                     "--no-warnings",
                     *extra_args,
                     "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080][ext=mp4]/b[height<=1080]/best",
                     "--merge-output-format", "mp4",
+                    "--write-subs",
+                    "--write-auto-subs",
+                    "--sub-langs", f"{lang}.*,{lang}",
+                    "--sub-format", "srt/vtt/best",
                     "--write-info-json",
                     "-o", out_tmpl,
                     source,
                 ]
                 proc = await asyncio.to_thread(
-                    subprocess.run, cmd_no_subs, cwd=ctx.run_dir, capture_output=True, text=True,
+                    subprocess.run, cmd, cwd=ctx.run_dir, capture_output=True, text=True,
                     encoding="utf-8", errors="replace", timeout=3600,
                 )
-            if proc.returncode != 0 and not sorted(source_dir.glob("film*.mp4")):
-                raise RuntimeError(f"yt-dlp failed: {proc.stderr.strip()[-1500:]}")
+                # If captions failed (e.g., HTTP 429 on timedtext) but the video can be fetched without them, retry video-only
+                if proc.returncode != 0 and not sorted(source_dir.glob("film*.mp4")):
+                    ctx.log(
+                        f"yt-dlp with subtitles failed ({proc.stderr.strip()[-300:]}); retrying video download without subtitles...",
+                        "warning",
+                    )
+                    cmd_no_subs = [
+                        ytdlp,
+                        "--no-playlist",
+                        "--no-warnings",
+                        *extra_args,
+                        "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080][ext=mp4]/b[height<=1080]/best",
+                        "--merge-output-format", "mp4",
+                        "--write-info-json",
+                        "-o", out_tmpl,
+                        source,
+                    ]
+                    proc = await asyncio.to_thread(
+                        subprocess.run, cmd_no_subs, cwd=ctx.run_dir, capture_output=True, text=True,
+                        encoding="utf-8", errors="replace", timeout=3600,
+                    )
+                if proc.returncode != 0 and not sorted(source_dir.glob("film*.mp4")):
+                    raise RuntimeError(f"yt-dlp failed: {proc.stderr.strip()[-1500:]}")
+            finally:
+                if cookie_file is not None:
+                    cookie_file.unlink(missing_ok=True)
 
             mp4s = sorted(source_dir.glob("film*.mp4"))
             if not mp4s:

@@ -97,6 +97,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
           INPUT_LLM: ${{ vars.MODERATOR_LLM || 'gemini' }}
           INPUT_SOURCE: ${{ inputs.source }}
           INPUT_QUERY: ${{ inputs.query || 'full movie english public domain' }}
