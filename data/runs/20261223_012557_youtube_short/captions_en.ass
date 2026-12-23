@@ -13,53 +13,39 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 1,0:00:00.05,0:00:02.25,Headline,,0,0,0,,{\fad(150,150)}CHECK YOUR PHONE
-Dialogue: 1,0:00:02.35,0:00:09.15,Headline,,0,0,0,,{\fad(150,150)}SIPPING YOUR DATA
-Dialogue: 1,0:00:09.25,0:00:17.12,Headline,,0,0,0,,{\fad(150,150)}DIAL *#62#
-Dialogue: 1,0:00:17.22,0:00:24.81,Headline,,0,0,0,,{\fad(150,150)}WHO IS WATCHING?
-Dialogue: 1,0:00:24.91,0:00:30.52,Headline,,0,0,0,,{\fad(150,150)}GHOST LISTENER
-Dialogue: 1,0:00:30.62,0:00:39.42,Headline,,0,0,0,,{\fad(150,150)}ERASE ALL REDIRECTS
-Dialogue: 1,0:00:39.52,0:00:46.19,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 1,0:00:02.35,0:00:07.23,Headline,,0,0,0,,{\fad(150,150)}HIDDEN DIVERTING
+Dialogue: 1,0:00:07.33,0:00:12.75,Headline,,0,0,0,,{\fad(150,150)}DIAL *#62#
+Dialogue: 1,0:00:12.85,0:00:14.71,Headline,,0,0,0,,{\fad(150,150)}LOOK CLOSELY
+Dialogue: 1,0:00:14.81,0:00:20.94,Headline,,0,0,0,,{\fad(150,150)}VOICEMAIL OR HACKER?
+Dialogue: 1,0:00:21.04,0:00:27.23,Headline,,0,0,0,,{\fad(150,150)}WIPE ALL REDIRECTS
+Dialogue: 1,0:00:27.33,0:00:33.69,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
 Dialogue: 0,0:00:00.08,0:00:00.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Type{\c&H00FFFFFF&} this into
 Dialogue: 0,0:00:00.73,0:00:01.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your phone {\c&H0000E5FF&}immediately{\c&H00FFFFFF&}
-Dialogue: 0,0:00:02.37,0:00:03.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}private{\c&H00FFFFFF&} calls
-Dialogue: 0,0:00:03.21,0:00:03.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}might be {\c&H0000E5FF&}heading{\c&H00FFFFFF&}
-Dialogue: 0,0:00:03.87,0:00:04.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}somewhere{\c&H00FFFFFF&} you didn't
-Dialogue: 0,0:00:04.45,0:00:04.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}choose
-Dialogue: 0,0:00:05.35,0:00:06.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Scammers{\c&H00FFFFFF&} use silent
-Dialogue: 0,0:00:06.58,0:00:07.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}forwarding{\c&H00FFFFFF&} to siphon
-Dialogue: 0,0:00:07.73,0:00:08.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}off your {\c&H0000E5FF&}personal{\c&H00FFFFFF&}
-Dialogue: 0,0:00:08.37,0:00:08.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}data
-Dialogue: 0,0:00:09.29,0:00:10.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Open your {\c&H0000E5FF&}keypad{\c&H00FFFFFF&}
-Dialogue: 0,0:00:10.45,0:00:12.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and dial {\c&H0000E5FF&}star-hash-sixty-two-hash{\c&H00FFFFFF&}
-Dialogue: 0,0:00:12.72,0:00:13.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}command{\c&H00FFFFFF&} reveals
-Dialogue: 0,0:00:13.75,0:00:14.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exactly{\c&H00FFFFFF&} where your
-Dialogue: 0,0:00:15.00,0:00:15.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}calls{\c&H00FFFFFF&} go when
-Dialogue: 0,0:00:15.95,0:00:16.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}you're{\c&H00FFFFFF&} out of
-Dialogue: 0,0:00:16.29,0:00:16.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}reach
-Dialogue: 0,0:00:17.25,0:00:18.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now for the
-Dialogue: 0,0:00:18.08,0:00:19.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part You’ll
-Dialogue: 0,0:00:19.30,0:00:19.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}see a {\c&H0000E5FF&}number{\c&H00FFFFFF&}
-Dialogue: 0,0:00:20.34,0:00:21.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Usually{\c&H00FFFFFF&} it's just
-Dialogue: 0,0:00:21.14,0:00:22.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}voicemail{\c&H00FFFFFF&} but if
-Dialogue: 0,0:00:22.31,0:00:22.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it's a {\c&H0000E5FF&}random{\c&H00FFFFFF&}
-Dialogue: 0,0:00:22.86,0:00:23.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mobile line {\c&H0000E5FF&}someone{\c&H00FFFFFF&}
-Dialogue: 0,0:00:23.79,0:00:24.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}watching{\c&H00FFFFFF&}
-Dialogue: 0,0:00:24.95,0:00:26.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}That {\c&H0000E5FF&}unknown{\c&H00FFFFFF&} number
-Dialogue: 0,0:00:26.16,0:00:26.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}could{\c&H00FFFFFF&} be a
-Dialogue: 0,0:00:26.47,0:00:27.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ghost {\c&H0000E5FF&}capturing{\c&H00FFFFFF&} your
-Dialogue: 0,0:00:27.39,0:00:28.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}private{\c&H00FFFFFF&} texts and
-Dialogue: 0,0:00:28.28,0:00:29.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}voicemails{\c&H00FFFFFF&} without you
-Dialogue: 0,0:00:29.45,0:00:30.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ever {\c&H0000E5FF&}knowing{\c&H00FFFFFF&}
-Dialogue: 0,0:00:30.64,0:00:31.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}To reset {\c&H0000E5FF&}everything{\c&H00FFFFFF&}
-Dialogue: 0,0:00:32.21,0:00:34.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}dial {\c&H0000E5FF&}hash-hash-zero-zero-two-hash{\c&H00FFFFFF&} right
-Dialogue: 0,0:00:34.34,0:00:34.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}now
-Dialogue: 0,0:00:35.06,0:00:35.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It {\c&H0000E5FF&}forces{\c&H00FFFFFF&} your
-Dialogue: 0,0:00:35.74,0:00:36.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}phone to {\c&H0000E5FF&}delete{\c&H00FFFFFF&}
-Dialogue: 0,0:00:36.68,0:00:38.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}every {\c&H0000E5FF&}unauthorized{\c&H00FFFFFF&} redirect
-Dialogue: 0,0:00:38.48,0:00:39.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}instantly
-Dialogue: 0,0:00:39.54,0:00:40.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
-Dialogue: 0,0:00:40.41,0:00:41.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}daily {\c&H0000E5FF&}privacy{\c&H00FFFFFF&} hacks
-Dialogue: 0,0:00:41.56,0:00:42.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} SAFE
-Dialogue: 0,0:00:42.55,0:00:43.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if your {\c&H0000E5FF&}results{\c&H00FFFFFF&}
-Dialogue: 0,0:00:43.11,0:00:44.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}were clear {\c&H0000E5FF&}because{\c&H00FFFFFF&}
-Dialogue: 0,0:00:44.15,0:00:45.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}should{\c&H00FFFFFF&} always
+Dialogue: 0,0:00:02.38,0:00:03.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}private{\c&H00FFFFFF&} calls
+Dialogue: 0,0:00:03.27,0:00:04.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}might be {\c&H0000E5FF&}diverting{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.18,0:00:04.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to a {\c&H0000E5FF&}stranger’s{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.88,0:00:05.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}device {\c&H0000E5FF&}without{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:05.93,0:00:06.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ever {\c&H0000E5FF&}realizing{\c&H00FFFFFF&} it
+Dialogue: 0,0:00:07.36,0:00:08.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Open your {\c&H0000E5FF&}keypad{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.37,0:00:10.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and dial {\c&H0000E5FF&}star-hash-sixty-two-hash{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.37,0:00:10.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to see your
+Dialogue: 0,0:00:10.82,0:00:11.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}secret routing {\c&H0000E5FF&}settings{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.88,0:00:12.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} now
+Dialogue: 0,0:00:12.87,0:00:13.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:13.44,0:00:14.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:14.86,0:00:15.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It’s {\c&H0000E5FF&}usually{\c&H00FFFFFF&} just
+Dialogue: 0,0:00:15.74,0:00:16.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}voicemail{\c&H00FFFFFF&} center
+Dialogue: 0,0:00:16.88,0:00:17.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}but if a
+Dialogue: 0,0:00:17.27,0:00:18.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}random{\c&H00FFFFFF&} mobile line
+Dialogue: 0,0:00:18.16,0:00:19.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}appears{\c&H00FFFFFF&} your privacy
+Dialogue: 0,0:00:19.72,0:00:20.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}compromised{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.09,0:00:22.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}To wipe {\c&H0000E5FF&}every{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.03,0:00:23.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}unauthorized{\c&H00FFFFFF&} redirect and
+Dialogue: 0,0:00:23.64,0:00:24.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}secure{\c&H00FFFFFF&} your line
+Dialogue: 0,0:00:24.84,0:00:26.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}dial {\c&H0000E5FF&}hash-hash-zero-zero-two-hash{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.34,0:00:28.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:28.16,0:00:29.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}daily {\c&H0000E5FF&}privacy{\c&H00FFFFFF&} secrets
+Dialogue: 0,0:00:29.38,0:00:30.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} SAFE
+Dialogue: 0,0:00:30.50,0:00:31.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if your {\c&H0000E5FF&}results{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.05,0:00:32.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}were clear {\c&H0000E5FF&}because{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.06,0:00:32.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}need{\c&H00FFFFFF&} to
