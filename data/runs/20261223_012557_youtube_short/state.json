@@ -545,7 +545,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 17,
+      "progress": 66,
       "started_at": "2026-12-23T01:28:47+00:00",
       "ended_at": null,
       "attempt": 2,
@@ -635,6 +635,26 @@
           "ts": "2026-12-23T01:28:52+00:00",
           "level": "info",
           "msg": "scene_03: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-23T01:29:01+00:00",
+          "level": "info",
+          "msg": "scene_01: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-23T01:29:10+00:00",
+          "level": "info",
+          "msg": "scene_02: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-23T01:29:13+00:00",
+          "level": "info",
+          "msg": "scene_05: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-23T01:29:19+00:00",
+          "level": "info",
+          "msg": "scene_04: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -649,7 +669,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 0,
+      "progress": 80,
       "started_at": "2026-12-23T01:28:47+00:00",
       "ended_at": null,
       "attempt": 2,
@@ -708,6 +728,16 @@
           "ts": "2026-12-23T01:28:47+00:00",
           "level": "info",
           "msg": "Narrating en with en-US-AvaMultilingualNeural"
+        },
+        {
+          "ts": "2026-12-23T01:29:21+00:00",
+          "level": "info",
+          "msg": "en voiceover: 45.5s"
+        },
+        {
+          "ts": "2026-12-23T01:29:21+00:00",
+          "level": "info",
+          "msg": "Generating an ambient music bed (no library tracks): progression #3, transpose -1, 4s chords"
         }
       ],
       "errors": [],
@@ -1020,7 +1050,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-23T01:29:01+00:00",
+    "exported_at": "2026-12-23T01:29:22+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/51218119032"
   }
