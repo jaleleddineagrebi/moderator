@@ -6,7 +6,8 @@ description: >-
   for daily automated uploads. Requires yt-dlp for YouTube URLs. Enable YouTube Studio "Advanced features"
   for 10+ uploads per 24h. Only process films you own, have permission to clip, or are public domain / Creative Commons.
 params:
-  source: null          # required: YouTube URL or local .mp4 path
+  source: null          # optional: YouTube URL or local .mp4 path (if omitted, searches YouTube using `query`)
+  query: "full movie english public domain"  # search query when `source` is omitted
   max_clips: null       # optional cap on clips produced from this film
   lang: en              # subtitle / metadata language code
   target_duration_s: 45

@@ -12,7 +12,17 @@ from urllib.parse import parse_qs, urlparse
 
 from moderator.engine.agent import Agent, StepContext
 from moderator.tools import ffmpeg
+from moderator.tools.film_queue import (
+    DEFAULT_QUEUE_PATH,
+    get_active_film,
+    get_completed_source_ids,
+    load_queue,
+)
 from moderator.tools.subtitles import parse_subtitle_file
+
+DEFAULT_FILM_QUERY = "full movie english public domain"
+MIN_FILM_DURATION_S = 600.0     # >= 10 minutes
+MAX_FILM_DURATION_S = 10800.0   # <= 3 hours
 
 
 def _slugify(value: str) -> str:
@@ -52,14 +62,130 @@ def _pick_subtitle_file(folder: Path, lang: str = "en") -> Path | None:
     return cands[0] if cands else None
 
 
+def select_film_candidate(
+    candidates: list[dict],
+    used_source_ids: set[str],
+    *,
+    min_duration_s: float = MIN_FILM_DURATION_S,
+    max_duration_s: float = MAX_FILM_DURATION_S,
+) -> dict | None:
+    """Pick the first unqueued, non-live feature/short film within duration bounds."""
+    for item in candidates:
+        vid = str(item.get("id") or "").strip()
+        if not vid or vid in used_source_ids:
+            continue
+        if item.get("is_live") or item.get("live_status") in ("is_live", "is_upcoming"):
+            continue
+        dur = item.get("duration")
+        if dur is not None:
+            try:
+                dur_f = float(dur)
+            except (TypeError, ValueError):
+                dur_f = 0.0
+            if dur_f < min_duration_s or dur_f > max_duration_s:
+                continue
+        url = str(item.get("webpage_url") or item.get("url") or f"https://www.youtube.com/watch?v={vid}").strip()
+        if not url.startswith("http"):
+            url = f"https://www.youtube.com/watch?v={vid}"
+        return {
+            "id": vid,
+            "title": str(item.get("title") or vid),
+            "url": url,
+            "duration": dur,
+        }
+    return None
+
+
+async def search_english_film(
+    ytdlp: str,
+    query: str,
+    cwd: Path,
+    used_source_ids: set[str],
+    *,
+    max_results: int = 15,
+) -> dict:
+    """Search YouTube via yt-dlp and pick the first unqueued English film candidate."""
+    search_spec = f"ytsearch{max_results}:{query}"
+    cmd = [
+        ytdlp,
+        "--flat-playlist",
+        "--dump-json",
+        "--no-warnings",
+        search_spec,
+    ]
+    proc = await asyncio.to_thread(
+        subprocess.run, cmd, cwd=cwd, capture_output=True, text=True,
+        encoding="utf-8", errors="replace", timeout=180,
+    )
+    if proc.returncode != 0:
+        raise RuntimeError(f"yt-dlp search failed: {proc.stderr.strip()[-1000:]}")
+    candidates: list[dict] = []
+    for line in proc.stdout.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            candidates.append(json.loads(line))
+        except json.JSONDecodeError:
+            continue
+    chosen = select_film_candidate(candidates, used_source_ids)
+    if not chosen:
+        raise RuntimeError(
+            f"No unqueued English film found for query {query!r} "
+            f"(checked {len(candidates)} result(s), excluded {len(used_source_ids)} already queued ID(s))."
+        )
+    return chosen
+
+
 class Handler(Agent):
     async def run(self, ctx: StepContext) -> dict[str, str]:
         raw_source = ctx.params.get("source")
-        if not raw_source or not str(raw_source).strip():
-            raise ValueError("Missing required parameter: -p source=\"<youtube_url_or_local_path>\"")
-        source = str(raw_source).strip()
+        raw_query = ctx.params.get("query")
         lang = str(ctx.params.get("lang") or "en").lower()
-        ctx.set_inputs(source=source, lang=lang)
+        source = str(raw_source).strip() if raw_source and str(raw_source).strip() else ""
+        # Treat literal placeholder URLs as unset so auto-search can kick in cleanly
+        if source.endswith("v=...") or source == "...":
+            source = ""
+        query = str(raw_query).strip() if raw_query and str(raw_query).strip() else DEFAULT_FILM_QUERY
+
+        discovered_from_query: str | None = None
+        resume_from_s = 0.0
+        if not source:
+            active = get_active_film()
+            if active:
+                source = str(active["source"])
+                resume_from_s = float(active.get("next_start_s") or 0.0)
+                ctx.log(
+                    f"Continuing active film '{active.get('title', active.get('source_id'))}' "
+                    f"from {resume_from_s:.1f}s / {float(active.get('duration_s') or 0.0):.1f}s "
+                    "(finish splitting before searching a new film)."
+                )
+            else:
+                ytdlp = shutil.which("yt-dlp")
+                if not ytdlp:
+                    raise RuntimeError(
+                        "yt-dlp is required to search/download English films from YouTube, but it was not found on PATH.\n"
+                        "Install it with one of:\n"
+                        "  pip install yt-dlp\n"
+                        "  brew install yt-dlp\n"
+                        "  uv tool install yt-dlp"
+                    )
+                used_ids = get_completed_source_ids() | {
+                    str(r.get("source_id")) for r in load_queue(DEFAULT_QUEUE_PATH) if r.get("source_id")
+                }
+                ctx.log(f"No active unfinished film; searching YouTube for English film: {query!r}...")
+                ctx.progress(5)
+                chosen = await search_english_film(ytdlp, query, ctx.run_dir, used_ids)
+                source = chosen["url"]
+                discovered_from_query = query
+                ctx.log(f"Selected new film: {chosen['title']} ({source})")
+        else:
+            active = get_active_film()
+            if active and (active.get("source") == source or active.get("source_id") == _extract_yt_id(source)):
+                resume_from_s = float(active.get("next_start_s") or 0.0)
+                ctx.log(f"Resuming specified active film from {resume_from_s:.1f}s.")
+
+        ctx.set_inputs(source=source, query=discovered_from_query or raw_query, lang=lang)
 
         source_dir = ctx.path("source")
         source_dir.mkdir(parents=True, exist_ok=True)
@@ -166,6 +292,7 @@ class Handler(Agent):
             "video_path": video_path.relative_to(ctx.run_dir).as_posix(),
             "subtitle_path": sub_path.relative_to(ctx.run_dir).as_posix() if sub_path else None,
             "duration_s": round(duration_s, 3),
+            "resume_from_s": round(resume_from_s, 3),
             "segment_count": len(segments),
         }
         ctx.progress(100)

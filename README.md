@@ -110,7 +110,9 @@ uv run pytest -q
 Splits a film (YouTube URL via `yt-dlp` or local `.mp4`) into coherent ~45-second (35–58s) 9:16 vertical Shorts with blurred-background framing and burned-in captions, then enqueues them into `history/film_queue.jsonl` for daily headless uploads via **[`upload-film-queue.yml`](.github/workflows/upload-film-queue.yml)**.
 
 ```sh
-# 1. Process a local film or YouTube URL (install yt-dlp first for URLs: pip install yt-dlp / brew install yt-dlp)
+# 1. Auto-search an unqueued public-domain English film (uses `query`), OR pass a specific URL / local MP4
+uv run python -m moderator run film_to_shorts -p max_clips=6 --headless
+uv run python -m moderator run film_to_shorts -p query="classic noir full movie english public domain" -p max_clips=6 --headless
 uv run python -m moderator run film_to_shorts -p source="/path/to/film.mp4" -p max_clips=6 --headless
 
 # 2. Preview today's queued batch without using YouTube API quota
