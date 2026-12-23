@@ -2,6 +2,7 @@ import json
 
 from moderator.engine.agent import Agent, StepContext
 from moderator.tools import history, youtube
+from moderator.tools.channel_playbook import format_playbook_prompt
 from moderator.tools.languages import describe, lang_schema, names, normalize_langs, sensitivity_guidance
 
 
@@ -113,6 +114,8 @@ Style: {p.get('style')}.
 {evidence}
 
 {avoid}
+
+{format_playbook_prompt("research")}
 
 {ctx.revision_notes()}"""
         result = await ctx.llm.ask(prompt, schema=make_schema(langs), tools=tools)

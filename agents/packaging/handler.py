@@ -6,6 +6,7 @@ from PIL import Image, ImageDraw, ImageEnhance
 from moderator.engine import llm as llm_mod
 from moderator.engine.agent import Agent, StepContext
 from moderator.tools import ffmpeg, text
+from moderator.tools.channel_playbook import format_playbook_prompt
 from moderator.tools.visual_rules import IMAGE_PROMPT_RULE
 from moderator.tools.languages import describe, lang_schema, names, normalize_langs
 
@@ -50,6 +51,8 @@ For each language, write natively (not a literal translation):
 - tags: 12-15 high-intent search phrases people actually type on YouTube
 - thumbnail_text: 2-4 words, huge high-contrast curiosity punchline (e.g. "DON'T BLINK", "FAKE SMILE?", "BRAIN GLITCH")
 Avoid trademarked names, celebrity names and anything sensational or misleading.
+
+{format_playbook_prompt("packaging")}
 
 {ctx.revision_notes()}"""
         meta = await ctx.llm.ask(prompt, schema=lang_schema(langs, value_schema=LANG_META))

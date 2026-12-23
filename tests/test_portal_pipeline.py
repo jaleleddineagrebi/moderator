@@ -172,13 +172,9 @@ def test_used_short_ids_come_from_archives(daily):
     assert pipe.get_used_short_ids() == {REAL_ID}
 
 
-def test_daily_workflow_opens_a_pr_and_starts_ci_for_the_required_check():
+def test_daily_workflow_archives_without_opening_pr():
     wf = yaml.safe_load((ROOT / ".github" / "workflows" / "daily-portal-content.yml").read_text(encoding="utf-8"))
-    assert wf["permissions"]["pull-requests"] == "write" and wf["permissions"]["actions"] == "write"
+    assert "pull-requests" not in wf["permissions"]
     steps = {s.get("name"): s for s in wf["jobs"]["crawl-synthesize-publish"]["steps"]}
-    pr = steps["Open a pull request with the new posts"]
-    assert "always()" in pr["if"] and "posts_file" in pr["if"]
-    assert "gh pr create" in pr["run"] and "gh workflow run ci.yml" in pr["run"]
-    assert "origin main" not in pr["run"]  # never pushes to main
-    ci = yaml.safe_load((ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8"))
-    assert "workflow_dispatch" in ci[True]  # YAML parses the key `on` as True
+    assert "Open a pull request with the new posts" not in steps
+    assert any("portal-history.sh save" in (s.get("run") or "") for s in steps.values())
