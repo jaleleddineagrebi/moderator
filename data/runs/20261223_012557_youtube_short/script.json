@@ -9,11 +9,11 @@
         "en": "CHECK YOUR PHONE"
       },
       "visual": {
-        "description": "Extreme close-up of a man's thumb hovering over a glowing smartphone screen in a dark room.",
+        "description": "A man walking through a foggy city at night, looking intently at his glowing smartphone screen.",
         "search_terms": [
-          "smartphone screen glow",
-          "hand holding mobile",
-          "finger touching screen"
+          "man walking night phone",
+          "city street night bokeh",
+          "mobile phone glow face"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Your private calls might be heading somewhere you didn't choose. Scammers use silent forwarding to siphon off your personal data."
+        "en": "Your private calls might be diverting to a stranger’s device without you ever realizing it."
       },
       "on_screen": {
-        "en": "SIPPING YOUR DATA"
+        "en": "HIDDEN DIVERTING"
       },
       "visual": {
-        "description": "Digital data streams flowing like liquid into a dark, mysterious server rack.",
+        "description": "Abstract digital map showing lines of communication pulsing across the globe in neon blue.",
         "search_terms": [
-          "data transfer visual",
-          "server room dark",
-          "digital information stream"
+          "digital map connection",
+          "data stream motion",
+          "global network pulse"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Open your keypad and dial star-hash-sixty-two-hash. This command reveals exactly where your calls go when you're out of reach."
+        "en": "Open your keypad and dial star-hash-sixty-two-hash to see your secret routing settings right now."
       },
       "on_screen": {
         "en": "DIAL *#62#"
       },
       "visual": {
-        "description": "A man's hand quickly typing numbers on a classic telephone keypad interface.",
+        "description": "Close-up of a man's thumb rapidly typing numbers on a sleek smartphone keypad.",
         "search_terms": [
           "dialing phone keypad",
           "fingers pressing buttons",
-          "mobile phone dialer"
+          "hand phone keypad"
         ],
         "prefer": "video"
       },
@@ -60,36 +60,36 @@
     },
     {
       "vo": {
-        "en": "Now for the creepy part. You’ll see a number. Usually, it's just voicemail, but if it's a random mobile line, someone is watching."
+        "en": "But here is the creepy part."
       },
       "on_screen": {
-        "en": "WHO IS WATCHING?"
+        "en": "LOOK CLOSELY"
       },
       "visual": {
-        "description": "Macro shot of a man's eye widening in the reflection of a blue computer monitor.",
+        "description": "Macro shot of a human eye looking around nervously with digital code reflected in the iris.",
         "search_terms": [
-          "man eye reflection",
-          "surprised face macro",
-          "human eye looking"
+          "macro human eye",
+          "eye pupil dilation",
+          "iris close up"
         ],
         "prefer": "video"
       },
-      "chapter": "Is it a Hacker?",
+      "chapter": "Check Your Results",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "That unknown number could be a ghost capturing your private texts and voicemails without you ever knowing."
+        "en": "It’s usually just your voicemail center, but if a random mobile line appears, your privacy is compromised."
       },
       "on_screen": {
-        "en": "GHOST LISTENER"
+        "en": "VOICEMAIL OR HACKER?"
       },
       "visual": {
-        "description": "A shadowy figure of a man standing in a rain-slicked city alley at night.",
+        "description": "A dark, high-tech server room with thousands of blinking green and red lights.",
         "search_terms": [
-          "man silhouette alley",
-          "mysterious shadow city",
-          "dark cinematic mood"
+          "server room dark",
+          "locked padlock digital",
+          "blinking computer lights"
         ],
         "prefer": "video"
       },
@@ -98,36 +98,36 @@
     },
     {
       "vo": {
-        "en": "To reset everything, dial hash-hash-zero-zero-two-hash right now. It forces your phone to delete every unauthorized redirect instantly."
+        "en": "To wipe every unauthorized redirect and secure your line, dial hash-hash-zero-zero-two-hash."
       },
       "on_screen": {
-        "en": "ERASE ALL REDIRECTS"
+        "en": "WIPE ALL REDIRECTS"
       },
       "visual": {
-        "description": "A gloved hand slamming a large industrial emergency reset button.",
+        "description": "A man's hand slamming down on a large, red industrial emergency stop button.",
         "search_terms": [
           "emergency stop button",
-          "reset system hand",
-          "red button press"
+          "hand slamming button",
+          "system reset action"
         ],
         "prefer": "video"
       },
-      "chapter": "",
+      "chapter": "Clear Your Phone",
       "id": "scene_06"
     },
     {
       "vo": {
-        "en": "Subscribe for more daily privacy hacks and comment SAFE if your results were clear, because you should always"
+        "en": "Subscribe for more daily privacy secrets and comment SAFE if your results were clear, because you need to"
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "Fast-moving abstract digital particles connecting in a network against a black background.",
+        "description": "Abstract digital network of lines and dots connecting rapidly in a dark void.",
         "search_terms": [
-          "abstract network particles",
-          "cyber security background",
-          "digital connection motion"
+          "binary code background",
+          "digital security matrix",
+          "moving network dots"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 43.6
+    "en": 31.6
   }
 }
