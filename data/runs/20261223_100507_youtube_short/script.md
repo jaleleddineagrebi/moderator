@@ -1,23 +1,23 @@
-# The Human Anatomy Glitch
-Estimated narration: en 42.9s
+# The Paralyzed Index Finger Glitch
+Estimated narration: en 40.7s
 
-## scene_01 · A man looking directly into the camera with a serious and challenging expression.
+## scene_01 · A close-up shot of a man's hand hovering over a dark wooden table with a sense of mystery.
 EN  [TRY TO LIFT IT]  You can't lift your ring finger.
 
-## scene_02 · A close-up of a man's hand being placed flat on a wooden desk.
-EN  [HAND FLAT NOW]  Place your hand flat on any surface right now. Tuck your middle finger all the way under your palm.
+## scene_02 · Macro shot of a man's hand pressing against a marble surface and tucking the middle finger inward.
+EN  [HAND FLAT NOW]  Place your hand flat on a surface right now. Tuck your middle finger all the way under your palm.
 
-## scene_03 · Macro shot of a hand with the middle finger tucked, the ring finger struggling to move.
-EN  [IT'S TOTALLY STUCK]  Keep your knuckles pressed down hard. Now, try to lift your ring finger. It’s completely paralyzed, right?
+## scene_03 · Extremely tight close-up of a hand where the ring finger is visibly struggling to move upward.
+EN  [IT'S TOTALLY STUCK]  Keep your other fingers straight and press down. Now, try to lift your ring finger. It’s completely paralyzed.
 
-## scene_04 · Abstract digital glitch effect with blue and neon light streaks across the screen.
-EN  [BRAIN VS BODY]  But here is the creepy part. Your mind is sending the signal, but your body is refusing to obey.
+## scene_04 · A man looking intensely at the camera with a focused, analytical expression in a moody setting.
+EN  [THE BRAIN SIGNAL]  But here is the creepy part. Even if you strain, you will feel a weird physical resistance.
 
-## scene_05 · A 3D animation of a skeletal hand showing the connection of tendons and bones.
-EN  [THE ANATOMY GLITCH]  This happens because your middle and ring fingers share the exact same extensor tendon. When one is folded, the other locks.
+## scene_05 · 3D wireframe animation of a hand or complex mechanical gears locking together synchronously.
+EN  [SHARED TENDON LOCK]  You’re experiencing a mechanical lock. Your middle and ring fingers are actually linked by a shared extensor tendon.
 
-## scene_06 · A man staring at his reflection in a dark, moody mirror with dramatic lighting.
-EN  [HUMAN DESIGN FLAW]  It is a physical limitation in your anatomy that you can never bypass, no matter how hard you try.
+## scene_06 · Close-up of a thick rope being pulled taut or a cable under high tension.
+EN  [MECHANICAL DESIGN FLAW]  By folding the middle finger, you’ve pulled that tendon tight, making the ring finger's independent movement impossible.
 
-## scene_07 · A man's hand quickly typing and scrolling on a modern smartphone screen.
+## scene_07 · A man's hand quickly scrolling and tapping on a bright smartphone screen in a modern office.
 EN  [SUBSCRIBE 🔔]  Subscribe for more body glitches and comment STUCK if this worked on you... which is exactly why
