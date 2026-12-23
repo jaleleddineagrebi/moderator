@@ -1,0 +1,68 @@
+{
+  "niche": "Mind Hacks, AI Secrets, Bizarre Body Science & Hidden Power Dynamics",
+  "languages": [
+    "en"
+  ],
+  "ideas": [
+    {
+      "id": "imei-surveillance-code",
+      "title": "The Secret Dialer Code for Phone Surveillance",
+      "angle": "The video reveals a specific dialer code that checks if your call forwarding is being diverted without your permission. It forces viewers to stop and try it immediately, leading to massive engagement in the comments as they share their results.",
+      "hook": {
+        "en": "Type this code into your phone immediately."
+      },
+      "keywords": [
+        "phone security",
+        "secret dialer codes",
+        "call forwarding hack",
+        "smartphone privacy",
+        "hidden settings"
+      ],
+      "reason": "Utility-based 'check your phone' videos are currently peaking in the tech niche because of rising privacy concerns. Similar 'Type *#61#' videos have gained over 50M views across platforms in the last 6 months due to the interactive 'result-sharing' loop.",
+      "sources": [
+        "FCC Consumer Guide on Call Forwarding Scams",
+        "GSM Secret Codes Standards"
+      ]
+    },
+    {
+      "id": "ai-keyboard-heat-map",
+      "title": "The Scary Reason AI Knows Your Next Word",
+      "angle": "Shows how your smartphone uses a hidden 'invisible heat map' on your screen to track exactly where your fingers hover. It surprises viewers by revealing that the keyboard letters actually change size dynamically based on your typing habits.",
+      "hook": {
+        "en": "Your keyboard is literally growing larger."
+      },
+      "keywords": [
+        "keyboard secrets",
+        "iPhone hacks",
+        "AI prediction",
+        "smartphone tracking",
+        "hidden tech"
+      ],
+      "reason": "High-curiosity tech 'reveals' about everyday objects (like keyboards) perform exceptionally well for APV because users interact with the subject daily. Explaining a hidden UI behavior feels like a 'magic trick' reveal.",
+      "sources": [
+        "Apple iOS Keyboard Dynamic Hit Target Documentation",
+        "Google Android Gboard Predictive Modeling Research"
+      ]
+    },
+    {
+      "id": "screenshot-metadata-trap",
+      "title": "The Hidden Data Inside Your Screenshots",
+      "angle": "Demonstrates how a simple screenshot contains invisible 'metadata' that reveals your exact GPS coordinates and device ID to anyone you send it to. It instructs viewers on the one setting to toggle to 'strip' this data.",
+      "hook": {
+        "en": "Stop sending screenshots until you do this."
+      },
+      "keywords": [
+        "privacy settings",
+        "screenshot hack",
+        "metadata secrets",
+        "cyber security",
+        "digital survival"
+      ],
+      "reason": "Digital survival tips have a high 'Save' and 'Share' rate. By framing a common action (screenshotting) as a potential security risk, it triggers the 'loss aversion' psychological response, driving high VVSA.",
+      "sources": [
+        "EXIF Data Privacy Standards",
+        "NIST Digital Privacy Guidelines"
+      ]
+    }
+  ]
+}

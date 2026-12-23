@@ -69,9 +69,11 @@
   "ended_at": null,
   "revision_rounds": 0,
   "cost": {
-    "total_usd": 0.0,
+    "total_usd": 0.002804,
     "budget_usd": 1.0,
-    "by_agent": {}
+    "by_agent": {
+      "trend_researcher": 0.002804
+    }
   },
   "agents": {
     "viral_scout": {
@@ -344,10 +346,10 @@
         "scout"
       ],
       "checkpoint": "A",
-      "status": "running",
-      "progress": 25,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-23T01:25:57+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-23T01:26:47+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -359,7 +361,10 @@
           "en"
         ]
       },
-      "outputs": {},
+      "outputs": {
+        "ideas": "ideas.md",
+        "data": "ideas.json"
+      },
       "logs": [
         {
           "ts": "2026-12-23T01:25:57+00:00",
@@ -400,11 +405,31 @@
           "ts": "2026-12-23T01:26:30+00:00",
           "level": "warning",
           "msg": "'gemini-3.8-flash' returned 503; retrying once in 2s"
+        },
+        {
+          "ts": "2026-12-23T01:26:36+00:00",
+          "level": "warning",
+          "msg": "Model 'gemini-3.8-flash' returned 503; falling back to 'gemini-3-flash-preview'"
+        },
+        {
+          "ts": "2026-12-23T01:26:47+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 48.9s (tokens in 1402, out 701, thinking 0)"
+        },
+        {
+          "ts": "2026-12-23T01:26:47+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-23T01:26:47+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve) (choice: imei-surveillance-code)"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.0
+      "cost_usd": 0.002804
     },
     "script": {
       "title": "Write the script",
@@ -413,17 +438,34 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "queued",
-      "progress": 0,
-      "started_at": null,
+      "status": "running",
+      "progress": 10,
+      "started_at": "2026-12-23T01:26:47+00:00",
       "ended_at": null,
-      "attempt": 0,
+      "attempt": 1,
       "retries": 0,
       "max_retries": 2,
-      "strategy": null,
-      "inputs": {},
+      "strategy": "default",
+      "inputs": {
+        "idea": "The Secret Dialer Code for Phone Surveillance",
+        "languages": [
+          "en"
+        ],
+        "comment_at_selection": null
+      },
       "outputs": {},
-      "logs": [],
+      "logs": [
+        {
+          "ts": "2026-12-23T01:26:47+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'default'"
+        },
+        {
+          "ts": "2026-12-23T01:26:47+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        }
+      ],
       "errors": [],
       "feedback": [],
       "cost_usd": 0.0
@@ -548,11 +590,27 @@
       "type": "choice",
       "step": "research",
       "route_to": "research",
-      "status": "idle",
-      "options": [],
-      "choice": null,
+      "status": "approved",
+      "options": [
+        {
+          "id": "imei-surveillance-code",
+          "label": "1. The Secret Dialer Code for Phone Surveillance",
+          "detail": "The video reveals a specific dialer code that checks if your call forwarding is being diverted without your permission. It forces viewers to stop and try it immediately, leading to massive engagement in the comments as they share their results.\nHook (en): Type this code into your phone immediately.\nWhy: Utility-based 'check your phone' videos are currently peaking in the tech niche because of rising privacy concerns. Similar 'Type *#61#' videos have gained over 50M views across platforms in the last 6 months due to the interactive 'result-sharing' loop."
+        },
+        {
+          "id": "ai-keyboard-heat-map",
+          "label": "2. The Scary Reason AI Knows Your Next Word",
+          "detail": "Shows how your smartphone uses a hidden 'invisible heat map' on your screen to track exactly where your fingers hover. It surprises viewers by revealing that the keyboard letters actually change size dynamically based on your typing habits.\nHook (en): Your keyboard is literally growing larger.\nWhy: High-curiosity tech 'reveals' about everyday objects (like keyboards) perform exceptionally well for APV because users interact with the subject daily. Explaining a hidden UI behavior feels like a 'magic trick' reveal."
+        },
+        {
+          "id": "screenshot-metadata-trap",
+          "label": "3. The Hidden Data Inside Your Screenshots",
+          "detail": "Demonstrates how a simple screenshot contains invisible 'metadata' that reveals your exact GPS coordinates and device ID to anyone you send it to. It instructs viewers on the one setting to toggle to 'strip' this data.\nHook (en): Stop sending screenshots until you do this.\nWhy: Digital survival tips have a high 'Save' and 'Share' rate. By framing a common action (screenshotting) as a potential security risk, it triggers the 'loss aversion' psychological response, driving high VVSA."
+        }
+      ],
+      "choice": "imei-surveillance-code",
       "comment": null,
-      "decided_at": null
+      "decided_at": "2026-12-23T01:26:47+00:00"
     },
     "B": {
       "title": "Approve the script",
@@ -580,7 +638,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-23T01:26:33+00:00",
+    "exported_at": "2026-12-23T01:26:50+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/51218119032"
   }
