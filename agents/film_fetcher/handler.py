@@ -12,7 +12,12 @@ from urllib.parse import parse_qs, urlparse
 
 from moderator.engine.agent import Agent, StepContext
 from moderator.tools import ffmpeg
-from moderator.tools.film_queue import DEFAULT_QUEUE_PATH, load_queue
+from moderator.tools.film_queue import (
+    DEFAULT_QUEUE_PATH,
+    get_active_film,
+    get_completed_source_ids,
+    load_queue,
+)
 from moderator.tools.subtitles import parse_subtitle_file
 
 DEFAULT_FILM_QUERY = "full movie english public domain"
@@ -144,23 +149,41 @@ class Handler(Agent):
         query = str(raw_query).strip() if raw_query and str(raw_query).strip() else DEFAULT_FILM_QUERY
 
         discovered_from_query: str | None = None
+        resume_from_s = 0.0
         if not source:
-            ytdlp = shutil.which("yt-dlp")
-            if not ytdlp:
-                raise RuntimeError(
-                    "yt-dlp is required to search/download English films from YouTube, but it was not found on PATH.\n"
-                    "Install it with one of:\n"
-                    "  pip install yt-dlp\n"
-                    "  brew install yt-dlp\n"
-                    "  uv tool install yt-dlp"
+            active = get_active_film()
+            if active:
+                source = str(active["source"])
+                resume_from_s = float(active.get("next_start_s") or 0.0)
+                ctx.log(
+                    f"Continuing active film '{active.get('title', active.get('source_id'))}' "
+                    f"from {resume_from_s:.1f}s / {float(active.get('duration_s') or 0.0):.1f}s "
+                    "(finish splitting before searching a new film)."
                 )
-            used_ids = {str(r.get("source_id")) for r in load_queue(DEFAULT_QUEUE_PATH) if r.get("source_id")}
-            ctx.log(f"No source URL provided; searching YouTube for English film: {query!r}...")
-            ctx.progress(5)
-            chosen = await search_english_film(ytdlp, query, ctx.run_dir, used_ids)
-            source = chosen["url"]
-            discovered_from_query = query
-            ctx.log(f"Selected film: {chosen['title']} ({source})")
+            else:
+                ytdlp = shutil.which("yt-dlp")
+                if not ytdlp:
+                    raise RuntimeError(
+                        "yt-dlp is required to search/download English films from YouTube, but it was not found on PATH.\n"
+                        "Install it with one of:\n"
+                        "  pip install yt-dlp\n"
+                        "  brew install yt-dlp\n"
+                        "  uv tool install yt-dlp"
+                    )
+                used_ids = get_completed_source_ids() | {
+                    str(r.get("source_id")) for r in load_queue(DEFAULT_QUEUE_PATH) if r.get("source_id")
+                }
+                ctx.log(f"No active unfinished film; searching YouTube for English film: {query!r}...")
+                ctx.progress(5)
+                chosen = await search_english_film(ytdlp, query, ctx.run_dir, used_ids)
+                source = chosen["url"]
+                discovered_from_query = query
+                ctx.log(f"Selected new film: {chosen['title']} ({source})")
+        else:
+            active = get_active_film()
+            if active and (active.get("source") == source or active.get("source_id") == _extract_yt_id(source)):
+                resume_from_s = float(active.get("next_start_s") or 0.0)
+                ctx.log(f"Resuming specified active film from {resume_from_s:.1f}s.")
 
         ctx.set_inputs(source=source, query=discovered_from_query or raw_query, lang=lang)
 
@@ -269,6 +292,7 @@ class Handler(Agent):
             "video_path": video_path.relative_to(ctx.run_dir).as_posix(),
             "subtitle_path": sub_path.relative_to(ctx.run_dir).as_posix() if sub_path else None,
             "duration_s": round(duration_s, 3),
+            "resume_from_s": round(resume_from_s, 3),
             "segment_count": len(segments),
         }
         ctx.progress(100)

@@ -12,12 +12,89 @@ from .. import ROOT
 from . import youtube_upload
 
 DEFAULT_QUEUE_PATH = ROOT / "history" / "film_queue.jsonl"
+DEFAULT_FILM_STATE_PATH = ROOT / "history" / "film_state.json"
 DEFAULT_DAILY_LIMIT = 6  # 6 * 1,600 = 9,600 of YouTube's default 10,000 daily quota units
 MAX_RECOMMENDED_LIMIT = 10
 
 
 def _now_iso() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def load_film_state(path: Path | None = None) -> dict[str, Any]:
+    target = path or DEFAULT_FILM_STATE_PATH
+    if not target.exists():
+        return {"active_film": None, "completed_source_ids": []}
+    try:
+        data = json.loads(target.read_text(encoding="utf-8"))
+        if isinstance(data, dict):
+            data.setdefault("active_film", None)
+            data.setdefault("completed_source_ids", [])
+            return data
+    except Exception:  # noqa: BLE001
+        pass
+    return {"active_film": None, "completed_source_ids": []}
+
+
+def save_film_state(state: dict[str, Any], path: Path | None = None) -> None:
+    target = path or DEFAULT_FILM_STATE_PATH
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def get_active_film(path: Path | None = None) -> dict[str, Any] | None:
+    af = load_film_state(path).get("active_film")
+    if isinstance(af, dict) and not af.get("completed") and af.get("source"):
+        return af
+    return None
+
+
+def get_completed_source_ids(path: Path | None = None) -> set[str]:
+    return {str(x) for x in (load_film_state(path).get("completed_source_ids") or []) if x}
+
+
+def record_film_progress(
+    *,
+    source_id: str,
+    source: str,
+    title: str,
+    lang: str,
+    duration_s: float,
+    next_start_s: float,
+    clips_added: int,
+    min_duration_s: float = 35.0,
+    path: Path | None = None,
+) -> dict[str, Any]:
+    """Update persistent active-film cursor. Marks the film completed only when remaining
+    duration is shorter than `min_duration_s`, so the next run finishes this film first."""
+    state = load_film_state(path)
+    completed_ids = list(dict.fromkeys([*(state.get("completed_source_ids") or [])]))
+    prev = state.get("active_film") if isinstance(state.get("active_film"), dict) else {}
+    prev_clips = int(prev.get("clips_created") or 0) if prev.get("source_id") == source_id else 0
+
+    remaining = max(0.0, float(duration_s) - float(next_start_s))
+    is_done = remaining < float(min_duration_s)
+    record = {
+        "source_id": source_id,
+        "source": source,
+        "title": title,
+        "lang": lang,
+        "duration_s": round(float(duration_s), 3),
+        "next_start_s": round(float(next_start_s), 3),
+        "remaining_s": round(remaining, 3),
+        "clips_created": prev_clips + int(clips_added),
+        "completed": is_done,
+        "updated_at": _now_iso(),
+    }
+    if is_done:
+        if source_id and source_id not in completed_ids:
+            completed_ids.append(source_id)
+        state["active_film"] = None
+    else:
+        state["active_film"] = record
+    state["completed_source_ids"] = completed_ids
+    save_film_state(state, path)
+    return record
 
 
 def load_queue(path: Path | None = None) -> list[dict[str, Any]]:

@@ -159,3 +159,61 @@ def test_select_film_candidate_skips_used_live_and_short():
     assert picked["url"] == "https://www.youtube.com/watch?v=good1"
     assert select_film_candidate(candidates, used_source_ids={"already1", "good1"}) is None
 
+
+def test_active_film_resume_and_completion(tmp_path: Path):
+    state_path = tmp_path / "film_state.json"
+    assert film_queue.get_active_film(state_path) is None
+
+    # After batch 1 (0 -> 270s of a 300s film? 30s left < 35s completes it; use 400s first)
+    st1 = film_queue.record_film_progress(
+        source_id="filmA",
+        source="https://www.youtube.com/watch?v=filmA",
+        title="Film A",
+        lang="en",
+        duration_s=400.0,
+        next_start_s=270.0,
+        clips_added=6,
+        min_duration_s=35.0,
+        path=state_path,
+    )
+    assert st1["completed"] is False
+    assert st1["remaining_s"] == 130.0
+    af = film_queue.get_active_film(state_path)
+    assert af is not None
+    assert af["source_id"] == "filmA"
+    assert af["next_start_s"] == 270.0
+    assert af["clips_created"] == 6
+
+    # Splitting sequences with resume_from_s=270.0 ignores earlier clips and continues Part numbering
+    accepted = validate_and_snap_sequences(
+        [
+            {"start_s": 0.0, "end_s": 45.0, "title": "Old Early Clip"},
+            {"start_s": 270.0, "end_s": 315.0, "title": "Part Seven"},
+        ],
+        duration_s=400.0,
+        scene_times=[270.0, 315.0],
+        segments=[],
+        resume_from_s=270.0,
+        start_part=7,
+    )
+    assert [c["title"] for c in accepted] == ["Part Seven"]
+    assert [c["part"] for c in accepted] == [7]
+
+    # Finish the film (remaining 20s < 35s) -> clears active_film and records completed ID
+    st2 = film_queue.record_film_progress(
+        source_id="filmA",
+        source="https://www.youtube.com/watch?v=filmA",
+        title="Film A",
+        lang="en",
+        duration_s=400.0,
+        next_start_s=380.0,
+        clips_added=2,
+        min_duration_s=35.0,
+        path=state_path,
+    )
+    assert st2["completed"] is True
+    assert st2["clips_created"] == 8
+    assert film_queue.get_active_film(state_path) is None
+    assert "filmA" in film_queue.get_completed_source_ids(state_path)
+
+

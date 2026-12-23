@@ -7,6 +7,7 @@ from typing import Any
 
 from moderator.engine.agent import Agent, StepContext
 from moderator.tools import ffmpeg
+from moderator.tools.film_queue import DEFAULT_QUEUE_PATH, load_queue
 from moderator.tools.subtitles import subtitle_pauses
 
 DEFAULT_TARGET_S = 45.0
@@ -59,10 +60,12 @@ def validate_and_snap_sequences(
     max_s: float = DEFAULT_MAX_S,
     snap_delta: float = 2.0,
     max_clips: int | None = None,
+    resume_from_s: float = 0.0,
+    start_part: int = 1,
 ) -> list[dict[str, Any]]:
     """Snap clip boundaries to nearby scene cuts / subtitle pauses, drop invalid or overlapping clips,
-    and number surviving clips sequentially as Part 1, Part 2, ..."""
-    boundaries = sorted({*scene_times, *subtitle_pauses(segments), 0.0, round(duration_s, 3)})
+    and number surviving clips sequentially starting at `start_part`."""
+    boundaries = sorted({*scene_times, *subtitle_pauses(segments), round(resume_from_s, 3), 0.0, round(duration_s, 3)})
     candidates: list[dict[str, Any]] = []
 
     for raw in raw_clips:
@@ -71,11 +74,11 @@ def validate_and_snap_sequences(
             end_raw = float(raw["end_s"])
         except (KeyError, TypeError, ValueError):
             continue
-        if end_raw <= start_raw or start_raw < 0.0 or end_raw > duration_s + 0.5:
+        if end_raw <= start_raw or start_raw < resume_from_s - 0.5 or end_raw > duration_s + 0.5:
             continue
 
-        start_s = max(0.0, min(duration_s, snap_timestamp(start_raw, boundaries, max_delta=snap_delta)))
-        end_s = max(0.0, min(duration_s, snap_timestamp(end_raw, boundaries, max_delta=snap_delta)))
+        start_s = max(resume_from_s, min(duration_s, snap_timestamp(start_raw, boundaries, max_delta=snap_delta)))
+        end_s = max(resume_from_s, min(duration_s, snap_timestamp(end_raw, boundaries, max_delta=snap_delta)))
         if end_s <= start_s:
             continue
         dur = round(end_s - start_s, 3)
@@ -102,7 +105,7 @@ def validate_and_snap_sequences(
         if accepted and clip["start_s"] < accepted[-1]["end_s"] - 0.1:
             # Reject overlapping sequence
             continue
-        clip["part"] = len(accepted) + 1
+        clip["part"] = start_part + len(accepted)
         accepted.append(clip)
         if max_clips is not None and len(accepted) >= int(max_clips):
             break
@@ -141,8 +144,15 @@ class Handler(Agent):
         source_meta = ctx.read_json(ctx.upstream("fetch")["source_meta"])
         transcript = ctx.read_json(ctx.upstream("fetch")["transcript"])
         segments: list[dict] = transcript.get("segments") or []
+        source_id = str(source_meta["source_id"])
         duration_s = float(source_meta["duration_s"])
+        resume_from_s = float(source_meta.get("resume_from_s") or 0.0)
         video_file = ctx.run_dir / source_meta["video_path"]
+
+        existing_parts = [
+            int(r.get("part") or 0) for r in load_queue(DEFAULT_QUEUE_PATH) if r.get("source_id") == source_id
+        ]
+        start_part = (max(existing_parts) + 1) if existing_parts else 1
 
         target_s = float(ctx.params.get("target_duration_s") or DEFAULT_TARGET_S)
         min_s = float(ctx.params.get("min_duration_s") or DEFAULT_MIN_S)
@@ -150,18 +160,21 @@ class Handler(Agent):
         max_clips_raw = ctx.params.get("max_clips")
         max_clips = int(max_clips_raw) if max_clips_raw is not None else None
 
-        ctx.log(f"Detecting visual scene changes in {video_file.name} ({duration_s:.1f}s)...")
+        ctx.log(f"Detecting visual scene changes in {video_file.name} ({duration_s:.1f}s, resume_from={resume_from_s:.1f}s)...")
         ctx.progress(15)
-        scene_times = await ffmpeg.detect_scene_changes(video_file, ctx.run_dir, threshold=0.35, min_gap_s=1.0)
-        ctx.log(f"Detected {len(scene_times)} visual scene cut(s).")
+        all_scene_times = await ffmpeg.detect_scene_changes(video_file, ctx.run_dir, threshold=0.35, min_gap_s=1.0)
+        scene_times = [t for t in all_scene_times if t >= resume_from_s]
+        active_segments = [s for s in segments if float(s["end"]) > resume_from_s]
+        ctx.log(f"Detected {len(scene_times)} visual scene cut(s) after {resume_from_s:.1f}s (starting at Part {start_part:02d}).")
         ctx.progress(40)
 
-        max_hint = f"Return at most {max_clips} of the strongest sequences." if max_clips else "Cover the film cleanly without skipping major complete beats."
+        max_hint = f"Return at most {max_clips} consecutive sequences starting from {resume_from_s:.1f}s." if max_clips else f"Cover the film cleanly from {resume_from_s:.1f}s onward without skipping major complete beats."
         scenes_preview = ", ".join(f"{t:.1f}" for t in scene_times[:200]) or "none detected"
         prompt = f"""You are a senior film editor splitting a film into standalone vertical YouTube Shorts.
 
 FILM TITLE: {source_meta.get('title')}
 TOTAL DURATION: {duration_s:.1f} seconds
+RESUME FROM: {resume_from_s:.1f} seconds (DO NOT pick anything before {resume_from_s:.1f}s; continue sequentially from here)
 TARGET CLIP LENGTH: ~{target_s:.0f} seconds (acceptable range strictly {min_s:.0f}–{max_s:.0f} seconds)
 {max_hint}
 
@@ -169,7 +182,7 @@ VISUAL SCENE CUT TIMESTAMPS (seconds):
 {scenes_preview}
 
 TRANSCRIPT (timestamped):
-{_format_transcript(segments)}
+{_format_transcript(active_segments)}
 
 Rules:
 - Every clip MUST be a contiguous, complete, coherent sequence that starts and ends on a natural dialogue/narrative boundary (NEVER mid-sentence or mid-action).
@@ -188,10 +201,12 @@ Rules:
             raw_clips,
             duration_s=duration_s,
             scene_times=scene_times,
-            segments=segments,
+            segments=active_segments,
             min_s=min_s,
             max_s=max_s,
             max_clips=max_clips,
+            resume_from_s=resume_from_s,
+            start_part=start_part,
         )
         if not accepted:
             raise RuntimeError(
