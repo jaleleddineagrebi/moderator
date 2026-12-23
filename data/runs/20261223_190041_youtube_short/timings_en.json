@@ -1,0 +1,672 @@
+{
+  "voice": "en-US-EmmaMultilingualNeural",
+  "duration": 43.038095,
+  "scenes": [
+    {
+      "scene": "scene_01",
+      "start": 0.0,
+      "end": 4.896,
+      "words": [
+        {
+          "start": 0.094,
+          "end": 0.165,
+          "text": "I"
+        },
+        {
+          "start": 0.177,
+          "end": 0.389,
+          "text": "bet"
+        },
+        {
+          "start": 0.401,
+          "end": 0.542,
+          "text": "you’ll"
+        },
+        {
+          "start": 0.554,
+          "end": 0.814,
+          "text": "fail"
+        },
+        {
+          "start": 0.825,
+          "end": 1.026,
+          "text": "this"
+        },
+        {
+          "start": 1.038,
+          "end": 1.533,
+          "text": "test"
+        },
+        {
+          "start": 1.91,
+          "end": 2.016,
+          "text": "It"
+        },
+        {
+          "start": 2.028,
+          "end": 2.429,
+          "text": "reveals"
+        },
+        {
+          "start": 2.441,
+          "end": 2.571,
+          "text": "how"
+        },
+        {
+          "start": 2.583,
+          "end": 2.748,
+          "text": "your"
+        },
+        {
+          "start": 2.759,
+          "end": 3.078,
+          "text": "brain"
+        },
+        {
+          "start": 3.09,
+          "end": 3.231,
+          "text": "is"
+        },
+        {
+          "start": 3.243,
+          "end": 3.939,
+          "text": "sabotaging"
+        },
+        {
+          "start": 3.95,
+          "end": 4.092,
+          "text": "your"
+        },
+        {
+          "start": 4.104,
+          "end": 4.54,
+          "text": "wealth"
+        }
+      ]
+    },
+    {
+      "scene": "scene_02",
+      "start": 4.986,
+      "end": 12.738,
+      "words": [
+        {
+          "start": 5.069,
+          "end": 5.54,
+          "text": "Imagine"
+        },
+        {
+          "start": 5.552,
+          "end": 5.658,
+          "text": "I"
+        },
+        {
+          "start": 5.67,
+          "end": 5.953,
+          "text": "offer"
+        },
+        {
+          "start": 5.965,
+          "end": 6.094,
+          "text": "you"
+        },
+        {
+          "start": 6.106,
+          "end": 6.177,
+          "text": "a"
+        },
+        {
+          "start": 6.189,
+          "end": 6.767,
+          "text": "guaranteed"
+        },
+        {
+          "start": 6.778,
+          "end": 7.144,
+          "text": "thousand"
+        },
+        {
+          "start": 7.156,
+          "end": 7.734,
+          "text": "dollars"
+        },
+        {
+          "start": 8.123,
+          "end": 8.3,
+          "text": "Or"
+        },
+        {
+          "start": 8.323,
+          "end": 8.583,
+          "text": "flip"
+        },
+        {
+          "start": 8.594,
+          "end": 8.653,
+          "text": "a"
+        },
+        {
+          "start": 8.665,
+          "end": 9.09,
+          "text": "coin"
+        },
+        {
+          "start": 9.62,
+          "end": 9.821,
+          "text": "heads"
+        },
+        {
+          "start": 9.833,
+          "end": 9.915,
+          "text": "you"
+        },
+        {
+          "start": 9.927,
+          "end": 10.104,
+          "text": "get"
+        },
+        {
+          "start": 10.116,
+          "end": 10.635,
+          "text": "twenty-five"
+        },
+        {
+          "start": 10.646,
+          "end": 11.059,
+          "text": "hundred"
+        },
+        {
+          "start": 11.295,
+          "end": 11.602,
+          "text": "tails"
+        },
+        {
+          "start": 11.613,
+          "end": 11.696,
+          "text": "you"
+        },
+        {
+          "start": 11.708,
+          "end": 11.896,
+          "text": "get"
+        },
+        {
+          "start": 11.908,
+          "end": 12.38,
+          "text": "zero"
+        }
+      ]
+    },
+    {
+      "scene": "scene_03",
+      "start": 12.828,
+      "end": 16.716,
+      "words": [
+        {
+          "start": 12.911,
+          "end": 13.194,
+          "text": "Most"
+        },
+        {
+          "start": 13.205,
+          "end": 13.276,
+          "text": "of"
+        },
+        {
+          "start": 13.288,
+          "end": 13.429,
+          "text": "you"
+        },
+        {
+          "start": 13.441,
+          "end": 13.642,
+          "text": "took"
+        },
+        {
+          "start": 13.653,
+          "end": 13.76,
+          "text": "the"
+        },
+        {
+          "start": 13.771,
+          "end": 14.054,
+          "text": "safe"
+        },
+        {
+          "start": 14.066,
+          "end": 14.668,
+          "text": "thousand"
+        },
+        {
+          "start": 15.045,
+          "end": 15.128,
+          "text": "It"
+        },
+        {
+          "start": 15.139,
+          "end": 15.458,
+          "text": "feels"
+        },
+        {
+          "start": 15.47,
+          "end": 15.729,
+          "text": "right"
+        },
+        {
+          "start": 15.753,
+          "end": 15.929,
+          "text": "but"
+        },
+        {
+          "start": 15.941,
+          "end": 16.366,
+          "text": "wait"
+        }
+      ]
+    },
+    {
+      "scene": "scene_04",
+      "start": 16.806,
+      "end": 21.87,
+      "words": [
+        {
+          "start": 16.9,
+          "end": 17.113,
+          "text": "Here’s"
+        },
+        {
+          "start": 17.124,
+          "end": 17.219,
+          "text": "the"
+        },
+        {
+          "start": 17.231,
+          "end": 17.584,
+          "text": "creepy"
+        },
+        {
+          "start": 17.596,
+          "end": 18.032,
+          "text": "part"
+        },
+        {
+          "start": 18.41,
+          "end": 18.622,
+          "text": "Let’s"
+        },
+        {
+          "start": 18.634,
+          "end": 19.058,
+          "text": "reverse"
+        },
+        {
+          "start": 19.07,
+          "end": 19.365,
+          "text": "it"
+        },
+        {
+          "start": 19.742,
+          "end": 19.955,
+          "text": "Now"
+        },
+        {
+          "start": 19.978,
+          "end": 20.12,
+          "text": "you"
+        },
+        {
+          "start": 20.131,
+          "end": 20.202,
+          "text": "owe"
+        },
+        {
+          "start": 20.214,
+          "end": 20.356,
+          "text": "me"
+        },
+        {
+          "start": 20.367,
+          "end": 20.414,
+          "text": "a"
+        },
+        {
+          "start": 20.426,
+          "end": 20.91,
+          "text": "thousand"
+        },
+        {
+          "start": 20.922,
+          "end": 21.523,
+          "text": "dollars"
+        }
+      ]
+    },
+    {
+      "scene": "scene_05",
+      "start": 21.96,
+      "end": 27.336,
+      "words": [
+        {
+          "start": 22.054,
+          "end": 22.219,
+          "text": "Pay"
+        },
+        {
+          "start": 22.231,
+          "end": 22.349,
+          "text": "me"
+        },
+        {
+          "start": 22.361,
+          "end": 22.691,
+          "text": "now"
+        },
+        {
+          "start": 22.715,
+          "end": 22.809,
+          "text": "or"
+        },
+        {
+          "start": 22.821,
+          "end": 23.068,
+          "text": "flip"
+        },
+        {
+          "start": 23.08,
+          "end": 23.175,
+          "text": "the"
+        },
+        {
+          "start": 23.186,
+          "end": 23.576,
+          "text": "coin"
+        },
+        {
+          "start": 24.142,
+          "end": 24.354,
+          "text": "heads"
+        },
+        {
+          "start": 24.366,
+          "end": 24.472,
+          "text": "you"
+        },
+        {
+          "start": 24.484,
+          "end": 24.554,
+          "text": "owe"
+        },
+        {
+          "start": 24.566,
+          "end": 25.156,
+          "text": "twenty-five"
+        },
+        {
+          "start": 25.168,
+          "end": 25.58,
+          "text": "hundred"
+        },
+        {
+          "start": 25.958,
+          "end": 26.241,
+          "text": "tails"
+        },
+        {
+          "start": 26.252,
+          "end": 26.359,
+          "text": "you"
+        },
+        {
+          "start": 26.37,
+          "end": 26.441,
+          "text": "owe"
+        },
+        {
+          "start": 26.453,
+          "end": 26.972,
+          "text": "zero"
+        }
+      ]
+    },
+    {
+      "scene": "scene_06",
+      "start": 27.426,
+      "end": 34.458,
+      "words": [
+        {
+          "start": 27.509,
+          "end": 27.992,
+          "text": "Suddenly"
+        },
+        {
+          "start": 28.027,
+          "end": 28.169,
+          "text": "you’re"
+        },
+        {
+          "start": 28.181,
+          "end": 28.228,
+          "text": "a"
+        },
+        {
+          "start": 28.24,
+          "end": 28.806,
+          "text": "gambler"
+        },
+        {
+          "start": 29.183,
+          "end": 29.843,
+          "text": "Psychology"
+        },
+        {
+          "start": 29.855,
+          "end": 30.138,
+          "text": "calls"
+        },
+        {
+          "start": 30.15,
+          "end": 30.327,
+          "text": "this"
+        },
+        {
+          "start": 30.339,
+          "end": 30.598,
+          "text": "Loss"
+        },
+        {
+          "start": 30.61,
+          "end": 31.2,
+          "text": "Aversion"
+        },
+        {
+          "start": 31.589,
+          "end": 31.718,
+          "text": "We"
+        },
+        {
+          "start": 31.73,
+          "end": 32.049,
+          "text": "risk"
+        },
+        {
+          "start": 32.072,
+          "end": 32.567,
+          "text": "everything"
+        },
+        {
+          "start": 32.579,
+          "end": 32.792,
+          "text": "just"
+        },
+        {
+          "start": 32.803,
+          "end": 32.909,
+          "text": "to"
+        },
+        {
+          "start": 32.921,
+          "end": 33.228,
+          "text": "avoid"
+        },
+        {
+          "start": 33.24,
+          "end": 33.287,
+          "text": "a"
+        },
+        {
+          "start": 33.299,
+          "end": 33.617,
+          "text": "small"
+        },
+        {
+          "start": 33.629,
+          "end": 34.101,
+          "text": "loss"
+        }
+      ]
+    },
+    {
+      "scene": "scene_07",
+      "start": 34.548,
+      "end": 38.172,
+      "words": [
+        {
+          "start": 34.631,
+          "end": 34.807,
+          "text": "This"
+        },
+        {
+          "start": 34.819,
+          "end": 35.102,
+          "text": "glitch"
+        },
+        {
+          "start": 35.114,
+          "end": 35.562,
+          "text": "forces"
+        },
+        {
+          "start": 35.574,
+          "end": 35.68,
+          "text": "you"
+        },
+        {
+          "start": 35.692,
+          "end": 35.798,
+          "text": "to"
+        },
+        {
+          "start": 35.81,
+          "end": 36.057,
+          "text": "keep"
+        },
+        {
+          "start": 36.069,
+          "end": 36.411,
+          "text": "losing"
+        },
+        {
+          "start": 36.423,
+          "end": 36.718,
+          "text": "money"
+        },
+        {
+          "start": 36.73,
+          "end": 36.989,
+          "text": "just"
+        },
+        {
+          "start": 37.001,
+          "end": 37.083,
+          "text": "to"
+        },
+        {
+          "start": 37.095,
+          "end": 37.355,
+          "text": "stay"
+        },
+        {
+          "start": 37.366,
+          "end": 37.815,
+          "text": "even"
+        }
+      ]
+    },
+    {
+      "scene": "scene_08",
+      "start": 38.262,
+      "end": 43.038,
+      "words": [
+        {
+          "start": 38.345,
+          "end": 38.899,
+          "text": "Subscribe"
+        },
+        {
+          "start": 38.911,
+          "end": 39.052,
+          "text": "for"
+        },
+        {
+          "start": 39.064,
+          "end": 39.547,
+          "text": "tomorrow's"
+        },
+        {
+          "start": 39.559,
+          "end": 39.83,
+          "text": "brain"
+        },
+        {
+          "start": 39.842,
+          "end": 40.243,
+          "text": "test"
+        },
+        {
+          "start": 40.337,
+          "end": 40.432,
+          "text": "and"
+        },
+        {
+          "start": 40.444,
+          "end": 40.845,
+          "text": "comment"
+        },
+        {
+          "start": 40.856,
+          "end": 41.281,
+          "text": "GAMBLED"
+        },
+        {
+          "start": 41.293,
+          "end": 41.399,
+          "text": "if"
+        },
+        {
+          "start": 41.411,
+          "end": 41.517,
+          "text": "you"
+        },
+        {
+          "start": 41.529,
+          "end": 41.729,
+          "text": "took"
+        },
+        {
+          "start": 41.741,
+          "end": 41.835,
+          "text": "the"
+        },
+        {
+          "start": 41.847,
+          "end": 42.201,
+          "text": "risk"
+        },
+        {
+          "start": 42.212,
+          "end": 42.672,
+          "text": "because"
+        }
+      ]
+    }
+  ]
+}
