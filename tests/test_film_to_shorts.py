@@ -217,3 +217,29 @@ def test_active_film_resume_and_completion(tmp_path: Path):
     assert "filmA" in film_queue.get_completed_source_ids(state_path)
 
 
+def test_archive_org_film_selection_and_file_picking():
+    from agents.film_fetcher.handler import _pick_archive_files, select_archive_org_film
+
+    docs = [
+        {"identifier": "already_done", "title": "Already Done"},
+        {"identifier": "charade_1963", "title": "Charade (1963)"},
+    ]
+    picked = select_archive_org_film(docs, used_source_ids={"already_done"})
+    assert picked == {
+        "id": "charade_1963",
+        "title": "Charade (1963)",
+        "url": "https://archive.org/details/charade_1963",
+    }
+
+    mp4, sub = _pick_archive_files({
+        "files": [
+            {"name": "charade_512kb.mp4", "size": "180000000"},
+            {"name": "charade_hd.mp4", "size": "900000000"},
+            {"name": "charade.en.srt", "size": "50000"},
+        ]
+    })
+    assert mp4 == "charade_512kb.mp4"
+    assert sub == "charade.en.srt"
+
+
+
