@@ -1,0 +1,138 @@
+{
+  "title": "The Human Anatomy Glitch",
+  "scenes": [
+    {
+      "vo": {
+        "en": "You can't lift your ring finger."
+      },
+      "on_screen": {
+        "en": "TRY TO LIFT IT"
+      },
+      "visual": {
+        "description": "A man looking directly into the camera with a serious and challenging expression.",
+        "search_terms": [
+          "serious man face",
+          "staring at camera"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Challenge",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Place your hand flat on any surface right now. Tuck your middle finger all the way under your palm."
+      },
+      "on_screen": {
+        "en": "HAND FLAT NOW"
+      },
+      "visual": {
+        "description": "A close-up of a man's hand being placed flat on a wooden desk.",
+        "search_terms": [
+          "man hand desk",
+          "palm on surface"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Keep your knuckles pressed down hard. Now, try to lift your ring finger. It’s completely paralyzed, right?"
+      },
+      "on_screen": {
+        "en": "IT'S TOTALLY STUCK"
+      },
+      "visual": {
+        "description": "Macro shot of a hand with the middle finger tucked, the ring finger struggling to move.",
+        "search_terms": [
+          "straining hand muscles",
+          "finger macro view"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But here is the creepy part. Your mind is sending the signal, but your body is refusing to obey."
+      },
+      "on_screen": {
+        "en": "BRAIN VS BODY"
+      },
+      "visual": {
+        "description": "Abstract digital glitch effect with blue and neon light streaks across the screen.",
+        "search_terms": [
+          "digital noise glitch",
+          "cyber abstract video"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Science",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "This happens because your middle and ring fingers share the exact same extensor tendon. When one is folded, the other locks."
+      },
+      "on_screen": {
+        "en": "THE ANATOMY GLITCH"
+      },
+      "visual": {
+        "description": "A 3D animation of a skeletal hand showing the connection of tendons and bones.",
+        "search_terms": [
+          "3d skeletal hand",
+          "mechanical bone joint"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "It is a physical limitation in your anatomy that you can never bypass, no matter how hard you try."
+      },
+      "on_screen": {
+        "en": "HUMAN DESIGN FLAW"
+      },
+      "visual": {
+        "description": "A man staring at his reflection in a dark, moody mirror with dramatic lighting.",
+        "search_terms": [
+          "man staring mirror",
+          "dramatic studio light"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for more body glitches and comment STUCK if this worked on you... which is exactly why"
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A man's hand quickly typing and scrolling on a modern smartphone screen.",
+        "search_terms": [
+          "smartphone screen thumb",
+          "fast typing mobile"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "paralyzed-index-finger-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 42.9
+  }
+}
