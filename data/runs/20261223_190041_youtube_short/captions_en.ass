@@ -1,0 +1,69 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:04.94,Headline,,0,0,0,,{\fad(150,150)}THE BRAIN TEST
+Dialogue: 1,0:00:05.04,0:00:12.78,Headline,,0,0,0,,{\fad(150,150)}FREE MONEY?
+Dialogue: 1,0:00:12.88,0:00:16.76,Headline,,0,0,0,,{\fad(150,150)}SAFE OR LUCKY?
+Dialogue: 1,0:00:16.86,0:00:21.91,Headline,,0,0,0,,{\fad(150,150)}THE REVERSE TRAP
+Dialogue: 1,0:00:22.01,0:00:27.38,Headline,,0,0,0,,{\fad(150,150)}RISK IT ALL?
+Dialogue: 1,0:00:27.48,0:00:34.50,Headline,,0,0,0,,{\fad(150,150)}LOSS AVERSION
+Dialogue: 1,0:00:34.60,0:00:38.21,Headline,,0,0,0,,{\fad(150,150)}THE WEALTH GLITCH
+Dialogue: 1,0:00:38.31,0:00:43.69,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.09,0:00:00.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I bet {\c&H0000E5FF&}you’ll{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.55,0:00:01.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}fail{\c&H00FFFFFF&} this test
+Dialogue: 0,0:00:01.91,0:00:02.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It {\c&H0000E5FF&}reveals{\c&H00FFFFFF&} how
+Dialogue: 0,0:00:02.58,0:00:03.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:03.24,0:00:04.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}sabotaging{\c&H00FFFFFF&} your wealth
+Dialogue: 0,0:00:05.07,0:00:05.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Imagine{\c&H00FFFFFF&} I offer
+Dialogue: 0,0:00:05.96,0:00:06.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you a {\c&H0000E5FF&}guaranteed{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.78,0:00:07.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}thousand{\c&H00FFFFFF&} dollars
+Dialogue: 0,0:00:08.12,0:00:08.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Or {\c&H0000E5FF&}flip{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:08.66,0:00:09.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}coin
+Dialogue: 0,0:00:09.62,0:00:10.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}heads{\c&H00FFFFFF&} you get
+Dialogue: 0,0:00:10.12,0:00:11.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}twenty-five{\c&H00FFFFFF&} hundred tails
+Dialogue: 0,0:00:11.61,0:00:12.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you get {\c&H0000E5FF&}zero{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.91,0:00:13.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Most{\c&H00FFFFFF&} of you
+Dialogue: 0,0:00:13.44,0:00:14.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}took{\c&H00FFFFFF&} the safe
+Dialogue: 0,0:00:14.07,0:00:14.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}thousand
+Dialogue: 0,0:00:15.04,0:00:15.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It {\c&H0000E5FF&}feels{\c&H00FFFFFF&} right
+Dialogue: 0,0:00:15.75,0:00:16.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}but {\c&H0000E5FF&}wait{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.90,0:00:17.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Here’s{\c&H00FFFFFF&} the creepy
+Dialogue: 0,0:00:17.60,0:00:18.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}part
+Dialogue: 0,0:00:18.41,0:00:19.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Let’s {\c&H0000E5FF&}reverse{\c&H00FFFFFF&} it
+Dialogue: 0,0:00:19.74,0:00:20.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now you owe
+Dialogue: 0,0:00:20.21,0:00:20.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}me a {\c&H0000E5FF&}thousand{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.92,0:00:21.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}dollars
+Dialogue: 0,0:00:22.05,0:00:22.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Pay me now
+Dialogue: 0,0:00:22.71,0:00:23.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}or {\c&H0000E5FF&}flip{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:23.19,0:00:23.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}coin
+Dialogue: 0,0:00:24.14,0:00:24.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}heads{\c&H00FFFFFF&} you owe
+Dialogue: 0,0:00:24.57,0:00:25.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}twenty-five{\c&H00FFFFFF&} hundred
+Dialogue: 0,0:00:25.96,0:00:26.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}tails{\c&H00FFFFFF&} you owe
+Dialogue: 0,0:00:26.45,0:00:26.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}zero
+Dialogue: 0,0:00:27.51,0:00:28.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Suddenly{\c&H00FFFFFF&} you’re a
+Dialogue: 0,0:00:28.24,0:00:28.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}gambler
+Dialogue: 0,0:00:29.18,0:00:30.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Psychology{\c&H00FFFFFF&} calls this
+Dialogue: 0,0:00:30.34,0:00:31.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Loss {\c&H0000E5FF&}Aversion{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.59,0:00:32.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}We risk {\c&H0000E5FF&}everything{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.58,0:00:33.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}just to {\c&H0000E5FF&}avoid{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.24,0:00:34.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}small{\c&H00FFFFFF&} loss
+Dialogue: 0,0:00:34.63,0:00:35.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}glitch{\c&H00FFFFFF&} forces
+Dialogue: 0,0:00:35.57,0:00:36.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you to {\c&H0000E5FF&}keep{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.07,0:00:36.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}losing{\c&H00FFFFFF&} money just
+Dialogue: 0,0:00:37.00,0:00:37.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}stay{\c&H00FFFFFF&} even
+Dialogue: 0,0:00:38.34,0:00:39.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.56,0:00:40.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:40.44,0:00:41.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} GAMBLED if
+Dialogue: 0,0:00:41.41,0:00:41.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}took{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:41.85,0:00:42.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}risk {\c&H0000E5FF&}because{\c&H00FFFFFF&}
