@@ -1,0 +1,8 @@
+title: Sequence Splitter
+role: Combines visual scene-change detection with the transcript to select coherent ~45-second standalone sequences (35-58s) snapped to natural boundaries.
+inputs: [source.json, transcript.json]
+outputs: [sequences, sequences_md]
+tools: [ffmpeg scene detection, llm]
+strategies: [default, simpler_prompt]
+timeout_s: 1200
+complexity: medium

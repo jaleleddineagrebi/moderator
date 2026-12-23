@@ -123,6 +123,13 @@ def main() -> None:
     tup_p.add_argument("run_dir", type=Path)
     tup_p.add_argument("--privacy", choices=["private", "unlisted", "public"], default="private")
     tup_p.add_argument("--langs", help="comma-separated, default: the run's languages")
+    uq_p = sub.add_parser("upload-queue", help="upload the next daily batch from history/film_queue.jsonl to YouTube")
+    uq_p.add_argument("--limit", type=int, default=None,
+                      help="max clips to upload today (default: DAILY_UPLOAD_LIMIT env or 6; up to 10 with quota increase)")
+    uq_p.add_argument("--privacy", choices=["private", "unlisted", "public"], default="private")
+    uq_p.add_argument("--lang", default="en", help="fallback language code for YouTube token lookup (default: en)")
+    uq_p.add_argument("--queue", type=Path, default=None, help="optional path to film_queue.jsonl")
+    uq_p.add_argument("--dry-run", action="store_true", help="preview which clips would be uploaded without using API quota")
     tauth_p = sub.add_parser("tiktok-auth", help="authorize posting to a TikTok account (manual browser flow)")
     tauth_p.add_argument("--redirect-uri", required=True, help="a redirect URI registered in your TikTok app")
     tauth_p.add_argument("--lang", default=None, help="optional language code if using one TikTok account per language")
@@ -226,6 +233,29 @@ def main() -> None:
         for r in upload_tiktok(StateStore.load(args.run_dir), args.privacy,
                                args.langs.split(",") if args.langs else None):
             print(f"{r['lang']}: TikTok {r['status']} ({r['privacy']}), publish_id {r['publish_id']}")
+        return
+    if args.cmd == "upload-queue":
+        from .tools import film_queue
+        res = film_queue.upload_queue(
+            limit=args.limit,
+            privacy=args.privacy,
+            lang=args.lang,
+            dry_run=args.dry_run,
+            path=args.queue,
+        )
+        sys.stdout.reconfigure(encoding="utf-8")
+        if res["dry_run"]:
+            print(f"DRY RUN: {len(res['would_upload'])} of {res['pending_total']} pending clip(s) would upload (limit={res['limit']}, privacy={res['privacy']}):")
+            for item in res["would_upload"]:
+                print(f"  - [{item['clip_id']}] Part {item['part']:02d} ({item['duration_s']:.1f}s): {item['title']} ({item['video_path']})")
+            return
+        print(f"Uploaded {len(res['uploaded'])} clip(s), failed {len(res['failed'])}, remaining pending {res['pending_total']}.")
+        for item in res["uploaded"]:
+            print(f"  - [{item['clip_id']}] {item['url']} ({item['privacy']}) on '{item['channel']}'")
+        for item in res["failed"]:
+            print(f"  - FAILED [{item['clip_id']}]: {item['error']}", file=sys.stderr)
+        if res["stopped_reason"]:
+            print(f"Stopped early (remaining clips kept pending):\n{res['stopped_reason']}", file=sys.stderr)
         return
     if args.cmd == "optimize-channel":
         from .tools import youtube_channel

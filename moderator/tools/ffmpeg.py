@@ -115,3 +115,20 @@ async def still_to_clip(src: Path, dst: Path, cwd: Path, seconds: float = 8, zoo
 
 async def frame_at(src: Path, dst: Path, cwd: Path, at: float = 1.0) -> None:
     await run(["-ss", f"{at}", "-i", str(src), "-frames:v", "1", str(dst)], cwd)
+
+
+async def detect_scene_changes(src: Path, cwd: Path, threshold: float = 0.35, min_gap_s: float = 1.0,
+                               timeout: int = 900) -> list[float]:
+    """Return sorted timestamps (seconds) where ffmpeg detects a visual scene cut."""
+    vf = f"select='gt(scene,{threshold})',showinfo"
+    cmd = [binary("ffmpeg"), "-hide_banner", "-nostats", "-i", str(src), "-vf", vf, "-an", "-f", "null", "-"]
+    proc = await asyncio.to_thread(subprocess.run, cmd, cwd=cwd, capture_output=True, text=True,
+                                   encoding="utf-8", errors="replace", timeout=timeout)
+    if proc.returncode != 0:
+        raise FFmpegError(f"scene detection failed: {proc.stderr.strip()[-1000:]}")
+    times: list[float] = []
+    for m in re.finditer(r"pts_time:\s*([\d.]+)", proc.stderr):
+        ts = float(m.group(1))
+        if not times or ts - times[-1] >= min_gap_s:
+            times.append(round(ts, 3))
+    return times
