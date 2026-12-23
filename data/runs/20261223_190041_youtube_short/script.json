@@ -1,0 +1,164 @@
+{
+  "title": "The Interactive 50-50 Greed Trap",
+  "scenes": [
+    {
+      "vo": {
+        "en": "I bet you’ll fail this test. It reveals how your brain is sabotaging your wealth."
+      },
+      "on_screen": {
+        "en": "THE BRAIN TEST"
+      },
+      "visual": {
+        "description": "Close up of a man's intense, focused eyes looking directly into the camera lens.",
+        "search_terms": [
+          "man intense eyes",
+          "macro eye focus",
+          "determined man face"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Challenge",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Imagine I offer you a guaranteed thousand dollars. Or, flip a coin: heads you get twenty-five hundred, tails you get zero."
+      },
+      "on_screen": {
+        "en": "FREE MONEY?"
+      },
+      "visual": {
+        "description": "Man's hands fanning out a stack of hundred dollar bills on a dark wooden table.",
+        "search_terms": [
+          "counting cash hands",
+          "money stack table",
+          "dollar bills fanning"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Most of you took the safe thousand. It feels right, but wait."
+      },
+      "on_screen": {
+        "en": "SAFE OR LUCKY?"
+      },
+      "visual": {
+        "description": "A gold coin spinning rapidly on a reflective black surface.",
+        "search_terms": [
+          "spinning gold coin",
+          "coin flip motion",
+          "rotating metal coin"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Here’s the creepy part. Let’s reverse it. Now, you owe me a thousand dollars."
+      },
+      "on_screen": {
+        "en": "THE REVERSE TRAP"
+      },
+      "visual": {
+        "description": "A man in a dark hoodie looking stressed, holding his head in his hands.",
+        "search_terms": [
+          "man stressed silhouette",
+          "worried person dark",
+          "frustrated man office"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Glitch",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Pay me now, or flip the coin: heads you owe twenty-five hundred, tails you owe zero."
+      },
+      "on_screen": {
+        "en": "RISK IT ALL?"
+      },
+      "visual": {
+        "description": "A digital screen showing red stock market numbers falling rapidly.",
+        "search_terms": [
+          "stock market crash",
+          "red trading chart",
+          "digital finance numbers"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Suddenly, you’re a gambler. Psychology calls this Loss Aversion. We risk everything just to avoid a small loss."
+      },
+      "on_screen": {
+        "en": "LOSS AVERSION"
+      },
+      "visual": {
+        "description": "A futuristic 3D animation of a human brain glowing with blue neural pathways.",
+        "search_terms": [
+          "digital brain neural",
+          "glowing synapse animation",
+          "artificial intelligence brain"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "This glitch forces you to keep losing money just to stay even."
+      },
+      "on_screen": {
+        "en": "THE WEALTH GLITCH"
+      },
+      "visual": {
+        "description": "A hand dropping a single gold coin into a dark, bottomless abyss.",
+        "search_terms": [
+          "dropping coin void",
+          "falling money darkness",
+          "hand losing coin"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's brain test and comment GAMBLED if you took the risk because..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Close up of a man's finger pressing a glowing glass button in a dark room.",
+        "search_terms": [
+          "finger pressing button",
+          "touching screen close",
+          "hand activating switch"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_08"
+    }
+  ],
+  "idea_id": "interactive-loss-aversion-test",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 44.4
+  }
+}
