@@ -1,19 +1,34 @@
 name: Upload Film Queue
 
-# Daily headless uploader for clips queued in `history/film_queue.jsonl` by the `film_to_shorts` workflow.
-# No manual approval gate: uploads up to `limit` pending clips per day (default 6 to stay inside YouTube's
-# default 10,000-unit daily API quota: 6 * 1,600 = 9,600; set up to 10 once a quota increase is approved).
+# Fully cloud-based daily Film -> YouTube Shorts pipeline (nothing runs locally):
+# 1. Installs ffmpeg, libass9 & yt-dlp on the GitHub Actions runner.
+# 2. Runs `film_to_shorts --headless`:
+#    - Continues splitting the active unfinished film from `history/film_state.json`.
+#    - Only searches for a new English public-domain film once the current film is complete.
+#    - Renders up to `limit` coherent ~45s 9:16 blurred-background Shorts with burned captions.
+# 3. Uploads today's batch directly to YouTube (default 6/day = 9,600 of 10,000 API quota units).
+# 4. Commits updated `history/film_queue.jsonl` and `history/film_state.json` so the next run
+#    resumes cleanly and never re-uploads or re-clips the same sequence.
 #
 # Guardrails:
 # - Enable YouTube Studio -> Settings -> Channel -> Feature eligibility -> "Advanced features" for 10+ uploads/24h.
 # - Only process films you own, have permission to clip, or are public domain / Creative Commons.
 on:
   schedule:
-    - cron: "15 11 * * *"   # daily at 11:15 UTC
+    - cron: "15 11 * * *"   # daily at 11:15 UTC (12:15 CET / 13:15 CEST)
   workflow_dispatch:
     inputs:
+      source:
+        description: "Optional YouTube URL (leave empty to resume active film or auto-search English public-domain film)"
+        required: false
+        type: string
+      query:
+        description: "Optional YouTube search query when starting a new film"
+        required: false
+        default: "full movie english public domain"
+        type: string
       limit:
-        description: "Max clips to upload in this run (default: 6; up to 10 after quota increase)"
+        description: "Max Shorts to generate & upload in this run (default: 6; up to 10 after quota increase)"
         required: false
         default: "6"
         type: string
@@ -27,30 +42,37 @@ on:
           - unlisted
           - public
       dry_run:
-        description: "Preview clips that would be uploaded without calling the YouTube API"
+        description: "Preview without uploading to YouTube"
         required: false
         default: false
         type: boolean
 
 permissions:
-  contents: write   # commit updated history/film_queue.jsonl back to the repository
+  contents: write   # commit updated history/film_queue.jsonl and history/film_state.json
 
 concurrency:
   group: upload-film-queue
   cancel-in-progress: false
 
 jobs:
-  upload:
+  generate-and-upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
-      - name: Verify YouTube OAuth secret
+      - name: Verify required secrets
         if: inputs.dry_run != true
         env:
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           if [ -z "$YOUTUBE_TOKEN" ]; then
             echo "::error::Missing YOUTUBE_TOKEN repository secret."
+            exit 1
+          fi
+          if [ -z "$GEMINI_API_KEY$CLAUDE_CODE_OAUTH_TOKEN$ANTHROPIC_API_KEY" ]; then
+            echo "::error::Missing LLM secret (GEMINI_API_KEY, CLAUDE_CODE_OAUTH_TOKEN, or ANTHROPIC_API_KEY)."
             exit 1
           fi
 
@@ -60,10 +82,36 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install ffmpeg, libass & yt-dlp
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libass9
+          uv tool install yt-dlp
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
       - name: Install Python dependencies
         run: uv sync --locked -q
 
-      - name: Upload next daily batch from film_queue.jsonl
+      - name: Fetch/resume film, split sequences & render 9:16 Shorts
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          INPUT_LLM: ${{ vars.MODERATOR_LLM || 'gemini' }}
+          INPUT_SOURCE: ${{ inputs.source }}
+          INPUT_QUERY: ${{ inputs.query || 'full movie english public domain' }}
+          DAILY_UPLOAD_LIMIT: ${{ inputs.limit || vars.DAILY_UPLOAD_LIMIT || '6' }}
+          PYTHONIOENCODING: utf-8
+        run: |
+          args=(--headless --llm "$INPUT_LLM" -p "max_clips=$DAILY_UPLOAD_LIMIT")
+          if [ -n "$INPUT_SOURCE" ]; then
+            args+=(-p "source=$INPUT_SOURCE")
+          elif [ -n "$INPUT_QUERY" ]; then
+            args+=(-p "query=$INPUT_QUERY")
+          fi
+          uv run python -m moderator run film_to_shorts "${args[@]}"
+
+      - name: Upload today's batch of film Shorts to YouTube
         env:
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
           DAILY_UPLOAD_LIMIT: ${{ inputs.limit || vars.DAILY_UPLOAD_LIMIT || '6' }}
@@ -84,15 +132,25 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Commit updated history/film_queue.jsonl
-        if: inputs.dry_run != true
+          if [ "$DRY_RUN" != "true" ] && grep -q "Uploaded 0 clip(s)" upload_queue.log; then
+            echo "::warning::Zero Shorts were uploaded to YouTube in this run. Check upload_queue.log above for quota or film-splitting details."
+          fi
+
+      - name: Commit updated history/film_queue.jsonl and history/film_state.json
+        if: always() && inputs.dry_run != true
         run: |
-          if [ -f history/film_queue.jsonl ] && ! git diff --quiet history/film_queue.jsonl; then
-            git config user.name "moderator-bot"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add history/film_queue.jsonl
-            git commit -m "chore(queue): update film_queue.jsonl after daily upload"
+          git config user.name "moderator-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          changed=0
+          for f in history/film_queue.jsonl history/film_state.json; do
+            if [ -f "$f" ]; then
+              git add "$f"
+              changed=1
+            fi
+          done
+          if [ "$changed" -eq 1 ] && ! git diff --cached --quiet; then
+            git commit -m "chore(queue): update film_queue & film_state after daily run"
             git push
           else
-            echo "No changes to history/film_queue.jsonl."
+            echo "No changes to film history files."
           fi
