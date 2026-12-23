@@ -136,6 +136,26 @@ jobs:
             echo "::warning::Zero Shorts were uploaded to YouTube in this run. Check upload_queue.log above for quota or film-splitting details."
           fi
 
+      - name: Show failed step error details
+        if: failure()
+        run: |
+          python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import glob, json
+          files = sorted(glob.glob("runs/*/state.json"))
+          if not files:
+              print("No run state.json found.")
+          else:
+              st = json.load(open(files[-1], encoding="utf-8"))
+              print(f"### Failure details for `{st.get('run_id')}`")
+              for sid, s in st.get("steps", {}).items():
+                  if s.get("status") == "failed":
+                      print(f"\n#### Step `{sid}` (attempt {s.get('attempt')}, strategy `{s.get('strategy')}`)")
+                      for e in (s.get("errors") or [])[-2:]:
+                          print("```text")
+                          print(e.get("error", ""))
+                          print("```")
+          PY
+
       - name: Commit updated history/film_queue.jsonl and history/film_state.json
         if: always() && inputs.dry_run != true
         run: |

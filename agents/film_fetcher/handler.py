@@ -207,9 +207,12 @@ class Handler(Agent):
             ctx.log(f"Downloading video and subtitles from {source} via yt-dlp...")
             ctx.progress(10)
             out_tmpl = str(source_dir / "film.%(ext)s")
+            extra_args = ["--extractor-args", "youtube:player_client=android,web"] if ctx.strategy == "auto_captions" else []
             cmd = [
                 ytdlp,
                 "--no-playlist",
+                "--no-warnings",
+                *extra_args,
                 "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080][ext=mp4]/b[height<=1080]/best",
                 "--merge-output-format", "mp4",
                 "--write-subs",
@@ -224,7 +227,28 @@ class Handler(Agent):
                 subprocess.run, cmd, cwd=ctx.run_dir, capture_output=True, text=True,
                 encoding="utf-8", errors="replace", timeout=3600,
             )
-            if proc.returncode != 0:
+            # If captions failed (e.g., HTTP 429 on timedtext) but the video can be fetched without them, retry video-only
+            if proc.returncode != 0 and not sorted(source_dir.glob("film*.mp4")):
+                ctx.log(
+                    f"yt-dlp with subtitles failed ({proc.stderr.strip()[-300:]}); retrying video download without subtitles...",
+                    "warning",
+                )
+                cmd_no_subs = [
+                    ytdlp,
+                    "--no-playlist",
+                    "--no-warnings",
+                    *extra_args,
+                    "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080][ext=mp4]/b[height<=1080]/best",
+                    "--merge-output-format", "mp4",
+                    "--write-info-json",
+                    "-o", out_tmpl,
+                    source,
+                ]
+                proc = await asyncio.to_thread(
+                    subprocess.run, cmd_no_subs, cwd=ctx.run_dir, capture_output=True, text=True,
+                    encoding="utf-8", errors="replace", timeout=3600,
+                )
+            if proc.returncode != 0 and not sorted(source_dir.glob("film*.mp4")):
                 raise RuntimeError(f"yt-dlp failed: {proc.stderr.strip()[-1500:]}")
 
             mp4s = sorted(source_dir.glob("film*.mp4"))

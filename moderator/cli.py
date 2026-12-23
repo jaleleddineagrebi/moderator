@@ -83,7 +83,13 @@ def run_headless(orch) -> int:
     print(f"Run folder: {orch.store.run_dir}", flush=True)
     outcome = asyncio.run(orch.run(headless=True))
     pending = [k for k, v in orch.store.data["checkpoints"].items() if v["status"] == "pending"]
-    print(f"Outcome: {outcome}" + (f" (waiting at checkpoint {', '.join(pending)})" if pending else ""))
+    print(f"Outcome: {outcome}" + (f" (waiting at checkpoint {', '.join(pending)})" if pending else ""), flush=True)
+    if outcome == "failed":
+        for step_id, st in orch.store.data.get("steps", {}).items():
+            if st.get("status") == "failed":
+                errs = st.get("errors") or []
+                last_err = errs[-1].get("error", "unknown error") if errs else "unknown error"
+                print(f"::error::Step '{step_id}' failed: {last_err}", flush=True)
     if out := os.environ.get("GITHUB_OUTPUT"):
         with open(out, "a", encoding="utf-8") as f:
             f.write(f"run_dir={orch.store.run_dir.relative_to(ROOT).as_posix()}\nrun_id={orch.store.data['run_id']}\noutcome={outcome}\n")
