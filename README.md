@@ -102,3 +102,22 @@ uv run pytest -q
 - **[`upload-short.yml`](.github/workflows/upload-short.yml)** publishes to your YouTube channel **only** when you comment `/approve`, `/approve unlisted`, or `/approve public` on that review issue (or trigger the workflow manually).
 - **[`edit-short.yml`](.github/workflows/edit-short.yml)** applies `/edit ...` comments on the review issue (`/edit text ...`, `/edit first image ...`, `/edit title ...`, `/edit voice slower`, `/edit music lower`), redoes only the affected steps and posts the new version for `/approve`. Locally: `python -m moderator edit runs/<run_id> --request "/edit image 2 a calm lake"`.
 - Supports **one YouTube channel** (`YOUTUBE_TOKEN`) or **separate channels per language** (`YOUTUBE_TOKEN_EN`, `YOUTUBE_TOKEN_FR`, `YOUTUBE_TOKEN_AR`). Full setup guide: **[`docs/SETUP.md`](docs/SETUP.md)**.
+
+---
+
+## Film to Shorts Queue Workflow (`workflows/film_to_shorts.yaml`)
+
+Splits a film (YouTube URL via `yt-dlp` or local `.mp4`) into coherent ~45-second (35–58s) 9:16 vertical Shorts with blurred-background framing and burned-in captions, then enqueues them into `history/film_queue.jsonl` for daily headless uploads via **[`upload-film-queue.yml`](.github/workflows/upload-film-queue.yml)**.
+
+```sh
+# 1. Process a local film or YouTube URL (install yt-dlp first for URLs: pip install yt-dlp / brew install yt-dlp)
+uv run python -m moderator run film_to_shorts -p source="/path/to/film.mp4" -p max_clips=6 --headless
+
+# 2. Preview today's queued batch without using YouTube API quota
+uv run python -m moderator upload-queue --dry-run
+
+# 3. Upload today's batch (defaults to 6/day = 9,600 of YouTube's 10,000 daily API quota; up to 10 with quota increase)
+uv run python -m moderator upload-queue --limit 6 --privacy private
+```
+
+> **Guardrails:** Enable **YouTube Studio → Settings → Channel → Feature eligibility → Advanced features** for 10+ uploads per rolling 24 hours. Only process films you own, have permission to clip, or are public domain / Creative Commons to avoid Content ID claims or copyright strikes.

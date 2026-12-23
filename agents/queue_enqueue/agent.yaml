@@ -1,0 +1,8 @@
+title: Queue Enqueue
+role: Persists rendered film clips and metadata to history/film_queue.jsonl with deduplication for daily automated uploads.
+inputs: [rendered_clips.json]
+outputs: [receipt]
+tools: [film_queue]
+strategies: [default]
+timeout_s: 300
+complexity: low

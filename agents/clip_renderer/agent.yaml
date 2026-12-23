@@ -1,0 +1,8 @@
+title: Clip Renderer
+role: Cuts each sequence to 1080x1920 30fps with a blurred full-frame background, centered sharp video, Part label, and burned-in rebased subtitles.
+inputs: [source.json, transcript.json, sequences.json]
+outputs: [rendered, clips]
+tools: [ffmpeg (gblur, overlay, libass/Pillow subtitles, ebur128)]
+strategies: [default, overlay_fallback]
+timeout_s: 3600
+complexity: low

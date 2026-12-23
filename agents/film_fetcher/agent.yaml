@@ -1,0 +1,8 @@
+title: Film Fetcher
+role: Downloads a film and subtitles/transcript from YouTube (via yt-dlp) or loads a local MP4 + SRT/VTT into the run folder.
+inputs: [source]
+outputs: [source_meta, transcript]
+tools: [yt-dlp, ffprobe]
+strategies: [default, auto_captions]
+timeout_s: 3600
+complexity: low

@@ -1,0 +1,35 @@
+name: film_to_shorts
+title: Film to YouTube Shorts
+description: >-
+  Splits a film from YouTube or a local MP4 into coherent ~45-second vertical 9:16 YouTube Shorts
+  with blurred background framing and burned-in captions, then enqueues them into history/film_queue.jsonl
+  for daily automated uploads. Requires yt-dlp for YouTube URLs. Enable YouTube Studio "Advanced features"
+  for 10+ uploads per 24h. Only process films you own, have permission to clip, or are public domain / Creative Commons.
+params:
+  source: null          # required: YouTube URL or local .mp4 path
+  max_clips: null       # optional cap on clips produced from this film
+  lang: en              # subtitle / metadata language code
+  target_duration_s: 45
+  min_duration_s: 35
+  max_duration_s: 58
+  budget_usd: null
+settings:
+  max_retries: 1
+  max_revision_rounds: 0
+  retry_backoff_s: 1.0
+steps:
+  - id: fetch
+    title: Fetch film & transcript
+    agent: film_fetcher
+  - id: split
+    title: Detect scenes & split sequences
+    agent: sequence_splitter
+    depends_on: [fetch]
+  - id: render
+    title: Render 9:16 blurred clips with captions
+    agent: clip_renderer
+    depends_on: [split]
+  - id: enqueue
+    title: Enqueue clips for daily upload
+    agent: queue_enqueue
+    depends_on: [render]
