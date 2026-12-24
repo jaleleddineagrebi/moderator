@@ -97,6 +97,9 @@ jobs:
       - name: Install Python dependencies
         run: uv sync --locked -q
 
+      - name: Load film history (film-history branch; main only accepts pull requests)
+        run: bash .github/scripts/film-history.sh load
+
       - name: Fetch/resume film, split sequences & render 9:16 Shorts
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -163,21 +166,6 @@ jobs:
                           print("```")
           PY
 
-      - name: Commit updated history/film_queue.jsonl and history/film_state.json
+      - name: Save film history (film-history branch; main only accepts pull requests)
         if: always() && inputs.dry_run != true
-        run: |
-          git config user.name "moderator-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          changed=0
-          for f in history/film_queue.jsonl history/film_state.json; do
-            if [ -f "$f" ]; then
-              git add "$f"
-              changed=1
-            fi
-          done
-          if [ "$changed" -eq 1 ] && ! git diff --cached --quiet; then
-            git commit -m "chore(queue): update film_queue & film_state after daily run"
-            git push
-          else
-            echo "No changes to film history files."
-          fi
+        run: bash .github/scripts/film-history.sh save
