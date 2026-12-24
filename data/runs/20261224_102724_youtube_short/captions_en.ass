@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:01.91,Headline,,0,0,0,,{\fad(150,150)}TILT YOUR SCREEN NOW
+Dialogue: 1,0:00:02.01,0:00:07.91,Headline,,0,0,0,,{\fad(150,150)}OILY SCREEN SECRETS
+Dialogue: 1,0:00:08.01,0:00:13.97,Headline,,0,0,0,,{\fad(150,150)}THE SMUDGE ATTACK
+Dialogue: 1,0:00:14.07,0:00:19.53,Headline,,0,0,0,,{\fad(150,150)}PIN WIDE OPEN
+Dialogue: 1,0:00:19.63,0:00:26.27,Headline,,0,0,0,,{\fad(150,150)}68% CRACK RATE
+Dialogue: 1,0:00:26.37,0:00:32.36,Headline,,0,0,0,,{\fad(150,150)}REVEALING YOUR SWIPES
+Dialogue: 1,0:00:32.46,0:00:39.81,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:00.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Tilt your {\c&H0000E5FF&}screen{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.81,0:00:01.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} now
+Dialogue: 0,0:00:02.04,0:00:02.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Angle it {\c&H0000E5FF&}against{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.99,0:00:03.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}bright{\c&H00FFFFFF&} light
+Dialogue: 0,0:00:04.09,0:00:05.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Those oily {\c&H0000E5FF&}streaks{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.15,0:00:06.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}across{\c&H00FFFFFF&} your glass
+Dialogue: 0,0:00:06.41,0:00:07.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}They {\c&H0000E5FF&}aren't{\c&H00FFFFFF&} just
+Dialogue: 0,0:00:07.15,0:00:07.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}dirt
+Dialogue: 0,0:00:08.03,0:00:09.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Researchers{\c&H00FFFFFF&} call this
+Dialogue: 0,0:00:09.17,0:00:09.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}Smudge{\c&H00FFFFFF&} Attack
+Dialogue: 0,0:00:10.30,0:00:10.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It’s a {\c&H0000E5FF&}physical{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.92,0:00:11.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}roadmap{\c&H00FFFFFF&} to your
+Dialogue: 0,0:00:11.57,0:00:12.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}passwords{\c&H00FFFFFF&} and private
+Dialogue: 0,0:00:12.94,0:00:13.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}messages
+Dialogue: 0,0:00:14.11,0:00:14.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here’s{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:14.59,0:00:15.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:15.82,0:00:16.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you’re likely {\c&H0000E5FF&}leaving{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.63,0:00:17.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your PIN {\c&H0000E5FF&}wide{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.33,0:00:18.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}open to {\c&H0000E5FF&}anyone{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.25,0:00:19.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}standing{\c&H00FFFFFF&} nearby
+Dialogue: 0,0:00:19.63,0:00:20.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}A {\c&H0000E5FF&}university{\c&H00FFFFFF&} study
+Dialogue: 0,0:00:20.58,0:00:21.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}proved {\c&H0000E5FF&}pattern{\c&H00FFFFFF&} locks
+Dialogue: 0,0:00:21.68,0:00:22.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}can be {\c&H0000E5FF&}cracked{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.32,0:00:23.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}sixty-eight{\c&H00FFFFFF&} percent of
+Dialogue: 0,0:00:23.19,0:00:24.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}time{\c&H00FFFFFF&} just
+Dialogue: 0,0:00:24.23,0:00:25.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}by {\c&H0000E5FF&}analyzing{\c&H00FFFFFF&} grease
+Dialogue: 0,0:00:25.32,0:00:25.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}trails
+Dialogue: 0,0:00:26.41,0:00:27.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}One {\c&H0000E5FF&}glance{\c&H00FFFFFF&} under
+Dialogue: 0,0:00:27.38,0:00:28.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the right {\c&H0000E5FF&}lighting{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.11,0:00:29.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}reveals{\c&H00FFFFFF&} every swipe
+Dialogue: 0,0:00:29.60,0:00:30.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and tap {\c&H0000E5FF&}you’ve{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.24,0:00:31.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}made {\c&H0000E5FF&}since{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:31.10,0:00:32.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}last {\c&H0000E5FF&}wipe-down{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.48,0:00:33.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Clean your {\c&H0000E5FF&}display{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.34,0:00:33.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}daily
+Dialogue: 0,0:00:34.16,0:00:34.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:34.97,0:00:36.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}digital{\c&H00FFFFFF&} secrets and
+Dialogue: 0,0:00:36.07,0:00:37.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} VISIBLE if
+Dialogue: 0,0:00:37.30,0:00:38.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}yours {\c&H0000E5FF&}showed{\c&H00FFFFFF&} up
+Dialogue: 0,0:00:38.41,0:00:38.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now
