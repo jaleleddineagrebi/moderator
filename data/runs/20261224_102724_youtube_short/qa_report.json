@@ -1,6 +1,6 @@
 {
-  "passed": false,
-  "revision_round": 0,
+  "passed": true,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
@@ -91,12 +91,12 @@
       "severity": "blocker"
     },
     {
-      "check": "accuracy review",
+      "check": "visual_fit review",
       "lang": "en",
       "ok": false,
-      "detail": "The description claims your phone is 'secretly recording every swipe' which is factually incorrect and alarmist; change 'Your phone is secretly recording every swipe' to 'The oils on your hand leave a trail of every swipe' to accurately reflect the script's content.",
-      "send_to": "packaging",
-      "severity": "blocker"
+      "detail": "The query 'man hand phone' in scene_01 may not emphasize the 'tilting' action required by the script. Change query to 'rotating smartphone in hand' to match the call to action.",
+      "send_to": "visuals",
+      "severity": "minor"
     },
     {
       "check": "people rule",

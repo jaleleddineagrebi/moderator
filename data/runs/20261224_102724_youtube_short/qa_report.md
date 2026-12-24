@@ -1,4 +1,4 @@
-# QA report: CHANGES NEEDED
+# QA report: PASSED
 
 - ✅ **length** [en]: 39.9s (must be under 60s; target 32-50s)
 - ✅ **target length** [en]: 39.9s
@@ -11,5 +11,5 @@
 - ✅ **visual licenses**: 7 assets: pixabay
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
-- ❌ **accuracy review** [en]: The description claims your phone is 'secretly recording every swipe' which is factually incorrect and alarmist; change 'Your phone is secretly recording every swipe' to 'The oils on your hand leave a trail of every swipe' to accurately reflect the script's content. → sent to packaging
+- ⚠️ **visual_fit review** [en]: The query 'man hand phone' in scene_01 may not emphasize the 'tilting' action required by the script. Change query to 'rotating smartphone in hand' to match the call to action.
 - ✅ **people rule**: no women beyond face close-ups in 7 scenes and 1 thumbnail(s)
