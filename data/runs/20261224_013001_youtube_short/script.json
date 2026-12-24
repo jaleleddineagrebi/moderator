@@ -9,30 +9,30 @@
         "en": "TAP AT OVERLAP!"
       },
       "visual": {
-        "description": "Two bright spheres moving slowly toward each other on a dark digital grid background.",
+        "description": "Two glowing spheres moving slowly toward each other on a dark digital grid background.",
         "search_terms": [
-          "moving geometric shapes",
-          "circles colliding",
-          "motion graphic animation"
+          "neon spheres colliding",
+          "geometric motion graphics",
+          "moving digital orbs"
         ],
         "prefer": "video"
       },
-      "chapter": "The Brain Trap",
+      "chapter": "The Reaction Test",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "You missed, didn't you? Most people hit the glass way too late because your hardware is glitching."
+        "en": "You missed, didn't you? Most people hit the screen way too late because your biology is lagging."
       },
       "on_screen": {
         "en": "YOU WERE LATE"
       },
       "visual": {
-        "description": "A man looking at his hands in confusion with a puzzled facial expression.",
+        "description": "A man looking at his open palms with a confused and frustrated facial expression.",
         "search_terms": [
-          "surprised man face",
-          "puzzled guy",
-          "hand scratching head"
+          "confused man face",
+          "puzzled male expression",
+          "frustrated adult man"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "This is neural latency. It takes a full tenth of a second for your brain to render the world."
+        "en": "This is neural latency. It takes a full tenth of a second for your brain to process reality."
       },
       "on_screen": {
         "en": "100MS BRAIN LAG"
       },
       "visual": {
-        "description": "Abstract visualization of glowing electric pulses moving through a digital circuit network.",
+        "description": "Abstract visualization of glowing electric pulses moving through a complex circuit network.",
         "search_terms": [
-          "glowing brain synapses",
-          "electric nerve signals",
-          "digital connection lines"
+          "digital brain pulses",
+          "neural network glowing",
+          "abstract data flow"
         ],
         "prefer": "video"
       },
@@ -60,36 +60,36 @@
     },
     {
       "vo": {
-        "en": "Wait until you test the second one."
+        "en": "But here is the creepy part: you never see the present."
       },
       "on_screen": {
-        "en": "CAN YOU WIN?"
+        "en": "CREEPY TRUTH"
       },
       "visual": {
-        "description": "An extreme macro close-up of a human eye pupil dilating rapidly.",
+        "description": "An extreme macro close-up of a human eye pupil dilating rapidly in high definition.",
         "search_terms": [
-          "macro eye pupil",
-          "staring eyeball",
-          "optical lens zoom"
+          "macro human eye",
+          "iris dilating close up",
+          "intense eyeball stare"
         ],
         "prefer": "video"
       },
-      "chapter": "",
+      "chapter": "Neural Lag",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "Your eyes see the dot, but by the time your thumb moves, the moment is already history."
+        "en": "Your eyes catch the light, but the processing time means you are always reacting to the past."
       },
       "on_screen": {
-        "en": "PAST VS REALITY"
+        "en": "REACTING TO PAST"
       },
       "visual": {
-        "description": "An hourglass with sand falling quickly next to a ticking mechanical stopwatch.",
+        "description": "An old mechanical stopwatch with the second hand spinning rapidly next to a sand hourglass.",
         "search_terms": [
-          "spinning clock hands",
-          "hourglass sand running",
-          "time passing fast"
+          "ticking stopwatch fast",
+          "sand hourglass falling",
+          "clock mechanism motion"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "You're living in an eighty-millisecond delay, forever trapped in a 'processed' version of the past."
+        "en": "You are living in a one hundred-millisecond delay, trapped in a rendering of what just happened."
       },
       "on_screen": {
         "en": "LIVING IN DELAY"
       },
       "visual": {
-        "description": "A blurry time-lapse of a crowded city street at night with light trails.",
+        "description": "A blurry time-lapse of a dark city street with ghostly light trails from cars and people.",
         "search_terms": [
-          "ghostly figure walking",
-          "night city blur",
-          "long exposure traffic"
+          "night city time-lapse",
+          "blurry pedestrian motion",
+          "ethereal light trails"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's brain test and comment 'FAILED' or 'GOT IT' below. Now, try again to..."
+        "en": "Subscribe for tomorrow's brain test and comment GOT IT if you won. Now, try to..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A close-up shot of a thumb tapping a smartphone screen repeatedly.",
+        "description": "A close-up shot of a male hand tapping a glass surface repeatedly with a rhythmic motion.",
         "search_terms": [
-          "typing on phone",
-          "finger clicking button",
-          "hand using smartphone"
+          "finger tapping glass",
+          "hand clicking surface",
+          "rhythmic finger movement"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 35.3
+    "en": 36.4
   }
 }
