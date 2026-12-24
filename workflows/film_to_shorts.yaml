@@ -8,6 +8,7 @@ description: >-
 params:
   source: null          # optional: YouTube URL or local .mp4 path (if omitted, searches YouTube using `query`)
   query: "full movie english public domain"  # search query when `source` is omitted
+  min_year: 2000        # skip films older than this year when auto-searching Archive.org
   max_clips: null       # optional cap on clips produced from this film
   lang: en              # subtitle / metadata language code
   target_duration_s: 45

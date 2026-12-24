@@ -23,9 +23,14 @@ on:
         required: false
         type: string
       query:
-        description: "Optional YouTube search query when starting a new film"
+        description: "Optional search query when starting a new film"
         required: false
         default: "full movie english public domain"
+        type: string
+      min_year:
+        description: "Minimum release year when auto-searching Archive.org (default: 2000)"
+        required: false
+        default: "2000"
         type: string
       limit:
         description: "Max Shorts to generate & upload in this run (default: 6; up to 10 after quota increase)"
@@ -101,10 +106,11 @@ jobs:
           INPUT_LLM: ${{ vars.MODERATOR_LLM || 'gemini' }}
           INPUT_SOURCE: ${{ inputs.source }}
           INPUT_QUERY: ${{ inputs.query || 'full movie english public domain' }}
+          MIN_YEAR: ${{ inputs.min_year || vars.FILM_MIN_YEAR || '2000' }}
           DAILY_UPLOAD_LIMIT: ${{ inputs.limit || vars.DAILY_UPLOAD_LIMIT || '6' }}
           PYTHONIOENCODING: utf-8
         run: |
-          args=(--headless --llm "$INPUT_LLM" -p "max_clips=$DAILY_UPLOAD_LIMIT")
+          args=(--headless --llm "$INPUT_LLM" -p "max_clips=$DAILY_UPLOAD_LIMIT" -p "min_year=$MIN_YEAR")
           if [ -n "$INPUT_SOURCE" ]; then
             args+=(-p "source=$INPUT_SOURCE")
           elif [ -n "$INPUT_QUERY" ]; then

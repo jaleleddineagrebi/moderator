@@ -24,6 +24,7 @@ from moderator.tools.film_queue import (
 from moderator.tools.subtitles import parse_subtitle_file
 
 DEFAULT_FILM_QUERY = "full movie english public domain"
+DEFAULT_MIN_YEAR = 2000
 ARCHIVE_SEARCH_URL = "https://archive.org/advancedsearch.php"
 ARCHIVE_META_URL = "https://archive.org/metadata"
 MIN_FILM_DURATION_S = 600.0     # >= 10 minutes
@@ -142,16 +143,32 @@ async def search_english_film(
     return chosen
 
 
-def select_archive_org_film(docs: list[dict], used_source_ids: set[str]) -> dict | None:
-    """Pick the first unqueued public-domain English feature film from Archive.org search docs."""
+def _parse_year(raw: object) -> int | None:
+    if raw is None:
+        return None
+    m = re.search(r"\b(1[89]\d{2}|20\d{2})\b", str(raw))
+    return int(m.group(1)) if m else None
+
+
+def select_archive_org_film(
+    docs: list[dict],
+    used_source_ids: set[str],
+    *,
+    min_year: int = DEFAULT_MIN_YEAR,
+) -> dict | None:
+    """Pick the first unqueued modern (year >= min_year) public-domain English film from Archive.org docs."""
     for doc in docs:
         ident = str(doc.get("identifier") or "").strip()
         if not ident or ident in used_source_ids:
+            continue
+        year = _parse_year(doc.get("year"))
+        if year is not None and year < min_year:
             continue
         title = str(doc.get("title") or ident).strip()
         return {
             "id": ident,
             "title": title,
+            "year": year,
             "url": f"https://archive.org/details/{ident}",
         }
     return None
@@ -187,14 +204,23 @@ def _pick_archive_files(metadata: dict) -> tuple[str | None, str | None]:
     return mp4_name, sub_name
 
 
-async def search_archive_org_film(query: str, used_source_ids: set[str], max_results: int = 25) -> dict:
-    """Search Internet Archive public-domain English feature films (no bot check / no API key)."""
+async def search_archive_org_film(
+    query: str,
+    used_source_ids: set[str],
+    *,
+    max_results: int = 25,
+    min_year: int = DEFAULT_MIN_YEAR,
+) -> dict:
+    """Search Internet Archive modern (year >= min_year) English films (no bot check / no API key)."""
     # Strip generic noise words from default YouTube query so Archive.org matches widely
     clean_terms = [
         w for w in re.findall(r"[A-Za-z0-9]+", query.lower())
         if w not in {"full", "movie", "english", "public", "domain", "film", "films", "youtube"}
     ]
-    base_q = "collection:(feature_films) AND mediatype:(movies) AND language:(eng OR english)"
+    base_q = (
+        f"collection:(feature_films OR opensource_movies) AND mediatype:(movies) "
+        f"AND language:(eng OR english) AND year:[{int(min_year)} TO 2099]"
+    )
     if clean_terms:
         extra = " ".join(clean_terms[:5])
         full_q = f"({base_q}) AND ({extra})"
@@ -203,8 +229,8 @@ async def search_archive_org_film(query: str, used_source_ids: set[str], max_res
 
     params = {
         "q": full_q,
-        "fl[]": ["identifier", "title", "downloads"],
-        "sort[]": "downloads desc",
+        "fl[]": ["identifier", "title", "year", "downloads"],
+        "sort[]": "week desc",
         "rows": str(max_results),
         "page": "1",
         "output": "json",
@@ -213,10 +239,10 @@ async def search_archive_org_film(query: str, used_source_ids: set[str], max_res
         resp = await client.get(ARCHIVE_SEARCH_URL, params=params)
         resp.raise_for_status()
         docs = (resp.json().get("response") or {}).get("docs") or []
-    chosen = select_archive_org_film(docs, used_source_ids)
+    chosen = select_archive_org_film(docs, used_source_ids, min_year=min_year)
     if not chosen:
         raise RuntimeError(
-            f"No unqueued Archive.org public-domain English film found for query {query!r} "
+            f"No unqueued Archive.org English film (year >= {min_year}) found for query {query!r} "
             f"(checked {len(docs)} result(s))."
         )
     return chosen
@@ -277,6 +303,7 @@ class Handler(Agent):
         if source.endswith("v=...") or source == "...":
             source = ""
         query = str(raw_query).strip() if raw_query and str(raw_query).strip() else DEFAULT_FILM_QUERY
+        min_year = int(ctx.params.get("min_year") or DEFAULT_MIN_YEAR)
 
         discovered_from_query: str | None = None
         resume_from_s = 0.0
@@ -294,13 +321,13 @@ class Handler(Agent):
                 used_ids = get_completed_source_ids() | {
                     str(r.get("source_id")) for r in load_queue(DEFAULT_QUEUE_PATH) if r.get("source_id")
                 }
-                ctx.log(f"No active unfinished film; searching Internet Archive for public-domain English film: {query!r}...")
+                ctx.log(f"No active unfinished film; searching Internet Archive for English film (year >= {min_year}): {query!r}...")
                 ctx.progress(5)
                 try:
-                    chosen = await search_archive_org_film(query, used_ids)
+                    chosen = await search_archive_org_film(query, used_ids, min_year=min_year)
                     source = chosen["url"]
                     discovered_from_query = query
-                    ctx.log(f"Selected Archive.org public-domain film: {chosen['title']} ({source})")
+                    ctx.log(f"Selected Archive.org film: {chosen['title']} ({chosen.get('year') or 'year unknown'}) ({source})")
                 except Exception as arch_err:  # noqa: BLE001
                     ctx.log(f"Archive.org search failed ({arch_err}); falling back to YouTube yt-dlp search...", "warning")
                     ytdlp = shutil.which("yt-dlp")
