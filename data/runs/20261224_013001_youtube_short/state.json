@@ -67,14 +67,15 @@
   },
   "started_at": "2026-12-24T01:30:01+00:00",
   "ended_at": null,
-  "revision_rounds": 0,
+  "revision_rounds": 1,
   "cost": {
-    "total_usd": 0.015041,
+    "total_usd": 0.017795,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.002892,
       "scriptwriter": 0.011683,
-      "packaging": 0.000466
+      "packaging": 0.000466,
+      "qa_reviewer": 0.002754
     }
   },
   "agents": {
@@ -435,11 +436,11 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-12-24T01:30:19+00:00",
-      "ended_at": "2026-12-24T01:30:36+00:00",
-      "attempt": 1,
+      "status": "running",
+      "progress": 10,
+      "started_at": "2026-12-24T01:32:17+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "default",
@@ -484,10 +485,31 @@
           "ts": "2026-12-24T01:30:36+00:00",
           "level": "info",
           "msg": "Approved by schedule (auto-approve)"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[en] accuracy review: The script provides conflicting data on neural latency. Scene 03 claims a 'full tenth of a second' (100ms), while Scene 06 claims an 'eighty-millisecond delay'. Update Scene 06 to say 'one hundred-millisecond delay' to ensure consistency."
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'default'"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
         }
       ],
       "errors": [],
-      "feedback": [],
+      "feedback": [
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[en] accuracy review: The script provides conflicting data on neural latency. Scene 03 claims a 'full tenth of a second' (100ms), while Scene 06 claims an 'eighty-millisecond delay'. Update Scene 06 to say 'one hundred-millisecond delay' to ensure consistency."
+        }
+      ],
       "cost_usd": 0.011683
     },
     "visuals": {
@@ -497,8 +519,8 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "needs_revision",
+      "progress": 0,
       "started_at": "2026-12-24T01:30:36+00:00",
       "ended_at": "2026-12-24T01:31:21+00:00",
       "attempt": 1,
@@ -568,10 +590,26 @@
           "ts": "2026-12-24T01:31:21+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[all] people rule: scene_06: A woman is clearly visible in a wide shot, walking in water alongside a man; her full body and clothing are shown.. Replace with footage without women (a face-only close-up is the only exception)."
         }
       ],
       "errors": [],
-      "feedback": [],
+      "feedback": [
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[all] people rule: scene_06: A woman is clearly visible in a wide shot, walking in water alongside a man; her full body and clothing are shown.. Replace with footage without women (a face-only close-up is the only exception)."
+        }
+      ],
       "cost_usd": 0.0
     },
     "audio": {
@@ -581,8 +619,8 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-24T01:30:36+00:00",
       "ended_at": "2026-12-24T01:31:04+00:00",
       "attempt": 1,
@@ -626,6 +664,11 @@
           "ts": "2026-12-24T01:31:04+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [],
@@ -640,8 +683,8 @@
         "visuals"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-24T01:31:21+00:00",
       "ended_at": "2026-12-24T01:31:28+00:00",
       "attempt": 1,
@@ -725,6 +768,16 @@
           "ts": "2026-12-24T01:31:28+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -739,8 +792,8 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-24T01:31:21+00:00",
       "ended_at": "2026-12-24T01:31:59+00:00",
       "attempt": 1,
@@ -786,6 +839,16 @@
           "ts": "2026-12-24T01:31:59+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -800,10 +863,10 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-24T01:31:59+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-24T01:32:17+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -817,7 +880,11 @@
         ],
         "metadata": "metadata.json"
       },
-      "outputs": {},
+      "outputs": {
+        "report": "qa_report.md",
+        "data": "qa_report.json",
+        "thumbnail_en": "thumbnail_en.png"
+      },
       "logs": [
         {
           "ts": "2026-12-24T01:31:59+00:00",
@@ -828,11 +895,46 @@
           "ts": "2026-12-24T01:32:02+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-24T01:32:06+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 4.4s (tokens in 1238, out 88, thinking 0)"
+        },
+        {
+          "ts": "2026-12-24T01:32:12+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 4.6s (tokens in 3490, out 42, thinking 0)"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "warning",
+          "msg": "2 blocking issue(s); sending back to: script, visuals"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-24T01:32:17+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.0
+      "cost_usd": 0.002754
     }
   },
   "checkpoints": {
@@ -868,7 +970,7 @@
       "type": "approve",
       "step": "script",
       "route_to": "script",
-      "status": "approved",
+      "status": "idle",
       "options": [],
       "choice": null,
       "comment": null,
@@ -889,7 +991,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-24T01:32:06+00:00",
+    "exported_at": "2026-12-24T01:32:24+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/51482838090"
   }
