@@ -449,6 +449,11 @@
           "ts": "2026-12-24T18:45:55+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        },
+        {
+          "ts": "2026-12-24T18:46:25+00:00",
+          "level": "warning",
+          "msg": "Gemini connection timed out on default route; retrying over IPv4"
         }
       ],
       "errors": [],
@@ -623,7 +628,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-24T18:46:16+00:00",
+    "exported_at": "2026-12-24T18:46:33+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/51646477636"
   }
