@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:01.91,Headline,,0,0,0,,{\fad(150,150)}BITE YOUR TONGUE
+Dialogue: 1,0:00:02.01,0:00:07.47,Headline,,0,0,0,,{\fad(150,150)}STARE AT THE LEMON
+Dialogue: 1,0:00:07.57,0:00:13.59,Headline,,0,0,0,,{\fad(150,150)}IMAGINE SOUR ACID
+Dialogue: 1,0:00:13.69,0:00:15.79,Headline,,0,0,0,,{\fad(150,150)}FEEL THE GLITCH
+Dialogue: 1,0:00:15.89,0:00:21.09,Headline,,0,0,0,,{\fad(150,150)}SALIVARY GLAND SURGE
+Dialogue: 1,0:00:21.19,0:00:29.17,Headline,,0,0,0,,{\fad(150,150)}BRAIN FIRES CHEMICALS
+Dialogue: 1,0:00:29.27,0:00:35.66,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:00.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Bite your {\c&H0000E5FF&}tongue{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.73,0:00:01.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} now
+Dialogue: 0,0:00:02.09,0:00:02.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Hold it {\c&H0000E5FF&}gently{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.77,0:00:03.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}between{\c&H00FFFFFF&} your front
+Dialogue: 0,0:00:03.38,0:00:03.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}teeth
+Dialogue: 0,0:00:04.07,0:00:05.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and stare {\c&H0000E5FF&}directly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.21,0:00:06.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}into this {\c&H0000E5FF&}fresh{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.37,0:00:07.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}dripping{\c&H00FFFFFF&} lemon
+Dialogue: 0,0:00:07.60,0:00:08.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Imagine {\c&H0000E5FF&}squeezing{\c&H00FFFFFF&} that
+Dialogue: 0,0:00:08.75,0:00:09.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}stinging
+Dialogue: 0,0:00:09.66,0:00:10.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}sour {\c&H0000E5FF&}yellow{\c&H00FFFFFF&} citrus
+Dialogue: 0,0:00:10.96,0:00:11.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}juice{\c&H00FFFFFF&} all over
+Dialogue: 0,0:00:11.85,0:00:12.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the raw {\c&H0000E5FF&}edges{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.64,0:00:13.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of your {\c&H0000E5FF&}tongue{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.71,0:00:14.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Wait{\c&H00FFFFFF&} for the
+Dialogue: 0,0:00:14.28,0:00:15.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}physical{\c&H00FFFFFF&} glitch to
+Dialogue: 0,0:00:15.06,0:00:15.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hit
+Dialogue: 0,0:00:15.91,0:00:17.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}salivary{\c&H00FFFFFF&} glands
+Dialogue: 0,0:00:17.08,0:00:18.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}instantly{\c&H00FFFFFF&} flooded your
+Dialogue: 0,0:00:18.05,0:00:19.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}mouth{\c&H00FFFFFF&} with sour
+Dialogue: 0,0:00:19.09,0:00:19.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}phantom{\c&H00FFFFFF&} liquid
+Dialogue: 0,0:00:20.24,0:00:20.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}didn't{\c&H00FFFFFF&} they
+Dialogue: 0,0:00:21.19,0:00:21.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}That is your
+Dialogue: 0,0:00:21.69,0:00:23.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}cephalic{\c&H00FFFFFF&} phase response
+Dialogue: 0,0:00:23.51,0:00:24.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your brain {\c&H0000E5FF&}anticipates{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.59,0:00:25.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}taste and {\c&H0000E5FF&}physically{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.79,0:00:27.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}fires {\c&H0000E5FF&}digestive{\c&H00FFFFFF&} chemicals
+Dialogue: 0,0:00:27.30,0:00:28.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}before{\c&H00FFFFFF&} food even
+Dialogue: 0,0:00:28.23,0:00:28.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}touches{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:29.29,0:00:30.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.33,0:00:31.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}body{\c&H00FFFFFF&} hack and
+Dialogue: 0,0:00:31.19,0:00:32.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES if
+Dialogue: 0,0:00:32.10,0:00:32.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your mouth {\c&H0000E5FF&}watered{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.14,0:00:33.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}If you {\c&H0000E5FF&}missed{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.58,0:00:34.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the surge {\c&H0000E5FF&}simply{\c&H00FFFFFF&}
