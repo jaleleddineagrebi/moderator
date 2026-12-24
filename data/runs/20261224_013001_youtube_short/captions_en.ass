@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.94,Headline,,0,0,0,,{\fad(150,150)}TAP AT OVERLAP!
+Dialogue: 1,0:00:03.04,0:00:09.13,Headline,,0,0,0,,{\fad(150,150)}YOU WERE LATE
+Dialogue: 1,0:00:09.23,0:00:15.24,Headline,,0,0,0,,{\fad(150,150)}100MS BRAIN LAG
+Dialogue: 1,0:00:15.34,0:00:17.93,Headline,,0,0,0,,{\fad(150,150)}CAN YOU WIN?
+Dialogue: 1,0:00:18.03,0:00:23.15,Headline,,0,0,0,,{\fad(150,150)}PAST VS REALITY
+Dialogue: 1,0:00:23.25,0:00:28.59,Headline,,0,0,0,,{\fad(150,150)}LIVING IN DELAY
+Dialogue: 1,0:00:28.69,0:00:36.09,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.10,0:00:01.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Tap {\c&H0000E5FF&}exactly{\c&H00FFFFFF&} when
+Dialogue: 0,0:00:01.02,0:00:02.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}these dots {\c&H0000E5FF&}overlap{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.09,0:00:03.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}missed{\c&H00FFFFFF&} didn't
+Dialogue: 0,0:00:03.89,0:00:04.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you
+Dialogue: 0,0:00:04.92,0:00:05.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Most {\c&H0000E5FF&}people{\c&H00FFFFFF&} hit
+Dialogue: 0,0:00:05.64,0:00:06.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}glass{\c&H00FFFFFF&} way
+Dialogue: 0,0:00:06.24,0:00:07.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}too late {\c&H0000E5FF&}because{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.01,0:00:07.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}hardware{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:07.76,0:00:08.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}glitching
+Dialogue: 0,0:00:09.28,0:00:09.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This is {\c&H0000E5FF&}neural{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.94,0:00:10.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}latency
+Dialogue: 0,0:00:11.29,0:00:11.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It {\c&H0000E5FF&}takes{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:11.75,0:00:12.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}full {\c&H0000E5FF&}tenth{\c&H00FFFFFF&} of
+Dialogue: 0,0:00:12.33,0:00:12.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}second{\c&H00FFFFFF&} for
+Dialogue: 0,0:00:12.86,0:00:13.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:13.51,0:00:14.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}render{\c&H00FFFFFF&} the world
+Dialogue: 0,0:00:15.39,0:00:16.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:16.05,0:00:16.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}test the {\c&H0000E5FF&}second{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.76,0:00:17.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}one
+Dialogue: 0,0:00:18.07,0:00:18.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}eyes{\c&H00FFFFFF&} see
+Dialogue: 0,0:00:18.65,0:00:19.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the dot but
+Dialogue: 0,0:00:19.39,0:00:19.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}by the {\c&H0000E5FF&}time{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.91,0:00:20.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}thumb{\c&H00FFFFFF&} moves
+Dialogue: 0,0:00:20.98,0:00:21.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}moment{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:21.51,0:00:22.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}already{\c&H00FFFFFF&} history
+Dialogue: 0,0:00:23.30,0:00:23.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}You're{\c&H00FFFFFF&} living in
+Dialogue: 0,0:00:23.80,0:00:25.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}an {\c&H0000E5FF&}eighty-millisecond{\c&H00FFFFFF&} delay
+Dialogue: 0,0:00:25.21,0:00:25.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}forever{\c&H00FFFFFF&} trapped in
+Dialogue: 0,0:00:25.97,0:00:27.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}processed{\c&H00FFFFFF&} version
+Dialogue: 0,0:00:27.04,0:00:27.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of the {\c&H0000E5FF&}past{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.74,0:00:29.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.86,0:00:30.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:30.57,0:00:31.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} FAILED or
+Dialogue: 0,0:00:31.81,0:00:32.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}GOT IT {\c&H0000E5FF&}below{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.35,0:00:34.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now try {\c&H0000E5FF&}again{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.35,0:00:34.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to
