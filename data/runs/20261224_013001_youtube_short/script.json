@@ -1,0 +1,145 @@
+{
+  "title": "The Interactive Mirror Image Brain Trap",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Tap exactly when these dots overlap!"
+      },
+      "on_screen": {
+        "en": "TAP AT OVERLAP!"
+      },
+      "visual": {
+        "description": "Two bright spheres moving slowly toward each other on a dark digital grid background.",
+        "search_terms": [
+          "moving geometric shapes",
+          "circles colliding",
+          "motion graphic animation"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Brain Trap",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "You missed, didn't you? Most people hit the glass way too late because your hardware is glitching."
+      },
+      "on_screen": {
+        "en": "YOU WERE LATE"
+      },
+      "visual": {
+        "description": "A man looking at his hands in confusion with a puzzled facial expression.",
+        "search_terms": [
+          "surprised man face",
+          "puzzled guy",
+          "hand scratching head"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "This is neural latency. It takes a full tenth of a second for your brain to render the world."
+      },
+      "on_screen": {
+        "en": "100MS BRAIN LAG"
+      },
+      "visual": {
+        "description": "Abstract visualization of glowing electric pulses moving through a digital circuit network.",
+        "search_terms": [
+          "glowing brain synapses",
+          "electric nerve signals",
+          "digital connection lines"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Wait until you test the second one."
+      },
+      "on_screen": {
+        "en": "CAN YOU WIN?"
+      },
+      "visual": {
+        "description": "An extreme macro close-up of a human eye pupil dilating rapidly.",
+        "search_terms": [
+          "macro eye pupil",
+          "staring eyeball",
+          "optical lens zoom"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Your eyes see the dot, but by the time your thumb moves, the moment is already history."
+      },
+      "on_screen": {
+        "en": "PAST VS REALITY"
+      },
+      "visual": {
+        "description": "An hourglass with sand falling quickly next to a ticking mechanical stopwatch.",
+        "search_terms": [
+          "spinning clock hands",
+          "hourglass sand running",
+          "time passing fast"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "You're living in an eighty-millisecond delay, forever trapped in a 'processed' version of the past."
+      },
+      "on_screen": {
+        "en": "LIVING IN DELAY"
+      },
+      "visual": {
+        "description": "A blurry time-lapse of a crowded city street at night with light trails.",
+        "search_terms": [
+          "ghostly figure walking",
+          "night city blur",
+          "long exposure traffic"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's brain test and comment 'FAILED' or 'GOT IT' below. Now, try again to..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A close-up shot of a thumb tapping a smartphone screen repeatedly.",
+        "search_terms": [
+          "typing on phone",
+          "finger clicking button",
+          "hand using smartphone"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "interactive-screen-tapping-test",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 35.3
+  }
+}
