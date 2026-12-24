@@ -221,14 +221,16 @@ def test_archive_org_film_selection_and_file_picking():
     from agents.film_fetcher.handler import _pick_archive_files, select_archive_org_film
 
     docs = [
-        {"identifier": "already_done", "title": "Already Done"},
-        {"identifier": "charade_1963", "title": "Charade (1963)"},
+        {"identifier": "already_done", "title": "Already Done", "year": 2015},
+        {"identifier": "old_classic_1963", "title": "Charade (1963)", "year": 1963},
+        {"identifier": "modern_film_2018", "title": "Modern Indie (2018)", "year": 2018},
     ]
-    picked = select_archive_org_film(docs, used_source_ids={"already_done"})
+    picked = select_archive_org_film(docs, used_source_ids={"already_done"}, min_year=2000)
     assert picked == {
-        "id": "charade_1963",
-        "title": "Charade (1963)",
-        "url": "https://archive.org/details/charade_1963",
+        "id": "modern_film_2018",
+        "title": "Modern Indie (2018)",
+        "year": 2018,
+        "url": "https://archive.org/details/modern_film_2018",
     }
 
     mp4, sub = _pick_archive_files({
