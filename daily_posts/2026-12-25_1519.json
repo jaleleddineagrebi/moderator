@@ -1,0 +1,71 @@
+[
+  {
+    "slug": "the-ghost-in-your-attentional-blink-1225",
+    "title": "The Ghost in Your Attentional Blink",
+    "hook": "You assume your visual awareness captures the digital world seamlessly, but neuroscience reveals your brain drops frames faster than a lagged server.",
+    "summary": "When interacting with high-speed AI interfaces, our brains experience an 'attentional blink'—a temporary blind spot where rapid stimuli render us momentarily incapable of perceiving vital data changes. This cognitive bottleneck means we actively hallucinate continuity while missing critical algorithmic shifts right in front of us.",
+    "contentMarkdown": "## The Psychological Paradox\n\nHuman consciousness operates under a persistent illusion of continuous, panoramic awareness. We scroll through complex AI-generated dashboards, code repositories, and analytical readouts believing we ingest every pixel of data. Yet, cognitive psychology demonstrates that our perceptual system is fundamentally cinematic: it stitches together discrete snapshots rather than streaming a live feed. When artificial intelligence accelerates the pace of information delivery, it exploits this evolutionary constraint, inducing a state akin to clinical change blindness. \n\n## What the Science Shows\n\nClassic experiments in visual cognition—such as the attentional blink paradigm—reveal that when two target stimuli appear within 200 to 500 milliseconds of each other, the brain routinely fails to register the second. The neural machinery is simply too busy processing the initial input, leaving a temporary processing blackout. \n\nIn human-AI collaboration, conversational or predictive agents generate insights at machine speed. As we decode one algorithmic output, the interface updates or mutates context beneath our gaze. Because our working memory is occupied with the first cognitive load, our attentional spotlight blinks. We fail to notice missing parameters, hallucinated syntax, or altered ethical constraints in the AI's latest iteration. We mistake our internal narrative of comprehension for actual perceptual capture.\n\n## Daily Brain Bias Check\n\nWhen reviewing an AI-generated document or code block, pause and ask yourself: *Am I actually reading every line, or is my brain filling in the blanks based on what I expect the output to be?* Actively force a ten-second delay before accepting any algorithmic output to break the momentum of your attentional blink.\n\n## Practical Takeaway\n\nTreat your cognitive bandwidth as a scarce resource when collaborating with machines. Slow your pacing deliberately when switching contexts between your own thoughts and AI-generated outputs to bypass the biological blind spots of your visual and working memory systems.",
+    "coverImageUrl": "https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?auto=format&fit=crop&w=1200&q=80",
+    "imageCredit": "Milad Fakurian via Unsplash",
+    "tags": [
+      "Cognitive Bias",
+      "Attentional Blink",
+      "Neuroscience",
+      "Human-AI Teaming",
+      "Perception"
+    ],
+    "sourceUrls": [
+      "https://arxiv.org",
+      "https://nature.com/neuro"
+    ],
+    "aiModelUsed": "gemini-flash-lite-latest",
+    "synthesisCostUsd": 0.001017,
+    "youtubeShortId": "QFarT0wdeIg",
+    "youtubeShort": {
+      "id": "QFarT0wdeIg",
+      "title": "Your Brain Just Deleted This... #shorts",
+      "youtubeUrl": "https://www.youtube.com/shorts/QFarT0wdeIg",
+      "embedUrl": "https://www.youtube.com/embed/QFarT0wdeIg",
+      "topic": "Your Brain Just Deleted This... #shorts",
+      "hookAngle": "Did the yellow dots disappear? Comment GONE or NO 👇",
+      "publishedAt": "2026-12-25T10:43:04Z",
+      "angle": "Did the yellow dots disappear? Comment GONE or NO 👇"
+    },
+    "status": "PUBLISHED",
+    "publishedAt": "2026-12-25T15:19:09.095235+00:00"
+  },
+  {
+    "slug": "the-decoy-effect-how-algorithms-steer-choice-1225",
+    "title": "The Decoy Effect: How Algorithms Steer Choice",
+    "hook": "You assume your choices are your own, but behavioral economics proves a hidden option changes everything. Why does introducing a flawed alternative radically shift human preference?",
+    "summary": "The decoy effect, or asymmetric dominance, occurs when our valuation of two options shifts drastically by the introduction of a third, inferior choice. As AI systems curate our digital menus, they exploit this cognitive glitch to manufacture consensus without our conscious awareness.",
+    "contentMarkdown": "## The Psychological Paradox\n\nHuman decision-making relies on relative comparison rather than absolute valuation. When presented with two distinct choices, our prefrontal cortex weighs trade-offs dynamically. However, introduce a third, asymmetrical decoy—an option intentionally made unattractive—and our internal valuation system breaks down. We suddenly find ourselves gravitating toward the target option simply because it looks superior to the decoy, ignoring whether we actually desire it.\n\n## What the Science Shows\n\nNeuroimaging studies reveal that the decoy effect exploits the brain's energy-saving heuristic mechanisms. Evaluating absolute utility requires high metabolic cost in the dorsolateral prefrontal cortex. By offering a decoy, algorithms reduce the cognitive load of comparison, forcing a shortcut through the ventromedial prefrontal cortex—the brain's reward and valuation center. The algorithm doesn't change your mind through persuasion; it alters the spatial architecture of your choices, weaponizing context against rationality.\n\n## Daily Brain Bias Check\n\nWhen browsing AI-curated recommendations, streaming platforms, or pricing tiers, pause and ask yourself: \"Am I choosing this option because I genuinely want it, or because it makes the other choices look worse?\" Strip away the surrounding options and evaluate your top choice in complete isolation.\n\n## Practical Takeaway\n\nProtect your agency by forcing absolute evaluation. Whenever an automated system presents you with a curated set of choices, manually invent a fourth option that serves your actual needs, bypassing the psychological trap of relative comparison.",
+    "coverImageUrl": "https://images.unsplash.com/photo-1563089145-599997674d42?auto=format&fit=crop&w=1200&q=80",
+    "imageCredit": "ettocl via Unsplash",
+    "tags": [
+      "Cognitive Bias",
+      "Decision Making",
+      "Behavioral Economics",
+      "Human-AI Teaming"
+    ],
+    "sourceUrls": [
+      "https://arxiv.org",
+      "https://nature.com/neuro"
+    ],
+    "aiModelUsed": "gemini-flash-lite-latest",
+    "synthesisCostUsd": 0.000871,
+    "youtubeShortId": "aYTElbcxtFY",
+    "youtubeShort": {
+      "id": "aYTElbcxtFY",
+      "title": "You Are Falling For This Supermarket Trap #shorts",
+      "youtubeUrl": "https://www.youtube.com/shorts/aYTElbcxtFY",
+      "embedUrl": "https://www.youtube.com/embed/aYTElbcxtFY",
+      "topic": "You Are Falling For This Supermarket Trap #shorts",
+      "hookAngle": "Did this grocery trick fool you? Comment YES or NO below.",
+      "publishedAt": "2026-12-25T01:37:00Z",
+      "angle": "Did this grocery trick fool you? Comment YES or NO below."
+    },
+    "status": "PUBLISHED",
+    "publishedAt": "2026-12-25T15:19:11.474064+00:00"
+  }
+]
