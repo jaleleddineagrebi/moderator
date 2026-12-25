@@ -1,0 +1,126 @@
+{
+  "title": "The Disappearing Dot Brain Glitch",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Stare at the cross in the middle. Don’t blink."
+      },
+      "on_screen": {
+        "en": "STARE AT THE CROSS"
+      },
+      "visual": {
+        "description": "Macro close-up of a man's eye staring intensely into the camera without blinking.",
+        "search_terms": [
+          "man eye staring",
+          "macro eye focus",
+          "pupil close up"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Stare Test",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Keep your eyes locked right there. While you focus, those yellow dots around the edge are going to vanish into thin air."
+      },
+      "on_screen": {
+        "en": "DON'T LOOK AWAY"
+      },
+      "visual": {
+        "description": "A time-lapse of fast-moving clouds across a dark mountain range at night.",
+        "search_terms": [
+          "fast moving clouds",
+          "night sky timelapse",
+          "stormy clouds motion"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "This isn't a video edit. It’s a biological glitch called Troxler’s Fading. Your brain is literally deleting information it deems useless."
+      },
+      "on_screen": {
+        "en": "BRAIN DELETING DATA"
+      },
+      "visual": {
+        "description": "A circuit board with neon blue pulses of light moving through the pathways.",
+        "search_terms": [
+          "circuit board glowing",
+          "digital data flow",
+          "technology microchip"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But wait, it gets creepier. Your mind is actually filling in the gaps with whatever background it sees."
+      },
+      "on_screen": {
+        "en": "WAIT IT GETS CREEPIER"
+      },
+      "visual": {
+        "description": "Thick white fog rolling over a dark pine forest in slow motion.",
+        "search_terms": [
+          "fog rolling forest",
+          "misty woods motion",
+          "atmospheric smoke"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Glitch Explained",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "If the yellow dots have completely disappeared by now, your neurons just went on standby mode. They only come back when you blink."
+      },
+      "on_screen": {
+        "en": "NEURONS ON STANDBY"
+      },
+      "visual": {
+        "description": "A man in a dark room suddenly looking surprised and blinking his eyes rapidly.",
+        "search_terms": [
+          "man surprised face",
+          "shocked expression",
+          "low light portrait"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Comment GONE if it worked and subscribe for more brain hacks, just because you..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A man's hand pressing a large, glowing red mechanical button in a dark industrial setting.",
+        "search_terms": [
+          "hand pressing button",
+          "finger push switch",
+          "mechanical button press"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    }
+  ],
+  "idea_id": "interactive-screen-stare-blindness",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 38.9
+  }
+}
