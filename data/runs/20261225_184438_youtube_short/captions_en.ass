@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.66,Headline,,0,0,0,,{\fad(150,150)}FREEZE RIGHT NOW
+Dialogue: 1,0:00:02.76,0:00:09.49,Headline,,0,0,0,,{\fad(150,150)}ZERO PERMISSIONS NEEDED
+Dialogue: 1,0:00:09.59,0:00:17.02,Headline,,0,0,0,,{\fad(150,150)}RECONSTRUCTING YOUR PINS
+Dialogue: 1,0:00:17.12,0:00:19.99,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY TRUTH
+Dialogue: 1,0:00:20.09,0:00:26.90,Headline,,0,0,0,,{\fad(150,150)}READING YOUR PULSE
+Dialogue: 1,0:00:27.00,0:00:33.06,Headline,,0,0,0,,{\fad(150,150)}DISABLE MOTION SENSORS
+Dialogue: 1,0:00:33.16,0:00:40.93,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.10,0:00:00.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Hold your {\c&H0000E5FF&}phone{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.88,0:00:01.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}completely{\c&H00FFFFFF&} still
+Dialogue: 0,0:00:02.80,0:00:03.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Right{\c&H00FFFFFF&} now shady
+Dialogue: 0,0:00:03.82,0:00:04.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}websites{\c&H00FFFFFF&} can access
+Dialogue: 0,0:00:04.91,0:00:06.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your phone's {\c&H0000E5FF&}accelerometer{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.22,0:00:07.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}gyroscope{\c&H00FFFFFF&} without
+Dialogue: 0,0:00:07.42,0:00:08.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ever {\c&H0000E5FF&}asking{\c&H00FFFFFF&} for
+Dialogue: 0,0:00:08.14,0:00:08.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}permission
+Dialogue: 0,0:00:09.64,0:00:11.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Microscopic{\c&H00FFFFFF&} vibrations from
+Dialogue: 0,0:00:11.19,0:00:12.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}fingertips{\c&H00FFFFFF&} let
+Dialogue: 0,0:00:12.14,0:00:13.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hackers {\c&H0000E5FF&}reconstruct{\c&H00FFFFFF&} passwords
+Dialogue: 0,0:00:13.71,0:00:14.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}secret{\c&H00FFFFFF&} PINs
+Dialogue: 0,0:00:14.60,0:00:15.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}with ninety {\c&H0000E5FF&}percent{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.55,0:00:16.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}accuracy
+Dialogue: 0,0:00:17.17,0:00:17.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:17.87,0:00:18.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hear the {\c&H0000E5FF&}creepiest{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.69,0:00:19.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}part
+Dialogue: 0,0:00:20.14,0:00:21.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Tiny pulse {\c&H0000E5FF&}vibrations{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.39,0:00:21.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}from your {\c&H0000E5FF&}hand{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.00,0:00:22.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}allow {\c&H0000E5FF&}trackers{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:22.72,0:00:23.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}measure your {\c&H0000E5FF&}real-time{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.68,0:00:24.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}heart{\c&H00FFFFFF&} rate and
+Dialogue: 0,0:00:24.32,0:00:25.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}uniquely {\c&H0000E5FF&}fingerprint{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:25.42,0:00:26.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}identity
+Dialogue: 0,0:00:27.04,0:00:27.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Open your {\c&H0000E5FF&}mobile{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.97,0:00:28.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}browser {\c&H0000E5FF&}settings{\c&H00FFFFFF&} right
+Dialogue: 0,0:00:28.96,0:00:29.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}now and {\c&H0000E5FF&}toggle{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.64,0:00:30.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}motion and {\c&H0000E5FF&}orientation{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.93,0:00:32.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}access {\c&H0000E5FF&}completely{\c&H00FFFFFF&} off
+Dialogue: 0,0:00:33.21,0:00:34.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for elite
+Dialogue: 0,0:00:34.24,0:00:35.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}tech {\c&H0000E5FF&}survival{\c&H00FFFFFF&} secrets
+Dialogue: 0,0:00:35.63,0:00:36.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} CHECKED if
+Dialogue: 0,0:00:36.36,0:00:37.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}locked{\c&H00FFFFFF&} yours
+Dialogue: 0,0:00:37.03,0:00:37.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}down{\c&H00FFFFFF&} and stay
+Dialogue: 0,0:00:37.91,0:00:38.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}alert{\c&H00FFFFFF&} which is
+Dialogue: 0,0:00:38.61,0:00:39.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why you {\c&H0000E5FF&}must{\c&H00FFFFFF&}
