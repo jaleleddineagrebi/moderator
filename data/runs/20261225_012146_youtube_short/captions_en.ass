@@ -12,46 +12,45 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.05,0:00:02.46,Headline,,0,0,0,,{\fad(150,150)}EYE LEVEL TRAP
-Dialogue: 1,0:00:02.56,0:00:09.78,Headline,,0,0,0,,{\fad(150,150)}THE GOLDEN ZONE
-Dialogue: 1,0:00:09.88,0:00:17.33,Headline,,0,0,0,,{\fad(150,150)}30% PRICE MARKUP
-Dialogue: 1,0:00:17.43,0:00:22.68,Headline,,0,0,0,,{\fad(150,150)}LOOK AT FLOOR
-Dialogue: 1,0:00:22.78,0:00:29.70,Headline,,0,0,0,,{\fad(150,150)}BOTTOM SHELF SAVINGS
-Dialogue: 1,0:00:29.80,0:00:36.93,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
-Dialogue: 0,0:00:00.07,0:00:01.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Never buy {\c&H0000E5FF&}groceries{\c&H00FFFFFF&}
-Dialogue: 0,0:00:01.28,0:00:02.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}at eye {\c&H0000E5FF&}level{\c&H00FFFFFF&}
-Dialogue: 0,0:00:02.60,0:00:03.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Supermarkets{\c&H00FFFFFF&} call the
-Dialogue: 0,0:00:03.69,0:00:04.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}center{\c&H00FFFFFF&} shelf the
-Dialogue: 0,0:00:04.57,0:00:05.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Golden{\c&H00FFFFFF&} Zone
-Dialogue: 0,0:00:05.71,0:00:06.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Big {\c&H0000E5FF&}brands{\c&H00FFFFFF&} pay
-Dialogue: 0,0:00:06.64,0:00:07.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}millions{\c&H00FFFFFF&} just to
-Dialogue: 0,0:00:07.53,0:00:08.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}dominate your {\c&H0000E5FF&}immediate{\c&H00FFFFFF&}
-Dialogue: 0,0:00:08.65,0:00:09.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}line of {\c&H0000E5FF&}sight{\c&H00FFFFFF&}
-Dialogue: 0,0:00:09.89,0:00:10.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}These{\c&H00FFFFFF&} items often
-Dialogue: 0,0:00:10.87,0:00:11.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}cost thirty {\c&H0000E5FF&}percent{\c&H00FFFFFF&}
-Dialogue: 0,0:00:11.90,0:00:12.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}more{\c&H00FFFFFF&} for the
-Dialogue: 0,0:00:12.54,0:00:13.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}same {\c&H0000E5FF&}ingredients{\c&H00FFFFFF&}
-Dialogue: 0,0:00:13.90,0:00:14.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}They are {\c&H0000E5FF&}weaponizing{\c&H00FFFFFF&}
-Dialogue: 0,0:00:14.89,0:00:16.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}laziness{\c&H00FFFFFF&} against
-Dialogue: 0,0:00:16.09,0:00:16.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your bank {\c&H0000E5FF&}account{\c&H00FFFFFF&}
-Dialogue: 0,0:00:17.45,0:00:18.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:18.08,0:00:18.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:19.35,0:00:20.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Look {\c&H0000E5FF&}straight{\c&H00FFFFFF&} down
-Dialogue: 0,0:00:20.19,0:00:20.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}toward{\c&H00FFFFFF&} the floor
-Dialogue: 0,0:00:20.98,0:00:21.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}next{\c&H00FFFFFF&} time
-Dialogue: 0,0:00:21.57,0:00:22.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you are {\c&H0000E5FF&}shopping{\c&H00FFFFFF&}
-Dialogue: 0,0:00:22.81,0:00:24.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stores {\c&H0000E5FF&}deliberately{\c&H00FFFFFF&} bury
-Dialogue: 0,0:00:24.23,0:00:25.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}cheapest{\c&H00FFFFFF&} bulk
-Dialogue: 0,0:00:25.05,0:00:25.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}staples{\c&H00FFFFFF&} on the
-Dialogue: 0,0:00:25.81,0:00:27.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}bottom shelf {\c&H0000E5FF&}knowing{\c&H00FFFFFF&}
-Dialogue: 0,0:00:27.24,0:00:28.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}most {\c&H0000E5FF&}shoppers{\c&H00FFFFFF&} refuse
-Dialogue: 0,0:00:28.41,0:00:28.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to bend {\c&H0000E5FF&}their{\c&H00FFFFFF&}
-Dialogue: 0,0:00:28.89,0:00:29.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}knees
-Dialogue: 0,0:00:29.80,0:00:30.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}A {\c&H0000E5FF&}quick{\c&H00FFFFFF&} squat
-Dialogue: 0,0:00:30.50,0:00:31.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}saves you {\c&H0000E5FF&}hundreds{\c&H00FFFFFF&}
-Dialogue: 0,0:00:31.86,0:00:32.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
-Dialogue: 0,0:00:32.83,0:00:33.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hacks and {\c&H0000E5FF&}comment{\c&H00FFFFFF&}
-Dialogue: 0,0:00:33.70,0:00:34.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}TRICKED{\c&H00FFFFFF&} if they
-Dialogue: 0,0:00:34.33,0:00:34.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}got you so
-Dialogue: 0,0:00:34.95,0:00:35.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}remember{\c&H00FFFFFF&} that you
-Dialogue: 0,0:00:35.53,0:00:35.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}should
+Dialogue: 1,0:00:00.05,0:00:02.54,Headline,,0,0,0,,{\fad(150,150)}EYE LEVEL TRAP
+Dialogue: 1,0:00:02.64,0:00:10.04,Headline,,0,0,0,,{\fad(150,150)}THE GOLDEN ZONE
+Dialogue: 1,0:00:10.14,0:00:16.40,Headline,,0,0,0,,{\fad(150,150)}30% PRICE MARKUP
+Dialogue: 1,0:00:16.50,0:00:19.75,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
+Dialogue: 1,0:00:19.85,0:00:25.77,Headline,,0,0,0,,{\fad(150,150)}BOTTOM SHELF SAVINGS
+Dialogue: 1,0:00:25.87,0:00:29.27,Headline,,0,0,0,,{\fad(150,150)}SAVE HUNDREDS INSTANTLY
+Dialogue: 1,0:00:29.37,0:00:35.15,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.05,0:00:01.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stop buying {\c&H0000E5FF&}groceries{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.37,0:00:02.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}at eye {\c&H0000E5FF&}level{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.67,0:00:03.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Supermarkets{\c&H00FFFFFF&} use a
+Dialogue: 0,0:00:03.79,0:00:05.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}psychological{\c&H00FFFFFF&} tactic called
+Dialogue: 0,0:00:05.31,0:00:06.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}Golden{\c&H00FFFFFF&} Zone
+Dialogue: 0,0:00:06.56,0:00:07.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Big {\c&H0000E5FF&}brands{\c&H00FFFFFF&} pay
+Dialogue: 0,0:00:07.37,0:00:08.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}millions{\c&H00FFFFFF&} to stay
+Dialogue: 0,0:00:08.27,0:00:08.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} in your
+Dialogue: 0,0:00:08.91,0:00:09.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}line of {\c&H0000E5FF&}sight{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.15,0:00:10.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}These{\c&H00FFFFFF&} items are
+Dialogue: 0,0:00:10.96,0:00:11.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}marked{\c&H00FFFFFF&} up thirty
+Dialogue: 0,0:00:11.80,0:00:12.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}percent{\c&H00FFFFFF&} for the
+Dialogue: 0,0:00:12.53,0:00:13.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}same {\c&H0000E5FF&}ingredients{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.90,0:00:14.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}You're{\c&H00FFFFFF&} paying for
+Dialogue: 0,0:00:14.56,0:00:16.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}marketing{\c&H00FFFFFF&} not quality
+Dialogue: 0,0:00:16.52,0:00:17.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:17.11,0:00:17.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:17.95,0:00:18.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}about your {\c&H0000E5FF&}shopping{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.82,0:00:19.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}habits
+Dialogue: 0,0:00:19.85,0:00:21.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stores {\c&H0000E5FF&}deliberately{\c&H00FFFFFF&} bury
+Dialogue: 0,0:00:21.29,0:00:22.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}cheapest{\c&H00FFFFFF&} bulk
+Dialogue: 0,0:00:22.11,0:00:22.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}staples{\c&H00FFFFFF&} on the
+Dialogue: 0,0:00:22.83,0:00:24.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}bottom shelf {\c&H0000E5FF&}knowing{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.23,0:00:24.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}won't{\c&H00FFFFFF&} bend
+Dialogue: 0,0:00:24.82,0:00:25.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}knees{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.88,0:00:26.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}simple{\c&H00FFFFFF&} squat
+Dialogue: 0,0:00:26.79,0:00:27.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}saves you {\c&H0000E5FF&}hundreds{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.68,0:00:28.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of {\c&H0000E5FF&}dollars{\c&H00FFFFFF&} every
+Dialogue: 0,0:00:28.51,0:00:28.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}year
+Dialogue: 0,0:00:29.40,0:00:30.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:30.44,0:00:31.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} hacks and
+Dialogue: 0,0:00:31.21,0:00:32.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} TRAP if
+Dialogue: 0,0:00:32.09,0:00:32.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}they{\c&H00FFFFFF&} got you
+Dialogue: 0,0:00:32.65,0:00:33.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.44,0:00:34.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why you {\c&H0000E5FF&}should{\c&H00FFFFFF&}
