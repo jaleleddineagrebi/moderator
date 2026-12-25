@@ -9,7 +9,7 @@
         "en": "EYE LEVEL TRAP"
       },
       "visual": {
-        "description": "Fast first-person POV shot rushing down a bright supermarket aisle, camera snapping sharply toward packaged goods on the middle shelf.",
+        "description": "Fast-paced first-person POV shot moving through a supermarket aisle, focusing on colorful products at head height.",
         "search_terms": [
           "supermarket aisle pov",
           "grocery store shelves",
@@ -17,60 +17,64 @@
         ],
         "prefer": "video"
       },
+      "chapter": "The Golden Shelf Trap",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "Supermarkets call the center shelf the Golden Zone. Big brands pay millions in slotting fees just to dominate your immediate eyesight."
+        "en": "Supermarkets call the center shelf the Golden Zone. Big brands pay millions just to dominate your immediate line of sight."
       },
       "on_screen": {
         "en": "THE GOLDEN ZONE"
       },
       "visual": {
-        "description": "Close-up cinematic shot of cash stacks being counted and arranged across a dark polished boardroom table under moody studio light.",
+        "description": "Close-up shot of a man's hands arranging large stacks of hundred-dollar bills on a dark, polished desk.",
         "search_terms": [
-          "counting dollar bills",
-          "corporate contract signing",
-          "money on table"
+          "counting cash money",
+          "hands stacks of bills",
+          "money on dark desk"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_02"
     },
     {
       "vo": {
-        "en": "These eye-level products charge up to thirty percent more for identical ingredients, weaponizing natural human laziness against your bank account."
+        "en": "These items often cost thirty percent more for the same ingredients. They are weaponizing your laziness against your bank account."
       },
       "on_screen": {
-        "en": "30% MARKUP TRAP"
+        "en": "30% PRICE MARKUP"
       },
       "visual": {
-        "description": "Macro shot of a man's hand rapidly tapping a sleek black card onto a glowing digital payment terminal while receipts spit out.",
+        "description": "Close-up of a man's hand tapping a credit card onto a sleek digital payment terminal with a glowing screen.",
         "search_terms": [
-          "pos terminal payment",
-          "credit card swipe",
-          "cash register receipt"
+          "credit card contactless payment",
+          "pos terminal screen",
+          "man using credit card"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_03"
     },
     {
       "vo": {
-        "en": "But here is the creepy part. Look straight down toward the floor."
+        "en": "But here is the creepy part. Look straight down toward the floor the next time you are shopping."
       },
       "on_screen": {
         "en": "LOOK AT FLOOR"
       },
       "visual": {
-        "description": "Dramatic fast camera tilt downward from high eye level to the glossy reflective floor tiles between metal retail displays.",
+        "description": "Dramatic camera tilt downward from eye level to reveal a shiny, tiled supermarket floor and the base of metal shelves.",
         "search_terms": [
           "camera tilting down",
-          "walking shoes supermarket",
-          "shiny tiled floor"
+          "man walking shoes",
+          "shiny floor tiles"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_04"
     },
     {
@@ -81,32 +85,34 @@
         "en": "BOTTOM SHELF SAVINGS"
       },
       "visual": {
-        "description": "A man's hand reaches down into shadow to pull a large plain brown paper package of grain from the lowest metal shelf.",
+        "description": "A man in casual clothes crouches down to reach a plain cardboard box on the lowest shelf of a retail display.",
         "search_terms": [
-          "man grabbing box",
-          "reaching lowest shelf",
-          "cardboard pantry storage"
+          "man reaching for box",
+          "lowest shelf floor",
+          "man grabbing package"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_05"
     },
     {
       "vo": {
-        "en": "A quick squat saves hundreds every year. Subscribe for tomorrow's psychological hacks, comment TRICKED if they got you, which is why you should"
+        "en": "A quick squat saves you hundreds. Subscribe for more hacks and comment TRICKED if they got you, so remember that you should"
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "Macro time-lapse of shiny gold coins piling up rapidly inside a heavy glass jar on a dark wooden surface.",
+        "description": "Time-lapse of shiny gold coins falling rapidly into a glass jar sitting on a dark wooden table.",
         "search_terms": [
-          "gold coins stacking",
-          "piggy bank coins",
-          "wallet saving cash"
+          "gold coins falling",
+          "glass jar coins",
+          "money stacking animation"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_06"
     }
   ],
@@ -115,6 +121,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 36.7
+    "en": 38.2
   }
 }

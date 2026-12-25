@@ -1,20 +1,20 @@
 # The Golden Shelf Money Trap
-Estimated narration: en 36.7s
+Estimated narration: en 38.2s
 
-## scene_01 · Fast first-person POV shot rushing down a bright supermarket aisle, camera snapping sharply toward packaged goods on the middle shelf.
+## scene_01 · Fast-paced first-person POV shot moving through a supermarket aisle, focusing on colorful products at head height.
 EN  [EYE LEVEL TRAP]  Never buy groceries at eye level.
 
-## scene_02 · Close-up cinematic shot of cash stacks being counted and arranged across a dark polished boardroom table under moody studio light.
-EN  [THE GOLDEN ZONE]  Supermarkets call the center shelf the Golden Zone. Big brands pay millions in slotting fees just to dominate your immediate eyesight.
+## scene_02 · Close-up shot of a man's hands arranging large stacks of hundred-dollar bills on a dark, polished desk.
+EN  [THE GOLDEN ZONE]  Supermarkets call the center shelf the Golden Zone. Big brands pay millions just to dominate your immediate line of sight.
 
-## scene_03 · Macro shot of a man's hand rapidly tapping a sleek black card onto a glowing digital payment terminal while receipts spit out.
-EN  [30% MARKUP TRAP]  These eye-level products charge up to thirty percent more for identical ingredients, weaponizing natural human laziness against your bank account.
+## scene_03 · Close-up of a man's hand tapping a credit card onto a sleek digital payment terminal with a glowing screen.
+EN  [30% PRICE MARKUP]  These items often cost thirty percent more for the same ingredients. They are weaponizing your laziness against your bank account.
 
-## scene_04 · Dramatic fast camera tilt downward from high eye level to the glossy reflective floor tiles between metal retail displays.
-EN  [LOOK AT FLOOR]  But here is the creepy part. Look straight down toward the floor.
+## scene_04 · Dramatic camera tilt downward from eye level to reveal a shiny, tiled supermarket floor and the base of metal shelves.
+EN  [LOOK AT FLOOR]  But here is the creepy part. Look straight down toward the floor the next time you are shopping.
 
-## scene_05 · A man's hand reaches down into shadow to pull a large plain brown paper package of grain from the lowest metal shelf.
+## scene_05 · A man in casual clothes crouches down to reach a plain cardboard box on the lowest shelf of a retail display.
 EN  [BOTTOM SHELF SAVINGS]  Stores deliberately bury the cheapest bulk staples on the bottom shelf, knowing most shoppers refuse to bend their knees.
 
-## scene_06 · Macro time-lapse of shiny gold coins piling up rapidly inside a heavy glass jar on a dark wooden surface.
-EN  [SUBSCRIBE 🔔]  A quick squat saves hundreds every year. Subscribe for tomorrow's psychological hacks, comment TRICKED if they got you, which is why you should
+## scene_06 · Time-lapse of shiny gold coins falling rapidly into a glass jar sitting on a dark wooden table.
+EN  [SUBSCRIBE 🔔]  A quick squat saves you hundreds. Subscribe for more hacks and comment TRICKED if they got you, so remember that you should
