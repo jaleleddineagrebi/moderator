@@ -3,36 +3,36 @@
   "scenes": [
     {
       "vo": {
-        "en": "Never buy groceries at eye level."
+        "en": "Stop buying groceries at eye level."
       },
       "on_screen": {
         "en": "EYE LEVEL TRAP"
       },
       "visual": {
-        "description": "Fast-paced first-person POV shot moving through a supermarket aisle, focusing on colorful products at head height.",
+        "description": "Fast first-person POV shot rushing through a supermarket aisle at head height.",
         "search_terms": [
           "supermarket aisle pov",
-          "grocery store shelves",
-          "man pushing cart"
+          "store shelves blur",
+          "retail interior"
         ],
         "prefer": "video"
       },
-      "chapter": "The Golden Shelf Trap",
+      "chapter": "The Golden Zone Trap",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "Supermarkets call the center shelf the Golden Zone. Big brands pay millions just to dominate your immediate line of sight."
+        "en": "Supermarkets use a psychological tactic called the Golden Zone. Big brands pay millions to stay right in your line of sight."
       },
       "on_screen": {
         "en": "THE GOLDEN ZONE"
       },
       "visual": {
-        "description": "Close-up shot of a man's hands arranging large stacks of hundred-dollar bills on a dark, polished desk.",
+        "description": "Close-up of a man's hands rapidly counting a thick stack of hundred-dollar bills on a dark desk.",
         "search_terms": [
           "counting cash money",
-          "hands stacks of bills",
-          "money on dark desk"
+          "stacks of bills",
+          "business office desk"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "These items often cost thirty percent more for the same ingredients. They are weaponizing your laziness against your bank account."
+        "en": "These items are marked up thirty percent for the same ingredients. You're paying for marketing, not quality."
       },
       "on_screen": {
         "en": "30% PRICE MARKUP"
       },
       "visual": {
-        "description": "Close-up of a man's hand tapping a credit card onto a sleek digital payment terminal with a glowing screen.",
+        "description": "A barcode scanner laser scanning a product label in a high-tech retail environment.",
         "search_terms": [
-          "credit card contactless payment",
-          "pos terminal screen",
-          "man using credit card"
+          "barcode scanner laser",
+          "supermarket checkout",
+          "digital receipt"
         ],
         "prefer": "video"
       },
@@ -60,17 +60,17 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part. Look straight down toward the floor the next time you are shopping."
+        "en": "But here is the creepy part about your shopping habits."
       },
       "on_screen": {
-        "en": "LOOK AT FLOOR"
+        "en": "THE CREEPY PART"
       },
       "visual": {
-        "description": "Dramatic camera tilt downward from eye level to reveal a shiny, tiled supermarket floor and the base of metal shelves.",
+        "description": "A man in a hoodie looking suspiciously around a dimly lit corner of a store.",
         "search_terms": [
-          "camera tilting down",
-          "man walking shoes",
-          "shiny floor tiles"
+          "man looking suspicious",
+          "security camera pov",
+          "mystery man face"
         ],
         "prefer": "video"
       },
@@ -79,41 +79,60 @@
     },
     {
       "vo": {
-        "en": "Stores deliberately bury the cheapest bulk staples on the bottom shelf, knowing most shoppers refuse to bend their knees."
+        "en": "Stores deliberately bury the cheapest bulk staples on the bottom shelf, knowing you won't bend your knees."
       },
       "on_screen": {
         "en": "BOTTOM SHELF SAVINGS"
       },
       "visual": {
-        "description": "A man in casual clothes crouches down to reach a plain cardboard box on the lowest shelf of a retail display.",
+        "description": "Low angle shot of a man squatting down to grab a plain package from the very bottom shelf.",
         "search_terms": [
-          "man reaching for box",
-          "lowest shelf floor",
-          "man grabbing package"
+          "man squatting supermarket",
+          "bottom retail shelf",
+          "low angle grocery"
         ],
         "prefer": "video"
       },
-      "chapter": "",
+      "chapter": "Hidden Floor Savings",
       "id": "scene_05"
     },
     {
       "vo": {
-        "en": "A quick squat saves you hundreds. Subscribe for more hacks and comment TRICKED if they got you, so remember that you should"
+        "en": "This simple squat saves you hundreds of dollars every year."
       },
       "on_screen": {
-        "en": "SUBSCRIBE 🔔"
+        "en": "SAVE HUNDREDS INSTANTLY"
       },
       "visual": {
-        "description": "Time-lapse of shiny gold coins falling rapidly into a glass jar sitting on a dark wooden table.",
+        "description": "Slow motion shot of gold coins falling into a glass jar until it overflows.",
         "search_terms": [
-          "gold coins falling",
           "glass jar coins",
-          "money stacking animation"
+          "piggy bank savings",
+          "coins falling slow"
         ],
         "prefer": "video"
       },
       "chapter": "",
       "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for more brain hacks and comment TRAP if they got you, which is exactly why you should"
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Close-up of a man's thumb tapping a smartphone screen in a dark room with blue lighting.",
+        "search_terms": [
+          "smartphone close up",
+          "thumb tapping screen",
+          "social media app"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
     }
   ],
   "idea_id": "why-stores-place-expensive-items-at-eye-level",
@@ -121,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 38.2
+    "en": 36.0
   }
 }
