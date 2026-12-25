@@ -2,7 +2,7 @@
   "run_id": "20261225_103721_youtube_short",
   "workflow": "youtube_short",
   "workflow_title": "YouTube Short",
-  "status": "running",
+  "status": "done",
   "params": {
     "languages": [
       "en"
@@ -66,7 +66,7 @@
     "llm": "gemini"
   },
   "started_at": "2026-12-25T10:37:21+00:00",
-  "ended_at": null,
+  "ended_at": "2026-12-25T10:42:34+00:00",
   "revision_rounds": 2,
   "cost": {
     "total_usd": 0.01774,
@@ -716,6 +716,7 @@
         }
       },
       "outputs": {
+        "voiceover_en": "voiceover_en.mp3",
         "timings_en": "timings_en.json"
       },
       "logs": [
@@ -916,10 +917,10 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "running",
-      "progress": 0,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-25T10:41:36+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-25T10:42:17+00:00",
       "attempt": 3,
       "retries": 0,
       "max_retries": 2,
@@ -945,6 +946,7 @@
         "strategy": "transitions"
       },
       "outputs": {
+        "video_en": "final_short_en.mp4",
         "captions_en": "captions_en.ass"
       },
       "logs": [
@@ -997,6 +999,11 @@
           "ts": "2026-12-25T10:41:36+00:00",
           "level": "info",
           "msg": "Rendering en: 6 scenes, 36.9s, xfade transitions"
+        },
+        {
+          "ts": "2026-12-25T10:42:17+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
@@ -1011,11 +1018,11 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "queued",
-      "progress": 0,
-      "started_at": "2026-12-25T10:40:45+00:00",
-      "ended_at": "2026-12-25T10:40:56+00:00",
-      "attempt": 2,
+      "status": "done",
+      "progress": 100,
+      "started_at": "2026-12-25T10:42:17+00:00",
+      "ended_at": "2026-12-25T10:42:26+00:00",
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "full_review",
@@ -1031,6 +1038,7 @@
       "outputs": {
         "report": "qa_report.md",
         "data": "qa_report.json",
+        "video_en": "final_short_en.mp4",
         "thumbnail_en": "thumbnail_en.png"
       },
       "logs": [
@@ -1108,6 +1116,36 @@
           "ts": "2026-12-25T10:40:57+00:00",
           "level": "info",
           "msg": "Reset: upstream step 'visuals' is being revised"
+        },
+        {
+          "ts": "2026-12-25T10:42:17+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'full_review'"
+        },
+        {
+          "ts": "2026-12-25T10:42:20+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.8-flash) answered from CACHE (0 API tokens consumed, $0.00 cost)"
+        },
+        {
+          "ts": "2026-12-25T10:42:26+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.8-flash) answered from CACHE (0 API tokens consumed, $0.00 cost)"
+        },
+        {
+          "ts": "2026-12-25T10:42:26+00:00",
+          "level": "warning",
+          "msg": "1 blocking issue(s); sending back to: visuals"
+        },
+        {
+          "ts": "2026-12-25T10:42:26+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-25T10:42:26+00:00",
+          "level": "warning",
+          "msg": "Revision limit (2 rounds) reached; passing the issues to you instead"
         }
       ],
       "errors": [],
@@ -1159,18 +1197,56 @@
       "type": "approve",
       "step": "qa",
       "route_to": "edit",
-      "status": "idle",
+      "status": "approved",
       "options": [],
       "choice": null,
-      "comment": null,
-      "decided_at": null
+      "comment": "approved by auto-publish",
+      "decided_at": "2026-12-25T10:42:34+00:00"
     }
   },
-  "notifications": [],
+  "notifications": [
+    {
+      "ts": "2026-12-25T10:42:26+00:00",
+      "level": "warning",
+      "msg": "Reviewer still had issues after 2 revision rounds. Check its report.",
+      "step": "qa"
+    },
+    {
+      "ts": "2026-12-25T10:42:26+00:00",
+      "level": "action",
+      "msg": "Approval needed: Approve the final videos (never uploaded without your OK)",
+      "step": "qa"
+    },
+    {
+      "ts": "2026-12-25T10:42:40+00:00",
+      "level": "success",
+      "msg": "Uploaded en to 'Mind Decoder' as public: https://youtube.com/shorts/QFarT0wdeIg",
+      "step": null
+    }
+  ],
+  "uploads": [
+    {
+      "lang": "en",
+      "id": "QFarT0wdeIg",
+      "url": "https://youtube.com/shorts/QFarT0wdeIg",
+      "privacy": "public",
+      "channel": "Mind Decoder",
+      "thumbnail": "set"
+    }
+  ],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-25T10:41:56+00:00",
-    "uploads": [],
+    "exported_at": "2026-12-25T10:42:42+00:00",
+    "uploads": [
+      {
+        "lang": "en",
+        "id": "QFarT0wdeIg",
+        "url": "https://youtube.com/shorts/QFarT0wdeIg",
+        "privacy": "public",
+        "channel": "Mind Decoder",
+        "thumbnail": "set"
+      }
+    ],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/51771571402"
   }
 }
