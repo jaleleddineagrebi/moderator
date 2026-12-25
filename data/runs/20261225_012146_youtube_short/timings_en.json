@@ -1,570 +1,547 @@
 {
   "voice": "en-US-BrianMultilingualNeural",
-  "duration": 36.282063,
+  "duration": 34.500068,
   "scenes": [
     {
       "scene": "scene_01",
       "start": 0.0,
-      "end": 2.424,
+      "end": 2.496,
       "words": [
         {
-          "start": 0.071,
-          "end": 0.401,
-          "text": "Never"
+          "start": 0.049,
+          "end": 0.402,
+          "text": "Stop"
         },
         {
-          "start": 0.413,
-          "end": 0.59,
-          "text": "buy"
+          "start": 0.414,
+          "end": 0.709,
+          "text": "buying"
         },
         {
-          "start": 0.601,
-          "end": 1.274,
+          "start": 0.721,
+          "end": 1.358,
           "text": "groceries"
         },
         {
-          "start": 1.285,
-          "end": 1.45,
+          "start": 1.369,
+          "end": 1.534,
           "text": "at"
         },
         {
-          "start": 1.462,
-          "end": 1.592,
+          "start": 1.546,
+          "end": 1.664,
           "text": "eye"
         },
         {
-          "start": 1.604,
-          "end": 2.064,
+          "start": 1.676,
+          "end": 2.136,
           "text": "level"
         }
       ]
     },
     {
       "scene": "scene_02",
-      "start": 2.514,
-      "end": 9.738,
+      "start": 2.586,
+      "end": 10.002,
       "words": [
         {
-          "start": 2.597,
-          "end": 3.304,
+          "start": 2.669,
+          "end": 3.388,
           "text": "Supermarkets"
         },
         {
-          "start": 3.316,
-          "end": 3.587,
-          "text": "call"
+          "start": 3.4,
+          "end": 3.683,
+          "text": "use"
         },
         {
-          "start": 3.599,
-          "end": 3.681,
+          "start": 3.695,
+          "end": 3.777,
+          "text": "a"
+        },
+        {
+          "start": 3.789,
+          "end": 4.473,
+          "text": "psychological"
+        },
+        {
+          "start": 4.485,
+          "end": 4.992,
+          "text": "tactic"
+        },
+        {
+          "start": 5.003,
+          "end": 5.298,
+          "text": "called"
+        },
+        {
+          "start": 5.31,
+          "end": 5.381,
           "text": "the"
         },
         {
-          "start": 3.693,
-          "end": 4.035,
-          "text": "center"
-        },
-        {
-          "start": 4.047,
-          "end": 4.448,
-          "text": "shelf"
-        },
-        {
-          "start": 4.46,
-          "end": 4.554,
-          "text": "the"
-        },
-        {
-          "start": 4.566,
-          "end": 4.908,
+          "start": 5.393,
+          "end": 5.746,
           "text": "Golden"
         },
         {
-          "start": 4.92,
-          "end": 5.332,
+          "start": 5.758,
+          "end": 6.183,
           "text": "Zone"
         },
         {
-          "start": 5.71,
-          "end": 5.993,
+          "start": 6.56,
+          "end": 6.749,
           "text": "Big"
         },
         {
-          "start": 6.005,
-          "end": 6.406,
+          "start": 6.761,
+          "end": 7.15,
           "text": "brands"
         },
         {
-          "start": 6.417,
-          "end": 6.63,
+          "start": 7.161,
+          "end": 7.362,
           "text": "pay"
         },
         {
-          "start": 6.641,
-          "end": 7.16,
+          "start": 7.374,
+          "end": 7.845,
           "text": "millions"
         },
         {
-          "start": 7.172,
-          "end": 7.42,
-          "text": "just"
-        },
-        {
-          "start": 7.431,
-          "end": 7.514,
+          "start": 7.857,
+          "end": 7.952,
           "text": "to"
         },
         {
-          "start": 7.526,
-          "end": 8.033,
-          "text": "dominate"
+          "start": 7.963,
+          "end": 8.258,
+          "text": "stay"
         },
         {
-          "start": 8.045,
-          "end": 8.21,
+          "start": 8.27,
+          "end": 8.6,
+          "text": "right"
+        },
+        {
+          "start": 8.612,
+          "end": 8.742,
+          "text": "in"
+        },
+        {
+          "start": 8.753,
+          "end": 8.895,
           "text": "your"
         },
         {
-          "start": 8.222,
-          "end": 8.634,
-          "text": "immediate"
-        },
-        {
-          "start": 8.646,
-          "end": 8.87,
+          "start": 8.907,
+          "end": 9.119,
           "text": "line"
         },
         {
-          "start": 8.882,
-          "end": 8.953,
+          "start": 9.131,
+          "end": 9.202,
           "text": "of"
         },
         {
-          "start": 8.964,
-          "end": 9.389,
+          "start": 9.213,
+          "end": 9.638,
           "text": "sight"
         }
       ]
     },
     {
       "scene": "scene_03",
-      "start": 9.828,
-      "end": 17.292,
+      "start": 10.092,
+      "end": 16.356,
       "words": [
         {
-          "start": 9.887,
-          "end": 10.087,
+          "start": 10.151,
+          "end": 10.363,
           "text": "These"
         },
         {
-          "start": 10.099,
-          "end": 10.488,
+          "start": 10.375,
+          "end": 10.811,
           "text": "items"
         },
         {
-          "start": 10.5,
-          "end": 10.854,
-          "text": "often"
-        },
-        {
-          "start": 10.866,
-          "end": 11.208,
-          "text": "cost"
-        },
-        {
-          "start": 11.219,
-          "end": 11.479,
-          "text": "thirty"
-        },
-        {
-          "start": 11.491,
-          "end": 11.892,
-          "text": "percent"
-        },
-        {
-          "start": 11.903,
-          "end": 12.281,
-          "text": "more"
-        },
-        {
-          "start": 12.293,
-          "end": 12.446,
-          "text": "for"
-        },
-        {
-          "start": 12.458,
-          "end": 12.528,
-          "text": "the"
-        },
-        {
-          "start": 12.54,
-          "end": 12.823,
-          "text": "same"
-        },
-        {
-          "start": 12.835,
-          "end": 13.543,
-          "text": "ingredients"
-        },
-        {
-          "start": 13.896,
-          "end": 14.038,
-          "text": "They"
-        },
-        {
-          "start": 14.05,
-          "end": 14.215,
+          "start": 10.823,
+          "end": 10.953,
           "text": "are"
         },
         {
-          "start": 14.227,
-          "end": 14.875,
-          "text": "weaponizing"
+          "start": 10.965,
+          "end": 11.307,
+          "text": "marked"
         },
         {
-          "start": 14.887,
-          "end": 15.064,
-          "text": "your"
+          "start": 11.318,
+          "end": 11.472,
+          "text": "up"
         },
         {
-          "start": 15.076,
-          "end": 15.653,
-          "text": "laziness"
+          "start": 11.483,
+          "end": 11.79,
+          "text": "thirty"
         },
         {
-          "start": 15.677,
-          "end": 16.078,
-          "text": "against"
+          "start": 11.802,
+          "end": 12.274,
+          "text": "percent"
         },
         {
-          "start": 16.09,
-          "end": 16.208,
-          "text": "your"
+          "start": 12.285,
+          "end": 12.439,
+          "text": "for"
         },
         {
-          "start": 16.219,
-          "end": 16.467,
-          "text": "bank"
+          "start": 12.45,
+          "end": 12.521,
+          "text": "the"
         },
         {
-          "start": 16.479,
-          "end": 16.951,
-          "text": "account"
+          "start": 12.533,
+          "end": 12.816,
+          "text": "same"
+        },
+        {
+          "start": 12.828,
+          "end": 13.547,
+          "text": "ingredients"
+        },
+        {
+          "start": 13.901,
+          "end": 14.031,
+          "text": "You're"
+        },
+        {
+          "start": 14.042,
+          "end": 14.361,
+          "text": "paying"
+        },
+        {
+          "start": 14.373,
+          "end": 14.55,
+          "text": "for"
+        },
+        {
+          "start": 14.561,
+          "end": 15.151,
+          "text": "marketing"
+        },
+        {
+          "start": 15.163,
+          "end": 15.422,
+          "text": "not"
+        },
+        {
+          "start": 15.434,
+          "end": 16.0,
+          "text": "quality"
         }
       ]
     },
     {
       "scene": "scene_04",
-      "start": 17.382,
-      "end": 22.638,
+      "start": 16.446,
+      "end": 19.71,
       "words": [
         {
-          "start": 17.453,
-          "end": 17.547,
+          "start": 16.517,
+          "end": 16.611,
           "text": "But"
         },
         {
-          "start": 17.559,
-          "end": 17.877,
+          "start": 16.623,
+          "end": 16.929,
           "text": "here"
         },
         {
-          "start": 17.889,
-          "end": 18.066,
+          "start": 16.941,
+          "end": 17.095,
           "text": "is"
         },
         {
-          "start": 18.078,
-          "end": 18.172,
+          "start": 17.106,
+          "end": 17.213,
           "text": "the"
         },
         {
-          "start": 18.184,
-          "end": 18.526,
+          "start": 17.224,
+          "end": 17.566,
           "text": "creepy"
         },
         {
-          "start": 18.538,
-          "end": 18.974,
+          "start": 17.578,
+          "end": 17.932,
           "text": "part"
         },
         {
-          "start": 19.351,
-          "end": 19.505,
-          "text": "Look"
+          "start": 17.955,
+          "end": 18.274,
+          "text": "about"
         },
         {
-          "start": 19.516,
-          "end": 19.858,
-          "text": "straight"
+          "start": 18.286,
+          "end": 18.392,
+          "text": "your"
         },
         {
-          "start": 19.87,
-          "end": 20.177,
-          "text": "down"
-        },
-        {
-          "start": 20.189,
-          "end": 20.472,
-          "text": "toward"
-        },
-        {
-          "start": 20.483,
-          "end": 20.554,
-          "text": "the"
-        },
-        {
-          "start": 20.566,
-          "end": 20.967,
-          "text": "floor"
-        },
-        {
-          "start": 20.979,
-          "end": 21.061,
-          "text": "the"
-        },
-        {
-          "start": 21.073,
-          "end": 21.321,
-          "text": "next"
-        },
-        {
-          "start": 21.332,
-          "end": 21.556,
-          "text": "time"
-        },
-        {
-          "start": 21.568,
-          "end": 21.663,
-          "text": "you"
-        },
-        {
-          "start": 21.674,
-          "end": 21.745,
-          "text": "are"
-        },
-        {
-          "start": 21.757,
-          "end": 22.288,
+          "start": 18.404,
+          "end": 18.804,
           "text": "shopping"
+        },
+        {
+          "start": 18.816,
+          "end": 19.359,
+          "text": "habits"
         }
       ]
     },
     {
       "scene": "scene_05",
-      "start": 22.728,
-      "end": 29.664,
+      "start": 19.8,
+      "end": 25.728,
       "words": [
         {
-          "start": 22.811,
-          "end": 23.27,
+          "start": 19.848,
+          "end": 20.331,
           "text": "Stores"
         },
         {
-          "start": 23.282,
-          "end": 23.848,
+          "start": 20.343,
+          "end": 20.909,
           "text": "deliberately"
         },
         {
-          "start": 23.86,
-          "end": 24.214,
+          "start": 20.921,
+          "end": 21.275,
           "text": "bury"
         },
         {
-          "start": 24.226,
-          "end": 24.32,
+          "start": 21.287,
+          "end": 21.381,
           "text": "the"
         },
         {
-          "start": 24.332,
-          "end": 24.792,
+          "start": 21.393,
+          "end": 21.853,
           "text": "cheapest"
         },
         {
-          "start": 24.803,
-          "end": 25.039,
+          "start": 21.864,
+          "end": 22.1,
           "text": "bulk"
         },
         {
-          "start": 25.051,
-          "end": 25.558,
+          "start": 22.112,
+          "end": 22.607,
           "text": "staples"
         },
         {
-          "start": 25.57,
-          "end": 25.7,
+          "start": 22.619,
+          "end": 22.737,
           "text": "on"
         },
         {
-          "start": 25.711,
-          "end": 25.794,
+          "start": 22.749,
+          "end": 22.82,
           "text": "the"
         },
         {
-          "start": 25.806,
-          "end": 26.077,
+          "start": 22.831,
+          "end": 23.103,
           "text": "bottom"
         },
         {
-          "start": 26.089,
-          "end": 26.561,
+          "start": 23.114,
+          "end": 23.598,
           "text": "shelf"
         },
         {
-          "start": 26.879,
-          "end": 27.233,
+          "start": 23.893,
+          "end": 24.223,
           "text": "knowing"
         },
         {
-          "start": 27.244,
-          "end": 27.469,
-          "text": "most"
+          "start": 24.235,
+          "end": 24.353,
+          "text": "you"
         },
         {
-          "start": 27.48,
-          "end": 27.952,
-          "text": "shoppers"
+          "start": 24.364,
+          "end": 24.6,
+          "text": "won't"
         },
         {
-          "start": 27.964,
-          "end": 28.4,
-          "text": "refuse"
-        },
-        {
-          "start": 28.412,
-          "end": 28.518,
-          "text": "to"
-        },
-        {
-          "start": 28.53,
-          "end": 28.754,
+          "start": 24.612,
+          "end": 24.812,
           "text": "bend"
         },
         {
-          "start": 28.766,
-          "end": 28.884,
-          "text": "their"
+          "start": 24.824,
+          "end": 24.919,
+          "text": "your"
         },
         {
-          "start": 28.895,
-          "end": 29.308,
+          "start": 24.93,
+          "end": 25.367,
           "text": "knees"
         }
       ]
     },
     {
       "scene": "scene_06",
-      "start": 29.754,
-      "end": 36.282,
+      "start": 25.818,
+      "end": 29.226,
       "words": [
         {
-          "start": 29.803,
-          "end": 29.862,
-          "text": "A"
+          "start": 25.877,
+          "end": 26.007,
+          "text": "This"
         },
         {
-          "start": 29.873,
-          "end": 30.086,
-          "text": "quick"
+          "start": 26.018,
+          "end": 26.36,
+          "text": "simple"
         },
         {
-          "start": 30.097,
-          "end": 30.487,
+          "start": 26.372,
+          "end": 26.773,
           "text": "squat"
         },
         {
-          "start": 30.498,
-          "end": 30.805,
+          "start": 26.785,
+          "end": 27.103,
           "text": "saves"
         },
         {
-          "start": 30.817,
-          "end": 30.911,
+          "start": 27.115,
+          "end": 27.245,
           "text": "you"
         },
         {
-          "start": 30.923,
-          "end": 31.489,
+          "start": 27.257,
+          "end": 27.669,
           "text": "hundreds"
         },
         {
-          "start": 31.865,
-          "end": 32.431,
+          "start": 27.681,
+          "end": 27.764,
+          "text": "of"
+        },
+        {
+          "start": 27.776,
+          "end": 28.224,
+          "text": "dollars"
+        },
+        {
+          "start": 28.235,
+          "end": 28.495,
+          "text": "every"
+        },
+        {
+          "start": 28.507,
+          "end": 28.86,
+          "text": "year"
+        }
+      ]
+    },
+    {
+      "scene": "scene_07",
+      "start": 29.316,
+      "end": 34.5,
+      "words": [
+        {
+          "start": 29.399,
+          "end": 30.0,
           "text": "Subscribe"
         },
         {
-          "start": 32.443,
-          "end": 32.584,
+          "start": 30.012,
+          "end": 30.189,
           "text": "for"
         },
         {
-          "start": 32.596,
-          "end": 32.82,
+          "start": 30.2,
+          "end": 30.424,
           "text": "more"
         },
         {
-          "start": 32.832,
-          "end": 33.197,
+          "start": 30.436,
+          "end": 30.684,
+          "text": "brain"
+        },
+        {
+          "start": 30.696,
+          "end": 31.073,
           "text": "hacks"
         },
         {
-          "start": 33.209,
-          "end": 33.327,
+          "start": 31.085,
+          "end": 31.203,
           "text": "and"
         },
         {
-          "start": 33.339,
-          "end": 33.693,
+          "start": 31.215,
+          "end": 31.557,
           "text": "comment"
         },
         {
-          "start": 33.704,
-          "end": 34.058,
-          "text": "TRICKED"
+          "start": 31.568,
+          "end": 31.899,
+          "text": "TRAP"
         },
         {
-          "start": 34.07,
-          "end": 34.2,
+          "start": 31.922,
+          "end": 32.075,
           "text": "if"
         },
         {
-          "start": 34.212,
-          "end": 34.318,
+          "start": 32.087,
+          "end": 32.193,
           "text": "they"
         },
         {
-          "start": 34.329,
-          "end": 34.565,
+          "start": 32.205,
+          "end": 32.453,
           "text": "got"
         },
         {
-          "start": 34.577,
-          "end": 34.73,
+          "start": 32.465,
+          "end": 32.63,
           "text": "you"
         },
         {
-          "start": 34.754,
-          "end": 34.943,
-          "text": "so"
+          "start": 32.653,
+          "end": 32.842,
+          "text": "which"
         },
         {
-          "start": 34.954,
-          "end": 35.296,
-          "text": "remember"
+          "start": 32.854,
+          "end": 32.96,
+          "text": "is"
         },
         {
-          "start": 35.308,
-          "end": 35.426,
-          "text": "that"
+          "start": 32.972,
+          "end": 33.432,
+          "text": "exactly"
         },
         {
-          "start": 35.438,
-          "end": 35.52,
+          "start": 33.443,
+          "end": 33.62,
+          "text": "why"
+        },
+        {
+          "start": 33.632,
+          "end": 33.726,
           "text": "you"
         },
         {
-          "start": 35.532,
-          "end": 35.933,
+          "start": 33.738,
+          "end": 34.139,
           "text": "should"
         }
       ]
