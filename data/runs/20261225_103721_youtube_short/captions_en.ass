@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.99,Headline,,0,0,0,,{\fad(150,150)}STARE AT THE CROSS
+Dialogue: 1,0:00:03.09,0:00:09.59,Headline,,0,0,0,,{\fad(150,150)}DON'T LOOK AWAY
+Dialogue: 1,0:00:09.69,0:00:18.20,Headline,,0,0,0,,{\fad(150,150)}BRAIN DELETING DATA
+Dialogue: 1,0:00:18.30,0:00:24.38,Headline,,0,0,0,,{\fad(150,150)}WAIT IT GETS CREEPIER
+Dialogue: 1,0:00:24.48,0:00:31.77,Headline,,0,0,0,,{\fad(150,150)}NEURONS ON STANDBY
+Dialogue: 1,0:00:31.87,0:00:36.84,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:00.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Stare{\c&H00FFFFFF&} at the
+Dialogue: 0,0:00:00.61,0:00:01.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}cross{\c&H00FFFFFF&} in the
+Dialogue: 0,0:00:01.12,0:00:01.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}middle
+Dialogue: 0,0:00:01.91,0:00:02.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Don’t{\c&H00FFFFFF&} blink
+Dialogue: 0,0:00:03.12,0:00:03.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Keep{\c&H00FFFFFF&} your eyes
+Dialogue: 0,0:00:03.64,0:00:04.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}locked{\c&H00FFFFFF&} right there
+Dialogue: 0,0:00:04.84,0:00:05.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}While{\c&H00FFFFFF&} you focus
+Dialogue: 0,0:00:05.98,0:00:06.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}those {\c&H0000E5FF&}yellow{\c&H00FFFFFF&} dots
+Dialogue: 0,0:00:06.83,0:00:07.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}around{\c&H00FFFFFF&} the edge
+Dialogue: 0,0:00:07.49,0:00:07.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}are {\c&H0000E5FF&}going{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:07.87,0:00:08.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}vanish{\c&H00FFFFFF&} into thin
+Dialogue: 0,0:00:08.82,0:00:09.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}air
+Dialogue: 0,0:00:09.72,0:00:10.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}isn't{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:10.23,0:00:11.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}video{\c&H00FFFFFF&} edit
+Dialogue: 0,0:00:11.49,0:00:12.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It’s a {\c&H0000E5FF&}biological{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.48,0:00:13.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}glitch called {\c&H0000E5FF&}Troxler’s{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.64,0:00:14.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Fading
+Dialogue: 0,0:00:14.49,0:00:15.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:15.10,0:00:16.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}literally deleting {\c&H0000E5FF&}information{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.72,0:00:17.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it deems {\c&H0000E5FF&}useless{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.34,0:00:19.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}wait{\c&H00FFFFFF&} it
+Dialogue: 0,0:00:19.10,0:00:19.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}gets {\c&H0000E5FF&}creepier{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.32,0:00:20.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}mind{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:20.91,0:00:21.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}actually{\c&H00FFFFFF&} filling in
+Dialogue: 0,0:00:21.78,0:00:22.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}gaps{\c&H00FFFFFF&} with
+Dialogue: 0,0:00:22.40,0:00:23.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}whatever {\c&H0000E5FF&}background{\c&H00FFFFFF&} it
+Dialogue: 0,0:00:23.45,0:00:23.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}sees
+Dialogue: 0,0:00:24.52,0:00:25.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}If the {\c&H0000E5FF&}yellow{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.08,0:00:26.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}dots have {\c&H0000E5FF&}completely{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.03,0:00:27.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}disappeared{\c&H00FFFFFF&} by now
+Dialogue: 0,0:00:27.35,0:00:28.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}neurons{\c&H00FFFFFF&} just
+Dialogue: 0,0:00:28.20,0:00:28.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}went on {\c&H0000E5FF&}standby{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.98,0:00:29.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mode
+Dialogue: 0,0:00:29.79,0:00:30.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}They{\c&H00FFFFFF&} only come
+Dialogue: 0,0:00:30.35,0:00:30.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}back{\c&H00FFFFFF&} when you
+Dialogue: 0,0:00:30.90,0:00:31.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}blink
+Dialogue: 0,0:00:31.90,0:00:32.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Comment{\c&H00FFFFFF&} GONE if
+Dialogue: 0,0:00:32.63,0:00:33.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it {\c&H0000E5FF&}worked{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:33.20,0:00:34.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:34.08,0:00:35.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} hacks just
+Dialogue: 0,0:00:35.29,0:00:35.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}because{\c&H00FFFFFF&} you
