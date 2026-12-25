@@ -1,0 +1,138 @@
+{
+  "title": "Turn Off Motion Sensors in Your Browser Now",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Hold your phone completely still."
+      },
+      "on_screen": {
+        "en": "FREEZE RIGHT NOW"
+      },
+      "visual": {
+        "description": "Close-up of a man's hands holding a modern smartphone in a dark moody room without moving.",
+        "search_terms": [
+          "holding smartphone still",
+          "hands holding phone",
+          "man holding device"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Right now, shady websites can access your phone's accelerometer and gyroscope without ever asking for permission."
+      },
+      "on_screen": {
+        "en": "ZERO PERMISSIONS NEEDED"
+      },
+      "visual": {
+        "description": "Macro cinematography traveling across a futuristic glowing computer microchip on a motherboard.",
+        "search_terms": [
+          "microchip circuit board",
+          "macro cpu glowing",
+          "electronic sensor hardware"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Microscopic vibrations from your fingertips let hackers reconstruct passwords and secret PINs with ninety percent accuracy."
+      },
+      "on_screen": {
+        "en": "RECONSTRUCTING YOUR PINS"
+      },
+      "visual": {
+        "description": "Top-down view of male fingers rapidly tapping numbers on a glowing touch screen in low light.",
+        "search_terms": [
+          "fingers typing screen",
+          "smartphone keypad entering",
+          "typing digital pin"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Wait until you hear the creepiest part."
+      },
+      "on_screen": {
+        "en": "THE CREEPY TRUTH"
+      },
+      "visual": {
+        "description": "Motorized security camera rotating slowly on a wall in a dark blue server corridor.",
+        "search_terms": [
+          "security camera rotating",
+          "surveillance server room",
+          "cctv dark hallway"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Tiny pulse vibrations from your hand allow trackers to measure your real-time heart rate and uniquely fingerprint your identity."
+      },
+      "on_screen": {
+        "en": "READING YOUR PULSE"
+      },
+      "visual": {
+        "description": "Neon green cardiogram line pulsing rhythmically across an old black oscilloscope monitor.",
+        "search_terms": [
+          "heartbeat monitor display",
+          "ekg pulse green",
+          "oscilloscope wave screen"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Open your mobile browser settings right now and toggle motion and orientation access completely off."
+      },
+      "on_screen": {
+        "en": "DISABLE MOTION SENSORS"
+      },
+      "visual": {
+        "description": "A man's thumb toggling off a digital slider switch on a dark smartphone interface.",
+        "search_terms": [
+          "toggle switch screen",
+          "phone settings slider",
+          "touching toggle button"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for elite tech survival secrets, comment CHECKED if you locked yours down, and stay alert, which is why you must"
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "An animated high-tech digital padlock snapping shut over a cascade of binary code.",
+        "search_terms": [
+          "cyber padlock locking",
+          "digital security lock",
+          "data encryption shield"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "accelerometer-phone-spy-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 36.0
+  }
+}
