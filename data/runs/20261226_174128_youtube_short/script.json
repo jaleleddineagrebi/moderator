@@ -3,36 +3,36 @@
   "scenes": [
     {
       "vo": {
-        "en": "Your brain is about to lie to you. Say the ink color, not the word. Go!"
+        "en": "Your brain is about to lie to you."
       },
       "on_screen": {
         "en": "BRAIN LIES TO YOU"
       },
       "visual": {
-        "description": "A man pointing his finger directly into the camera lens with an intense, challenging expression.",
+        "description": "A man looking intensely at the camera, tapping his temple with one finger in a dark room.",
         "search_terms": [
-          "man pointing camera",
-          "dramatic finger point",
-          "intense male face"
+          "man tapping head",
+          "intense facial expression",
+          "dark cinematic lighting"
         ],
         "prefer": "video"
       },
-      "chapter": "The Brain Trap",
+      "chapter": "The Visual Trap",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "Green. Blue. Red. Easy? You’re fast. But your subconscious is already plotting a glitch."
+        "en": "Quick! Say the ink color, not the word. Go! Blue. Red. Green."
       },
       "on_screen": {
-        "en": "STAY SHARP"
+        "en": "SAY THE COLOR"
       },
       "visual": {
-        "description": "A high-speed train zooming past a station platform creating a heavy motion blur effect.",
+        "description": "A high-speed sports car racing down a desert highway with motion blur.",
         "search_terms": [
-          "speeding train motion",
-          "fast transit blur",
-          "subway tunnel speed"
+          "fast sports car",
+          "desert road speed",
+          "motion blur driving"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Purple. Yellow. Orange. Notice your tongue tripping over its own logic? The pressure is building."
+        "en": "Is it too easy? Your subconscious is already plotting a massive mind glitch. Orange. Purple."
       },
       "on_screen": {
-        "en": "MIND GLITCH"
+        "en": "MIND GLITCHING"
       },
       "visual": {
-        "description": "Electric blue sparks and currents jumping between metal electrodes in a dark laboratory setting.",
+        "description": "Abstract digital cubes exploding and reforming in a dark 3D space.",
         "search_terms": [
-          "electric sparks macro",
-          "blue lightning energy",
-          "circuit board spark"
+          "digital glitch blocks",
+          "abstract 3d explosion",
+          "cyberpunk data flow"
         ],
         "prefer": "video"
       },
@@ -60,36 +60,36 @@
     },
     {
       "vo": {
-        "en": "Wait, here is the creepy part. Focus harder because ninety percent of people fail this next set."
+        "en": "Wait until you see this next set. Ninety percent of people fail right here."
       },
       "on_screen": {
-        "en": "DON'T FAIL"
+        "en": "READY FOR HARD MODE?"
       },
       "visual": {
-        "description": "Extreme close-up of a man's eye with the pupil dilating and contracting under bright light.",
+        "description": "Extreme close-up of a human eye with the pupil rapidly dilating.",
         "search_terms": [
-          "male eye pupil",
-          "intense stare macro",
-          "human eye iris"
+          "macro human eye",
+          "eye pupil dilation",
+          "intense iris look"
         ],
         "prefer": "video"
       },
-      "chapter": "The Failure Point",
+      "chapter": "The Fail Point",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "Cyan. Magenta. Brown. Faster! If you hesitated even once, your neural pathways just crashed."
+        "en": "Gray. Pink. Brown. Faster! If you hesitated even once, your neural circuits just crashed."
       },
       "on_screen": {
-        "en": "SYSTEM ERROR"
+        "en": "SYSTEM CRASH"
       },
       "visual": {
-        "description": "Slow motion footage of a thick pane of glass shattering into thousands of sharp pieces.",
+        "description": "A heavy hammer smashing a sheet of tempered glass in slow motion.",
         "search_terms": [
-          "glass shattering slow motion",
-          "breaking glass impact",
-          "exploding glass shards"
+          "hammer hitting glass",
+          "shattering glass slow",
+          "impact destruction"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Yellow! Most fail here because the visual input is literally faster than your conscious thought."
+        "en": "Yellow! Most fail here because reading the word is naturally faster than naming the color."
       },
       "on_screen": {
-        "en": "THE TRAP"
+        "en": "THE COLOR TRAP"
       },
       "visual": {
-        "description": "A top-down view of a complex wooden labyrinth with a metallic ball rolling through the paths.",
+        "description": "Old rusty clock gears grinding and turning against each other.",
         "search_terms": [
-          "wooden maze labyrinth",
-          "marble rolling game",
-          "overhead puzzle maze"
+          "clock gears turning",
+          "mechanical movement",
+          "old machinery"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow’s brain test and comment FAIL if it worked, which is exactly why..."
+        "en": "Subscribe for tomorrow’s brain test and comment FAIL if this worked on you, which is exactly why..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A deep, infinite neon tunnel that pulls the viewer's perspective forward rapidly in a loop.",
+        "description": "A person traveling through an infinite glowing neon corridor loop.",
         "search_terms": [
           "neon tunnel loop",
-          "infinite space vortex",
-          "cyberpunk wormhole"
+          "infinite portal journey",
+          "cyber light corridor"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 38.5
+    "en": 34.5
   }
 }
