@@ -1,6 +1,6 @@
 {
   "passed": false,
-  "revision_round": 1,
+  "revision_round": 2,
   "checks": [
     {
       "check": "length",
@@ -102,8 +102,16 @@
       "check": "people rule",
       "lang": null,
       "ok": false,
-      "detail": "scene_01: a woman's arm and side profile showing her body and shoulders in the second and third frames. Replace with footage without women (a face-only close-up is the only exception).",
+      "detail": "scene_01: Women are clearly visible in the crowd in the background of all three frames (wearing colorful clothing).. Replace with footage without women (a face-only close-up is the only exception).",
       "send_to": "visuals",
+      "severity": "blocker"
+    },
+    {
+      "check": "people rule",
+      "lang": null,
+      "ok": false,
+      "detail": "thumbnail_en: Women are visible in the background crowd.. Replace with footage without women (a face-only close-up is the only exception).",
+      "send_to": "packaging",
       "severity": "blocker"
     }
   ]

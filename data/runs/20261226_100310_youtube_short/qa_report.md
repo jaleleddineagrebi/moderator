@@ -12,4 +12,5 @@
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
 - ⚠️ **accuracy review** [en]: The script claims 'Every ninety feet, deliberate turns hide exits'. Standard retail design for the Gruen Effect (specifically in places like IKEA) typically utilizes 90-degree turns to limit line-of-sight to about 50 feet (15 meters), not 90 feet. Fix: Change 'ninety feet' to 'fifty feet' to be more factually accurate.
-- ❌ **people rule**: scene_01: a woman's arm and side profile showing her body and shoulders in the second and third frames. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ❌ **people rule**: scene_01: Women are clearly visible in the crowd in the background of all three frames (wearing colorful clothing).. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ❌ **people rule**: thumbnail_en: Women are visible in the background crowd.. Replace with footage without women (a face-only close-up is the only exception). → sent to packaging
