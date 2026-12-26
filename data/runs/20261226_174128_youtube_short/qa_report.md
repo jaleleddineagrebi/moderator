@@ -12,4 +12,4 @@
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
 - ❌ **visual_fit review** [en]: Scene 02 uses a query for 'fast sports car' but the narration and on-screen text are instructing the user to identify ink colors for a Stroop effect test. This is confusing and unrelated. Change query to 'colorful paint splashes' or similar visual representations of ink colors. → sent to visuals
-- ✅ **people rule**: no women beyond face close-ups in 7 scenes and 1 thumbnail(s)
+- ❌ **people rule**: scene_07: a woman riding a bicycle is shown from behind, revealing her full figure and shoulders. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
