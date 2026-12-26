@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "43.1s (must be under 60s; target 32-50s)",
+      "detail": "37.4s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "43.1s",
+      "detail": "37.4s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.1 LUFS, peak -1.4 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.0 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -54,23 +54,15 @@
       "check": "hook timing",
       "lang": "en",
       "ok": true,
-      "detail": "scene_01 spoken in 4.9s (target <= 4s)",
+      "detail": "scene_01 spoken in 2.2s (target <= 4s)",
       "send_to": null,
-      "severity": "minor"
-    },
-    {
-      "check": "hook sharpness",
-      "lang": "en",
-      "ok": false,
-      "detail": "scene_01 is 4.9s (tighter <3.5s performs better)",
-      "send_to": "script",
       "severity": "minor"
     },
     {
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "106 words, 40 caption events",
+      "detail": "95 words, 37 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -99,27 +91,19 @@
       "severity": "blocker"
     },
     {
-      "check": "accuracy review",
+      "check": "visual_fit review",
       "lang": "en",
       "ok": false,
-      "detail": "In scene_06, the claim that visual input is faster than conscious thought is technically incorrect in the context of the Stroop effect; the delay occurs because reading the word is an automatic process that interferes with the less automatic task of naming the color. Change 'visual input is literally faster' to 'reading the word is faster' to be accurate.",
-      "send_to": "script",
+      "detail": "Scene 02 uses a query for 'fast sports car' but the narration and on-screen text are instructing the user to identify ink colors for a Stroop effect test. This is confusing and unrelated. Change query to 'colorful paint splashes' or similar visual representations of ink colors.",
+      "send_to": "visuals",
       "severity": "blocker"
-    },
-    {
-      "check": "accuracy review",
-      "lang": "en",
-      "ok": false,
-      "detail": "In scene_04, the claim 'ninety percent of people fail' is a hyperbolic engagement statistic common in Shorts but factually unsubstantiated. Consider changing to 'most people fail' to avoid specific false metrics.",
-      "send_to": "script",
-      "severity": "minor"
     },
     {
       "check": "people rule",
       "lang": null,
-      "ok": false,
-      "detail": "scene_07: full figure and body of a woman riding a bicycle is clearly visible from behind in all three frames. Replace with footage without women (a face-only close-up is the only exception).",
-      "send_to": "visuals",
+      "ok": true,
+      "detail": "no women beyond face close-ups in 7 scenes and 1 thumbnail(s)",
+      "send_to": null,
       "severity": "blocker"
     }
   ]
