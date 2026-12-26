@@ -3,13 +3,13 @@
   "scenes": [
     {
       "vo": {
-        "en": "Every photo you text leaks your bedroom."
+        "en": "Every photo you share leaks your bedroom."
       },
       "on_screen": {
-        "en": "YOUR PHOTOS LEAK EVERYTHING"
+        "en": "PHOTOS LEAK YOUR LOCATION"
       },
       "visual": {
-        "description": "A man's hand holding a glowing smartphone in a dimly lit bedroom at night.",
+        "description": "A man's hand holding a glowing smartphone in a pitch-black bedroom at night.",
         "search_terms": [
           "man holding phone",
           "dark room smartphone",
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Hidden inside every picture is invisible EXIF metadata. It’s a secret digital fingerprint tracking your every move."
+        "en": "Hidden inside every picture is invisible EXIF metadata. It is a secret digital fingerprint recording your exact moves."
       },
       "on_screen": {
-        "en": "INVISIBLE DIGITAL FINGERPRINT"
+        "en": "INVISIBLE DIGITAL FINGERPRINTS"
       },
       "visual": {
-        "description": "Abstract digital data streams and binary code scrolling rapidly over a blurred circuit board background.",
+        "description": "A close-up of neon digital code and numbers scrolling rapidly across a dark surface.",
         "search_terms": [
-          "scrolling code data",
-          "cyber circuit board",
-          "digital binary flow"
+          "matrix data stream",
+          "binary code motion",
+          "cyber security background"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "It logs your precise GPS coordinates and even the exact floor of your apartment building."
+        "en": "It logs high-precision GPS coordinates, showing your exact street, house number, and even your apartment floor."
       },
       "on_screen": {
-        "en": "PRECISE GPS TRACKING"
+        "en": "PRECISE GPS COORDINATES"
       },
       "visual": {
-        "description": "A digital 3D satellite map interface zooming into a specific city building with coordinate grids appearing.",
+        "description": "A digital 3D satellite map interface zooming into a specific city block with coordinate grids.",
         "search_terms": [
-          "digital map pin",
-          "satellite coordinates",
-          "3d map zoom"
+          "satellite map zoom",
+          "digital navigation display",
+          "city map grid"
         ],
         "prefer": "video"
       },
@@ -60,36 +60,36 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part. Many file shares, emails, and AirDrops send this data completely raw."
+        "en": "Wait until you see how easily it spreads. Sending photos via email or AirDrop keeps this tracking data completely live."
       },
       "on_screen": {
-        "en": "RAW DATA EXPOSED"
+        "en": "AIRDROP EXPOSES YOU"
       },
       "visual": {
-        "description": "A man looking intensely focused and slightly concerned while using a laptop in a dark office.",
+        "description": "A man using a laptop in a busy public space, looking over his shoulder.",
         "search_terms": [
-          "man looking computer",
-          "stressed user",
-          "dark screen reflection"
+          "man typing laptop",
+          "busy cafe background",
+          "public wifi user"
         ],
         "prefer": "video"
       },
-      "chapter": "",
+      "chapter": "How Your Data Spreads",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "A total stranger with a free metadata reader can map your home address in seconds."
+        "en": "A stranger using a free online reader can map your exact bed location in under ten seconds."
       },
       "on_screen": {
-        "en": "THEY FIND YOUR HOME"
+        "en": "THEY FIND YOUR BEDROOM"
       },
       "visual": {
-        "description": "A man's gloved hands typing rapidly on a mechanical keyboard in a high-contrast, dark environment.",
+        "description": "A close-up shot of a hand moving a computer mouse quickly across a desk.",
         "search_terms": [
-          "gloved hands typing",
-          "hacker keyboard",
-          "dark room desk"
+          "hand moving mouse",
+          "clicking computer mouse",
+          "dark desk setup"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Stop this now. Go to Settings, Privacy, and turn off Location Services for your Camera."
+        "en": "Stop the leak now. Go to Settings, Privacy, and disable Location Services for your Camera immediately."
       },
       "on_screen": {
         "en": "DISABLE TRACKING NOW"
       },
       "visual": {
-        "description": "A close-up shot of a thumb scrolling through a smartphone settings menu and clicking a toggle switch off.",
+        "description": "A thumb scrolling through a smartphone settings menu and tapping a toggle switch.",
         "search_terms": [
           "phone toggle switch",
-          "mobile menu settings",
-          "hand swiping phone"
+          "mobile settings menu",
+          "hand swiping screen"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for more privacy hacks and comment SAFE if your location was already off, which is why..."
+        "en": "Subscribe for more privacy hacks and comment SAFE if your location was already off, which is exactly why..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A finger pressing a notification bell icon on a screen followed by a spinning compass needle.",
+        "description": "A vintage compass needle spinning wildly on a wooden table.",
         "search_terms": [
-          "clicking notification bell",
-          "man thumbs up",
-          "spinning compass needle"
+          "spinning compass needle",
+          "navigational tool",
+          "directional arrow moving"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 37.5
+    "en": 40.7
   }
 }
