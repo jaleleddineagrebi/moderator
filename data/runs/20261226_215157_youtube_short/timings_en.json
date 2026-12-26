@@ -1,567 +1,612 @@
 {
   "voice": "en-US-EmmaMultilingualNeural",
-  "duration": 38.364059,
+  "duration": 43.956077,
   "scenes": [
     {
       "scene": "scene_01",
       "start": 0.0,
-      "end": 2.544,
+      "end": 2.4,
       "words": [
         {
           "start": 0.083,
-          "end": 0.369,
+          "end": 0.321,
           "text": "Every"
         },
         {
-          "start": 0.381,
-          "end": 0.702,
+          "start": 0.333,
+          "end": 0.631,
           "text": "photo"
         },
         {
-          "start": 0.714,
-          "end": 0.881,
+          "start": 0.643,
+          "end": 0.81,
           "text": "you"
         },
         {
-          "start": 0.893,
-          "end": 1.262,
-          "text": "text"
+          "start": 0.821,
+          "end": 1.107,
+          "text": "share"
         },
         {
-          "start": 1.274,
-          "end": 1.512,
+          "start": 1.119,
+          "end": 1.369,
           "text": "leaks"
         },
         {
-          "start": 1.524,
-          "end": 1.643,
+          "start": 1.381,
+          "end": 1.488,
           "text": "your"
         },
         {
-          "start": 1.655,
-          "end": 2.179,
+          "start": 1.5,
+          "end": 2.036,
           "text": "bedroom"
         }
       ]
     },
     {
       "scene": "scene_02",
-      "start": 2.634,
-      "end": 10.122,
+      "start": 2.49,
+      "end": 10.218,
       "words": [
         {
-          "start": 2.729,
-          "end": 3.027,
+          "start": 2.585,
+          "end": 2.871,
           "text": "Hidden"
         },
         {
-          "start": 3.039,
-          "end": 3.515,
+          "start": 2.883,
+          "end": 3.371,
           "text": "inside"
         },
         {
-          "start": 3.527,
-          "end": 3.801,
+          "start": 3.395,
+          "end": 3.633,
           "text": "every"
         },
         {
-          "start": 3.813,
-          "end": 4.265,
+          "start": 3.645,
+          "end": 4.061,
           "text": "picture"
         },
         {
-          "start": 4.277,
-          "end": 4.42,
+          "start": 4.073,
+          "end": 4.216,
           "text": "is"
         },
         {
-          "start": 4.432,
-          "end": 4.991,
+          "start": 4.228,
+          "end": 4.776,
           "text": "invisible"
         },
         {
-          "start": 5.003,
-          "end": 5.574,
+          "start": 4.788,
+          "end": 5.395,
           "text": "EXIF"
         },
         {
-          "start": 5.586,
-          "end": 6.289,
+          "start": 5.407,
+          "end": 6.061,
           "text": "metadata"
         },
         {
-          "start": 6.682,
-          "end": 6.813,
-          "text": "It’s"
+          "start": 6.454,
+          "end": 6.538,
+          "text": "It"
         },
         {
-          "start": 6.824,
-          "end": 6.896,
+          "start": 6.55,
+          "end": 6.669,
+          "text": "is"
+        },
+        {
+          "start": 6.68,
+          "end": 6.752,
           "text": "a"
         },
         {
-          "start": 6.908,
-          "end": 7.348,
+          "start": 6.764,
+          "end": 7.204,
           "text": "secret"
         },
         {
-          "start": 7.36,
-          "end": 7.753,
+          "start": 7.216,
+          "end": 7.585,
           "text": "digital"
         },
         {
-          "start": 7.765,
-          "end": 8.384,
+          "start": 7.597,
+          "end": 8.252,
           "text": "fingerprint"
         },
         {
-          "start": 8.396,
-          "end": 8.836,
-          "text": "tracking"
+          "start": 8.276,
+          "end": 8.752,
+          "text": "recording"
         },
         {
-          "start": 8.848,
-          "end": 9.015,
+          "start": 8.764,
+          "end": 8.907,
           "text": "your"
         },
         {
-          "start": 9.027,
-          "end": 9.301,
-          "text": "every"
+          "start": 8.919,
+          "end": 9.335,
+          "text": "exact"
         },
         {
-          "start": 9.313,
-          "end": 9.765,
-          "text": "move"
+          "start": 9.347,
+          "end": 9.871,
+          "text": "moves"
         }
       ]
     },
     {
       "scene": "scene_03",
-      "start": 10.212,
-      "end": 15.516,
+      "start": 10.308,
+      "end": 17.34,
       "words": [
         {
-          "start": 10.295,
-          "end": 10.45,
+          "start": 10.391,
+          "end": 10.522,
           "text": "It"
         },
         {
-          "start": 10.462,
-          "end": 10.76,
+          "start": 10.534,
+          "end": 10.82,
           "text": "logs"
         },
         {
-          "start": 10.772,
-          "end": 10.891,
-          "text": "your"
+          "start": 10.832,
+          "end": 11.57,
+          "text": "high-precision"
         },
         {
-          "start": 10.902,
-          "end": 11.402,
-          "text": "precise"
-        },
-        {
-          "start": 11.414,
-          "end": 11.95,
+          "start": 11.582,
+          "end": 12.141,
           "text": "GPS"
         },
         {
-          "start": 11.962,
-          "end": 12.629,
+          "start": 12.153,
+          "end": 12.832,
           "text": "coordinates"
         },
         {
-          "start": 12.7,
-          "end": 12.843,
-          "text": "and"
+          "start": 13.129,
+          "end": 13.451,
+          "text": "showing"
         },
         {
-          "start": 12.855,
-          "end": 13.093,
-          "text": "even"
-        },
-        {
-          "start": 13.105,
-          "end": 13.176,
-          "text": "the"
-        },
-        {
-          "start": 13.188,
-          "end": 13.641,
-          "text": "exact"
-        },
-        {
-          "start": 13.652,
-          "end": 13.95,
-          "text": "floor"
-        },
-        {
-          "start": 13.962,
-          "end": 14.045,
-          "text": "of"
-        },
-        {
-          "start": 14.057,
-          "end": 14.188,
+          "start": 13.463,
+          "end": 13.606,
           "text": "your"
         },
         {
-          "start": 14.2,
-          "end": 14.664,
+          "start": 13.618,
+          "end": 14.022,
+          "text": "exact"
+        },
+        {
+          "start": 14.034,
+          "end": 14.403,
+          "text": "street"
+        },
+        {
+          "start": 14.665,
+          "end": 14.915,
+          "text": "house"
+        },
+        {
+          "start": 14.927,
+          "end": 15.308,
+          "text": "number"
+        },
+        {
+          "start": 15.51,
+          "end": 15.617,
+          "text": "and"
+        },
+        {
+          "start": 15.713,
+          "end": 15.939,
+          "text": "even"
+        },
+        {
+          "start": 15.951,
+          "end": 16.082,
+          "text": "your"
+        },
+        {
+          "start": 16.094,
+          "end": 16.558,
           "text": "apartment"
         },
         {
-          "start": 14.676,
-          "end": 15.164,
-          "text": "building"
+          "start": 16.57,
+          "end": 16.975,
+          "text": "floor"
         }
       ]
     },
     {
       "scene": "scene_04",
-      "start": 15.606,
-      "end": 21.582,
+      "start": 17.43,
+      "end": 25.062,
       "words": [
         {
-          "start": 15.701,
-          "end": 15.808,
-          "text": "But"
+          "start": 17.525,
+          "end": 17.763,
+          "text": "Wait"
         },
         {
-          "start": 15.82,
-          "end": 16.035,
-          "text": "here"
+          "start": 17.775,
+          "end": 18.061,
+          "text": "until"
         },
         {
-          "start": 16.046,
-          "end": 16.165,
-          "text": "is"
+          "start": 18.073,
+          "end": 18.192,
+          "text": "you"
         },
         {
-          "start": 16.177,
-          "end": 16.285,
-          "text": "the"
+          "start": 18.204,
+          "end": 18.418,
+          "text": "see"
         },
         {
-          "start": 16.296,
-          "end": 16.654,
-          "text": "creepy"
+          "start": 18.43,
+          "end": 18.585,
+          "text": "how"
         },
         {
-          "start": 16.666,
-          "end": 17.106,
-          "text": "part"
+          "start": 18.597,
+          "end": 19.037,
+          "text": "easily"
         },
         {
-          "start": 17.499,
-          "end": 17.737,
-          "text": "Many"
+          "start": 19.049,
+          "end": 19.144,
+          "text": "it"
         },
         {
-          "start": 17.749,
-          "end": 18.047,
-          "text": "file"
+          "start": 19.156,
+          "end": 19.775,
+          "text": "spreads"
         },
         {
-          "start": 18.058,
-          "end": 18.487,
-          "text": "shares"
+          "start": 20.168,
+          "end": 20.561,
+          "text": "Sending"
         },
         {
-          "start": 18.535,
-          "end": 18.999,
-          "text": "emails"
+          "start": 20.573,
+          "end": 21.025,
+          "text": "photos"
         },
         {
-          "start": 19.023,
-          "end": 19.142,
-          "text": "and"
+          "start": 21.037,
+          "end": 21.299,
+          "text": "via"
         },
         {
-          "start": 19.154,
-          "end": 19.642,
-          "text": "AirDrops"
+          "start": 21.311,
+          "end": 21.763,
+          "text": "email"
         },
         {
-          "start": 19.654,
-          "end": 19.868,
-          "text": "send"
+          "start": 21.823,
+          "end": 22.001,
+          "text": "or"
         },
         {
-          "start": 19.88,
-          "end": 20.035,
+          "start": 22.013,
+          "end": 22.478,
+          "text": "AirDrop"
+        },
+        {
+          "start": 22.49,
+          "end": 22.775,
+          "text": "keeps"
+        },
+        {
+          "start": 22.787,
+          "end": 22.954,
           "text": "this"
         },
         {
-          "start": 20.046,
-          "end": 20.344,
+          "start": 22.966,
+          "end": 23.394,
+          "text": "tracking"
+        },
+        {
+          "start": 23.406,
+          "end": 23.704,
           "text": "data"
         },
         {
-          "start": 20.356,
-          "end": 20.88,
+          "start": 23.716,
+          "end": 24.204,
           "text": "completely"
         },
         {
-          "start": 20.892,
-          "end": 21.237,
-          "text": "raw"
+          "start": 24.216,
+          "end": 24.704,
+          "text": "live"
         }
       ]
     },
     {
       "scene": "scene_05",
-      "start": 21.672,
-      "end": 26.448,
+      "start": 25.152,
+      "end": 30.744,
       "words": [
         {
-          "start": 21.755,
-          "end": 21.827,
+          "start": 25.235,
+          "end": 25.295,
           "text": "A"
         },
         {
-          "start": 21.839,
-          "end": 22.172,
-          "text": "total"
-        },
-        {
-          "start": 22.184,
-          "end": 22.684,
+          "start": 25.307,
+          "end": 25.795,
           "text": "stranger"
         },
         {
-          "start": 22.696,
-          "end": 22.839,
-          "text": "with"
+          "start": 25.807,
+          "end": 26.116,
+          "text": "using"
         },
         {
-          "start": 22.851,
-          "end": 22.91,
+          "start": 26.128,
+          "end": 26.176,
           "text": "a"
         },
         {
-          "start": 22.922,
-          "end": 23.196,
+          "start": 26.188,
+          "end": 26.497,
           "text": "free"
         },
         {
-          "start": 23.208,
-          "end": 23.696,
-          "text": "metadata"
+          "start": 26.509,
+          "end": 26.902,
+          "text": "online"
         },
         {
-          "start": 23.708,
-          "end": 24.077,
+          "start": 26.914,
+          "end": 27.247,
           "text": "reader"
         },
         {
-          "start": 24.089,
-          "end": 24.267,
+          "start": 27.259,
+          "end": 27.438,
           "text": "can"
         },
         {
-          "start": 24.279,
-          "end": 24.517,
+          "start": 27.45,
+          "end": 27.7,
           "text": "map"
         },
         {
-          "start": 24.529,
-          "end": 24.648,
+          "start": 27.712,
+          "end": 27.831,
           "text": "your"
         },
         {
-          "start": 24.66,
-          "end": 24.886,
-          "text": "home"
+          "start": 27.842,
+          "end": 28.271,
+          "text": "exact"
         },
         {
-          "start": 24.898,
-          "end": 25.279,
-          "text": "address"
+          "start": 28.283,
+          "end": 28.485,
+          "text": "bed"
         },
         {
-          "start": 25.291,
-          "end": 25.41,
+          "start": 28.497,
+          "end": 29.069,
+          "text": "location"
+        },
+        {
+          "start": 29.081,
+          "end": 29.212,
           "text": "in"
         },
         {
-          "start": 25.422,
-          "end": 26.101,
+          "start": 29.223,
+          "end": 29.461,
+          "text": "under"
+        },
+        {
+          "start": 29.473,
+          "end": 29.723,
+          "text": "ten"
+        },
+        {
+          "start": 29.735,
+          "end": 30.378,
           "text": "seconds"
         }
       ]
     },
     {
       "scene": "scene_06",
-      "start": 26.538,
-      "end": 32.514,
+      "start": 30.834,
+      "end": 37.578,
       "words": [
         {
-          "start": 26.621,
-          "end": 26.955,
+          "start": 30.917,
+          "end": 31.227,
           "text": "Stop"
         },
         {
-          "start": 26.967,
-          "end": 27.181,
-          "text": "this"
+          "start": 31.239,
+          "end": 31.346,
+          "text": "the"
         },
         {
-          "start": 27.193,
-          "end": 27.586,
+          "start": 31.358,
+          "end": 31.596,
+          "text": "leak"
+        },
+        {
+          "start": 31.608,
+          "end": 32.013,
           "text": "now"
         },
         {
-          "start": 27.967,
-          "end": 28.086,
+          "start": 32.394,
+          "end": 32.513,
           "text": "Go"
         },
         {
-          "start": 28.098,
-          "end": 28.205,
+          "start": 32.524,
+          "end": 32.643,
           "text": "to"
         },
         {
-          "start": 28.217,
-          "end": 28.74,
+          "start": 32.655,
+          "end": 33.167,
           "text": "Settings"
         },
         {
-          "start": 28.776,
-          "end": 29.431,
+          "start": 33.191,
+          "end": 33.87,
           "text": "Privacy"
         },
         {
-          "start": 29.633,
-          "end": 29.776,
+          "start": 34.013,
+          "end": 34.132,
           "text": "and"
         },
         {
-          "start": 29.788,
-          "end": 30.026,
-          "text": "turn"
+          "start": 34.144,
+          "end": 34.632,
+          "text": "disable"
         },
         {
-          "start": 30.038,
-          "end": 30.228,
-          "text": "off"
-        },
-        {
-          "start": 30.24,
-          "end": 30.776,
+          "start": 34.644,
+          "end": 35.167,
           "text": "Location"
         },
         {
-          "start": 30.788,
-          "end": 31.336,
+          "start": 35.179,
+          "end": 35.727,
           "text": "Services"
         },
         {
-          "start": 31.348,
-          "end": 31.49,
+          "start": 35.739,
+          "end": 35.882,
           "text": "for"
         },
         {
-          "start": 31.502,
-          "end": 31.609,
+          "start": 35.894,
+          "end": 36.036,
           "text": "your"
         },
         {
-          "start": 31.621,
-          "end": 32.145,
+          "start": 36.048,
+          "end": 36.489,
           "text": "Camera"
+        },
+        {
+          "start": 36.501,
+          "end": 37.227,
+          "text": "immediately"
         }
       ]
     },
     {
       "scene": "scene_07",
-      "start": 32.604,
-      "end": 38.364,
+      "start": 37.668,
+      "end": 43.956,
       "words": [
         {
-          "start": 32.687,
-          "end": 33.247,
+          "start": 37.751,
+          "end": 38.287,
           "text": "Subscribe"
         },
         {
-          "start": 33.259,
-          "end": 33.39,
+          "start": 38.299,
+          "end": 38.406,
           "text": "for"
         },
         {
-          "start": 33.402,
-          "end": 33.58,
+          "start": 38.418,
+          "end": 38.597,
           "text": "more"
         },
         {
-          "start": 33.592,
-          "end": 34.092,
+          "start": 38.608,
+          "end": 39.108,
           "text": "privacy"
         },
         {
-          "start": 34.104,
-          "end": 34.485,
+          "start": 39.12,
+          "end": 39.489,
           "text": "hacks"
         },
         {
-          "start": 34.497,
-          "end": 34.64,
+          "start": 39.501,
+          "end": 39.62,
           "text": "and"
         },
         {
-          "start": 34.652,
-          "end": 35.045,
+          "start": 39.632,
+          "end": 40.025,
           "text": "comment"
         },
         {
-          "start": 35.056,
-          "end": 35.366,
+          "start": 40.037,
+          "end": 40.347,
           "text": "SAFE"
         },
         {
-          "start": 35.378,
-          "end": 35.485,
+          "start": 40.358,
+          "end": 40.466,
           "text": "if"
         },
         {
-          "start": 35.497,
-          "end": 35.628,
+          "start": 40.478,
+          "end": 40.597,
           "text": "your"
         },
         {
-          "start": 35.64,
-          "end": 36.187,
+          "start": 40.608,
+          "end": 41.12,
           "text": "location"
         },
         {
-          "start": 36.199,
-          "end": 36.366,
+          "start": 41.132,
+          "end": 41.287,
           "text": "was"
         },
         {
-          "start": 36.378,
-          "end": 36.747,
+          "start": 41.299,
+          "end": 41.692,
           "text": "already"
         },
         {
-          "start": 36.759,
-          "end": 37.068,
+          "start": 41.704,
+          "end": 42.037,
           "text": "off"
         },
         {
-          "start": 37.318,
-          "end": 37.497,
+          "start": 42.335,
+          "end": 42.513,
           "text": "which"
         },
         {
-          "start": 37.509,
-          "end": 37.64,
+          "start": 42.525,
+          "end": 42.656,
           "text": "is"
         },
         {
-          "start": 37.652,
-          "end": 38.009,
+          "start": 42.668,
+          "end": 43.204,
+          "text": "exactly"
+        },
+        {
+          "start": 43.216,
+          "end": 43.609,
           "text": "why"
         }
       ]
