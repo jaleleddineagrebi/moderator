@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.58,Headline,,0,0,0,,{\fad(150,150)}PHOTOS LEAK YOUR BEDROOM
+Dialogue: 1,0:00:02.68,0:00:09.47,Headline,,0,0,0,,{\fad(150,150)}INVISIBLE TRACKING BEACON
+Dialogue: 1,0:00:09.57,0:00:15.82,Headline,,0,0,0,,{\fad(150,150)}EXACT GPS COORDINATES
+Dialogue: 1,0:00:15.92,0:00:22.22,Headline,,0,0,0,,{\fad(150,150)}IT GETS CREEPIER
+Dialogue: 1,0:00:22.32,0:00:27.62,Headline,,0,0,0,,{\fad(150,150)}THEY SEE YOUR HOME
+Dialogue: 1,0:00:27.72,0:00:34.40,Headline,,0,0,0,,{\fad(150,150)}DISABLE CAMERA TRACKING
+Dialogue: 1,0:00:34.50,0:00:41.10,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:00.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Every{\c&H00FFFFFF&} photo you
+Dialogue: 0,0:00:00.89,0:00:01.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}text {\c&H0000E5FF&}leaks{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:01.66,0:00:02.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}bedroom
+Dialogue: 0,0:00:02.73,0:00:03.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Hidden{\c&H00FFFFFF&} inside every
+Dialogue: 0,0:00:03.81,0:00:04.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}image is {\c&H0000E5FF&}invisible{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.85,0:00:06.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}metadata{\c&H00FFFFFF&} called EXIF
+Dialogue: 0,0:00:06.84,0:00:07.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It is a
+Dialogue: 0,0:00:07.16,0:00:08.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}precise digital {\c&H0000E5FF&}tracking{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.59,0:00:09.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}beacon
+Dialogue: 0,0:00:09.61,0:00:10.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It {\c&H0000E5FF&}logs{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:10.22,0:00:12.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}exact {\c&H0000E5FF&}longitude{\c&H00FFFFFF&} latitude
+Dialogue: 0,0:00:12.50,0:00:12.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}even{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:12.97,0:00:13.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}altitude{\c&H00FFFFFF&} of your
+Dialogue: 0,0:00:13.75,0:00:14.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}apartment{\c&H00FFFFFF&} within three
+Dialogue: 0,0:00:14.84,0:00:15.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}inches
+Dialogue: 0,0:00:15.96,0:00:16.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:16.44,0:00:17.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:17.73,0:00:18.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Most direct {\c&H0000E5FF&}messages{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.99,0:00:19.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}AirDrops{\c&H00FFFFFF&} send
+Dialogue: 0,0:00:19.92,0:00:20.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this raw {\c&H0000E5FF&}data{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.67,0:00:21.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}completely{\c&H00FFFFFF&} unblurred
+Dialogue: 0,0:00:22.36,0:00:23.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Anyone{\c&H00FFFFFF&} with a
+Dialogue: 0,0:00:23.02,0:00:24.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}free EXIF {\c&H0000E5FF&}reader{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.24,0:00:24.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}can map your
+Dialogue: 0,0:00:24.80,0:00:25.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}location{\c&H00FFFFFF&} and see
+Dialogue: 0,0:00:25.94,0:00:26.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exactly{\c&H00FFFFFF&} where you
+Dialogue: 0,0:00:26.70,0:00:27.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}sleep
+Dialogue: 0,0:00:27.75,0:00:28.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Stop{\c&H00FFFFFF&} this now
+Dialogue: 0,0:00:29.08,0:00:29.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Go to {\c&H0000E5FF&}Settings{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.89,0:00:31.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Location{\c&H00FFFFFF&} Services and
+Dialogue: 0,0:00:31.51,0:00:33.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}disable Camera {\c&H0000E5FF&}permissions{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.03,0:00:33.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}wipe{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:33.51,0:00:34.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}trail
+Dialogue: 0,0:00:34.53,0:00:35.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:35.39,0:00:36.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}privacy{\c&H00FFFFFF&} hacks and
+Dialogue: 0,0:00:36.45,0:00:37.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} SAFE
+Dialogue: 0,0:00:37.81,0:00:38.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if your {\c&H0000E5FF&}location{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.61,0:00:39.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}was {\c&H0000E5FF&}already{\c&H00FFFFFF&} off
+Dialogue: 0,0:00:39.46,0:00:40.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}which{\c&H00FFFFFF&} is why
