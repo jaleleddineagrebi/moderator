@@ -12,46 +12,51 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.05,0:00:02.58,Headline,,0,0,0,,{\fad(150,150)}YOUR PHOTOS LEAK EVERYTHING
-Dialogue: 1,0:00:02.68,0:00:10.16,Headline,,0,0,0,,{\fad(150,150)}INVISIBLE DIGITAL FINGERPRINT
-Dialogue: 1,0:00:10.26,0:00:15.56,Headline,,0,0,0,,{\fad(150,150)}PRECISE GPS TRACKING
-Dialogue: 1,0:00:15.66,0:00:21.62,Headline,,0,0,0,,{\fad(150,150)}RAW DATA EXPOSED
-Dialogue: 1,0:00:21.72,0:00:26.49,Headline,,0,0,0,,{\fad(150,150)}THEY FIND YOUR HOME
-Dialogue: 1,0:00:26.59,0:00:32.55,Headline,,0,0,0,,{\fad(150,150)}DISABLE TRACKING NOW
-Dialogue: 1,0:00:32.65,0:00:39.01,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
-Dialogue: 0,0:00:00.08,0:00:00.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Every{\c&H00FFFFFF&} photo you
-Dialogue: 0,0:00:00.89,0:00:01.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}text {\c&H0000E5FF&}leaks{\c&H00FFFFFF&} your
-Dialogue: 0,0:00:01.66,0:00:02.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}bedroom
-Dialogue: 0,0:00:02.73,0:00:03.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Hidden{\c&H00FFFFFF&} inside every
-Dialogue: 0,0:00:03.81,0:00:04.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}picture is {\c&H0000E5FF&}invisible{\c&H00FFFFFF&}
-Dialogue: 0,0:00:05.00,0:00:06.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}EXIF {\c&H0000E5FF&}metadata{\c&H00FFFFFF&}
-Dialogue: 0,0:00:06.68,0:00:07.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It’s a {\c&H0000E5FF&}secret{\c&H00FFFFFF&}
-Dialogue: 0,0:00:07.36,0:00:08.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}digital {\c&H0000E5FF&}fingerprint{\c&H00FFFFFF&} tracking
-Dialogue: 0,0:00:08.85,0:00:09.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}every{\c&H00FFFFFF&} move
-Dialogue: 0,0:00:10.29,0:00:10.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It {\c&H0000E5FF&}logs{\c&H00FFFFFF&} your
-Dialogue: 0,0:00:10.90,0:00:12.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}precise GPS {\c&H0000E5FF&}coordinates{\c&H00FFFFFF&}
-Dialogue: 0,0:00:12.70,0:00:13.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}even{\c&H00FFFFFF&} the
-Dialogue: 0,0:00:13.19,0:00:14.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exact{\c&H00FFFFFF&} floor of
-Dialogue: 0,0:00:14.06,0:00:15.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}apartment{\c&H00FFFFFF&} building
-Dialogue: 0,0:00:15.70,0:00:16.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:16.18,0:00:17.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:17.50,0:00:18.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Many file {\c&H0000E5FF&}shares{\c&H00FFFFFF&}
-Dialogue: 0,0:00:18.54,0:00:19.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}emails and {\c&H0000E5FF&}AirDrops{\c&H00FFFFFF&}
-Dialogue: 0,0:00:19.65,0:00:20.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}send{\c&H00FFFFFF&} this data
-Dialogue: 0,0:00:20.36,0:00:21.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}completely{\c&H00FFFFFF&} raw
-Dialogue: 0,0:00:21.75,0:00:22.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}A total {\c&H0000E5FF&}stranger{\c&H00FFFFFF&}
-Dialogue: 0,0:00:22.70,0:00:23.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}with a {\c&H0000E5FF&}free{\c&H00FFFFFF&}
-Dialogue: 0,0:00:23.21,0:00:24.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}metadata{\c&H00FFFFFF&} reader can
-Dialogue: 0,0:00:24.28,0:00:24.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}map your {\c&H0000E5FF&}home{\c&H00FFFFFF&}
-Dialogue: 0,0:00:24.90,0:00:26.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}address{\c&H00FFFFFF&} in seconds
-Dialogue: 0,0:00:26.62,0:00:27.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Stop{\c&H00FFFFFF&} this now
-Dialogue: 0,0:00:27.97,0:00:28.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Go to {\c&H0000E5FF&}Settings{\c&H00FFFFFF&}
-Dialogue: 0,0:00:28.78,0:00:30.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Privacy{\c&H00FFFFFF&} and turn
-Dialogue: 0,0:00:30.04,0:00:31.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}off {\c&H0000E5FF&}Location{\c&H00FFFFFF&} Services
-Dialogue: 0,0:00:31.35,0:00:32.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}for your {\c&H0000E5FF&}Camera{\c&H00FFFFFF&}
-Dialogue: 0,0:00:32.69,0:00:33.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
-Dialogue: 0,0:00:33.59,0:00:34.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}privacy{\c&H00FFFFFF&} hacks and
-Dialogue: 0,0:00:34.65,0:00:35.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} SAFE if
-Dialogue: 0,0:00:35.50,0:00:36.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}location{\c&H00FFFFFF&} was
-Dialogue: 0,0:00:36.38,0:00:37.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}already{\c&H00FFFFFF&} off which
-Dialogue: 0,0:00:37.51,0:00:38.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is why
+Dialogue: 1,0:00:00.05,0:00:02.44,Headline,,0,0,0,,{\fad(150,150)}PHOTOS LEAK YOUR LOCATION
+Dialogue: 1,0:00:02.54,0:00:10.26,Headline,,0,0,0,,{\fad(150,150)}INVISIBLE DIGITAL FINGERPRINTS
+Dialogue: 1,0:00:10.36,0:00:17.38,Headline,,0,0,0,,{\fad(150,150)}PRECISE GPS COORDINATES
+Dialogue: 1,0:00:17.48,0:00:25.10,Headline,,0,0,0,,{\fad(150,150)}AIRDROP EXPOSES YOU
+Dialogue: 1,0:00:25.20,0:00:30.78,Headline,,0,0,0,,{\fad(150,150)}THEY FIND YOUR BEDROOM
+Dialogue: 1,0:00:30.88,0:00:37.62,Headline,,0,0,0,,{\fad(150,150)}DISABLE TRACKING NOW
+Dialogue: 1,0:00:37.72,0:00:44.61,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:00.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Every{\c&H00FFFFFF&} photo you
+Dialogue: 0,0:00:00.82,0:00:01.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}share{\c&H00FFFFFF&} leaks your
+Dialogue: 0,0:00:01.50,0:00:02.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}bedroom
+Dialogue: 0,0:00:02.58,0:00:03.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Hidden{\c&H00FFFFFF&} inside every
+Dialogue: 0,0:00:03.65,0:00:04.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}picture is {\c&H0000E5FF&}invisible{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.79,0:00:06.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}EXIF {\c&H0000E5FF&}metadata{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.45,0:00:06.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It is a
+Dialogue: 0,0:00:06.76,0:00:08.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}secret digital {\c&H0000E5FF&}fingerprint{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.28,0:00:09.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}recording{\c&H00FFFFFF&} your exact
+Dialogue: 0,0:00:09.35,0:00:09.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}moves
+Dialogue: 0,0:00:10.39,0:00:11.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It logs {\c&H0000E5FF&}high-precision{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.58,0:00:13.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}GPS {\c&H0000E5FF&}coordinates{\c&H00FFFFFF&} showing
+Dialogue: 0,0:00:13.46,0:00:14.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your exact {\c&H0000E5FF&}street{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.66,0:00:15.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}house {\c&H0000E5FF&}number{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:15.71,0:00:16.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}even your {\c&H0000E5FF&}apartment{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.57,0:00:16.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}floor
+Dialogue: 0,0:00:17.52,0:00:18.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:18.20,0:00:19.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}see how {\c&H0000E5FF&}easily{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.05,0:00:19.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it {\c&H0000E5FF&}spreads{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.17,0:00:21.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Sending{\c&H00FFFFFF&} photos via
+Dialogue: 0,0:00:21.31,0:00:22.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}email or {\c&H0000E5FF&}AirDrop{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.49,0:00:23.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}keeps this {\c&H0000E5FF&}tracking{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.41,0:00:24.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}data {\c&H0000E5FF&}completely{\c&H00FFFFFF&} live
+Dialogue: 0,0:00:25.23,0:00:26.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}A {\c&H0000E5FF&}stranger{\c&H00FFFFFF&} using
+Dialogue: 0,0:00:26.13,0:00:26.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a free {\c&H0000E5FF&}online{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.91,0:00:27.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}reader{\c&H00FFFFFF&} can map
+Dialogue: 0,0:00:27.71,0:00:28.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}exact{\c&H00FFFFFF&} bed
+Dialogue: 0,0:00:28.50,0:00:29.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}location{\c&H00FFFFFF&} in under
+Dialogue: 0,0:00:29.47,0:00:30.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ten {\c&H0000E5FF&}seconds{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.92,0:00:31.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Stop{\c&H00FFFFFF&} the leak
+Dialogue: 0,0:00:31.61,0:00:32.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}now
+Dialogue: 0,0:00:32.39,0:00:33.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Go to {\c&H0000E5FF&}Settings{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.19,0:00:34.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Privacy{\c&H00FFFFFF&} and disable
+Dialogue: 0,0:00:34.64,0:00:35.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Location{\c&H00FFFFFF&} Services for
+Dialogue: 0,0:00:35.89,0:00:37.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your Camera {\c&H0000E5FF&}immediately{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.75,0:00:38.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:38.61,0:00:39.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}privacy{\c&H00FFFFFF&} hacks and
+Dialogue: 0,0:00:39.63,0:00:40.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} SAFE if
+Dialogue: 0,0:00:40.48,0:00:41.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}location{\c&H00FFFFFF&} was
+Dialogue: 0,0:00:41.30,0:00:42.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}already{\c&H00FFFFFF&} off which
+Dialogue: 0,0:00:42.52,0:00:43.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
