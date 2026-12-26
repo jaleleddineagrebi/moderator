@@ -1,0 +1,138 @@
+{
+  "title": "Why You Can't Escape This One Store",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Stop walking into stores that turn left."
+      },
+      "on_screen": {
+        "en": "NEVER TURN LEFT"
+      },
+      "visual": {
+        "description": "First-person point-of-view moving swiftly down a winding commercial hallway that curves sharply to the left.",
+        "search_terms": [
+          "shopping cart pov",
+          "walking down corridor",
+          "neon arrows floor"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "You only came for cheap napkins, but winding showroom paths deliberately break your internal compass."
+      },
+      "on_screen": {
+        "en": "YOUR COMPASS IS BROKEN"
+      },
+      "visual": {
+        "description": "Aerial top-down shot of a man wandering confusedly through a complex geometric wooden labyrinth.",
+        "search_terms": [
+          "person in maze",
+          "labyrinth top down",
+          "vintage compass spinning"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Architects call this the Gruen Effect: confusing floorplans overwhelm your senses, shutting down rational budgeting."
+      },
+      "on_screen": {
+        "en": "THE GRUEN EFFECT"
+      },
+      "visual": {
+        "description": "Futuristic 3D blueprint floorplan animating glowing pathways, transitioning into an active brain scan visual.",
+        "search_terms": [
+          "architectural blueprint 3d",
+          "brain scan glowing",
+          "store floorplan animation"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Wait until you see how they trap your eyes."
+      },
+      "on_screen": {
+        "en": "THE HIDDEN TRAP"
+      },
+      "visual": {
+        "description": "Macro cinematic extreme close-up of a man's eye widening and pupil dilating under bright overhead retail lights.",
+        "search_terms": [
+          "eye pupil dilating",
+          "macro eye reflection",
+          "supermarket lighting"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Every ninety feet, deliberate turns hide exits while lighting spotlights cheap impulse bins right at eye level."
+      },
+      "on_screen": {
+        "en": "EXITS ARE HIDDEN"
+      },
+      "visual": {
+        "description": "Dynamic tracking shot of a man's hands eagerly grabbing discounted items from illuminated bargain bins.",
+        "search_terms": [
+          "man grabbing products",
+          "retail bargain bin",
+          "supermarket aisle spotlight"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "By carrying items through the endless maze, psychological ownership spikes, forcing you to buy everything."
+      },
+      "on_screen": {
+        "en": "PSYCHOLOGICAL OWNERSHIP"
+      },
+      "visual": {
+        "description": "A man pushing a heavy flatbed cart overflowing with bulky cardboard boxes toward cash registers.",
+        "search_terms": [
+          "man pushing trolley",
+          "overloaded shopping cart",
+          "cashier checkout counter"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe if you fell for this, and comment if you ever escaped empty-handed, which is why you must..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Time-lapse of shoppers passing through sliding glass exit doors out into the blinding daylight.",
+        "search_terms": [
+          "crowd exiting doors",
+          "automatic sliding doors",
+          "mall entrance timelapse"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "ikea-maze-mind-trap",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 34.9
+  }
+}
