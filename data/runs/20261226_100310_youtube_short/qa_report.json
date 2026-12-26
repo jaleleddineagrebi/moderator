@@ -1,6 +1,6 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
@@ -91,35 +91,19 @@
       "severity": "blocker"
     },
     {
-      "check": "people rule",
-      "lang": null,
+      "check": "accuracy review",
+      "lang": "en",
       "ok": false,
-      "detail": "scene_01: Women visible in the background crowd behind the vendor.. Replace with footage without women (a face-only close-up is the only exception).",
-      "send_to": "visuals",
-      "severity": "blocker"
+      "detail": "The script claims 'Every ninety feet, deliberate turns hide exits'. Standard retail design for the Gruen Effect (specifically in places like IKEA) typically utilizes 90-degree turns to limit line-of-sight to about 50 feet (15 meters), not 90 feet. Fix: Change 'ninety feet' to 'fifty feet' to be more factually accurate.",
+      "send_to": "script",
+      "severity": "minor"
     },
     {
       "check": "people rule",
       "lang": null,
       "ok": false,
-      "detail": "scene_05: A woman's back, hair, shoulders, and dress are clearly visible beside a man.. Replace with footage without women (a face-only close-up is the only exception).",
+      "detail": "scene_01: a woman's arm and side profile showing her body and shoulders in the second and third frames. Replace with footage without women (a face-only close-up is the only exception).",
       "send_to": "visuals",
-      "severity": "blocker"
-    },
-    {
-      "check": "people rule",
-      "lang": null,
-      "ok": false,
-      "detail": "scene_07: Multiple women walking among the pedestrians in the overhead view.. Replace with footage without women (a face-only close-up is the only exception).",
-      "send_to": "visuals",
-      "severity": "blocker"
-    },
-    {
-      "check": "people rule",
-      "lang": null,
-      "ok": false,
-      "detail": "thumbnail_en: Women in traditional attire visible in the background crowd behind the text overlay.. Replace with footage without women (a face-only close-up is the only exception).",
-      "send_to": "packaging",
       "severity": "blocker"
     }
   ]

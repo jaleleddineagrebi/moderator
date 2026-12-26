@@ -67,15 +67,15 @@
   },
   "started_at": "2026-12-26T10:03:10+00:00",
   "ended_at": null,
-  "revision_rounds": 1,
+  "revision_rounds": 2,
   "cost": {
-    "total_usd": 0.021204,
+    "total_usd": 0.023983,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.004061,
       "scriptwriter": 0.011365,
       "packaging": 0.000951,
-      "qa_reviewer": 0.004825
+      "qa_reviewer": 0.007604
     }
   },
   "agents": {
@@ -503,11 +503,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-12-26T10:20:11+00:00",
-      "ended_at": "2026-12-26T10:20:31+00:00",
-      "attempt": 2,
+      "status": "running",
+      "progress": 0,
+      "started_at": "2026-12-26T10:21:32+00:00",
+      "ended_at": null,
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "stock_video",
@@ -619,6 +619,31 @@
           "ts": "2026-12-26T10:20:31+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-26T10:21:32+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[all] people rule: scene_01: a woman's arm and side profile showing her body and shoulders in the second and third frames. Replace with footage without women (a face-only close-up is the only exception)."
+        },
+        {
+          "ts": "2026-12-26T10:21:32+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'stock_video'"
+        },
+        {
+          "ts": "2026-12-26T10:21:32+00:00",
+          "level": "info",
+          "msg": "Revision feedback: QA found:\n[all] people rule: scene_01: a woman's arm and side profile showing her body and shoulders in the second and third frames. Replace with footage without women (a face-only close-up is the only exception)."
+        },
+        {
+          "ts": "2026-12-26T10:21:32+00:00",
+          "level": "info",
+          "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
+        },
+        {
+          "ts": "2026-12-26T10:21:32+00:00",
+          "level": "info",
+          "msg": "Replacing scene_01; keeping 6 unchanged scene(s)"
         }
       ],
       "errors": [],
@@ -627,6 +652,11 @@
           "ts": "2026-12-26T10:20:11+00:00",
           "from": "qa",
           "comment": "QA found:\n[all] people rule: scene_01: Women visible in the background crowd behind the vendor.. Replace with footage without women (a face-only close-up is the only exception).\n[all] people rule: scene_05: A woman's back, hair, shoulders, and dress are clearly visible beside a man.. Replace with footage without women (a face-only close-up is the only exception).\n[all] people rule: scene_07: Multiple women walking among the pedestrians in the overhead view.. Replace with footage without women (a face-only close-up is the only exception)."
+        },
+        {
+          "ts": "2026-12-26T10:21:32+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[all] people rule: scene_01: a woman's arm and side profile showing her body and shoulders in the second and third frames. Replace with footage without women (a face-only close-up is the only exception)."
         }
       ],
       "cost_usd": 0.0
@@ -697,8 +727,8 @@
         "visuals"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-26T10:20:31+00:00",
       "ended_at": "2026-12-26T10:20:33+00:00",
       "attempt": 2,
@@ -822,6 +852,11 @@
           "ts": "2026-12-26T10:20:33+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-26T10:21:32+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -842,8 +877,8 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-26T10:20:31+00:00",
       "ended_at": "2026-12-26T10:21:10+00:00",
       "attempt": 2,
@@ -909,6 +944,11 @@
           "ts": "2026-12-26T10:21:10+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-26T10:21:32+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -923,10 +963,10 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-26T10:21:10+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-26T10:21:32+00:00",
       "attempt": 2,
       "retries": 0,
       "max_retries": 2,
@@ -1000,11 +1040,51 @@
           "ts": "2026-12-26T10:21:12+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-26T10:21:16+00:00",
+          "level": "warning",
+          "msg": "'gemini-3.8-flash' returned 503; retrying once in 2s"
+        },
+        {
+          "ts": "2026-12-26T10:21:21+00:00",
+          "level": "warning",
+          "msg": "Model 'gemini-3.8-flash' returned 503; falling back to 'gemini-3-flash-preview'"
+        },
+        {
+          "ts": "2026-12-26T10:21:22+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 10.1s (tokens in 1235, out 106, thinking 0)"
+        },
+        {
+          "ts": "2026-12-26T10:21:29+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-26T10:21:32+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 3.6s (tokens in 3490, out 33, thinking 0)"
+        },
+        {
+          "ts": "2026-12-26T10:21:32+00:00",
+          "level": "warning",
+          "msg": "1 blocking issue(s); sending back to: visuals"
+        },
+        {
+          "ts": "2026-12-26T10:21:32+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-26T10:21:32+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.004825
+      "cost_usd": 0.007604
     }
   },
   "checkpoints": {
@@ -1061,7 +1141,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-26T10:21:15+00:00",
+    "exported_at": "2026-12-26T10:21:32+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/51931923418"
   }
