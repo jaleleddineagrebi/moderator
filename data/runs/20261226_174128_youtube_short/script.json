@@ -1,0 +1,145 @@
+{
+  "title": "The Dual Color Inhibition Trap",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Your brain is about to lie to you. Say the ink color, not the word. Go!"
+      },
+      "on_screen": {
+        "en": "BRAIN LIES TO YOU"
+      },
+      "visual": {
+        "description": "A man pointing his finger directly into the camera lens with an intense, challenging expression.",
+        "search_terms": [
+          "man pointing camera",
+          "dramatic finger point",
+          "intense male face"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Brain Trap",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Green. Blue. Red. Easy? You’re fast. But your subconscious is already plotting a glitch."
+      },
+      "on_screen": {
+        "en": "STAY SHARP"
+      },
+      "visual": {
+        "description": "A high-speed train zooming past a station platform creating a heavy motion blur effect.",
+        "search_terms": [
+          "speeding train motion",
+          "fast transit blur",
+          "subway tunnel speed"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Purple. Yellow. Orange. Notice your tongue tripping over its own logic? The pressure is building."
+      },
+      "on_screen": {
+        "en": "MIND GLITCH"
+      },
+      "visual": {
+        "description": "Electric blue sparks and currents jumping between metal electrodes in a dark laboratory setting.",
+        "search_terms": [
+          "electric sparks macro",
+          "blue lightning energy",
+          "circuit board spark"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Wait, here is the creepy part. Focus harder because ninety percent of people fail this next set."
+      },
+      "on_screen": {
+        "en": "DON'T FAIL"
+      },
+      "visual": {
+        "description": "Extreme close-up of a man's eye with the pupil dilating and contracting under bright light.",
+        "search_terms": [
+          "male eye pupil",
+          "intense stare macro",
+          "human eye iris"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Failure Point",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Cyan. Magenta. Brown. Faster! If you hesitated even once, your neural pathways just crashed."
+      },
+      "on_screen": {
+        "en": "SYSTEM ERROR"
+      },
+      "visual": {
+        "description": "Slow motion footage of a thick pane of glass shattering into thousands of sharp pieces.",
+        "search_terms": [
+          "glass shattering slow motion",
+          "breaking glass impact",
+          "exploding glass shards"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Yellow! Most fail here because the visual input is literally faster than your conscious thought."
+      },
+      "on_screen": {
+        "en": "THE TRAP"
+      },
+      "visual": {
+        "description": "A top-down view of a complex wooden labyrinth with a metallic ball rolling through the paths.",
+        "search_terms": [
+          "wooden maze labyrinth",
+          "marble rolling game",
+          "overhead puzzle maze"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow’s brain test and comment FAIL if it worked, which is exactly why..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A deep, infinite neon tunnel that pulls the viewer's perspective forward rapidly in a loop.",
+        "search_terms": [
+          "neon tunnel loop",
+          "infinite space vortex",
+          "cyberpunk wormhole"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "interactive-two-color-trapped",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 38.5
+  }
+}
