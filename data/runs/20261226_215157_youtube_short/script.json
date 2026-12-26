@@ -6,14 +6,14 @@
         "en": "Every photo you text leaks your bedroom."
       },
       "on_screen": {
-        "en": "PHOTOS LEAK YOUR BEDROOM"
+        "en": "YOUR PHOTOS LEAK EVERYTHING"
       },
       "visual": {
-        "description": "A man sitting in a dark room using a glowing smartphone to send a text message.",
+        "description": "A man's hand holding a glowing smartphone in a dimly lit bedroom at night.",
         "search_terms": [
-          "man using smartphone",
-          "texting on phone",
-          "glowing phone screen"
+          "man holding phone",
+          "dark room smartphone",
+          "glowing mobile screen"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Hidden inside every image is invisible metadata called EXIF. It is a precise digital tracking beacon."
+        "en": "Hidden inside every picture is invisible EXIF metadata. It’s a secret digital fingerprint tracking your every move."
       },
       "on_screen": {
-        "en": "INVISIBLE TRACKING BEACON"
+        "en": "INVISIBLE DIGITAL FINGERPRINT"
       },
       "visual": {
-        "description": "Abstract digital data streams and binary code moving across a computer server rack.",
+        "description": "Abstract digital data streams and binary code scrolling rapidly over a blurred circuit board background.",
         "search_terms": [
-          "matrix data background",
-          "server room blinking",
-          "cyber security code"
+          "scrolling code data",
+          "cyber circuit board",
+          "digital binary flow"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "It logs your exact longitude, latitude, and even the altitude of your apartment within three inches."
+        "en": "It logs your precise GPS coordinates and even the exact floor of your apartment building."
       },
       "on_screen": {
-        "en": "EXACT GPS COORDINATES"
+        "en": "PRECISE GPS TRACKING"
       },
       "visual": {
-        "description": "A digital 3D satellite map zooming into a specific city street with coordinate grids.",
+        "description": "A digital 3D satellite map interface zooming into a specific city building with coordinate grids appearing.",
         "search_terms": [
-          "satellite map animation",
-          "digital location pin",
-          "latitude longitude grid"
+          "digital map pin",
+          "satellite coordinates",
+          "3d map zoom"
         ],
         "prefer": "video"
       },
@@ -60,17 +60,17 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part. Most direct messages and AirDrops send this raw data completely unblurred."
+        "en": "But here is the creepy part. Many file shares, emails, and AirDrops send this data completely raw."
       },
       "on_screen": {
-        "en": "IT GETS CREEPIER"
+        "en": "RAW DATA EXPOSED"
       },
       "visual": {
-        "description": "A security camera rotating slowly in a dark, moody urban environment at night.",
+        "description": "A man looking intensely focused and slightly concerned while using a laptop in a dark office.",
         "search_terms": [
-          "security camera rotation",
-          "shadowy figure walking",
-          "dark alleyway motion"
+          "man looking computer",
+          "stressed user",
+          "dark screen reflection"
         ],
         "prefer": "video"
       },
@@ -79,17 +79,17 @@
     },
     {
       "vo": {
-        "en": "Anyone with a free EXIF reader can map your location and see exactly where you sleep."
+        "en": "A total stranger with a free metadata reader can map your home address in seconds."
       },
       "on_screen": {
-        "en": "THEY SEE YOUR HOME"
+        "en": "THEY FIND YOUR HOME"
       },
       "visual": {
-        "description": "An aerial drone view of a quiet suburban neighborhood at dusk, focusing on rooftops.",
+        "description": "A man's gloved hands typing rapidly on a mechanical keyboard in a high-contrast, dark environment.",
         "search_terms": [
-          "aerial neighborhood houses",
-          "hands typing fast",
-          "privacy warning signal"
+          "gloved hands typing",
+          "hacker keyboard",
+          "dark room desk"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Stop this now. Go to Settings, Location Services, and disable Camera permissions to wipe your trail."
+        "en": "Stop this now. Go to Settings, Privacy, and turn off Location Services for your Camera."
       },
       "on_screen": {
-        "en": "DISABLE CAMERA TRACKING"
+        "en": "DISABLE TRACKING NOW"
       },
       "visual": {
-        "description": "A close-up of a man's thumb scrolling through a smartphone settings menu and toggling a switch.",
+        "description": "A close-up shot of a thumb scrolling through a smartphone settings menu and clicking a toggle switch off.",
         "search_terms": [
-          "phone settings menu",
-          "finger sliding toggle",
-          "mobile privacy screen"
+          "phone toggle switch",
+          "mobile menu settings",
+          "hand swiping phone"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for more privacy hacks and comment 'SAFE' if your location was already off, which is why..."
+        "en": "Subscribe for more privacy hacks and comment SAFE if your location was already off, which is why..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man looking into the camera and nodding, followed by a finger clicking a notification bell icon.",
+        "description": "A finger pressing a notification bell icon on a screen followed by a spinning compass needle.",
         "search_terms": [
-          "man looking camera",
-          "finger clicking bell",
-          "analog clock ticking"
+          "clicking notification bell",
+          "man thumbs up",
+          "spinning compass needle"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 38.2
+    "en": 37.5
   }
 }

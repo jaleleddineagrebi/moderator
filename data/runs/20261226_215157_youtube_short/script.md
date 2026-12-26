@@ -1,23 +1,23 @@
 # Why You Must Turn Off Camera Geotagging
-Estimated narration: en 38.2s
+Estimated narration: en 37.5s
 
-## scene_01 · A man sitting in a dark room using a glowing smartphone to send a text message.
-EN  [PHOTOS LEAK YOUR BEDROOM]  Every photo you text leaks your bedroom.
+## scene_01 · A man's hand holding a glowing smartphone in a dimly lit bedroom at night.
+EN  [YOUR PHOTOS LEAK EVERYTHING]  Every photo you text leaks your bedroom.
 
-## scene_02 · Abstract digital data streams and binary code moving across a computer server rack.
-EN  [INVISIBLE TRACKING BEACON]  Hidden inside every image is invisible metadata called EXIF. It is a precise digital tracking beacon.
+## scene_02 · Abstract digital data streams and binary code scrolling rapidly over a blurred circuit board background.
+EN  [INVISIBLE DIGITAL FINGERPRINT]  Hidden inside every picture is invisible EXIF metadata. It’s a secret digital fingerprint tracking your every move.
 
-## scene_03 · A digital 3D satellite map zooming into a specific city street with coordinate grids.
-EN  [EXACT GPS COORDINATES]  It logs your exact longitude, latitude, and even the altitude of your apartment within three inches.
+## scene_03 · A digital 3D satellite map interface zooming into a specific city building with coordinate grids appearing.
+EN  [PRECISE GPS TRACKING]  It logs your precise GPS coordinates and even the exact floor of your apartment building.
 
-## scene_04 · A security camera rotating slowly in a dark, moody urban environment at night.
-EN  [IT GETS CREEPIER]  But here is the creepy part. Most direct messages and AirDrops send this raw data completely unblurred.
+## scene_04 · A man looking intensely focused and slightly concerned while using a laptop in a dark office.
+EN  [RAW DATA EXPOSED]  But here is the creepy part. Many file shares, emails, and AirDrops send this data completely raw.
 
-## scene_05 · An aerial drone view of a quiet suburban neighborhood at dusk, focusing on rooftops.
-EN  [THEY SEE YOUR HOME]  Anyone with a free EXIF reader can map your location and see exactly where you sleep.
+## scene_05 · A man's gloved hands typing rapidly on a mechanical keyboard in a high-contrast, dark environment.
+EN  [THEY FIND YOUR HOME]  A total stranger with a free metadata reader can map your home address in seconds.
 
-## scene_06 · A close-up of a man's thumb scrolling through a smartphone settings menu and toggling a switch.
-EN  [DISABLE CAMERA TRACKING]  Stop this now. Go to Settings, Location Services, and disable Camera permissions to wipe your trail.
+## scene_06 · A close-up shot of a thumb scrolling through a smartphone settings menu and clicking a toggle switch off.
+EN  [DISABLE TRACKING NOW]  Stop this now. Go to Settings, Privacy, and turn off Location Services for your Camera.
 
-## scene_07 · A man looking into the camera and nodding, followed by a finger clicking a notification bell icon.
-EN  [SUBSCRIBE 🔔]  Subscribe for more privacy hacks and comment 'SAFE' if your location was already off, which is why...
+## scene_07 · A finger pressing a notification bell icon on a screen followed by a spinning compass needle.
+EN  [SUBSCRIBE 🔔]  Subscribe for more privacy hacks and comment SAFE if your location was already off, which is why...
