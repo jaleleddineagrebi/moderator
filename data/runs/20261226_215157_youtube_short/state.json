@@ -545,7 +545,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 17,
+      "progress": 66,
       "started_at": "2026-12-26T21:56:32+00:00",
       "ended_at": null,
       "attempt": 2,
@@ -635,6 +635,26 @@
           "ts": "2026-12-26T21:56:47+00:00",
           "level": "info",
           "msg": "scene_03: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-26T21:56:48+00:00",
+          "level": "info",
+          "msg": "scene_01: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-26T21:56:49+00:00",
+          "level": "info",
+          "msg": "scene_02: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-26T21:56:58+00:00",
+          "level": "info",
+          "msg": "scene_04: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-26T21:57:05+00:00",
+          "level": "info",
+          "msg": "scene_05: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -649,7 +669,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 0,
+      "progress": 80,
       "started_at": "2026-12-26T21:56:32+00:00",
       "ended_at": null,
       "attempt": 2,
@@ -708,6 +728,16 @@
           "ts": "2026-12-26T21:56:32+00:00",
           "level": "info",
           "msg": "Narrating en with en-US-EmmaMultilingualNeural"
+        },
+        {
+          "ts": "2026-12-26T21:56:58+00:00",
+          "level": "info",
+          "msg": "en voiceover: 38.4s"
+        },
+        {
+          "ts": "2026-12-26T21:56:58+00:00",
+          "level": "info",
+          "msg": "Generating an ambient music bed (no library tracks): progression #3, transpose +1, 5s chords"
         }
       ],
       "errors": [],
@@ -1015,7 +1045,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-26T21:56:48+00:00",
+    "exported_at": "2026-12-26T21:57:09+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52013907035"
   }
