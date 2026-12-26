@@ -1,0 +1,535 @@
+{
+  "voice": "en-US-AvaMultilingualNeural",
+  "duration": 36.804082,
+  "scenes": [
+    {
+      "scene": "scene_01",
+      "start": 0.0,
+      "end": 2.688,
+      "words": [
+        {
+          "start": 0.094,
+          "end": 0.401,
+          "text": "Stop"
+        },
+        {
+          "start": 0.401,
+          "end": 0.755,
+          "text": "walking"
+        },
+        {
+          "start": 0.766,
+          "end": 0.92,
+          "text": "into"
+        },
+        {
+          "start": 0.932,
+          "end": 1.403,
+          "text": "stores"
+        },
+        {
+          "start": 1.403,
+          "end": 1.604,
+          "text": "that"
+        },
+        {
+          "start": 1.616,
+          "end": 1.91,
+          "text": "turn"
+        },
+        {
+          "start": 1.922,
+          "end": 2.335,
+          "text": "left"
+        }
+      ]
+    },
+    {
+      "scene": "scene_02",
+      "start": 2.778,
+      "end": 8.25,
+      "words": [
+        {
+          "start": 2.837,
+          "end": 2.955,
+          "text": "You"
+        },
+        {
+          "start": 2.967,
+          "end": 3.167,
+          "text": "only"
+        },
+        {
+          "start": 3.179,
+          "end": 3.462,
+          "text": "came"
+        },
+        {
+          "start": 3.474,
+          "end": 3.592,
+          "text": "for"
+        },
+        {
+          "start": 3.592,
+          "end": 3.839,
+          "text": "cheap"
+        },
+        {
+          "start": 3.851,
+          "end": 4.405,
+          "text": "napkins"
+        },
+        {
+          "start": 4.594,
+          "end": 4.783,
+          "text": "but"
+        },
+        {
+          "start": 4.795,
+          "end": 5.172,
+          "text": "winding"
+        },
+        {
+          "start": 5.184,
+          "end": 5.537,
+          "text": "showroom"
+        },
+        {
+          "start": 5.537,
+          "end": 5.986,
+          "text": "paths"
+        },
+        {
+          "start": 5.997,
+          "end": 6.563,
+          "text": "deliberately"
+        },
+        {
+          "start": 6.563,
+          "end": 6.835,
+          "text": "break"
+        },
+        {
+          "start": 6.846,
+          "end": 6.953,
+          "text": "your"
+        },
+        {
+          "start": 6.964,
+          "end": 7.318,
+          "text": "internal"
+        },
+        {
+          "start": 7.33,
+          "end": 7.896,
+          "text": "compass"
+        }
+      ]
+    },
+    {
+      "scene": "scene_03",
+      "start": 8.34,
+      "end": 15.444,
+      "words": [
+        {
+          "start": 8.423,
+          "end": 8.941,
+          "text": "Architects"
+        },
+        {
+          "start": 8.953,
+          "end": 9.213,
+          "text": "call"
+        },
+        {
+          "start": 9.213,
+          "end": 9.39,
+          "text": "this"
+        },
+        {
+          "start": 9.401,
+          "end": 9.484,
+          "text": "the"
+        },
+        {
+          "start": 9.496,
+          "end": 9.838,
+          "text": "Gruen"
+        },
+        {
+          "start": 9.849,
+          "end": 10.321,
+          "text": "Effect"
+        },
+        {
+          "start": 10.816,
+          "end": 11.382,
+          "text": "confusing"
+        },
+        {
+          "start": 11.394,
+          "end": 12.043,
+          "text": "floorplans"
+        },
+        {
+          "start": 12.114,
+          "end": 12.585,
+          "text": "overwhelm"
+        },
+        {
+          "start": 12.597,
+          "end": 12.691,
+          "text": "your"
+        },
+        {
+          "start": 12.703,
+          "end": 13.234,
+          "text": "senses"
+        },
+        {
+          "start": 13.481,
+          "end": 13.812,
+          "text": "shutting"
+        },
+        {
+          "start": 13.824,
+          "end": 14.201,
+          "text": "down"
+        },
+        {
+          "start": 14.213,
+          "end": 14.637,
+          "text": "rational"
+        },
+        {
+          "start": 14.649,
+          "end": 15.109,
+          "text": "budgeting"
+        }
+      ]
+    },
+    {
+      "scene": "scene_04",
+      "start": 15.534,
+      "end": 18.222,
+      "words": [
+        {
+          "start": 15.605,
+          "end": 15.935,
+          "text": "Wait"
+        },
+        {
+          "start": 15.994,
+          "end": 16.253,
+          "text": "until"
+        },
+        {
+          "start": 16.265,
+          "end": 16.359,
+          "text": "you"
+        },
+        {
+          "start": 16.371,
+          "end": 16.654,
+          "text": "see"
+        },
+        {
+          "start": 16.666,
+          "end": 16.808,
+          "text": "how"
+        },
+        {
+          "start": 16.819,
+          "end": 16.925,
+          "text": "they"
+        },
+        {
+          "start": 16.937,
+          "end": 17.22,
+          "text": "trap"
+        },
+        {
+          "start": 17.232,
+          "end": 17.362,
+          "text": "your"
+        },
+        {
+          "start": 17.374,
+          "end": 17.869,
+          "text": "eyes"
+        }
+      ]
+    },
+    {
+      "scene": "scene_05",
+      "start": 18.312,
+      "end": 24.624,
+      "words": [
+        {
+          "start": 18.395,
+          "end": 18.654,
+          "text": "Every"
+        },
+        {
+          "start": 18.666,
+          "end": 18.972,
+          "text": "ninety"
+        },
+        {
+          "start": 18.972,
+          "end": 19.314,
+          "text": "feet"
+        },
+        {
+          "start": 19.692,
+          "end": 20.14,
+          "text": "deliberate"
+        },
+        {
+          "start": 20.152,
+          "end": 20.458,
+          "text": "turns"
+        },
+        {
+          "start": 20.47,
+          "end": 20.753,
+          "text": "hide"
+        },
+        {
+          "start": 20.765,
+          "end": 21.237,
+          "text": "exits"
+        },
+        {
+          "start": 21.248,
+          "end": 21.484,
+          "text": "while"
+        },
+        {
+          "start": 21.496,
+          "end": 21.814,
+          "text": "lighting"
+        },
+        {
+          "start": 21.814,
+          "end": 22.463,
+          "text": "spotlights"
+        },
+        {
+          "start": 22.475,
+          "end": 22.711,
+          "text": "cheap"
+        },
+        {
+          "start": 22.711,
+          "end": 23.088,
+          "text": "impulse"
+        },
+        {
+          "start": 23.1,
+          "end": 23.395,
+          "text": "bins"
+        },
+        {
+          "start": 23.406,
+          "end": 23.678,
+          "text": "right"
+        },
+        {
+          "start": 23.689,
+          "end": 23.76,
+          "text": "at"
+        },
+        {
+          "start": 23.76,
+          "end": 23.831,
+          "text": "eye"
+        },
+        {
+          "start": 23.843,
+          "end": 24.279,
+          "text": "level"
+        }
+      ]
+    },
+    {
+      "scene": "scene_06",
+      "start": 24.714,
+      "end": 31.29,
+      "words": [
+        {
+          "start": 24.785,
+          "end": 24.95,
+          "text": "By"
+        },
+        {
+          "start": 24.962,
+          "end": 25.433,
+          "text": "carrying"
+        },
+        {
+          "start": 25.445,
+          "end": 25.823,
+          "text": "items"
+        },
+        {
+          "start": 25.834,
+          "end": 25.976,
+          "text": "through"
+        },
+        {
+          "start": 25.988,
+          "end": 26.094,
+          "text": "the"
+        },
+        {
+          "start": 26.164,
+          "end": 26.53,
+          "text": "endless"
+        },
+        {
+          "start": 26.542,
+          "end": 26.99,
+          "text": "maze"
+        },
+        {
+          "start": 27.379,
+          "end": 28.122,
+          "text": "psychological"
+        },
+        {
+          "start": 28.181,
+          "end": 28.558,
+          "text": "ownership"
+        },
+        {
+          "start": 28.57,
+          "end": 29.077,
+          "text": "spikes"
+        },
+        {
+          "start": 29.466,
+          "end": 29.808,
+          "text": "forcing"
+        },
+        {
+          "start": 29.82,
+          "end": 29.95,
+          "text": "you"
+        },
+        {
+          "start": 29.95,
+          "end": 30.056,
+          "text": "to"
+        },
+        {
+          "start": 30.068,
+          "end": 30.304,
+          "text": "buy"
+        },
+        {
+          "start": 30.386,
+          "end": 30.964,
+          "text": "everything"
+        }
+      ]
+    },
+    {
+      "scene": "scene_07",
+      "start": 31.38,
+      "end": 36.804,
+      "words": [
+        {
+          "start": 31.451,
+          "end": 31.911,
+          "text": "Subscribe"
+        },
+        {
+          "start": 31.911,
+          "end": 31.981,
+          "text": "if"
+        },
+        {
+          "start": 31.993,
+          "end": 32.099,
+          "text": "you"
+        },
+        {
+          "start": 32.111,
+          "end": 32.359,
+          "text": "fell"
+        },
+        {
+          "start": 32.371,
+          "end": 32.5,
+          "text": "for"
+        },
+        {
+          "start": 32.512,
+          "end": 32.83,
+          "text": "this"
+        },
+        {
+          "start": 33.066,
+          "end": 33.255,
+          "text": "and"
+        },
+        {
+          "start": 33.255,
+          "end": 33.68,
+          "text": "comment"
+        },
+        {
+          "start": 33.691,
+          "end": 33.762,
+          "text": "if"
+        },
+        {
+          "start": 33.774,
+          "end": 33.904,
+          "text": "you"
+        },
+        {
+          "start": 34.01,
+          "end": 34.257,
+          "text": "ever"
+        },
+        {
+          "start": 34.269,
+          "end": 34.682,
+          "text": "escaped"
+        },
+        {
+          "start": 34.694,
+          "end": 35.307,
+          "text": "empty-handed"
+        },
+        {
+          "start": 35.448,
+          "end": 35.59,
+          "text": "which"
+        },
+        {
+          "start": 35.59,
+          "end": 35.684,
+          "text": "is"
+        },
+        {
+          "start": 35.696,
+          "end": 35.908,
+          "text": "why"
+        },
+        {
+          "start": 35.92,
+          "end": 36.05,
+          "text": "you"
+        },
+        {
+          "start": 36.062,
+          "end": 36.463,
+          "text": "must"
+        }
+      ]
+    }
+  ]
+}
