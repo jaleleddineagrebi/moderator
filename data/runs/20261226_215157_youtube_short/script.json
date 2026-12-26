@@ -1,0 +1,145 @@
+{
+  "title": "Why You Must Turn Off Camera Geotagging",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Every photo you text leaks your bedroom."
+      },
+      "on_screen": {
+        "en": "PHOTOS LEAK YOUR BEDROOM"
+      },
+      "visual": {
+        "description": "A man sitting in a dark room using a glowing smartphone to send a text message.",
+        "search_terms": [
+          "man using smartphone",
+          "texting on phone",
+          "glowing phone screen"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Hidden Tracking Threat",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Hidden inside every image is invisible metadata called EXIF. It is a precise digital tracking beacon."
+      },
+      "on_screen": {
+        "en": "INVISIBLE TRACKING BEACON"
+      },
+      "visual": {
+        "description": "Abstract digital data streams and binary code moving across a computer server rack.",
+        "search_terms": [
+          "matrix data background",
+          "server room blinking",
+          "cyber security code"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "It logs your exact longitude, latitude, and even the altitude of your apartment within three inches."
+      },
+      "on_screen": {
+        "en": "EXACT GPS COORDINATES"
+      },
+      "visual": {
+        "description": "A digital 3D satellite map zooming into a specific city street with coordinate grids.",
+        "search_terms": [
+          "satellite map animation",
+          "digital location pin",
+          "latitude longitude grid"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But here is the creepy part. Most direct messages and AirDrops send this raw data completely unblurred."
+      },
+      "on_screen": {
+        "en": "IT GETS CREEPIER"
+      },
+      "visual": {
+        "description": "A security camera rotating slowly in a dark, moody urban environment at night.",
+        "search_terms": [
+          "security camera rotation",
+          "shadowy figure walking",
+          "dark alleyway motion"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Anyone with a free EXIF reader can map your location and see exactly where you sleep."
+      },
+      "on_screen": {
+        "en": "THEY SEE YOUR HOME"
+      },
+      "visual": {
+        "description": "An aerial drone view of a quiet suburban neighborhood at dusk, focusing on rooftops.",
+        "search_terms": [
+          "aerial neighborhood houses",
+          "hands typing fast",
+          "privacy warning signal"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Stop this now. Go to Settings, Location Services, and disable Camera permissions to wipe your trail."
+      },
+      "on_screen": {
+        "en": "DISABLE CAMERA TRACKING"
+      },
+      "visual": {
+        "description": "A close-up of a man's thumb scrolling through a smartphone settings menu and toggling a switch.",
+        "search_terms": [
+          "phone settings menu",
+          "finger sliding toggle",
+          "mobile privacy screen"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for more privacy hacks and comment 'SAFE' if your location was already off, which is why..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A man looking into the camera and nodding, followed by a finger clicking a notification bell icon.",
+        "search_terms": [
+          "man looking camera",
+          "finger clicking bell",
+          "analog clock ticking"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "hidden-photo-exif-stalker-trap",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 38.2
+  }
+}
