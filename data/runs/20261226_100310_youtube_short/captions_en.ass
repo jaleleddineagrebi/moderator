@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.73,Headline,,0,0,0,,{\fad(150,150)}NEVER TURN LEFT
+Dialogue: 1,0:00:02.83,0:00:08.29,Headline,,0,0,0,,{\fad(150,150)}YOUR COMPASS IS BROKEN
+Dialogue: 1,0:00:08.39,0:00:15.48,Headline,,0,0,0,,{\fad(150,150)}THE GRUEN EFFECT
+Dialogue: 1,0:00:15.58,0:00:18.26,Headline,,0,0,0,,{\fad(150,150)}THE HIDDEN TRAP
+Dialogue: 1,0:00:18.36,0:00:24.66,Headline,,0,0,0,,{\fad(150,150)}EXITS ARE HIDDEN
+Dialogue: 1,0:00:24.76,0:00:31.33,Headline,,0,0,0,,{\fad(150,150)}PSYCHOLOGICAL OWNERSHIP
+Dialogue: 1,0:00:31.43,0:00:37.45,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.09,0:00:00.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stop {\c&H0000E5FF&}walking{\c&H00FFFFFF&} into
+Dialogue: 0,0:00:00.93,0:00:01.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}stores{\c&H00FFFFFF&} that turn
+Dialogue: 0,0:00:01.92,0:00:02.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}left
+Dialogue: 0,0:00:02.84,0:00:03.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}only{\c&H00FFFFFF&} came
+Dialogue: 0,0:00:03.47,0:00:04.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}for cheap {\c&H0000E5FF&}napkins{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.59,0:00:05.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}but winding {\c&H0000E5FF&}showroom{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.54,0:00:06.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}paths {\c&H0000E5FF&}deliberately{\c&H00FFFFFF&} break
+Dialogue: 0,0:00:06.85,0:00:07.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}internal{\c&H00FFFFFF&} compass
+Dialogue: 0,0:00:08.42,0:00:09.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Architects{\c&H00FFFFFF&} call this
+Dialogue: 0,0:00:09.40,0:00:10.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the Gruen {\c&H0000E5FF&}Effect{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.82,0:00:12.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}confusing {\c&H0000E5FF&}floorplans{\c&H00FFFFFF&} overwhelm
+Dialogue: 0,0:00:12.60,0:00:13.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your senses {\c&H0000E5FF&}shutting{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.82,0:00:15.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}down rational {\c&H0000E5FF&}budgeting{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.61,0:00:16.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:16.37,0:00:16.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}see how {\c&H0000E5FF&}they{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.94,0:00:17.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}trap{\c&H00FFFFFF&} your eyes
+Dialogue: 0,0:00:18.39,0:00:19.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Every {\c&H0000E5FF&}ninety{\c&H00FFFFFF&} feet
+Dialogue: 0,0:00:19.69,0:00:20.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}deliberate{\c&H00FFFFFF&} turns hide
+Dialogue: 0,0:00:20.77,0:00:21.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}exits while {\c&H0000E5FF&}lighting{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.81,0:00:23.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}spotlights{\c&H00FFFFFF&} cheap impulse
+Dialogue: 0,0:00:23.10,0:00:23.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}bins {\c&H0000E5FF&}right{\c&H00FFFFFF&} at
+Dialogue: 0,0:00:23.76,0:00:24.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}eye {\c&H0000E5FF&}level{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.79,0:00:25.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}By {\c&H0000E5FF&}carrying{\c&H00FFFFFF&} items
+Dialogue: 0,0:00:25.83,0:00:26.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}through{\c&H00FFFFFF&} the endless
+Dialogue: 0,0:00:26.54,0:00:26.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}maze
+Dialogue: 0,0:00:27.38,0:00:29.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}psychological{\c&H00FFFFFF&} ownership spikes
+Dialogue: 0,0:00:29.47,0:00:30.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}forcing{\c&H00FFFFFF&} you to
+Dialogue: 0,0:00:30.07,0:00:30.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}buy {\c&H0000E5FF&}everything{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.45,0:00:32.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} if you
+Dialogue: 0,0:00:32.11,0:00:32.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}fell{\c&H00FFFFFF&} for this
+Dialogue: 0,0:00:33.07,0:00:33.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} if
+Dialogue: 0,0:00:33.77,0:00:34.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you ever {\c&H0000E5FF&}escaped{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.69,0:00:35.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}empty-handed{\c&H00FFFFFF&} which is
+Dialogue: 0,0:00:35.70,0:00:36.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why you {\c&H0000E5FF&}must{\c&H00FFFFFF&}
