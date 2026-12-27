@@ -12,54 +12,55 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.05,0:00:02.39,Headline,,0,0,0,,{\fad(150,150)}MAKE THIS CIRCLE
-Dialogue: 1,0:00:02.49,0:00:12.20,Headline,,0,0,0,,{\fad(150,150)}FIND BLURRY TEXT
-Dialogue: 1,0:00:12.30,0:00:21.53,Headline,,0,0,0,,{\fad(150,150)}INSTANT HD VISION
-Dialogue: 1,0:00:21.63,0:00:27.21,Headline,,0,0,0,,{\fad(150,150)}PHYSICS GLITCH
-Dialogue: 1,0:00:27.31,0:00:35.34,Headline,,0,0,0,,{\fad(150,150)}BLOCKING LIGHT RAYS
-Dialogue: 1,0:00:35.44,0:00:43.57,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
-Dialogue: 1,0:00:43.67,0:00:46.53,Headline,,0,0,0,,{\fad(150,150)}YOUR BODY IS
-Dialogue: 0,0:00:00.10,0:00:00.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Make{\c&H00FFFFFF&} this tiny
-Dialogue: 0,0:00:00.81,0:00:01.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}circle{\c&H00FFFFFF&} now
-Dialogue: 0,0:00:02.54,0:00:03.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Curl your {\c&H0000E5FF&}index{\c&H00FFFFFF&}
-Dialogue: 0,0:00:03.35,0:00:04.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}finger{\c&H00FFFFFF&} into your
-Dialogue: 0,0:00:04.08,0:00:04.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}thumb{\c&H00FFFFFF&} until the
-Dialogue: 0,0:00:04.68,0:00:05.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hole is {\c&H0000E5FF&}almost{\c&H00FFFFFF&}
-Dialogue: 0,0:00:05.45,0:00:05.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}closed
-Dialogue: 0,0:00:06.78,0:00:07.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now find {\c&H0000E5FF&}something{\c&H00FFFFFF&}
-Dialogue: 0,0:00:07.91,0:00:08.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}blurry{\c&H00FFFFFF&} in the
-Dialogue: 0,0:00:08.46,0:00:09.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}distance{\c&H00FFFFFF&} like small
-Dialogue: 0,0:00:09.55,0:00:10.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}text{\c&H00FFFFFF&} on a
-Dialogue: 0,0:00:10.01,0:00:10.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}screen{\c&H00FFFFFF&} you can’t
-Dialogue: 0,0:00:10.71,0:00:11.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}quite{\c&H00FFFFFF&} read
-Dialogue: 0,0:00:12.35,0:00:12.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Look {\c&H0000E5FF&}through{\c&H00FFFFFF&} that
-Dialogue: 0,0:00:12.98,0:00:13.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}microscopic{\c&H00FFFFFF&} gap
-Dialogue: 0,0:00:14.76,0:00:16.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Suddenly {\c&H0000E5FF&}everything{\c&H00FFFFFF&} snaps
-Dialogue: 0,0:00:16.12,0:00:17.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}into high {\c&H0000E5FF&}definition{\c&H00FFFFFF&}
-Dialogue: 0,0:00:18.00,0:00:18.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}No {\c&H0000E5FF&}glasses{\c&H00FFFFFF&} no
-Dialogue: 0,0:00:19.00,0:00:19.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}surgery{\c&H00FFFFFF&} just a
-Dialogue: 0,0:00:19.90,0:00:20.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}physics{\c&H00FFFFFF&} glitch
-Dialogue: 0,0:00:21.68,0:00:22.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:22.22,0:00:23.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:23.91,0:00:24.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your eye {\c&H0000E5FF&}isn't{\c&H00FFFFFF&}
-Dialogue: 0,0:00:24.60,0:00:25.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}actually{\c&H00FFFFFF&} changing shape
-Dialogue: 0,0:00:25.68,0:00:26.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}or {\c&H0000E5FF&}focusing{\c&H00FFFFFF&}
-Dialogue: 0,0:00:27.36,0:00:28.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You’re manually {\c&H0000E5FF&}stripping{\c&H00FFFFFF&}
-Dialogue: 0,0:00:28.29,0:00:29.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}away the {\c&H0000E5FF&}scattered{\c&H00FFFFFF&}
-Dialogue: 0,0:00:29.02,0:00:29.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}light{\c&H00FFFFFF&} rays that
-Dialogue: 0,0:00:29.68,0:00:30.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}confuse{\c&H00FFFFFF&} your retina
-Dialogue: 0,0:00:31.56,0:00:32.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}You’ve{\c&H00FFFFFF&} just turned
-Dialogue: 0,0:00:32.23,0:00:32.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}hand{\c&H00FFFFFF&} into
-Dialogue: 0,0:00:32.98,0:00:34.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}biological{\c&H00FFFFFF&} camera
-Dialogue: 0,0:00:34.02,0:00:34.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}lens
-Dialogue: 0,0:00:35.49,0:00:35.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}It’s{\c&H00FFFFFF&} a hack
-Dialogue: 0,0:00:35.93,0:00:37.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}used by {\c&H0000E5FF&}survivalists{\c&H00FFFFFF&}
-Dialogue: 0,0:00:37.08,0:00:37.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}when {\c&H0000E5FF&}they{\c&H00FFFFFF&} lose
-Dialogue: 0,0:00:37.62,0:00:38.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}their{\c&H00FFFFFF&} gear
-Dialogue: 0,0:00:38.96,0:00:40.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
-Dialogue: 0,0:00:40.06,0:00:41.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
-Dialogue: 0,0:00:41.01,0:00:41.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES if
-Dialogue: 0,0:00:41.78,0:00:42.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}worked{\c&H00FFFFFF&} on
-Dialogue: 0,0:00:42.40,0:00:42.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you
-Dialogue: 0,0:00:43.72,0:00:44.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}because{\c&H00FFFFFF&} your body
-Dialogue: 0,0:00:44.38,0:00:45.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}basically{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.05,0:00:02.30,Headline,,0,0,0,,{\fad(150,150)}MAKE THIS CIRCLE
+Dialogue: 1,0:00:02.40,0:00:10.91,Headline,,0,0,0,,{\fad(150,150)}PINCH YOUR FINGERS
+Dialogue: 1,0:00:11.01,0:00:20.84,Headline,,0,0,0,,{\fad(150,150)}INSTANT HD VISION
+Dialogue: 1,0:00:20.94,0:00:26.52,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
+Dialogue: 1,0:00:26.62,0:00:34.86,Headline,,0,0,0,,{\fad(150,150)}BLOCK LIGHT RAYS
+Dialogue: 1,0:00:34.96,0:00:41.75,Headline,,0,0,0,,{\fad(150,150)}SURVIVAL HACK
+Dialogue: 1,0:00:41.85,0:00:49.26,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.09,0:00:01.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Make{\c&H00FFFFFF&} this tiny
+Dialogue: 0,0:00:01.06,0:00:01.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}circle{\c&H00FFFFFF&} now
+Dialogue: 0,0:00:02.42,0:00:03.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Curl your {\c&H0000E5FF&}index{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.27,0:00:03.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}finger{\c&H00FFFFFF&} into your
+Dialogue: 0,0:00:03.90,0:00:04.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}thumb{\c&H00FFFFFF&} until the
+Dialogue: 0,0:00:04.91,0:00:06.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hole is {\c&H0000E5FF&}almost{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.10,0:00:06.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}closed
+Dialogue: 0,0:00:07.11,0:00:07.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now
+Dialogue: 0,0:00:08.03,0:00:09.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}find {\c&H0000E5FF&}blurry{\c&H00FFFFFF&} text
+Dialogue: 0,0:00:09.07,0:00:09.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in the {\c&H0000E5FF&}distance{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.74,0:00:10.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}can’t{\c&H00FFFFFF&} read
+Dialogue: 0,0:00:11.01,0:00:11.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Look {\c&H0000E5FF&}through{\c&H00FFFFFF&} that
+Dialogue: 0,0:00:11.87,0:00:13.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}microscopic{\c&H00FFFFFF&} gap
+Dialogue: 0,0:00:13.46,0:00:15.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Suddenly {\c&H0000E5FF&}everything{\c&H00FFFFFF&} snaps
+Dialogue: 0,0:00:15.39,0:00:16.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}into high {\c&H0000E5FF&}definition{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.12,0:00:18.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}No {\c&H0000E5FF&}glasses{\c&H00FFFFFF&} no
+Dialogue: 0,0:00:18.38,0:00:19.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}surgery{\c&H00FFFFFF&} just a
+Dialogue: 0,0:00:19.25,0:00:20.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}raw {\c&H0000E5FF&}physics{\c&H00FFFFFF&} hack
+Dialogue: 0,0:00:20.98,0:00:21.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:21.58,0:00:22.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:22.81,0:00:23.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your eye {\c&H0000E5FF&}isn't{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.57,0:00:24.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}actually{\c&H00FFFFFF&} changing shape
+Dialogue: 0,0:00:25.02,0:00:26.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}or {\c&H0000E5FF&}focusing{\c&H00FFFFFF&} better
+Dialogue: 0,0:00:26.63,0:00:27.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You’re manually {\c&H0000E5FF&}stripping{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.86,0:00:28.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}away the {\c&H0000E5FF&}scattered{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.71,0:00:29.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}light{\c&H00FFFFFF&} rays that
+Dialogue: 0,0:00:29.57,0:00:30.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}confuse{\c&H00FFFFFF&} your retina
+Dialogue: 0,0:00:31.18,0:00:31.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}You’ve{\c&H00FFFFFF&} just turned
+Dialogue: 0,0:00:31.79,0:00:32.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}hand{\c&H00FFFFFF&} into
+Dialogue: 0,0:00:32.83,0:00:33.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}biological{\c&H00FFFFFF&} camera
+Dialogue: 0,0:00:33.91,0:00:34.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}lens
+Dialogue: 0,0:00:35.00,0:00:35.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This is a
+Dialogue: 0,0:00:35.48,0:00:36.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}secret trick {\c&H0000E5FF&}survivalists{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.90,0:00:37.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}use when {\c&H0000E5FF&}they{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.80,0:00:38.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}lose {\c&H0000E5FF&}their{\c&H00FFFFFF&} gear
+Dialogue: 0,0:00:39.15,0:00:39.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It {\c&H0000E5FF&}gives{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:39.57,0:00:40.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}power{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:40.25,0:00:40.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}see {\c&H0000E5FF&}through{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:40.89,0:00:41.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}blur
+Dialogue: 0,0:00:41.90,0:00:43.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:43.11,0:00:43.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test
+Dialogue: 0,0:00:44.45,0:00:45.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES
+Dialogue: 0,0:00:45.69,0:00:46.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if this {\c&H0000E5FF&}worked{\c&H00FFFFFF&}
+Dialogue: 0,0:00:46.77,0:00:47.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}To fix your
+Dialogue: 0,0:00:47.38,0:00:48.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}vision{\c&H00FFFFFF&} just
