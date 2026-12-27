@@ -1,0 +1,145 @@
+{
+  "title": "The Instant Vision Glitch",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Make this tiny circle now."
+      },
+      "on_screen": {
+        "en": "MAKE THIS CIRCLE"
+      },
+      "visual": {
+        "description": "A close-up shot of male hands forming a tiny pinhole by curling the index finger against the thumb.",
+        "search_terms": [
+          "hand circle",
+          "fingers close up",
+          "male hands"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Vision Hack",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Curl your index finger into your thumb until the hole is almost closed. Now, find something blurry in the distance, like small text on a screen you can’t quite read."
+      },
+      "on_screen": {
+        "en": "FIND BLURRY TEXT"
+      },
+      "visual": {
+        "description": "A blurry computer monitor with illegible text in a dark room.",
+        "search_terms": [
+          "blurry screen",
+          "out of focus",
+          "computer monitor"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Look through that microscopic gap. Suddenly, everything snaps into high definition. No glasses, no surgery, just a physics glitch."
+      },
+      "on_screen": {
+        "en": "INSTANT HD VISION"
+      },
+      "visual": {
+        "description": "Macro shot of a man's eye looking directly into the camera lens with intense focus.",
+        "search_terms": [
+          "eye macro",
+          "man looking",
+          "pupil focus"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But here is the creepy part. Your eye isn't actually changing shape or focusing."
+      },
+      "on_screen": {
+        "en": "PHYSICS GLITCH"
+      },
+      "visual": {
+        "description": "Abstract light rays passing through a dark space and hitting a surface.",
+        "search_terms": [
+          "light beams",
+          "optics physics",
+          "laser rays"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Science",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "You’re manually stripping away the scattered light rays that confuse your retina. You’ve just turned your hand into a biological camera lens."
+      },
+      "on_screen": {
+        "en": "BLOCKING LIGHT RAYS"
+      },
+      "visual": {
+        "description": "A camera lens aperture closing down to a small point.",
+        "search_terms": [
+          "camera aperture",
+          "iris closing",
+          "mechanical lens"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "It’s a hack used by survivalists when they lose their gear. Subscribe for tomorrow's brain test—and comment YES if this worked on you."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A man in a forest environment nodding and looking impressed at the camera.",
+        "search_terms": [
+          "man nodding",
+          "satisfied face",
+          "person outdoors"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "because your body is basically..."
+      },
+      "on_screen": {
+        "en": "YOUR BODY IS"
+      },
+      "visual": {
+        "description": "A fast digital glitch effect over a dark background to loop the video.",
+        "search_terms": [
+          "digital glitch",
+          "abstract patterns",
+          "cyber background"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "instant-vision-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 42.9
+  }
+}
