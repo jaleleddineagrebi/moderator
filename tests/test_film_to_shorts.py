@@ -221,16 +221,19 @@ def test_archive_org_film_selection_and_file_picking():
     from agents.film_fetcher.handler import _pick_archive_files, select_archive_org_film
 
     docs = [
-        {"identifier": "already_done", "title": "Already Done", "year": 2015},
-        {"identifier": "old_classic_1963", "title": "Charade (1963)", "year": 1963},
+        {"identifier": "already_done", "title": "Already Done", "year": 1950},
+        {"identifier": "lucia-yams", "title": "GTA 6 Leaked Footage", "year": 1955},
         {"identifier": "modern_film_2018", "title": "Modern Indie (2018)", "year": 2018},
+        {"identifier": "no_year", "title": "Unknown Year"},
+        {"identifier": "upload_1960", "title": "Some Upload", "year": 1960, "collection": ["opensource_movies"]},
+        {"identifier": "old_classic_1963", "title": "Charade (1963)", "year": 1963, "collection": ["feature_films"]},
     ]
-    picked = select_archive_org_film(docs, used_source_ids={"already_done"}, min_year=2000)
+    picked = select_archive_org_film(docs, used_source_ids={"already_done"})
     assert picked == {
-        "id": "modern_film_2018",
-        "title": "Modern Indie (2018)",
-        "year": 2018,
-        "url": "https://archive.org/details/modern_film_2018",
+        "id": "old_classic_1963",
+        "title": "Charade (1963)",
+        "year": 1963,
+        "url": "https://archive.org/details/old_classic_1963",
     }
 
     mp4, sub = _pick_archive_files({
@@ -245,3 +248,84 @@ def test_archive_org_film_selection_and_file_picking():
 
 
 
+
+def test_film_rules_block_games_trailers_leaks_and_rips():
+    from moderator.tools.film_rules import blocked_reason, clamp_year_window
+
+    for bad in (
+        "GTA 6 Cyber Leak: First Look at Vice City",
+        "lucia-yams gta_vi",
+        "Grand Theft Auto VI official trailer",
+        ["Rockstar Games", "open world"],
+        "letters.-from.-iwo.-jima.-2006 DVDRip x264",
+        "Fortnite gameplay walkthrough",
+        "90-ml-2019-telugu-true-web-dl-1080p",
+    ):
+        assert blocked_reason(bad), bad
+    for ok in ("Charade (1963)", "Night of the Living Dead", "His Girl Friday", "The Little Shop of Horrors", "Edited by"):
+        assert blocked_reason(ok) is None, ok
+
+    assert clamp_year_window(2000, None) == (1920, 1963)
+    assert clamp_year_window(1930, 1950) == (1930, 1950)
+    assert clamp_year_window(None, 2025) == (1920, 1963)
+
+
+def test_check_archive_item_rejects_uploads_short_and_modern():
+    import pytest
+
+    from agents.film_fetcher.handler import FilmRejectedError, check_archive_item
+
+    good = {
+        "metadata": {"title": "Charade", "year": "1963", "collection": ["feature_films", "moviesandfilms"]},
+        "files": [{"name": "charade.mp4", "length": "6800.5"}],
+    }
+    check_archive_item("charade", good, "charade.mp4", auto_discovered=True)
+
+    gta = {
+        "metadata": {"title": "lucia", "subject": ["GTA 6", "Vice City"], "collection": ["opensource_movies"]},
+        "files": [{"name": "lucia.mp4", "length": "176.5"}],
+    }
+    with pytest.raises(FilmRejectedError):
+        check_archive_item("lucia-yams", gta, "lucia.mp4", auto_discovered=False)
+
+    upload = {"metadata": {"title": "Home Movie", "year": "1955", "collection": ["opensource_movies"]}, "files": []}
+    with pytest.raises(FilmRejectedError):
+        check_archive_item("home", upload, None, auto_discovered=True)
+
+    modern = {"metadata": {"title": "Pulse", "year": "2001", "collection": ["feature_films"]}, "files": []}
+    with pytest.raises(FilmRejectedError):
+        check_archive_item("pulse", modern, None, auto_discovered=True)
+
+    short = {
+        "metadata": {"title": "Short", "year": "1950", "collection": ["feature_films"]},
+        "files": [{"name": "s.mp4", "length": "03:10"}],
+    }
+    with pytest.raises(FilmRejectedError):
+        check_archive_item("short", short, "s.mp4", auto_discovered=True)
+
+
+def test_upload_queue_blocks_unsafe_clips(tmp_path: Path, monkeypatch):
+    queue = tmp_path / "film_queue.jsonl"
+    video = tmp_path / "clip.mp4"
+    video.write_bytes(b"x")
+    film_queue.save_queue([
+        {"clip_id": "gta_p01", "source_id": "lucia-yams", "part": 1, "start_s": 0, "end_s": 45, "duration_s": 45,
+         "video_path": str(video), "metadata": {"title": "GTA 6 Leak", "tags": ["GTA 6"]}, "status": "pending"},
+    ], queue)
+    calls = []
+    monkeypatch.setattr(youtube_upload, "upload", lambda *a, **k: calls.append(a) or {"url": "u", "privacy": "private", "channel": "c"})
+    res = film_queue.upload_queue(limit=5, path=queue)
+    assert calls == []
+    assert res["uploaded"] == []
+    assert film_queue.load_queue(queue)[0]["status"] == "blocked"
+
+
+def test_abandon_active_film(tmp_path: Path):
+    state_path = tmp_path / "film_state.json"
+    film_queue.record_film_progress(
+        source_id="bad", source="https://archive.org/details/bad", title="GTA 6", lang="en",
+        duration_s=4000.0, next_start_s=270.0, clips_added=6, path=state_path,
+    )
+    film_queue.abandon_active_film("blocked", path=state_path)
+    assert film_queue.get_active_film(state_path) is None
+    assert "bad" in film_queue.get_completed_source_ids(state_path)

@@ -1,5 +1,5 @@
 title: Film Fetcher
-role: Searches YouTube for an unqueued Creative Commons / public-domain English film (when no source is given) or downloads a specified URL/local MP4 with subtitles into the run folder.
+role: Searches Internet Archive's curated feature_films collection for an unqueued public-domain-era (1920-1963) English film that passes moderator/tools/film_rules.py (no games, trailers, leaks, studio brands or rips), or downloads a specified URL/local MP4 with subtitles into the run folder.
 inputs: [source, query]
 outputs: [source_meta, transcript]
 tools: [yt-dlp, ffprobe]
