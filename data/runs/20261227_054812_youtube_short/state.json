@@ -67,15 +67,15 @@
   },
   "started_at": "2026-12-27T05:48:12+00:00",
   "ended_at": null,
-  "revision_rounds": 0,
+  "revision_rounds": 1,
   "cost": {
-    "total_usd": 0.030595,
+    "total_usd": 0.032466,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.022556,
       "scriptwriter": 0.006358,
       "packaging": 0.000481,
-      "qa_reviewer": 0.0012
+      "qa_reviewer": 0.003071
     }
   },
   "agents": {
@@ -473,11 +473,11 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-12-27T05:50:09+00:00",
-      "ended_at": "2026-12-27T05:50:17+00:00",
-      "attempt": 1,
+      "status": "running",
+      "progress": 10,
+      "started_at": "2026-12-27T05:52:05+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "default",
@@ -522,10 +522,31 @@
           "ts": "2026-12-27T05:50:17+00:00",
           "level": "info",
           "msg": "Approved by schedule (auto-approve)"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[en] grammar review: Scene 07 ends with a dangling sentence 'because your body is basically...' which does not connect to the beginning of the loop or complete a thought. Suggest removing scene 07 or rewriting to loop into scene 01."
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'default'"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
         }
       ],
       "errors": [],
-      "feedback": [],
+      "feedback": [
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[en] grammar review: Scene 07 ends with a dangling sentence 'because your body is basically...' which does not connect to the beginning of the loop or complete a thought. Suggest removing scene 07 or rewriting to loop into scene 01."
+        }
+      ],
       "cost_usd": 0.006358
     },
     "visuals": {
@@ -535,8 +556,8 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "needs_revision",
+      "progress": 0,
       "started_at": "2026-12-27T05:50:17+00:00",
       "ended_at": "2026-12-27T05:51:03+00:00",
       "attempt": 1,
@@ -606,10 +627,26 @@
           "ts": "2026-12-27T05:51:03+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[all] people rule: scene_06: A woman is shown from the back, displaying her back, shoulders, and arms while leaning on a man's shoulder.. Replace with footage without women (a face-only close-up is the only exception)."
         }
       ],
       "errors": [],
-      "feedback": [],
+      "feedback": [
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[all] people rule: scene_06: A woman is shown from the back, displaying her back, shoulders, and arms while leaning on a man's shoulder.. Replace with footage without women (a face-only close-up is the only exception)."
+        }
+      ],
       "cost_usd": 0.0
     },
     "audio": {
@@ -619,8 +656,8 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-27T05:50:17+00:00",
       "ended_at": "2026-12-27T05:50:48+00:00",
       "attempt": 1,
@@ -664,6 +701,11 @@
           "ts": "2026-12-27T05:50:48+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [],
@@ -678,8 +720,8 @@
         "visuals"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-27T05:51:03+00:00",
       "ended_at": "2026-12-27T05:51:05+00:00",
       "attempt": 1,
@@ -763,6 +805,16 @@
           "ts": "2026-12-27T05:51:05+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -777,8 +829,8 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-27T05:51:03+00:00",
       "ended_at": "2026-12-27T05:51:51+00:00",
       "attempt": 1,
@@ -824,6 +876,16 @@
           "ts": "2026-12-27T05:51:51+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
@@ -838,10 +900,10 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-27T05:51:51+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-27T05:52:05+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -855,7 +917,11 @@
         ],
         "metadata": "metadata.json"
       },
-      "outputs": {},
+      "outputs": {
+        "report": "qa_report.md",
+        "data": "qa_report.json",
+        "thumbnail_en": "thumbnail_en.png"
+      },
       "logs": [
         {
           "ts": "2026-12-27T05:51:52+00:00",
@@ -871,11 +937,41 @@
           "ts": "2026-12-27T05:51:56+00:00",
           "level": "info",
           "msg": "Gemini (gemini-3-flash-preview) answered in 1.4s (tokens in 1255, out 191, thinking 0)"
+        },
+        {
+          "ts": "2026-12-27T05:52:02+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 2.2s (tokens in 3490, out 42, thinking 0)"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "warning",
+          "msg": "2 blocking issue(s); sending back to: script, visuals"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-27T05:52:05+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'visuals' is being revised"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.0012
+      "cost_usd": 0.003071
     }
   },
   "checkpoints": {
@@ -911,7 +1007,7 @@
       "type": "approve",
       "step": "script",
       "route_to": "script",
-      "status": "approved",
+      "status": "idle",
       "options": [],
       "choice": null,
       "comment": null,
@@ -932,7 +1028,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-27T05:52:02+00:00",
+    "exported_at": "2026-12-27T05:52:20+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52064800809"
   }
