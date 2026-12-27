@@ -9,11 +9,11 @@
         "en": "MAKE THIS CIRCLE"
       },
       "visual": {
-        "description": "A close-up shot of male hands forming a tiny pinhole by curling the index finger against the thumb.",
+        "description": "Extreme close-up of a man's hands curling his index finger against his thumb to create a pinhole.",
         "search_terms": [
-          "hand circle",
-          "fingers close up",
-          "male hands"
+          "hand pinhole",
+          "finger circle",
+          "male hands close up"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Curl your index finger into your thumb until the hole is almost closed. Now, find something blurry in the distance, like small text on a screen you can’t quite read."
+        "en": "Curl your index finger into your thumb until the hole is almost closed. Now, find blurry text in the distance you can’t read."
       },
       "on_screen": {
-        "en": "FIND BLURRY TEXT"
+        "en": "PINCH YOUR FINGERS"
       },
       "visual": {
-        "description": "A blurry computer monitor with illegible text in a dark room.",
+        "description": "An out-of-focus computer screen with glowing white text against a dark background.",
         "search_terms": [
-          "blurry screen",
-          "out of focus",
-          "computer monitor"
+          "blurry computer screen",
+          "out of focus monitor",
+          "illegible text"
         ],
         "prefer": "video"
       },
@@ -41,16 +41,16 @@
     },
     {
       "vo": {
-        "en": "Look through that microscopic gap. Suddenly, everything snaps into high definition. No glasses, no surgery, just a physics glitch."
+        "en": "Look through that microscopic gap. Suddenly, everything snaps into high definition. No glasses, no surgery, just a raw physics hack."
       },
       "on_screen": {
         "en": "INSTANT HD VISION"
       },
       "visual": {
-        "description": "Macro shot of a man's eye looking directly into the camera lens with intense focus.",
+        "description": "Macro shot of a man's eye with the pupil constricting and the image sharpening in reflection.",
         "search_terms": [
-          "eye macro",
-          "man looking",
+          "human eye macro",
+          "man eye looking",
           "pupil focus"
         ],
         "prefer": "video"
@@ -60,21 +60,21 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part. Your eye isn't actually changing shape or focusing."
+        "en": "But here is the creepy part. Your eye isn't actually changing shape or focusing better."
       },
       "on_screen": {
-        "en": "PHYSICS GLITCH"
+        "en": "THE CREEPY PART"
       },
       "visual": {
-        "description": "Abstract light rays passing through a dark space and hitting a surface.",
+        "description": "A neon digital blueprint of a human eyeball rotating in a dark digital space.",
         "search_terms": [
-          "light beams",
-          "optics physics",
-          "laser rays"
+          "scientific diagram eye",
+          "neon anatomy",
+          "physics animation"
         ],
         "prefer": "video"
       },
-      "chapter": "The Science",
+      "chapter": "The Physics Secret",
       "id": "scene_04"
     },
     {
@@ -82,14 +82,14 @@
         "en": "You’re manually stripping away the scattered light rays that confuse your retina. You’ve just turned your hand into a biological camera lens."
       },
       "on_screen": {
-        "en": "BLOCKING LIGHT RAYS"
+        "en": "BLOCK LIGHT RAYS"
       },
       "visual": {
-        "description": "A camera lens aperture closing down to a small point.",
+        "description": "A mechanical camera aperture closing down to a tiny, sharp point of light.",
         "search_terms": [
-          "camera aperture",
-          "iris closing",
-          "mechanical lens"
+          "camera aperture iris",
+          "shutter closing",
+          "lens mechanism"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "It’s a hack used by survivalists when they lose their gear. Subscribe for tomorrow's brain test—and comment YES if this worked on you."
+        "en": "This is a secret trick survivalists use when they lose their gear. It gives you the power to see through the blur."
       },
       "on_screen": {
-        "en": "SUBSCRIBE 🔔"
+        "en": "SURVIVAL HACK"
       },
       "visual": {
-        "description": "A man in a forest environment nodding and looking impressed at the camera.",
+        "description": "A man in a rugged outdoor setting looking through his fingers like binoculars with a focused expression.",
         "search_terms": [
-          "man nodding",
-          "satisfied face",
-          "person outdoors"
+          "man survival forest",
+          "looking through fingers",
+          "rugged man face"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "because your body is basically..."
+        "en": "Subscribe for tomorrow's brain test—and comment YES if this worked. To fix your vision, just..."
       },
       "on_screen": {
-        "en": "YOUR BODY IS"
+        "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A fast digital glitch effect over a dark background to loop the video.",
+        "description": "A vibrant digital glitch background with shifting cyber-yellow and black patterns to loop the video.",
         "search_terms": [
-          "digital glitch",
-          "abstract patterns",
-          "cyber background"
+          "digital glitch loop",
+          "abstract blue neon",
+          "light distortion"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 42.9
+    "en": 44.4
   }
 }
