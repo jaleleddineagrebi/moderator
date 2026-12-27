@@ -1,5 +1,16 @@
 {
-  "active_film": null,
+  "active_film": {
+    "source_id": "invasion-of-the-body-snatchers-1956_202511",
+    "source": "https://archive.org/details/invasion-of-the-body-snatchers-1956_202511",
+    "title": "Invasion of the Body Snatchers (1956)",
+    "lang": "en",
+    "duration_s": 4817.493,
+    "next_start_s": 279.779,
+    "remaining_s": 4537.714,
+    "clips_created": 6,
+    "completed": false,
+    "updated_at": "2026-12-27T13:27:27+00:00"
+  },
   "completed_source_ids": [
     "lucia-yams"
   ]
