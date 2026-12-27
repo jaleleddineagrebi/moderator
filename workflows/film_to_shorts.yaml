@@ -6,9 +6,11 @@ description: >-
   for daily automated uploads. Requires yt-dlp for YouTube URLs. Enable YouTube Studio "Advanced features"
   for 10+ uploads per 24h. Only process films you own, have permission to clip, or are public domain / Creative Commons.
 params:
-  source: null          # optional: YouTube URL or local .mp4 path (if omitted, searches YouTube using `query`)
+  source: null          # optional: Archive.org/YouTube URL or local .mp4 path you have rights to (if omitted, searches Archive.org feature_films)
   query: "full movie english public domain"  # search query when `source` is omitted
-  min_year: 2000        # skip films older than this year when auto-searching Archive.org
+  min_year: 1920        # auto-search window; clamped to the public-domain window in moderator/tools/film_rules.py
+  max_year: 1963
+  allow_youtube_search: false  # YouTube search fallback is off: arbitrary uploads are not reliably licensed
   max_clips: null       # optional cap on clips produced from this film
   lang: en              # subtitle / metadata language code
   target_duration_s: 45

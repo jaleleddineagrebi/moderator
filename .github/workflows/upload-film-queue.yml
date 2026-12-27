@@ -4,7 +4,8 @@ name: Upload Film Queue
 # 1. Installs ffmpeg, libass9 & yt-dlp on the GitHub Actions runner.
 # 2. Runs `film_to_shorts --headless`:
 #    - Continues splitting the active unfinished film from `history/film_state.json`.
-#    - Only searches for a new English public-domain film once the current film is complete.
+#    - Only searches for a new public-domain film (Archive.org `feature_films`, 1920-1963, filtered by
+#      moderator/tools/film_rules.py: no games/trailers/leaks/studio brands/rips) once the current film is complete.
 #    - Renders up to `limit` coherent ~45s 9:16 blurred-background Shorts with burned captions.
 # 3. Uploads today's batch directly to YouTube (default 6/day = 9,600 of 10,000 API quota units).
 # 4. Commits updated `history/film_queue.jsonl` and `history/film_state.json` so the next run
@@ -28,9 +29,9 @@ on:
         default: "full movie english public domain"
         type: string
       min_year:
-        description: "Minimum release year when auto-searching Archive.org (default: 2000)"
+        description: "Minimum release year when auto-searching Archive.org (clamped to 1920-1963 public-domain window)"
         required: false
-        default: "2000"
+        default: "1920"
         type: string
       limit:
         description: "Max Shorts to generate & upload in this run (default: 6; up to 10 after quota increase)"
@@ -109,7 +110,7 @@ jobs:
           INPUT_LLM: ${{ vars.MODERATOR_LLM || 'gemini' }}
           INPUT_SOURCE: ${{ inputs.source }}
           INPUT_QUERY: ${{ inputs.query || 'full movie english public domain' }}
-          MIN_YEAR: ${{ inputs.min_year || vars.FILM_MIN_YEAR || '2000' }}
+          MIN_YEAR: ${{ inputs.min_year || vars.FILM_MIN_YEAR || '1920' }}
           DAILY_UPLOAD_LIMIT: ${{ inputs.limit || vars.DAILY_UPLOAD_LIMIT || '6' }}
           PYTHONIOENCODING: utf-8
         run: |

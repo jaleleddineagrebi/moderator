@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any
 
 from .. import ROOT
-from . import youtube_upload
+from . import film_rules, youtube_upload
 
 DEFAULT_QUEUE_PATH = ROOT / "history" / "film_queue.jsonl"
 DEFAULT_FILM_STATE_PATH = ROOT / "history" / "film_state.json"
@@ -51,6 +51,21 @@ def get_active_film(path: Path | None = None) -> dict[str, Any] | None:
 
 def get_completed_source_ids(path: Path | None = None) -> set[str]:
     return {str(x) for x in (load_film_state(path).get("completed_source_ids") or []) if x}
+
+
+def abandon_active_film(reason: str, path: Path | None = None) -> None:
+    """Stop splitting the active film (e.g. it breaks `film_rules`) and never pick it again."""
+    state = load_film_state(path)
+    af = state.get("active_film") if isinstance(state.get("active_film"), dict) else None
+    if not af:
+        return
+    completed_ids = list(dict.fromkeys([*(state.get("completed_source_ids") or [])]))
+    if af.get("source_id") and af["source_id"] not in completed_ids:
+        completed_ids.append(af["source_id"])
+    state["completed_source_ids"] = completed_ids
+    state.setdefault("rejected", []).append({"source_id": af.get("source_id"), "reason": reason, "at": _now_iso()})
+    state["active_film"] = None
+    save_film_state(state, path)
 
 
 def record_film_progress(
@@ -216,6 +231,17 @@ def upload_queue(
     stopped_reason: str | None = None
 
     for row in targets:
+        meta_check = row.get("metadata") or {}
+        reason = film_rules.blocked_reason(
+            row.get("source_id"), meta_check.get("title"), meta_check.get("description"),
+            meta_check.get("tags"), meta_check.get("hashtags"),
+        )
+        if reason:
+            row["status"] = "blocked"
+            row["error"] = f"Copyright-safety rule: {reason}"
+            save_queue(rows, path)
+            failed.append({"clip_id": row["clip_id"], "error": row["error"]})
+            continue
         video = _resolve_video_path(row["video_path"])
         if not video.is_file():
             row["status"] = "failed"
