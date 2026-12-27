@@ -1,12 +1,12 @@
 {
-  "passed": false,
-  "revision_round": 0,
+  "passed": true,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "46.6s (must be under 60s; target 32-50s)",
+      "detail": "49.3s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "46.6s",
+      "detail": "49.3s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.3 LUFS, peak -1.4 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.5 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -54,7 +54,7 @@
       "check": "hook timing",
       "lang": "en",
       "ok": true,
-      "detail": "scene_01 spoken in 2.4s (target <= 4s)",
+      "detail": "scene_01 spoken in 2.3s (target <= 4s)",
       "send_to": null,
       "severity": "minor"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "119 words, 44 caption events",
+      "detail": "123 words, 45 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,24 +94,16 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "In scene_05, the phrase 'biological camera lens' is technically inaccurate as the hand acts as a pinhole aperture, not a lens. Suggest changing to 'biological camera aperture'.",
+      "detail": "A pinhole functions as an aperture (stopping down light) rather than a lens (refracting light). Change 'turned your hand into a biological camera lens' to 'turned your hand into a biological camera aperture'.",
       "send_to": "script",
       "severity": "minor"
     },
     {
-      "check": "grammar review",
-      "lang": "en",
-      "ok": false,
-      "detail": "Scene 07 ends with a dangling sentence 'because your body is basically...' which does not connect to the beginning of the loop or complete a thought. Suggest removing scene 07 or rewriting to loop into scene 01.",
-      "send_to": "script",
-      "severity": "blocker"
-    },
-    {
       "check": "people rule",
       "lang": null,
-      "ok": false,
-      "detail": "scene_06: A woman is shown from the back, displaying her back, shoulders, and arms while leaning on a man's shoulder.. Replace with footage without women (a face-only close-up is the only exception).",
-      "send_to": "visuals",
+      "ok": true,
+      "detail": "no women beyond face close-ups in 7 scenes and 1 thumbnail(s)",
+      "send_to": null,
       "severity": "blocker"
     }
   ]
