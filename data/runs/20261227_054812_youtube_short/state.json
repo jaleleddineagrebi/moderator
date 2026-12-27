@@ -577,7 +577,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 0,
+      "progress": 66,
       "started_at": "2026-12-27T05:52:21+00:00",
       "ended_at": null,
       "attempt": 2,
@@ -677,6 +677,31 @@
           "ts": "2026-12-27T05:52:21+00:00",
           "level": "info",
           "msg": "Replacing scene_06; keeping 0 unchanged scene(s)"
+        },
+        {
+          "ts": "2026-12-27T05:52:42+00:00",
+          "level": "info",
+          "msg": "scene_03: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-27T05:52:43+00:00",
+          "level": "info",
+          "msg": "scene_01: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-27T05:52:45+00:00",
+          "level": "info",
+          "msg": "scene_02: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-27T05:53:00+00:00",
+          "level": "info",
+          "msg": "scene_04: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-27T05:53:00+00:00",
+          "level": "info",
+          "msg": "scene_06: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -698,19 +723,19 @@
       "checkpoint": null,
       "status": "running",
       "progress": 0,
-      "started_at": "2026-12-27T05:52:40+00:00",
+      "started_at": "2026-12-27T05:52:45+00:00",
       "ended_at": null,
-      "attempt": 3,
-      "retries": 1,
+      "attempt": 4,
+      "retries": 2,
       "max_retries": 2,
-      "strategy": "alternate_voice",
+      "strategy": "third_voice_slower",
       "inputs": {
         "script": "script.json",
         "languages": [
           "en"
         ],
         "voices": {
-          "en": "en-US-AndrewMultilingualNeural"
+          "en": "en-US-AvaMultilingualNeural"
         }
       },
       "outputs": {
@@ -771,6 +796,21 @@
           "ts": "2026-12-27T05:52:40+00:00",
           "level": "info",
           "msg": "Narrating en with en-US-AndrewMultilingualNeural"
+        },
+        {
+          "ts": "2026-12-27T05:52:43+00:00",
+          "level": "error",
+          "msg": "NoAudioReceived: No audio was received. Please verify that your parameters are correct."
+        },
+        {
+          "ts": "2026-12-27T05:52:45+00:00",
+          "level": "info",
+          "msg": "Attempt 3/3, strategy 'third_voice_slower'"
+        },
+        {
+          "ts": "2026-12-27T05:52:45+00:00",
+          "level": "info",
+          "msg": "Narrating en with en-US-AvaMultilingualNeural"
         }
       ],
       "errors": [
@@ -778,6 +818,12 @@
           "ts": "2026-12-27T05:52:39+00:00",
           "attempt": 1,
           "strategy": "primary_voice",
+          "error": "NoAudioReceived: No audio was received. Please verify that your parameters are correct."
+        },
+        {
+          "ts": "2026-12-27T05:52:43+00:00",
+          "attempt": 2,
+          "strategy": "alternate_voice",
           "error": "NoAudioReceived: No audio was received. Please verify that your parameters are correct."
         }
       ],
@@ -1100,7 +1146,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-27T05:52:41+00:00",
+    "exported_at": "2026-12-27T05:53:01+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52064800809"
   }
