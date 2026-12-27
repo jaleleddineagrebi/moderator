@@ -1,4 +1,4 @@
-# QA report: CHANGES NEEDED
+# QA report: PASSED
 
 - ✅ **length** [en]: 36.8s (must be under 60s; target 32-50s)
 - ✅ **target length** [en]: 36.8s
@@ -12,4 +12,4 @@
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
 - ⚠️ **accuracy review** [en]: The script claims 'ninety percent' of people fall into the trap, which is a hyperbole not supported by psychological data; change to 'most' to remain accurate while keeping impact.
-- ❌ **people rule**: scene_02: Shows the back and shoulders of a woman in a green dress throughout the scene.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ✅ **people rule**: no women beyond face close-ups in 7 scenes and 1 thumbnail(s)
