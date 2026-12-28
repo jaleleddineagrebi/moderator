@@ -2,7 +2,7 @@
   "run_id": "20261228_010759_youtube_short",
   "workflow": "youtube_short",
   "workflow_title": "YouTube Short",
-  "status": "running",
+  "status": "done",
   "params": {
     "languages": [
       "en"
@@ -66,16 +66,16 @@
     "llm": "gemini"
   },
   "started_at": "2026-12-28T01:07:59+00:00",
-  "ended_at": null,
+  "ended_at": "2026-12-28T01:19:20+00:00",
   "revision_rounds": 2,
   "cost": {
-    "total_usd": 0.036081,
+    "total_usd": 0.037838,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.003577,
       "scriptwriter": 0.024192,
       "packaging": 0.001399,
-      "qa_reviewer": 0.006912
+      "qa_reviewer": 0.008669
     }
   },
   "agents": {
@@ -802,6 +802,7 @@
         }
       },
       "outputs": {
+        "voiceover_en": "voiceover_en.mp3",
         "timings_en": "timings_en.json"
       },
       "logs": [
@@ -1107,6 +1108,7 @@
         "strategy": "transitions"
       },
       "outputs": {
+        "video_en": "final_short_en.mp4",
         "captions_en": "captions_en.ass"
       },
       "logs": [
@@ -1183,10 +1185,10 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-28T01:18:37+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-28T01:19:09+00:00",
       "attempt": 3,
       "retries": 0,
       "max_retries": 2,
@@ -1203,6 +1205,7 @@
       "outputs": {
         "report": "qa_report.md",
         "data": "qa_report.json",
+        "video_en": "final_short_en.mp4",
         "thumbnail_en": "thumbnail_en.png"
       },
       "logs": [
@@ -1315,11 +1318,36 @@
           "ts": "2026-12-28T01:18:58+00:00",
           "level": "info",
           "msg": "Gemini (gemini-3-flash-preview) answered in 18.0s (tokens in 1228, out 145, thinking 0)"
+        },
+        {
+          "ts": "2026-12-28T01:19:04+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-28T01:19:09+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 5.0s (tokens in 3490, out 4, thinking 0)"
+        },
+        {
+          "ts": "2026-12-28T01:19:09+00:00",
+          "level": "warning",
+          "msg": "1 blocking issue(s); sending back to: script"
+        },
+        {
+          "ts": "2026-12-28T01:19:09+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-28T01:19:09+00:00",
+          "level": "warning",
+          "msg": "Revision limit (2 rounds) reached; passing the issues to you instead"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.006912
+      "cost_usd": 0.008669
     }
   },
   "checkpoints": {
@@ -1366,18 +1394,56 @@
       "type": "approve",
       "step": "qa",
       "route_to": "edit",
-      "status": "idle",
+      "status": "approved",
       "options": [],
       "choice": null,
-      "comment": null,
-      "decided_at": null
+      "comment": "approved by auto-publish",
+      "decided_at": "2026-12-28T01:19:20+00:00"
     }
   },
-  "notifications": [],
+  "notifications": [
+    {
+      "ts": "2026-12-28T01:19:09+00:00",
+      "level": "warning",
+      "msg": "Reviewer still had issues after 2 revision rounds. Check its report.",
+      "step": "qa"
+    },
+    {
+      "ts": "2026-12-28T01:19:09+00:00",
+      "level": "action",
+      "msg": "Approval needed: Approve the final videos (never uploaded without your OK)",
+      "step": "qa"
+    },
+    {
+      "ts": "2026-12-28T01:19:26+00:00",
+      "level": "success",
+      "msg": "Uploaded en to 'Mind Decoder' as public: https://youtube.com/shorts/O2T7BLg3aOQ",
+      "step": null
+    }
+  ],
+  "uploads": [
+    {
+      "lang": "en",
+      "id": "O2T7BLg3aOQ",
+      "url": "https://youtube.com/shorts/O2T7BLg3aOQ",
+      "privacy": "public",
+      "channel": "Mind Decoder",
+      "thumbnail": "set"
+    }
+  ],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-28T01:19:01+00:00",
-    "uploads": [],
+    "exported_at": "2026-12-28T01:19:28+00:00",
+    "uploads": [
+      {
+        "lang": "en",
+        "id": "O2T7BLg3aOQ",
+        "url": "https://youtube.com/shorts/O2T7BLg3aOQ",
+        "privacy": "public",
+        "channel": "Mind Decoder",
+        "thumbnail": "set"
+      }
+    ],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52199864176"
   }
 }
