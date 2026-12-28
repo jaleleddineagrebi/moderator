@@ -11,9 +11,9 @@
       "visual": {
         "description": "A man rotating his arms in wide circles outdoors against a clear sky.",
         "search_terms": [
-          "man rotating arms",
-          "circular arm motion",
-          "outdoor fitness male"
+          "man swinging arms",
+          "rotational arm exercise",
+          "male outdoor workout"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Do it as fast as you can for ten seconds. Your heart can't fight the physics."
+        "en": "Do it fast for ten seconds. Your heart cannot fight this basic physics."
       },
       "on_screen": {
         "en": "FASTER FOR 10S"
       },
       "visual": {
-        "description": "A digital stopwatch counting up rapidly on a dark background.",
+        "description": "A close-up of a digital timer counting up rapidly with high-speed motion blur.",
         "search_terms": [
-          "digital stopwatch ticking",
-          "fast time counter",
-          "countdown timer"
+          "fast motion blur",
+          "digital timer counting",
+          "spinning propeller motion"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Notice how your fingers feel heavy and swollen? That's the glitch starting to take over."
+        "en": "Notice how your fingers feel heavy and swollen? That is the glitch taking over."
       },
       "on_screen": {
-        "en": "FINGERS FEEL HEAVY"
+        "en": "FEEL THE HEAVINESS"
       },
       "visual": {
-        "description": "Macro close-up of a man's hand with visible veins and skin texture.",
+        "description": "Macro close-up of a man's hand showing visible veins and skin texture.",
         "search_terms": [
-          "man hand close up",
-          "veins on hand",
-          "fingertips detail"
+          "man hands detail",
+          "clenched male fist",
+          "hand skin texture"
         ],
         "prefer": "video"
       },
@@ -60,36 +60,36 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part. Stop moving and feel the blood rush back up."
+        "en": "Wait until you feel the second phase. Stop moving and feel the blood rush."
       },
       "on_screen": {
         "en": "THE CREEPY PART"
       },
       "visual": {
-        "description": "Extreme close-up of a man's eyes widening in realization.",
+        "description": "Extreme close-up of a man's eyes widening in sudden realization.",
         "search_terms": [
-          "man eyes surprised",
-          "dilated pupils close up",
-          "shocked face man"
+          "man looking shocked",
+          "wide eyes close-up",
+          "surprised male face"
         ],
         "prefer": "video"
       },
-      "chapter": "The Biological Glitch",
+      "chapter": "The Blood Rush",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "Centrifugal force is physically trapping blood in your fingertips, stretching your veins to the limit."
+        "en": "The force pools blood in your fingertips, causing your veins to expand slightly."
       },
       "on_screen": {
-        "en": "BLOOD IS TRAPPED"
+        "en": "BLOOD IS POOLING"
       },
       "visual": {
-        "description": "Abstract visual of red liquid rushing through narrow glass tubes.",
+        "description": "Abstract visual of red liquid or ink flowing rapidly through narrow channels.",
         "search_terms": [
-          "red fluid flowing",
-          "blood flow simulation",
-          "abstract liquid movement"
+          "red liquid flowing",
+          "ink in water",
+          "moving red particles"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "It proves that simple motion can override your body's natural pressure systems in seconds."
+        "en": "This motion proves you can override your body’s natural pressure systems in seconds."
       },
       "on_screen": {
-        "en": "PHYSICS OVER BODY"
+        "en": "OVERRIDING YOUR BODY"
       },
       "visual": {
-        "description": "A neon digital heart rate monitor pulsing on a black screen.",
+        "description": "A digital pulse monitor screen glowing with a bright neon heartbeat line.",
         "search_terms": [
+          "digital medical monitor",
           "ekg heart rate",
-          "digital pulse monitor",
-          "heartbeat animation"
+          "pulsing blue light"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's brain test and comment GLITCH if your fingers tingled."
+        "en": "Subscribe for tomorrow’s brain test and comment GLITCH if your fingers tingled."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "Close up of a man's thumb tapping a smartphone screen.",
+        "description": "Close up of a man's hand scrolling and tapping on a bright smartphone screen.",
         "search_terms": [
-          "tapping phone screen",
-          "mobile app interaction",
-          "smartphone scrolling hand"
+          "man using smartphone",
+          "finger tapping screen",
+          "scrolling social media"
         ],
         "prefer": "video"
       },
@@ -136,17 +136,17 @@
     },
     {
       "vo": {
-        "en": "This pressure change is actually quite powerful, which is exactly why..."
+        "en": "This pressure change is actually quite powerful, which is exactly why"
       },
       "on_screen": {
-        "en": "FORCE IS REAL"
+        "en": "FORCE IS POWERFUL"
       },
       "visual": {
-        "description": "A spinning vortex or whirlpool of dark water.",
+        "description": "A spinning vortex of dark water creating a deep whirlpool effect.",
         "search_terms": [
-          "water vortex spinning",
-          "swirling liquid motion",
-          "centrifugal rotation"
+          "water whirlpool spinning",
+          "rotating space nebula",
+          "swirling dark liquid"
         ],
         "prefer": "video"
       },
@@ -159,6 +159,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 37.8
+    "en": 34.9
   }
 }
