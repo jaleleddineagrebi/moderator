@@ -12,49 +12,49 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.05,0:00:03.16,Headline,,0,0,0,,{\fad(150,150)}MIRROR MANIPULATION
-Dialogue: 1,0:00:03.26,0:00:08.17,Headline,,0,0,0,,{\fad(150,150)}RETAIL ARCHITECTURE
-Dialogue: 1,0:00:08.27,0:00:13.92,Headline,,0,0,0,,{\fad(150,150)}THE SLOW DOWN
-Dialogue: 1,0:00:14.02,0:00:17.13,Headline,,0,0,0,,{\fad(150,150)}CREEPY BRAIN TRICK
-Dialogue: 1,0:00:17.23,0:00:23.49,Headline,,0,0,0,,{\fad(150,150)}IDENTITY THREAT
-Dialogue: 1,0:00:23.59,0:00:29.91,Headline,,0,0,0,,{\fad(150,150)}IMPULSE SPENDING
-Dialogue: 1,0:00:30.01,0:00:34.71,Headline,,0,0,0,,{\fad(150,150)}THE EGO TRAP
-Dialogue: 1,0:00:34.81,0:00:41.74,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
-Dialogue: 0,0:00:00.10,0:00:00.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You are {\c&H0000E5FF&}being{\c&H00FFFFFF&}
-Dialogue: 0,0:00:00.69,0:00:01.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}manipulated{\c&H00FFFFFF&} by mall
-Dialogue: 0,0:00:01.79,0:00:02.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mirrors
-Dialogue: 0,0:00:03.31,0:00:04.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Ever {\c&H0000E5FF&}wonder{\c&H00FFFFFF&} why
-Dialogue: 0,0:00:04.03,0:00:05.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}luxury{\c&H00FFFFFF&} malls mount
-Dialogue: 0,0:00:05.05,0:00:05.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}massive{\c&H00FFFFFF&} mirrors right
-Dialogue: 0,0:00:06.00,0:00:06.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}at the end
-Dialogue: 0,0:00:06.38,0:00:07.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of every {\c&H0000E5FF&}escalator{\c&H00FFFFFF&}
-Dialogue: 0,0:00:08.32,0:00:09.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}These {\c&H0000E5FF&}transition{\c&H00FFFFFF&} zones
-Dialogue: 0,0:00:09.45,0:00:10.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}are {\c&H0000E5FF&}engineered{\c&H00FFFFFF&} to
-Dialogue: 0,0:00:10.10,0:00:10.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}break your {\c&H0000E5FF&}walking{\c&H00FFFFFF&}
-Dialogue: 0,0:00:10.94,0:00:11.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}pace and {\c&H0000E5FF&}force{\c&H00FFFFFF&}
-Dialogue: 0,0:00:11.65,0:00:13.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a sudden {\c&H0000E5FF&}self-evaluation{\c&H00FFFFFF&}
-Dialogue: 0,0:00:14.07,0:00:14.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:14.59,0:00:15.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:15.31,0:00:16.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}about{\c&H00FFFFFF&} your brain
-Dialogue: 0,0:00:17.28,0:00:18.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Seeing your {\c&H0000E5FF&}reflection{\c&H00FFFFFF&}
-Dialogue: 0,0:00:18.27,0:00:19.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}triggers acute {\c&H0000E5FF&}self-awareness{\c&H00FFFFFF&}
-Dialogue: 0,0:00:19.79,0:00:21.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}instantly {\c&H0000E5FF&}highlighting{\c&H00FFFFFF&} perceived
-Dialogue: 0,0:00:21.17,0:00:21.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}flaws{\c&H00FFFFFF&} in your
-Dialogue: 0,0:00:21.83,0:00:22.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}current{\c&H00FFFFFF&} outfit
-Dialogue: 0,0:00:23.64,0:00:24.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}psychological{\c&H00FFFFFF&} trap
-Dialogue: 0,0:00:24.85,0:00:26.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}spikes {\c&H0000E5FF&}impulsive{\c&H00FFFFFF&} luxury
-Dialogue: 0,0:00:26.16,0:00:26.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}purchases{\c&H00FFFFFF&} as a
-Dialogue: 0,0:00:26.90,0:00:27.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}subconscious{\c&H00FFFFFF&} way to
-Dialogue: 0,0:00:27.84,0:00:29.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}repair your {\c&H0000E5FF&}self-image{\c&H00FFFFFF&}
-Dialogue: 0,0:00:30.06,0:00:30.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You are {\c&H0000E5FF&}being{\c&H00FFFFFF&}
-Dialogue: 0,0:00:30.57,0:00:31.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}funneled{\c&H00FFFFFF&} into high-end
-Dialogue: 0,0:00:31.57,0:00:32.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}boutiques{\c&H00FFFFFF&} while your
-Dialogue: 0,0:00:32.48,0:00:33.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ego is {\c&H0000E5FF&}most{\c&H00FFFFFF&}
-Dialogue: 0,0:00:33.29,0:00:33.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}vulnerable
-Dialogue: 0,0:00:34.85,0:00:35.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
-Dialogue: 0,0:00:35.75,0:00:36.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}retail {\c&H0000E5FF&}secrets{\c&H00FFFFFF&} and
-Dialogue: 0,0:00:36.72,0:00:37.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES if
-Dialogue: 0,0:00:37.47,0:00:37.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}check{\c&H00FFFFFF&} your
-Dialogue: 0,0:00:37.98,0:00:39.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hair on {\c&H0000E5FF&}escalators{\c&H00FFFFFF&}
-Dialogue: 0,0:00:39.10,0:00:39.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
-Dialogue: 0,0:00:39.81,0:00:40.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why
+Dialogue: 1,0:00:00.05,0:00:03.02,Headline,,0,0,0,,{\fad(150,150)}MALL MIRROR TRAP
+Dialogue: 1,0:00:03.12,0:00:08.03,Headline,,0,0,0,,{\fad(150,150)}HIDDEN RETAIL DESIGN
+Dialogue: 1,0:00:08.13,0:00:14.04,Headline,,0,0,0,,{\fad(150,150)}WALKING RHYTHM
+Dialogue: 1,0:00:14.14,0:00:17.11,Headline,,0,0,0,,{\fad(150,150)}BRAIN HACK
+Dialogue: 1,0:00:17.21,0:00:23.03,Headline,,0,0,0,,{\fad(150,150)}ACUTE VANITY
+Dialogue: 1,0:00:23.13,0:00:28.71,Headline,,0,0,0,,{\fad(150,150)}IMPULSE SPENDING
+Dialogue: 1,0:00:28.81,0:00:33.99,Headline,,0,0,0,,{\fad(150,150)}EGO MANIPULATION
+Dialogue: 1,0:00:34.09,0:00:40.93,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.10,0:00:00.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You are {\c&H0000E5FF&}being{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.65,0:00:01.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}controlled{\c&H00FFFFFF&} by mall
+Dialogue: 0,0:00:01.65,0:00:02.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mirrors
+Dialogue: 0,0:00:03.16,0:00:03.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Ever {\c&H0000E5FF&}wonder{\c&H00FFFFFF&} why
+Dialogue: 0,0:00:03.88,0:00:04.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}luxury{\c&H00FFFFFF&} malls mount
+Dialogue: 0,0:00:04.91,0:00:05.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}massive{\c&H00FFFFFF&} mirrors right
+Dialogue: 0,0:00:05.85,0:00:06.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}at the end
+Dialogue: 0,0:00:06.24,0:00:07.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of every {\c&H0000E5FF&}escalator{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.17,0:00:09.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}These {\c&H0000E5FF&}transition{\c&H00FFFFFF&} zones
+Dialogue: 0,0:00:09.39,0:00:10.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}aren't for {\c&H0000E5FF&}decoration{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.18,0:00:11.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}They're {\c&H0000E5FF&}designed{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:11.92,0:00:12.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}break your {\c&H0000E5FF&}walking{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.80,0:00:13.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}rhythm
+Dialogue: 0,0:00:14.19,0:00:14.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here's{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:14.66,0:00:15.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part about
+Dialogue: 0,0:00:15.57,0:00:16.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}brain{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.26,0:00:18.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Seeing your {\c&H0000E5FF&}reflection{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.24,0:00:19.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}triggers acute {\c&H0000E5FF&}self-awareness{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.76,0:00:20.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}making{\c&H00FFFFFF&} you notice
+Dialogue: 0,0:00:20.54,0:00:21.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}every{\c&H00FFFFFF&} flaw in
+Dialogue: 0,0:00:21.21,0:00:22.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}current{\c&H00FFFFFF&} outfit
+Dialogue: 0,0:00:23.18,0:00:24.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Studies{\c&H00FFFFFF&} show this
+Dialogue: 0,0:00:24.07,0:00:25.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}vanity{\c&H00FFFFFF&} spike fuels
+Dialogue: 0,0:00:25.12,0:00:26.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}impulsive{\c&H00FFFFFF&} purchases as
+Dialogue: 0,0:00:26.30,0:00:26.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a way to
+Dialogue: 0,0:00:26.69,0:00:27.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}fix your {\c&H0000E5FF&}self-image{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.86,0:00:29.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You're being {\c&H0000E5FF&}funneled{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.64,0:00:30.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}into {\c&H0000E5FF&}designer{\c&H00FFFFFF&} stores
+Dialogue: 0,0:00:30.68,0:00:31.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exactly{\c&H00FFFFFF&} when your
+Dialogue: 0,0:00:31.53,0:00:32.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ego {\c&H0000E5FF&}feels{\c&H00FFFFFF&} most
+Dialogue: 0,0:00:32.49,0:00:33.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}exposed
+Dialogue: 0,0:00:34.13,0:00:35.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:35.07,0:00:35.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}brain {\c&H0000E5FF&}secrets{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:35.89,0:00:36.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES if
+Dialogue: 0,0:00:36.65,0:00:37.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}check{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:37.17,0:00:38.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hair on {\c&H0000E5FF&}escalators{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.30,0:00:38.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.01,0:00:39.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why
