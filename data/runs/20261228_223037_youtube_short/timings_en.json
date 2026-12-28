@@ -1,6 +1,6 @@
 {
   "voice": "en-GB-RyanNeural",
-  "duration": 40.75805,
+  "duration": 41.094059,
   "scenes": [
     {
       "scene": "scene_01",
@@ -47,7 +47,7 @@
     {
       "scene": "scene_02",
       "start": 3.21,
-      "end": 8.178,
+      "end": 8.13,
       "words": [
         {
           "start": 3.307,
@@ -56,494 +56,539 @@
         },
         {
           "start": 3.531,
-          "end": 3.814,
+          "end": 3.802,
           "text": "wonder"
         },
         {
-          "start": 3.826,
-          "end": 4.026,
+          "start": 3.814,
+          "end": 4.015,
           "text": "why"
         },
         {
-          "start": 4.038,
-          "end": 4.475,
+          "start": 4.027,
+          "end": 4.451,
           "text": "luxury"
         },
         {
-          "start": 4.486,
-          "end": 4.805,
+          "start": 4.463,
+          "end": 4.769,
           "text": "malls"
         },
         {
-          "start": 4.817,
-          "end": 5.064,
+          "start": 4.781,
+          "end": 5.041,
           "text": "mount"
         },
         {
-          "start": 5.076,
-          "end": 5.418,
+          "start": 5.052,
+          "end": 5.383,
           "text": "massive"
         },
         {
-          "start": 5.43,
-          "end": 5.725,
+          "start": 5.394,
+          "end": 5.689,
           "text": "mirrors"
         },
         {
-          "start": 5.736,
-          "end": 5.949,
+          "start": 5.701,
+          "end": 5.984,
           "text": "right"
         },
         {
-          "start": 5.96,
-          "end": 6.338,
-          "text": "beside"
+          "start": 5.996,
+          "end": 6.067,
+          "text": "at"
         },
         {
-          "start": 6.35,
-          "end": 6.656,
-          "text": "moving"
+          "start": 6.078,
+          "end": 6.196,
+          "text": "the"
         },
         {
-          "start": 6.668,
-          "end": 7.352,
-          "text": "escalators"
+          "start": 6.208,
+          "end": 6.373,
+          "text": "end"
+        },
+        {
+          "start": 6.385,
+          "end": 6.468,
+          "text": "of"
+        },
+        {
+          "start": 6.479,
+          "end": 6.727,
+          "text": "every"
+        },
+        {
+          "start": 6.739,
+          "end": 7.317,
+          "text": "escalator"
         }
       ]
     },
     {
       "scene": "scene_03",
-      "start": 8.268,
-      "end": 13.572,
+      "start": 8.22,
+      "end": 13.884,
       "words": [
         {
-          "start": 8.365,
-          "end": 8.518,
-          "text": "They"
+          "start": 8.317,
+          "end": 8.565,
+          "text": "These"
         },
         {
-          "start": 8.53,
-          "end": 9.085,
-          "text": "intentionally"
+          "start": 8.577,
+          "end": 9.095,
+          "text": "transition"
         },
         {
-          "start": 9.096,
-          "end": 9.391,
-          "text": "slow"
+          "start": 9.107,
+          "end": 9.437,
+          "text": "zones"
         },
         {
-          "start": 9.403,
-          "end": 9.544,
-          "text": "the"
+          "start": 9.449,
+          "end": 9.52,
+          "text": "are"
         },
         {
-          "start": 9.556,
-          "end": 10.063,
-          "text": "escalator"
+          "start": 9.532,
+          "end": 9.98,
+          "text": "engineered"
         },
         {
-          "start": 10.075,
-          "end": 10.323,
-          "text": "down"
-        },
-        {
-          "start": 10.335,
-          "end": 10.429,
+          "start": 9.992,
+          "end": 10.086,
           "text": "to"
         },
         {
-          "start": 10.441,
-          "end": 10.712,
+          "start": 10.098,
+          "end": 10.381,
+          "text": "break"
+        },
+        {
+          "start": 10.393,
+          "end": 10.558,
+          "text": "your"
+        },
+        {
+          "start": 10.57,
+          "end": 10.923,
+          "text": "walking"
+        },
+        {
+          "start": 10.935,
+          "end": 11.242,
+          "text": "pace"
+        },
+        {
+          "start": 11.254,
+          "end": 11.36,
+          "text": "and"
+        },
+        {
+          "start": 11.371,
+          "end": 11.643,
           "text": "force"
         },
         {
-          "start": 10.724,
-          "end": 10.83,
-          "text": "you"
-        },
-        {
-          "start": 10.842,
-          "end": 11.101,
-          "text": "into"
-        },
-        {
-          "start": 11.113,
-          "end": 11.184,
+          "start": 11.654,
+          "end": 11.713,
           "text": "a"
         },
         {
-          "start": 11.195,
-          "end": 11.608,
-          "text": "prolonged"
+          "start": 11.725,
+          "end": 12.044,
+          "text": "sudden"
         },
         {
-          "start": 11.714,
-          "end": 12.339,
-          "text": "inescapable"
-        },
-        {
-          "start": 12.351,
-          "end": 12.74,
-          "text": "stare"
+          "start": 12.055,
+          "end": 13.046,
+          "text": "self-evaluation"
         }
       ]
     },
     {
       "scene": "scene_04",
-      "start": 13.662,
-      "end": 17.238,
+      "start": 13.974,
+      "end": 17.094,
       "words": [
         {
-          "start": 13.759,
-          "end": 13.901,
+          "start": 14.071,
+          "end": 14.201,
           "text": "But"
         },
         {
-          "start": 13.912,
-          "end": 14.172,
+          "start": 14.213,
+          "end": 14.46,
           "text": "here"
         },
         {
-          "start": 14.184,
-          "end": 14.302,
+          "start": 14.472,
+          "end": 14.578,
           "text": "is"
         },
         {
-          "start": 14.313,
-          "end": 14.408,
+          "start": 14.59,
+          "end": 14.684,
           "text": "the"
         },
         {
-          "start": 14.42,
-          "end": 14.75,
+          "start": 14.696,
+          "end": 15.026,
           "text": "creepy"
         },
         {
-          "start": 14.762,
-          "end": 15.516,
-          "text": "psychological"
+          "start": 15.038,
+          "end": 15.298,
+          "text": "part"
         },
         {
-          "start": 15.528,
-          "end": 15.787,
-          "text": "trap"
+          "start": 15.309,
+          "end": 15.581,
+          "text": "about"
         },
         {
-          "start": 15.799,
-          "end": 16.2,
-          "text": "behind"
+          "start": 15.592,
+          "end": 15.781,
+          "text": "your"
         },
         {
-          "start": 16.212,
-          "end": 16.412,
-          "text": "it"
+          "start": 15.793,
+          "end": 16.265,
+          "text": "brain"
         }
       ]
     },
     {
       "scene": "scene_05",
-      "start": 17.328,
-      "end": 23.496,
+      "start": 17.184,
+      "end": 23.448,
       "words": [
         {
-          "start": 17.425,
-          "end": 17.744,
+          "start": 17.281,
+          "end": 17.588,
           "text": "Seeing"
         },
         {
-          "start": 17.755,
-          "end": 17.909,
+          "start": 17.6,
+          "end": 17.717,
           "text": "your"
         },
         {
-          "start": 17.92,
-          "end": 18.192,
-          "text": "full"
-        },
-        {
-          "start": 18.203,
-          "end": 18.722,
+          "start": 17.729,
+          "end": 18.26,
           "text": "reflection"
         },
         {
-          "start": 18.734,
-          "end": 19.064,
+          "start": 18.272,
+          "end": 18.602,
           "text": "triggers"
         },
         {
-          "start": 19.076,
-          "end": 19.418,
+          "start": 18.614,
+          "end": 18.956,
           "text": "acute"
         },
         {
-          "start": 19.43,
-          "end": 20.291,
-          "text": "self-consciousness"
+          "start": 18.968,
+          "end": 19.663,
+          "text": "self-awareness"
         },
         {
-          "start": 20.468,
-          "end": 20.845,
+          "start": 19.793,
+          "end": 20.182,
           "text": "instantly"
         },
         {
-          "start": 20.857,
-          "end": 21.399,
+          "start": 20.194,
+          "end": 20.713,
           "text": "highlighting"
         },
         {
-          "start": 21.411,
-          "end": 21.753,
+          "start": 20.725,
+          "end": 21.161,
+          "text": "perceived"
+        },
+        {
+          "start": 21.173,
+          "end": 21.538,
           "text": "flaws"
         },
         {
-          "start": 21.765,
-          "end": 21.859,
+          "start": 21.55,
+          "end": 21.668,
           "text": "in"
         },
         {
-          "start": 21.871,
-          "end": 22.048,
+          "start": 21.68,
+          "end": 21.821,
           "text": "your"
         },
         {
-          "start": 22.06,
-          "end": 22.661,
-          "text": "clothes"
+          "start": 21.833,
+          "end": 22.175,
+          "text": "current"
+        },
+        {
+          "start": 22.187,
+          "end": 22.623,
+          "text": "outfit"
         }
       ]
     },
     {
       "scene": "scene_06",
-      "start": 23.586,
-      "end": 30.186,
+      "start": 23.538,
+      "end": 29.874,
       "words": [
         {
-          "start": 23.683,
-          "end": 24.131,
-          "text": "Retail"
+          "start": 23.635,
+          "end": 23.859,
+          "text": "This"
         },
         {
-          "start": 24.143,
-          "end": 24.509,
-          "text": "studies"
+          "start": 23.871,
+          "end": 24.543,
+          "text": "psychological"
         },
         {
-          "start": 24.52,
-          "end": 24.862,
-          "text": "prove"
+          "start": 24.555,
+          "end": 24.838,
+          "text": "trap"
         },
         {
-          "start": 24.874,
-          "end": 25.063,
-          "text": "this"
-        },
-        {
-          "start": 25.075,
-          "end": 25.369,
-          "text": "sudden"
-        },
-        {
-          "start": 25.381,
-          "end": 26.053,
-          "text": "insecurity"
-        },
-        {
-          "start": 26.065,
-          "end": 26.443,
+          "start": 24.85,
+          "end": 25.227,
           "text": "spikes"
         },
         {
-          "start": 26.454,
-          "end": 26.938,
+          "start": 25.239,
+          "end": 25.722,
           "text": "impulsive"
         },
         {
-          "start": 26.95,
-          "end": 27.351,
+          "start": 25.734,
+          "end": 26.147,
           "text": "luxury"
         },
         {
-          "start": 27.362,
-          "end": 27.763,
-          "text": "clothing"
-        },
-        {
-          "start": 27.775,
-          "end": 28.294,
+          "start": 26.159,
+          "end": 26.701,
           "text": "purchases"
         },
         {
-          "start": 28.306,
-          "end": 28.447,
-          "text": "by"
+          "start": 26.713,
+          "end": 26.819,
+          "text": "as"
         },
         {
-          "start": 28.459,
-          "end": 28.836,
-          "text": "thirty"
+          "start": 26.831,
+          "end": 26.89,
+          "text": "a"
         },
         {
-          "start": 28.848,
-          "end": 29.344,
-          "text": "percent"
+          "start": 26.902,
+          "end": 27.491,
+          "text": "subconscious"
+        },
+        {
+          "start": 27.503,
+          "end": 27.715,
+          "text": "way"
+        },
+        {
+          "start": 27.727,
+          "end": 27.833,
+          "text": "to"
+        },
+        {
+          "start": 27.845,
+          "end": 28.14,
+          "text": "repair"
+        },
+        {
+          "start": 28.152,
+          "end": 28.387,
+          "text": "your"
+        },
+        {
+          "start": 28.399,
+          "end": 29.06,
+          "text": "self-image"
         }
       ]
     },
     {
       "scene": "scene_07",
-      "start": 30.276,
-      "end": 34.932,
+      "start": 29.964,
+      "end": 34.668,
       "words": [
         {
-          "start": 30.373,
-          "end": 30.503,
-          "text": "The"
+          "start": 30.061,
+          "end": 30.214,
+          "text": "You"
         },
         {
-          "start": 30.515,
-          "end": 30.88,
-          "text": "exits"
+          "start": 30.226,
+          "end": 30.273,
+          "text": "are"
         },
         {
-          "start": 30.892,
-          "end": 31.116,
-          "text": "dump"
+          "start": 30.285,
+          "end": 30.556,
+          "text": "being"
         },
         {
-          "start": 31.128,
-          "end": 31.222,
-          "text": "you"
+          "start": 30.568,
+          "end": 30.934,
+          "text": "funneled"
         },
         {
-          "start": 31.234,
-          "end": 31.517,
-          "text": "right"
-        },
-        {
-          "start": 31.529,
-          "end": 31.741,
+          "start": 30.946,
+          "end": 31.158,
           "text": "into"
         },
         {
-          "start": 31.753,
-          "end": 32.177,
-          "text": "designer"
+          "start": 31.17,
+          "end": 31.559,
+          "text": "high-end"
         },
         {
-          "start": 32.189,
-          "end": 32.649,
+          "start": 31.571,
+          "end": 32.054,
           "text": "boutiques"
         },
         {
-          "start": 32.661,
-          "end": 32.956,
-          "text": "before"
+          "start": 32.066,
+          "end": 32.243,
+          "text": "while"
         },
         {
-          "start": 32.968,
-          "end": 33.203,
+          "start": 32.255,
+          "end": 32.467,
           "text": "your"
         },
         {
-          "start": 33.215,
-          "end": 33.498,
+          "start": 32.479,
+          "end": 32.821,
           "text": "ego"
         },
         {
-          "start": 33.51,
-          "end": 34.088,
-          "text": "recovers"
+          "start": 32.832,
+          "end": 32.974,
+          "text": "is"
+        },
+        {
+          "start": 32.986,
+          "end": 33.28,
+          "text": "most"
+        },
+        {
+          "start": 33.292,
+          "end": 33.847,
+          "text": "vulnerable"
         }
       ]
     },
     {
       "scene": "scene_08",
-      "start": 35.022,
-      "end": 40.758,
+      "start": 34.758,
+      "end": 41.094,
       "words": [
         {
-          "start": 35.119,
-          "end": 35.697,
+          "start": 34.855,
+          "end": 35.445,
           "text": "Subscribe"
         },
         {
-          "start": 35.709,
-          "end": 35.803,
+          "start": 35.457,
+          "end": 35.551,
           "text": "for"
         },
         {
-          "start": 35.815,
-          "end": 36.098,
-          "text": "daily"
+          "start": 35.563,
+          "end": 35.74,
+          "text": "more"
         },
         {
-          "start": 36.11,
-          "end": 36.381,
-          "text": "mind"
+          "start": 35.751,
+          "end": 36.188,
+          "text": "retail"
         },
         {
-          "start": 36.393,
-          "end": 36.711,
-          "text": "hacks"
+          "start": 36.2,
+          "end": 36.612,
+          "text": "secrets"
         },
         {
-          "start": 36.723,
-          "end": 36.805,
+          "start": 36.624,
+          "end": 36.707,
           "text": "and"
         },
         {
-          "start": 36.817,
-          "end": 37.159,
+          "start": 36.718,
+          "end": 37.06,
           "text": "comment"
         },
         {
-          "start": 37.171,
-          "end": 37.277,
+          "start": 37.072,
+          "end": 37.343,
+          "text": "YES"
+        },
+        {
+          "start": 37.355,
+          "end": 37.461,
           "text": "if"
         },
         {
-          "start": 37.289,
-          "end": 37.419,
+          "start": 37.473,
+          "end": 37.567,
           "text": "you"
         },
         {
-          "start": 37.431,
-          "end": 37.831,
-          "text": "always"
+          "start": 37.579,
+          "end": 37.803,
+          "text": "check"
         },
         {
-          "start": 37.843,
-          "end": 38.079,
-          "text": "fix"
-        },
-        {
-          "start": 38.091,
-          "end": 38.256,
+          "start": 37.815,
+          "end": 37.968,
           "text": "your"
         },
         {
-          "start": 38.268,
-          "end": 38.551,
+          "start": 37.98,
+          "end": 38.216,
           "text": "hair"
         },
         {
-          "start": 38.763,
-          "end": 38.905,
+          "start": 38.228,
+          "end": 38.393,
+          "text": "on"
+        },
+        {
+          "start": 38.405,
+          "end": 39.018,
+          "text": "escalators"
+        },
+        {
+          "start": 39.1,
+          "end": 39.254,
           "text": "which"
         },
         {
-          "start": 38.916,
-          "end": 38.999,
+          "start": 39.266,
+          "end": 39.348,
           "text": "is"
         },
         {
-          "start": 39.011,
-          "end": 39.447,
+          "start": 39.36,
+          "end": 39.796,
           "text": "exactly"
         },
         {
-          "start": 39.459,
-          "end": 39.93,
+          "start": 39.808,
+          "end": 40.268,
           "text": "why"
         }
       ]

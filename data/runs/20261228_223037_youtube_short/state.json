@@ -535,7 +535,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 16,
+      "progress": 58,
       "started_at": "2026-12-28T22:34:24+00:00",
       "ended_at": null,
       "attempt": 2,
@@ -645,6 +645,26 @@
           "ts": "2026-12-28T22:34:36+00:00",
           "level": "info",
           "msg": "scene_03: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-28T22:34:40+00:00",
+          "level": "info",
+          "msg": "scene_02: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-28T22:34:41+00:00",
+          "level": "info",
+          "msg": "scene_01: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-28T22:34:51+00:00",
+          "level": "info",
+          "msg": "scene_04: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-28T22:34:56+00:00",
+          "level": "info",
+          "msg": "scene_05: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -664,10 +684,10 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "running",
-      "progress": 0,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-28T22:34:24+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-28T22:35:01+00:00",
       "attempt": 2,
       "retries": 0,
       "max_retries": 2,
@@ -724,6 +744,21 @@
           "ts": "2026-12-28T22:34:24+00:00",
           "level": "info",
           "msg": "Narrating en with en-GB-RyanNeural"
+        },
+        {
+          "ts": "2026-12-28T22:34:47+00:00",
+          "level": "info",
+          "msg": "en voiceover: 41.1s"
+        },
+        {
+          "ts": "2026-12-28T22:34:47+00:00",
+          "level": "info",
+          "msg": "Generating an ambient music bed (no library tracks): progression #3, transpose +0, 4s chords"
+        },
+        {
+          "ts": "2026-12-28T22:35:01+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
@@ -1073,7 +1108,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-28T22:34:38+00:00",
+    "exported_at": "2026-12-28T22:35:01+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52399449091"
   }
