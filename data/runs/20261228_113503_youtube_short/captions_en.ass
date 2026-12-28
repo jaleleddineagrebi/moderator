@@ -13,46 +13,49 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 1,0:00:00.05,0:00:02.18,Headline,,0,0,0,,{\fad(150,150)}SWING YOUR ARMS
-Dialogue: 1,0:00:02.28,0:00:06.85,Headline,,0,0,0,,{\fad(150,150)}FASTER FOR 10S
-Dialogue: 1,0:00:06.95,0:00:11.48,Headline,,0,0,0,,{\fad(150,150)}FEEL THE HEAVINESS
-Dialogue: 1,0:00:11.58,0:00:16.10,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
-Dialogue: 1,0:00:16.20,0:00:20.80,Headline,,0,0,0,,{\fad(150,150)}BLOOD IS POOLING
-Dialogue: 1,0:00:20.90,0:00:25.52,Headline,,0,0,0,,{\fad(150,150)}OVERRIDING YOUR BODY
-Dialogue: 1,0:00:25.62,0:00:29.84,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
-Dialogue: 1,0:00:29.94,0:00:34.52,Headline,,0,0,0,,{\fad(150,150)}FORCE IS POWERFUL
+Dialogue: 1,0:00:02.28,0:00:07.67,Headline,,0,0,0,,{\fad(150,150)}FASTER FOR 10S
+Dialogue: 1,0:00:07.77,0:00:12.92,Headline,,0,0,0,,{\fad(150,150)}BIOLOGICAL GLITCH
+Dialogue: 1,0:00:13.02,0:00:18.14,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
+Dialogue: 1,0:00:18.24,0:00:22.89,Headline,,0,0,0,,{\fad(150,150)}BLOOD IS POOLING
+Dialogue: 1,0:00:22.99,0:00:27.63,Headline,,0,0,0,,{\fad(150,150)}PHYSICS VS HEART
+Dialogue: 1,0:00:27.73,0:00:33.24,Headline,,0,0,0,,{\fad(150,150)}PRESSURE TRAP
+Dialogue: 1,0:00:33.34,0:00:38.94,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
 Dialogue: 0,0:00:00.08,0:00:00.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Swing{\c&H00FFFFFF&} your arms
 Dialogue: 0,0:00:00.86,0:00:01.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in big {\c&H0000E5FF&}circles{\c&H00FFFFFF&}
 Dialogue: 0,0:00:02.32,0:00:02.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Do it {\c&H0000E5FF&}fast{\c&H00FFFFFF&}
-Dialogue: 0,0:00:02.91,0:00:03.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}for ten {\c&H0000E5FF&}seconds{\c&H00FFFFFF&}
-Dialogue: 0,0:00:04.28,0:00:04.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your heart {\c&H0000E5FF&}cannot{\c&H00FFFFFF&}
-Dialogue: 0,0:00:05.00,0:00:05.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}fight{\c&H00FFFFFF&} this basic
-Dialogue: 0,0:00:05.84,0:00:06.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}physics
-Dialogue: 0,0:00:06.98,0:00:07.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Notice{\c&H00FFFFFF&} how your
-Dialogue: 0,0:00:07.60,0:00:08.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}fingers{\c&H00FFFFFF&} feel heavy
-Dialogue: 0,0:00:08.60,0:00:09.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}swollen{\c&H00FFFFFF&}
-Dialogue: 0,0:00:09.64,0:00:10.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}That is the
-Dialogue: 0,0:00:10.00,0:00:11.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}glitch{\c&H00FFFFFF&} taking over
-Dialogue: 0,0:00:11.61,0:00:12.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
-Dialogue: 0,0:00:12.25,0:00:12.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}feel the {\c&H0000E5FF&}second{\c&H00FFFFFF&}
-Dialogue: 0,0:00:12.98,0:00:13.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}phase
-Dialogue: 0,0:00:13.87,0:00:14.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stop {\c&H0000E5FF&}moving{\c&H00FFFFFF&} and
-Dialogue: 0,0:00:14.70,0:00:15.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}feel the {\c&H0000E5FF&}blood{\c&H00FFFFFF&}
-Dialogue: 0,0:00:15.27,0:00:15.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}rush
-Dialogue: 0,0:00:16.24,0:00:17.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}The {\c&H0000E5FF&}force{\c&H00FFFFFF&} pools
-Dialogue: 0,0:00:17.01,0:00:17.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}blood{\c&H00FFFFFF&} in your
-Dialogue: 0,0:00:17.49,0:00:18.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}fingertips{\c&H00FFFFFF&} causing your
-Dialogue: 0,0:00:18.88,0:00:19.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}veins to {\c&H0000E5FF&}expand{\c&H00FFFFFF&}
-Dialogue: 0,0:00:19.83,0:00:20.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}slightly
-Dialogue: 0,0:00:20.93,0:00:21.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}motion{\c&H00FFFFFF&} proves
-Dialogue: 0,0:00:21.91,0:00:22.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you can {\c&H0000E5FF&}override{\c&H00FFFFFF&}
-Dialogue: 0,0:00:22.65,0:00:23.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your body’s {\c&H0000E5FF&}natural{\c&H00FFFFFF&}
-Dialogue: 0,0:00:23.56,0:00:24.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}pressure{\c&H00FFFFFF&} systems in
-Dialogue: 0,0:00:24.52,0:00:25.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}seconds
-Dialogue: 0,0:00:25.66,0:00:26.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow’s{\c&H00FFFFFF&}
-Dialogue: 0,0:00:26.82,0:00:27.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
-Dialogue: 0,0:00:27.64,0:00:28.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} GLITCH if
-Dialogue: 0,0:00:28.45,0:00:29.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}fingers{\c&H00FFFFFF&} tingled
-Dialogue: 0,0:00:29.97,0:00:30.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}pressure{\c&H00FFFFFF&} change
-Dialogue: 0,0:00:30.87,0:00:31.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}actually{\c&H00FFFFFF&} quite
-Dialogue: 0,0:00:31.66,0:00:32.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}powerful{\c&H00FFFFFF&} which is
-Dialogue: 0,0:00:32.66,0:00:33.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
+Dialogue: 0,0:00:02.91,0:00:03.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}for ten {\c&H0000E5FF&}seconds{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.31,0:00:05.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Centrifugal{\c&H00FFFFFF&} force is
+Dialogue: 0,0:00:05.55,0:00:06.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}literally{\c&H00FFFFFF&} pushing your
+Dialogue: 0,0:00:06.53,0:00:07.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}blood {\c&H0000E5FF&}outward{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.80,0:00:08.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Notice{\c&H00FFFFFF&} how your
+Dialogue: 0,0:00:08.42,0:00:09.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}fingers{\c&H00FFFFFF&} feel heavy
+Dialogue: 0,0:00:09.38,0:00:10.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}swollen{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.40,0:00:10.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}That is a
+Dialogue: 0,0:00:10.72,0:00:12.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}biological{\c&H00FFFFFF&} glitch taking
+Dialogue: 0,0:00:12.17,0:00:12.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}over
+Dialogue: 0,0:00:13.07,0:00:13.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:13.49,0:00:14.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:14.76,0:00:15.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stop {\c&H0000E5FF&}moving{\c&H00FFFFFF&} right
+Dialogue: 0,0:00:15.62,0:00:16.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}now and {\c&H0000E5FF&}feel{\c&H00FFFFFF&}
+Dialogue: 0,0:00:16.26,0:00:17.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the strange {\c&H0000E5FF&}tingling{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.23,0:00:17.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}pulse
+Dialogue: 0,0:00:18.27,0:00:19.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}The {\c&H0000E5FF&}motion{\c&H00FFFFFF&} pools
+Dialogue: 0,0:00:19.05,0:00:19.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}blood{\c&H00FFFFFF&} in your
+Dialogue: 0,0:00:19.53,0:00:20.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}fingertips{\c&H00FFFFFF&} causing your
+Dialogue: 0,0:00:21.00,0:00:21.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}veins to {\c&H0000E5FF&}expand{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.94,0:00:22.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}slightly
+Dialogue: 0,0:00:23.02,0:00:23.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It {\c&H0000E5FF&}feels{\c&H00FFFFFF&} like
+Dialogue: 0,0:00:23.59,0:00:24.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}hands{\c&H00FFFFFF&} are
+Dialogue: 0,0:00:24.13,0:00:25.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}inflating{\c&H00FFFFFF&} because physics
+Dialogue: 0,0:00:25.52,0:00:26.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}actually{\c&H00FFFFFF&} stronger
+Dialogue: 0,0:00:26.55,0:00:27.24,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}than your {\c&H0000E5FF&}heart{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.78,0:00:28.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Gravity{\c&H00FFFFFF&} and motion
+Dialogue: 0,0:00:28.80,0:00:29.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}create a {\c&H0000E5FF&}localized{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.81,0:00:30.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}pressure{\c&H00FFFFFF&} trap that
+Dialogue: 0,0:00:30.68,0:00:32.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}temporarily{\c&H00FFFFFF&} overrides your
+Dialogue: 0,0:00:32.04,0:00:32.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}circulation
+Dialogue: 0,0:00:33.37,0:00:34.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow’s{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.55,0:00:35.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} hack and
+Dialogue: 0,0:00:35.27,0:00:36.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} GLITCH if
+Dialogue: 0,0:00:36.10,0:00:36.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}worked{\c&H00FFFFFF&} which
+Dialogue: 0,0:00:36.95,0:00:37.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
