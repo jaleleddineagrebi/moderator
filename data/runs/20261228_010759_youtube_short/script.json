@@ -3,36 +3,36 @@
   "scenes": [
     {
       "vo": {
-        "en": "Hover your hand over the top of your phone right now."
+        "en": "Hover your hand over the top of your phone."
       },
       "on_screen": {
         "en": "TRY THIS NOW 🖐️"
       },
       "visual": {
-        "description": "A close-up shot of a man's hand hovering inches above a smartphone screen on a desk.",
+        "description": "A close-up shot of a man's hand hovering just above the top edge of a smartphone screen.",
         "search_terms": [
           "hand hovering phone",
-          "smartphone top edge",
-          "hover gesture"
+          "smartphone top sensor",
+          "hovering gesture"
         ],
         "prefer": "video"
       },
-      "chapter": "The Hover Test",
+      "chapter": "The Sensor Test",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "If the screen flickers or turns black, your phone is actively watching your physical presence."
+        "en": "If the screen reacts or flickers, your proximity sensor is actively detecting your movement."
       },
       "on_screen": {
-        "en": "ITS WATCHING YOU"
+        "en": "SENSORS ARE ACTIVE"
       },
       "visual": {
-        "description": "Macro shot of a smartphone sensor area with a faint red infrared light glowing.",
+        "description": "Macro shot of a phone screen turning off as a shadow passes over the top notch area.",
         "search_terms": [
-          "phone sensor macro",
-          "infrared light sensor",
-          "electronic components"
+          "phone screen blackout",
+          "proximity sensor macro",
+          "electronic sensor glow"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "This proximity sensor is designed for calls, but many apps use it to track when your device is moved."
+        "en": "Apps use this data to determine if your device is face down or tucked in a pocket."
       },
       "on_screen": {
-        "en": "HIDDEN TRACKING"
+        "en": "POCKET TRACKING"
       },
       "visual": {
-        "description": "A man walking down a busy city street holding a phone, with a digital data overlay appearing on the screen.",
+        "description": "A man sliding a smartphone into his denim jeans pocket while walking outside.",
         "search_terms": [
-          "man walking phone",
-          "data tracking animation",
-          "digital surveillance"
+          "man pocketing phone",
+          "jeans pocket close-up",
+          "walking down street"
         ],
         "prefer": "video"
       },
@@ -60,36 +60,36 @@
     },
     {
       "vo": {
-        "en": "Wait, here is the creepy part: they know exactly when your phone is in your pocket or face down."
+        "en": "Wait, the creepy part is actually your other hidden motion sensors."
       },
       "on_screen": {
         "en": "THE CREEPY PART"
       },
       "visual": {
-        "description": "Close-up of a man sliding a smartphone into his denim jeans pocket.",
+        "description": "A high-tech digital animation of a smartphone being scanned with blue wireframe lines.",
         "search_terms": [
-          "phone into pocket",
-          "putting phone away",
-          "man pocket close-up"
+          "smartphone wireframe scan",
+          "digital security hud",
+          "data flow abstract"
         ],
         "prefer": "video"
       },
-      "chapter": "Privacy Leak Revealed",
+      "chapter": "Hidden Data Leaks",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "Researchers found this data can be exploited to record your keystrokes just by measuring tiny vibrations."
+        "en": "Researchers found your accelerometer can record your keystrokes just by measuring the tiny vibrations of your typing."
       },
       "on_screen": {
-        "en": "KEYSTROKE SPYING"
+        "en": "VIBRATION SPYING"
       },
       "visual": {
-        "description": "Close-up of fingers typing rapidly on a computer keyboard with a dark, moody aesthetic.",
+        "description": "A man's hands typing rapidly on a smartphone keyboard in a dark room with light reflecting on his face.",
         "search_terms": [
-          "typing on keyboard",
-          "man hands typing",
-          "cyber security theme"
+          "man typing phone",
+          "vibration visual effect",
+          "cyber security code"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Unlike your camera or microphone, apps don't even need your permission to access this hidden sensor data."
+        "en": "Unlike your camera or mic, apps access this raw sensor data without ever asking for your permission."
       },
       "on_screen": {
-        "en": "ZERO PERMISSION"
+        "en": "NO PERMISSION NEEDED"
       },
       "visual": {
-        "description": "A man looking confused and frustrated while scrolling through his phone settings in a dimly lit room.",
+        "description": "A man looking frustrated and confused while scrolling through complex privacy settings on his screen.",
         "search_terms": [
           "man frustrated phone",
-          "privacy settings screen",
-          "digital anxiety"
+          "privacy settings scrolling",
+          "confused user"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for more privacy secrets and comment SENSOR if your screen reacted, which is exactly why you should..."
+        "en": "Subscribe for more privacy secrets and comment YES if your screen flickered, which is why you must..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A clean 3D animation of a bell notification icon ringing on a tech-themed background.",
+        "description": "A clean 3D motion graphic of a notification bell ringing next to a subscribe button.",
         "search_terms": [
-          "subscribe button animation",
-          "notification bell ringing",
-          "abstract technology loop"
+          "subscribe bell animation",
+          "tech alert icon",
+          "minimalist button click"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 41.8
+    "en": 37.1
   }
 }

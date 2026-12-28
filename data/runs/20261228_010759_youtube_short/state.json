@@ -69,11 +69,11 @@
   "ended_at": null,
   "revision_rounds": 1,
   "cost": {
-    "total_usd": 0.013828,
+    "total_usd": 0.022051,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.003577,
-      "scriptwriter": 0.006697,
+      "scriptwriter": 0.01492,
       "packaging": 0.000466,
       "qa_reviewer": 0.003087
     }
@@ -436,10 +436,10 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "running",
-      "progress": 10,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-28T01:11:07+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-28T01:11:19+00:00",
       "attempt": 2,
       "retries": 0,
       "max_retries": 2,
@@ -500,6 +500,26 @@
           "ts": "2026-12-28T01:11:07+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        },
+        {
+          "ts": "2026-12-28T01:11:19+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 11.2s (tokens in 2279, out 1020, thinking 1341)"
+        },
+        {
+          "ts": "2026-12-28T01:11:19+00:00",
+          "level": "info",
+          "msg": "Estimated narration: en 37.1s"
+        },
+        {
+          "ts": "2026-12-28T01:11:19+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-28T01:11:19+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve)"
         }
       ],
       "errors": [],
@@ -510,7 +530,7 @@
           "comment": "QA found:\n[en] accuracy review: The claim that the screen flickering when a hand hovers over it means the phone is 'actively watching' or 'tracking' is a misinterpretation of the hardware. The proximity sensor turning off the display is a standard OS battery-saving feature for calls/pockets, not evidence of app-level surveillance. Soften to: 'your phone's proximity sensor is active' or 'your phone is detecting your movement'.\n[en] accuracy review: The claim that the proximity sensor can record keystrokes via tiny vibrations is scientifically inaccurate; this research usually applies to the accelerometer or gyroscope. The proximity sensor only measures distance to objects. Change 'This proximity sensor' to 'Other sensors' or correct the hardware reference."
         }
       ],
-      "cost_usd": 0.006697
+      "cost_usd": 0.01492
     },
     "visuals": {
       "title": "Source scene visuals",
@@ -519,11 +539,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "queued",
+      "status": "running",
       "progress": 0,
-      "started_at": "2026-12-28T01:08:21+00:00",
-      "ended_at": "2026-12-28T01:09:21+00:00",
-      "attempt": 1,
+      "started_at": "2026-12-28T01:11:19+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "stock_video",
@@ -595,6 +615,16 @@
           "ts": "2026-12-28T01:11:07+00:00",
           "level": "info",
           "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-28T01:11:19+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'stock_video'"
+        },
+        {
+          "ts": "2026-12-28T01:11:19+00:00",
+          "level": "info",
+          "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
         }
       ],
       "errors": [],
@@ -608,11 +638,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "queued",
+      "status": "running",
       "progress": 0,
-      "started_at": "2026-12-28T01:08:21+00:00",
-      "ended_at": "2026-12-28T01:09:08+00:00",
-      "attempt": 1,
+      "started_at": "2026-12-28T01:11:19+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "primary_voice",
@@ -658,6 +688,16 @@
           "ts": "2026-12-28T01:11:07+00:00",
           "level": "info",
           "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-28T01:11:19+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'primary_voice'"
+        },
+        {
+          "ts": "2026-12-28T01:11:19+00:00",
+          "level": "info",
+          "msg": "Narrating en with en-US-BrianMultilingualNeural"
         }
       ],
       "errors": [],
@@ -949,11 +989,11 @@
       "type": "approve",
       "step": "script",
       "route_to": "script",
-      "status": "idle",
+      "status": "approved",
       "options": [],
       "choice": null,
       "comment": null,
-      "decided_at": "2026-12-28T01:08:21+00:00"
+      "decided_at": "2026-12-28T01:11:19+00:00"
     },
     "C": {
       "title": "Approve the final videos (never uploaded without your OK)",
@@ -970,7 +1010,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-28T01:11:08+00:00",
+    "exported_at": "2026-12-28T01:11:29+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52199864176"
   }
