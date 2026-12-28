@@ -69,12 +69,13 @@
   "ended_at": null,
   "revision_rounds": 0,
   "cost": {
-    "total_usd": 0.01074,
+    "total_usd": 0.012068,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.003577,
       "scriptwriter": 0.006697,
-      "packaging": 0.000466
+      "packaging": 0.000466,
+      "qa_reviewer": 0.001327
     }
   },
   "agents": {
@@ -828,11 +829,21 @@
           "ts": "2026-12-28T01:10:07+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-28T01:10:23+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 15.8s (tokens in 1239, out 236, thinking 0)"
+        },
+        {
+          "ts": "2026-12-28T01:10:30+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.0
+      "cost_usd": 0.001327
     }
   },
   "checkpoints": {
@@ -889,7 +900,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-28T01:10:17+00:00",
+    "exported_at": "2026-12-28T01:10:35+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52199864176"
   }
