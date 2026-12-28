@@ -6,143 +6,151 @@
         "en": "You are being manipulated by mall mirrors."
       },
       "on_screen": {
-        "en": "MALL MIRROR TRICK"
+        "en": "MIRROR MANIPULATION"
       },
       "visual": {
-        "description": "High angle shot of a multi-level luxury shopping mall with glass escalators moving between grand marble floors.",
+        "description": "A wide cinematic shot of a luxury shopping mall with glass elevators and grand architecture.",
         "search_terms": [
-          "luxury shopping mall",
-          "modern mall escalator",
-          "shopping center atrium"
+          "luxury mall interior",
+          "modern shopping center",
+          "glass mall atrium"
         ],
         "prefer": "video"
       },
+      "chapter": "The Retail Trap",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "Ever wonder why luxury malls mount massive mirrors right beside moving escalators?"
+        "en": "Ever wonder why luxury malls mount massive mirrors right at the end of every escalator?"
       },
       "on_screen": {
-        "en": "ENGINEERED ARCHITECTURE"
+        "en": "RETAIL ARCHITECTURE"
       },
       "visual": {
-        "description": "Smooth mechanical close-up of shiny escalator steps and handrails gliding silently upward.",
+        "description": "A low-angle shot of a shiny metal escalator landing with reflective surfaces nearby.",
         "search_terms": [
-          "escalator steps moving",
-          "escalator handrail close up",
-          "mechanical stairs"
+          "escalator top view",
+          "shiny escalator steps",
+          "modern mall architecture"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_02"
     },
     {
       "vo": {
-        "en": "They intentionally slow the escalator down to force you into a prolonged, inescapable stare."
+        "en": "These transition zones are engineered to break your walking pace and force a sudden self-evaluation."
       },
       "on_screen": {
-        "en": "THE FORCED GAZE"
+        "en": "THE SLOW DOWN"
       },
       "visual": {
-        "description": "A well-dressed man looking directly into a large wall mirror while adjusting his suit lapel.",
+        "description": "Close-up of a man's expensive leather shoes slowing down on a polished marble floor.",
         "search_terms": [
-          "man checking reflection",
-          "man adjusting jacket",
-          "luxury fitting mirror"
+          "man walking slow",
+          "leather shoes marble",
+          "walking feet close-up"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_03"
     },
     {
       "vo": {
-        "en": "But here is the creepy psychological trap behind it."
+        "en": "But here is the creepy part about your brain."
       },
       "on_screen": {
-        "en": "THE CREEPY TRAP"
+        "en": "CREEPY BRAIN TRICK"
       },
       "visual": {
-        "description": "Slow zoom into a discreet black surveillance dome camera mounted on a modern architectural ceiling.",
+        "description": "An abstract digital visualization of a human brain glowing with blue neural activity.",
         "search_terms": [
-          "cctv dome camera",
-          "security camera ceiling",
-          "surveillance system mall"
+          "digital brain scan",
+          "neural network glowing",
+          "human brain animation"
         ],
         "prefer": "video"
       },
+      "chapter": "Psychological Vulnerability",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "Seeing your full reflection triggers acute self-consciousness, instantly highlighting flaws in your clothes."
+        "en": "Seeing your reflection triggers acute self-awareness, instantly highlighting perceived flaws in your current outfit."
       },
       "on_screen": {
-        "en": "SUDDEN INSECURITY"
+        "en": "IDENTITY THREAT"
       },
       "visual": {
-        "description": "Male hands critically inspecting the fabric and fit of a dark jacket sleeve under retail lighting.",
+        "description": "A well-dressed man adjusting his suit jacket and tie while looking into a large mirror.",
         "search_terms": [
-          "man inspecting clothes",
-          "male hands holding shirt",
-          "clothing rack store"
+          "man adjusting suit",
+          "man mirror reflection",
+          "fixing tie mirror"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_05"
     },
     {
       "vo": {
-        "en": "Retail studies prove this sudden insecurity spikes impulsive luxury clothing purchases by thirty percent."
+        "en": "This psychological trap spikes impulsive luxury purchases as a subconscious way to repair your self-image."
       },
       "on_screen": {
-        "en": "+30% IMPULSE SALES"
+        "en": "IMPULSE SPENDING"
       },
       "visual": {
-        "description": "Close-up of a black credit card tapping a modern payment terminal showing an instant green approval screen.",
+        "description": "A man's hand holding a heavy designer shopping bag while walking through a store.",
         "search_terms": [
-          "contactless payment card",
-          "pos terminal tap",
-          "credit card payment"
+          "holding shopping bag",
+          "luxury store shopping",
+          "man carrying bags"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_06"
     },
     {
       "vo": {
-        "en": "The exits dump you right into designer boutiques before your ego recovers."
+        "en": "You are being funneled into high-end boutiques while your ego is most vulnerable."
       },
       "on_screen": {
-        "en": "THE DESIGNER TRAP"
+        "en": "THE EGO TRAP"
       },
       "visual": {
-        "description": "Steadicam glide through the entrance of an elite designer fashion store showcasing illuminated apparel displays.",
+        "description": "A smooth camera glide toward a brightly lit, minimalist designer storefront entrance.",
         "search_terms": [
-          "luxury boutique entrance",
-          "designer store front",
-          "store window mannequins"
+          "designer boutique entrance",
+          "luxury store front",
+          "high end retail"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_07"
     },
     {
       "vo": {
-        "en": "Subscribe for daily mind hacks and comment if you always fix your hair, which is exactly why..."
+        "en": "Subscribe for more retail secrets and comment YES if you check your hair on escalators, which is exactly why..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man casually running a hand through his hair while walking past reflective department store glass.",
+        "description": "A man running his hand through his hair while passing a reflective glass wall.",
         "search_terms": [
-          "man walking reflection",
           "man fixing hair",
-          "walking through mall"
+          "reflection in glass",
+          "man grooming hair"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_08"
     }
   ],
@@ -151,6 +159,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 35.6
+    "en": 38.9
   }
 }

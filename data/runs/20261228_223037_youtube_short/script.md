@@ -1,26 +1,26 @@
 # Why Luxury Malls Put Mirrors Next to Escalators
-Estimated narration: en 35.6s
+Estimated narration: en 38.9s
 
-## scene_01 · High angle shot of a multi-level luxury shopping mall with glass escalators moving between grand marble floors.
-EN  [MALL MIRROR TRICK]  You are being manipulated by mall mirrors.
+## scene_01 · A wide cinematic shot of a luxury shopping mall with glass elevators and grand architecture.
+EN  [MIRROR MANIPULATION]  You are being manipulated by mall mirrors.
 
-## scene_02 · Smooth mechanical close-up of shiny escalator steps and handrails gliding silently upward.
-EN  [ENGINEERED ARCHITECTURE]  Ever wonder why luxury malls mount massive mirrors right beside moving escalators?
+## scene_02 · A low-angle shot of a shiny metal escalator landing with reflective surfaces nearby.
+EN  [RETAIL ARCHITECTURE]  Ever wonder why luxury malls mount massive mirrors right at the end of every escalator?
 
-## scene_03 · A well-dressed man looking directly into a large wall mirror while adjusting his suit lapel.
-EN  [THE FORCED GAZE]  They intentionally slow the escalator down to force you into a prolonged, inescapable stare.
+## scene_03 · Close-up of a man's expensive leather shoes slowing down on a polished marble floor.
+EN  [THE SLOW DOWN]  These transition zones are engineered to break your walking pace and force a sudden self-evaluation.
 
-## scene_04 · Slow zoom into a discreet black surveillance dome camera mounted on a modern architectural ceiling.
-EN  [THE CREEPY TRAP]  But here is the creepy psychological trap behind it.
+## scene_04 · An abstract digital visualization of a human brain glowing with blue neural activity.
+EN  [CREEPY BRAIN TRICK]  But here is the creepy part about your brain.
 
-## scene_05 · Male hands critically inspecting the fabric and fit of a dark jacket sleeve under retail lighting.
-EN  [SUDDEN INSECURITY]  Seeing your full reflection triggers acute self-consciousness, instantly highlighting flaws in your clothes.
+## scene_05 · A well-dressed man adjusting his suit jacket and tie while looking into a large mirror.
+EN  [IDENTITY THREAT]  Seeing your reflection triggers acute self-awareness, instantly highlighting perceived flaws in your current outfit.
 
-## scene_06 · Close-up of a black credit card tapping a modern payment terminal showing an instant green approval screen.
-EN  [+30% IMPULSE SALES]  Retail studies prove this sudden insecurity spikes impulsive luxury clothing purchases by thirty percent.
+## scene_06 · A man's hand holding a heavy designer shopping bag while walking through a store.
+EN  [IMPULSE SPENDING]  This psychological trap spikes impulsive luxury purchases as a subconscious way to repair your self-image.
 
-## scene_07 · Steadicam glide through the entrance of an elite designer fashion store showcasing illuminated apparel displays.
-EN  [THE DESIGNER TRAP]  The exits dump you right into designer boutiques before your ego recovers.
+## scene_07 · A smooth camera glide toward a brightly lit, minimalist designer storefront entrance.
+EN  [THE EGO TRAP]  You are being funneled into high-end boutiques while your ego is most vulnerable.
 
-## scene_08 · A man casually running a hand through his hair while walking past reflective department store glass.
-EN  [SUBSCRIBE 🔔]  Subscribe for daily mind hacks and comment if you always fix your hair, which is exactly why...
+## scene_08 · A man running his hand through his hair while passing a reflective glass wall.
+EN  [SUBSCRIBE 🔔]  Subscribe for more retail secrets and comment YES if you check your hair on escalators, which is exactly why...
