@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:03.16,Headline,,0,0,0,,{\fad(150,150)}MALL MIRROR TRICK
+Dialogue: 1,0:00:03.26,0:00:08.22,Headline,,0,0,0,,{\fad(150,150)}ENGINEERED ARCHITECTURE
+Dialogue: 1,0:00:08.32,0:00:13.61,Headline,,0,0,0,,{\fad(150,150)}THE FORCED GAZE
+Dialogue: 1,0:00:13.71,0:00:17.28,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY TRAP
+Dialogue: 1,0:00:17.38,0:00:23.54,Headline,,0,0,0,,{\fad(150,150)}SUDDEN INSECURITY
+Dialogue: 1,0:00:23.64,0:00:30.23,Headline,,0,0,0,,{\fad(150,150)}+30% IMPULSE SALES
+Dialogue: 1,0:00:30.33,0:00:34.97,Headline,,0,0,0,,{\fad(150,150)}THE DESIGNER TRAP
+Dialogue: 1,0:00:35.07,0:00:41.41,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.10,0:00:00.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You are {\c&H0000E5FF&}being{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.69,0:00:01.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}manipulated{\c&H00FFFFFF&} by mall
+Dialogue: 0,0:00:01.79,0:00:02.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mirrors
+Dialogue: 0,0:00:03.31,0:00:04.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Ever {\c&H0000E5FF&}wonder{\c&H00FFFFFF&} why
+Dialogue: 0,0:00:04.04,0:00:05.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}luxury{\c&H00FFFFFF&} malls mount
+Dialogue: 0,0:00:05.08,0:00:05.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}massive{\c&H00FFFFFF&} mirrors right
+Dialogue: 0,0:00:05.96,0:00:07.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}beside moving {\c&H0000E5FF&}escalators{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.37,0:00:09.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}They {\c&H0000E5FF&}intentionally{\c&H00FFFFFF&} slow
+Dialogue: 0,0:00:09.40,0:00:10.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}escalator{\c&H00FFFFFF&} down
+Dialogue: 0,0:00:10.34,0:00:10.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}force{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:10.84,0:00:11.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}into a {\c&H0000E5FF&}prolonged{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.71,0:00:12.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}inescapable{\c&H00FFFFFF&} stare
+Dialogue: 0,0:00:13.76,0:00:14.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:14.31,0:00:15.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the creepy {\c&H0000E5FF&}psychological{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.53,0:00:16.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}trap {\c&H0000E5FF&}behind{\c&H00FFFFFF&} it
+Dialogue: 0,0:00:17.43,0:00:18.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Seeing{\c&H00FFFFFF&} your full
+Dialogue: 0,0:00:18.20,0:00:19.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}reflection{\c&H00FFFFFF&} triggers acute
+Dialogue: 0,0:00:19.43,0:00:21.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}self-consciousness{\c&H00FFFFFF&} instantly highlighting
+Dialogue: 0,0:00:21.41,0:00:22.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}flaws{\c&H00FFFFFF&} in your
+Dialogue: 0,0:00:22.06,0:00:22.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}clothes
+Dialogue: 0,0:00:23.68,0:00:24.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Retail {\c&H0000E5FF&}studies{\c&H00FFFFFF&} prove
+Dialogue: 0,0:00:24.87,0:00:26.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this sudden {\c&H0000E5FF&}insecurity{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.07,0:00:27.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}spikes {\c&H0000E5FF&}impulsive{\c&H00FFFFFF&} luxury
+Dialogue: 0,0:00:27.36,0:00:28.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}clothing {\c&H0000E5FF&}purchases{\c&H00FFFFFF&} by
+Dialogue: 0,0:00:28.46,0:00:29.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}thirty {\c&H0000E5FF&}percent{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.37,0:00:31.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}The {\c&H0000E5FF&}exits{\c&H00FFFFFF&} dump
+Dialogue: 0,0:00:31.13,0:00:31.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}right{\c&H00FFFFFF&} into
+Dialogue: 0,0:00:31.75,0:00:32.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}designer {\c&H0000E5FF&}boutiques{\c&H00FFFFFF&} before
+Dialogue: 0,0:00:32.97,0:00:34.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your ego {\c&H0000E5FF&}recovers{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.12,0:00:36.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for daily
+Dialogue: 0,0:00:36.11,0:00:36.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mind {\c&H0000E5FF&}hacks{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:36.82,0:00:37.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} if you
+Dialogue: 0,0:00:37.43,0:00:38.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}always{\c&H00FFFFFF&} fix your
+Dialogue: 0,0:00:38.27,0:00:39.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hair {\c&H0000E5FF&}which{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:39.01,0:00:39.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
