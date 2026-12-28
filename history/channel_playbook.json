@@ -1,0 +1,88 @@
+{
+  "report_date": "2026-12-28",
+  "window_days": 7,
+  "channel_title": "Mind Decoder",
+  "metrics": {
+    "subscribers": 30,
+    "channel_total_views": 49977,
+    "channel_video_count": 168,
+    "videos_analyzed": 30,
+    "total_views_window": 3556,
+    "avg_views": 118.5,
+    "median_views": 0.0
+  },
+  "winning_pillar": "mind_hacks",
+  "target_duration_s": 44,
+  "top_videos": [
+    {
+      "id": "ZD8-Rvafqlo",
+      "title": "Beatles in Miami: Guns & Terry Cloth #shorts",
+      "views": 1004,
+      "likes": 24,
+      "comments": 2,
+      "duration_s": 51
+    },
+    {
+      "id": "EyAoWUzu_L4",
+      "title": "The Beatles' Relaxing Miami Holiday #shorts",
+      "views": 903,
+      "likes": 21,
+      "comments": 0,
+      "duration_s": 44
+    },
+    {
+      "id": "HedATDslyNo",
+      "title": "Your Brain Just Created a Fake Nose #shorts",
+      "views": 700,
+      "likes": 5,
+      "comments": 0,
+      "duration_s": 41
+    }
+  ],
+  "bottom_videos": [
+    {
+      "id": "rBgsiWR3GYg",
+      "title": "Why You Always Spend More In Stores #shorts",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_s": 38
+    },
+    {
+      "id": "cgAp7BVnL14",
+      "title": "Your Photos Are Watching You #shorts",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_s": 45
+    },
+    {
+      "id": "Y0h9H4nbLSE",
+      "title": "Fix Your Eyes With This Finger Trick #shorts",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "duration_s": 50
+    }
+  ],
+  "topic_rules": [
+    "Prioritize 'mind_hacks' topics — highest average views in the last report.",
+    "Double down on interactive tests, direct 'You...' callouts, and concrete numbers in the hook.",
+    "Model structure after top performer: \"Beatles in Miami: Guns & Terry Cloth #shorts\" (1004 views)."
+  ],
+  "avoid_patterns": [
+    "Avoid generic textbook definitions or slow intros in the first 3 seconds.",
+    "Avoid repeating low-view angles without a fresh curiosity gap.",
+    "Avoid weak framing like \"Why You Always Spend More In Stores #shorts\" (0 views)."
+  ],
+  "hook_rules": [
+    "Open with <= 7 words creating immediate curiosity or a live viewer test (0-2.2s).",
+    "Aim for ~44s tight pacing with a re-hook around the midpoint.",
+    "End with an explicit binary comment prompt ('YES or NO') + quick Subscribe ask to convert viewers into subscribers."
+  ],
+  "title_rules": [
+    "Keep Shorts titles <= 50 characters with a strong curiosity gap and zero filler.",
+    "Test concrete numbers or direct second-person stakes ('Your Brain...', 'If Someone...')."
+  ],
+  "recommended_cta": "Comment YES or NO & subscribe for tomorrow's test"
+}
