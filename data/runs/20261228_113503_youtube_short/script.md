@@ -1,26 +1,26 @@
 # The Centrifugal Finger Glitch
-Estimated narration: en 34.9s
+Estimated narration: en 38.9s
 
-## scene_01 · A man rotating his arms in wide circles outdoors against a clear sky.
+## scene_01 · A man in a park swinging his arms in wide, rapid circular motions.
 EN  [SWING YOUR ARMS]  Swing your arms in big circles.
 
-## scene_02 · A close-up of a digital timer counting up rapidly with high-speed motion blur.
-EN  [FASTER FOR 10S]  Do it fast for ten seconds. Your heart cannot fight this basic physics.
+## scene_02 · A spinning mechanical gear or propeller moving at high speed with motion blur.
+EN  [FASTER FOR 10S]  Do it fast for ten seconds. Centrifugal force is literally pushing your blood outward.
 
-## scene_03 · Macro close-up of a man's hand showing visible veins and skin texture.
-EN  [FEEL THE HEAVINESS]  Notice how your fingers feel heavy and swollen? That is the glitch taking over.
+## scene_03 · Macro close-up of a man's fingertips showing skin detail and blood vessels.
+EN  [BIOLOGICAL GLITCH]  Notice how your fingers feel heavy and swollen? That is a biological glitch taking over.
 
-## scene_04 · Extreme close-up of a man's eyes widening in sudden realization.
-EN  [THE CREEPY PART]  Wait until you feel the second phase. Stop moving and feel the blood rush.
+## scene_04 · A man looking directly at the camera with an expression of shock and realization.
+EN  [THE CREEPY PART]  But here is the creepy part. Stop moving right now and feel the strange tingling pulse.
 
-## scene_05 · Abstract visual of red liquid or ink flowing rapidly through narrow channels.
-EN  [BLOOD IS POOLING]  The force pools blood in your fingertips, causing your veins to expand slightly.
+## scene_05 · Abstract red ink or liquid flowing through clear water in rhythmic waves.
+EN  [BLOOD IS POOLING]  The motion pools blood in your fingertips, causing your veins to expand slightly.
 
-## scene_06 · A digital pulse monitor screen glowing with a bright neon heartbeat line.
-EN  [OVERRIDING YOUR BODY]  This motion proves you can override your body’s natural pressure systems in seconds.
+## scene_06 · A digital heart rate monitor showing a bright blue pulse line moving across the screen.
+EN  [PHYSICS VS HEART]  It feels like your hands are inflating because physics is actually stronger than your heart.
 
-## scene_07 · Close up of a man's hand scrolling and tapping on a bright smartphone screen.
-EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow’s brain test and comment GLITCH if your fingers tingled.
+## scene_07 · An industrial pressure gauge needle rising quickly toward a red zone.
+EN  [PRESSURE TRAP]  Gravity and motion create a localized pressure trap that temporarily overrides your circulation.
 
-## scene_08 · A spinning vortex of dark water creating a deep whirlpool effect.
-EN  [FORCE IS POWERFUL]  This pressure change is actually quite powerful, which is exactly why
+## scene_08 · A man's hand using a smartphone to scroll through a social media feed.
+EN  [SUBSCRIBE 🔔]  Subscribe for tomorrow’s brain hack and comment GLITCH if this worked, which is exactly why

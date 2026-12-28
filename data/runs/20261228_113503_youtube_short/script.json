@@ -9,30 +9,30 @@
         "en": "SWING YOUR ARMS"
       },
       "visual": {
-        "description": "A man rotating his arms in wide circles outdoors against a clear sky.",
+        "description": "A man in a park swinging his arms in wide, rapid circular motions.",
         "search_terms": [
           "man swinging arms",
-          "rotational arm exercise",
-          "male outdoor workout"
+          "arm circles exercise",
+          "male workout rotation"
         ],
         "prefer": "video"
       },
-      "chapter": "The Physical Test",
+      "chapter": "The Physics Test",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "Do it fast for ten seconds. Your heart cannot fight this basic physics."
+        "en": "Do it fast for ten seconds. Centrifugal force is literally pushing your blood outward."
       },
       "on_screen": {
         "en": "FASTER FOR 10S"
       },
       "visual": {
-        "description": "A close-up of a digital timer counting up rapidly with high-speed motion blur.",
+        "description": "A spinning mechanical gear or propeller moving at high speed with motion blur.",
         "search_terms": [
-          "fast motion blur",
-          "digital timer counting",
-          "spinning propeller motion"
+          "spinning metal gear",
+          "motion blur rotation",
+          "fast rotating propeller"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Notice how your fingers feel heavy and swollen? That is the glitch taking over."
+        "en": "Notice how your fingers feel heavy and swollen? That is a biological glitch taking over."
       },
       "on_screen": {
-        "en": "FEEL THE HEAVINESS"
+        "en": "BIOLOGICAL GLITCH"
       },
       "visual": {
-        "description": "Macro close-up of a man's hand showing visible veins and skin texture.",
+        "description": "Macro close-up of a man's fingertips showing skin detail and blood vessels.",
         "search_terms": [
-          "man hands detail",
-          "clenched male fist",
-          "hand skin texture"
+          "macro human skin",
+          "male clenched fist",
+          "hand veins detail"
         ],
         "prefer": "video"
       },
@@ -60,36 +60,36 @@
     },
     {
       "vo": {
-        "en": "Wait until you feel the second phase. Stop moving and feel the blood rush."
+        "en": "But here is the creepy part. Stop moving right now and feel the strange tingling pulse."
       },
       "on_screen": {
         "en": "THE CREEPY PART"
       },
       "visual": {
-        "description": "Extreme close-up of a man's eyes widening in sudden realization.",
+        "description": "A man looking directly at the camera with an expression of shock and realization.",
         "search_terms": [
-          "man looking shocked",
-          "wide eyes close-up",
-          "surprised male face"
+          "man face shock",
+          "surprised expression male",
+          "widening pupils close-up"
         ],
         "prefer": "video"
       },
-      "chapter": "The Blood Rush",
+      "chapter": "The Tingle Effect",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "The force pools blood in your fingertips, causing your veins to expand slightly."
+        "en": "The motion pools blood in your fingertips, causing your veins to expand slightly."
       },
       "on_screen": {
         "en": "BLOOD IS POOLING"
       },
       "visual": {
-        "description": "Abstract visual of red liquid or ink flowing rapidly through narrow channels.",
+        "description": "Abstract red ink or liquid flowing through clear water in rhythmic waves.",
         "search_terms": [
-          "red liquid flowing",
-          "ink in water",
-          "moving red particles"
+          "red ink swirling",
+          "flowing liquid motion",
+          "abstract crimson waves"
         ],
         "prefer": "video"
       },
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "This motion proves you can override your body’s natural pressure systems in seconds."
+        "en": "It feels like your hands are inflating because physics is actually stronger than your heart."
       },
       "on_screen": {
-        "en": "OVERRIDING YOUR BODY"
+        "en": "PHYSICS VS HEART"
       },
       "visual": {
-        "description": "A digital pulse monitor screen glowing with a bright neon heartbeat line.",
+        "description": "A digital heart rate monitor showing a bright blue pulse line moving across the screen.",
         "search_terms": [
-          "digital medical monitor",
-          "ekg heart rate",
-          "pulsing blue light"
+          "digital heart monitor",
+          "blue pulse line",
+          "medical monitor display"
         ],
         "prefer": "video"
       },
@@ -117,17 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow’s brain test and comment GLITCH if your fingers tingled."
+        "en": "Gravity and motion create a localized pressure trap that temporarily overrides your circulation."
       },
       "on_screen": {
-        "en": "SUBSCRIBE 🔔"
+        "en": "PRESSURE TRAP"
       },
       "visual": {
-        "description": "Close up of a man's hand scrolling and tapping on a bright smartphone screen.",
+        "description": "An industrial pressure gauge needle rising quickly toward a red zone.",
         "search_terms": [
-          "man using smartphone",
-          "finger tapping screen",
-          "scrolling social media"
+          "pressure gauge dial",
+          "steam valve release",
+          "industrial meter needle"
         ],
         "prefer": "video"
       },
@@ -136,17 +136,17 @@
     },
     {
       "vo": {
-        "en": "This pressure change is actually quite powerful, which is exactly why"
+        "en": "Subscribe for tomorrow’s brain hack and comment GLITCH if this worked, which is exactly why"
       },
       "on_screen": {
-        "en": "FORCE IS POWERFUL"
+        "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A spinning vortex of dark water creating a deep whirlpool effect.",
+        "description": "A man's hand using a smartphone to scroll through a social media feed.",
         "search_terms": [
-          "water whirlpool spinning",
-          "rotating space nebula",
-          "swirling dark liquid"
+          "man using smartphone",
+          "tapping mobile screen",
+          "hand scrolling phone"
         ],
         "prefer": "video"
       },
@@ -159,6 +159,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 34.9
+    "en": 38.9
   }
 }

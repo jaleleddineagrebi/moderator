@@ -69,11 +69,11 @@
   "ended_at": null,
   "revision_rounds": 2,
   "cost": {
-    "total_usd": 0.039004,
+    "total_usd": 0.054154,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.014426,
-      "scriptwriter": 0.017892,
+      "scriptwriter": 0.033042,
       "packaging": 0.000915,
       "qa_reviewer": 0.005772
     }
@@ -473,10 +473,10 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "running",
-      "progress": 10,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-28T11:39:58+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-28T11:40:32+00:00",
       "attempt": 3,
       "retries": 0,
       "max_retries": 2,
@@ -577,6 +577,26 @@
           "ts": "2026-12-28T11:40:11+00:00",
           "level": "warning",
           "msg": "'gemini-3-flash-preview' returned 503; retrying once in 2s"
+        },
+        {
+          "ts": "2026-12-28T11:40:32+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 33.6s (tokens in 2310, out 1117, thinking 3548)"
+        },
+        {
+          "ts": "2026-12-28T11:40:32+00:00",
+          "level": "info",
+          "msg": "Estimated narration: en 38.9s"
+        },
+        {
+          "ts": "2026-12-28T11:40:32+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-28T11:40:32+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve)"
         }
       ],
       "errors": [],
@@ -592,7 +612,7 @@
           "comment": "QA found:\n[en] accuracy review: The script ends abruptly with 'which is exactly why' in scene_08. The sentence is unfinished and provides no conclusion. Remove scene_08 or complete the sentence in the script."
         }
       ],
-      "cost_usd": 0.017892
+      "cost_usd": 0.033042
     },
     "visuals": {
       "title": "Source scene visuals",
@@ -601,11 +621,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "needs_revision",
-      "progress": 0,
-      "started_at": "2026-12-28T11:38:29+00:00",
-      "ended_at": "2026-12-28T11:39:15+00:00",
-      "attempt": 2,
+      "status": "running",
+      "progress": 26,
+      "started_at": "2026-12-28T11:40:32+00:00",
+      "ended_at": null,
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "stock_video",
@@ -747,6 +767,36 @@
           "ts": "2026-12-28T11:39:58+00:00",
           "level": "warning",
           "msg": "Sent back by qa: QA found:\n[all] people rule: scene_04: A woman is shown from the back, including her hair, shoulders, and upper body in a sparkly dress.. Replace with footage without women (a face-only close-up is the only exception)."
+        },
+        {
+          "ts": "2026-12-28T11:40:32+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'stock_video'"
+        },
+        {
+          "ts": "2026-12-28T11:40:32+00:00",
+          "level": "info",
+          "msg": "Revision feedback: QA found:\n[all] people rule: scene_04: A woman is shown from the back, including her hair, shoulders, and upper body in a sparkly dress.. Replace with footage without women (a face-only close-up is the only exception)."
+        },
+        {
+          "ts": "2026-12-28T11:40:32+00:00",
+          "level": "info",
+          "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
+        },
+        {
+          "ts": "2026-12-28T11:40:32+00:00",
+          "level": "info",
+          "msg": "Replacing scene_04; keeping 0 unchanged scene(s)"
+        },
+        {
+          "ts": "2026-12-28T11:40:45+00:00",
+          "level": "info",
+          "msg": "scene_01: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-28T11:40:45+00:00",
+          "level": "info",
+          "msg": "scene_03: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -766,11 +816,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "queued",
+      "status": "running",
       "progress": 0,
-      "started_at": "2026-12-28T11:38:29+00:00",
-      "ended_at": "2026-12-28T11:39:05+00:00",
-      "attempt": 2,
+      "started_at": "2026-12-28T11:40:32+00:00",
+      "ended_at": null,
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "primary_voice",
@@ -846,6 +896,16 @@
           "ts": "2026-12-28T11:39:58+00:00",
           "level": "info",
           "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-28T11:40:32+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'primary_voice'"
+        },
+        {
+          "ts": "2026-12-28T11:40:32+00:00",
+          "level": "info",
+          "msg": "Narrating en with en-US-EmmaMultilingualNeural"
         }
       ],
       "errors": [],
@@ -1248,11 +1308,11 @@
       "type": "approve",
       "step": "script",
       "route_to": "script",
-      "status": "idle",
+      "status": "approved",
       "options": [],
       "choice": null,
       "comment": null,
-      "decided_at": "2026-12-28T11:38:29+00:00"
+      "decided_at": "2026-12-28T11:40:32+00:00"
     },
     "C": {
       "title": "Approve the final videos (never uploaded without your OK)",
@@ -1269,7 +1329,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-28T11:40:12+00:00",
+    "exported_at": "2026-12-28T11:40:47+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52286397715"
   }
