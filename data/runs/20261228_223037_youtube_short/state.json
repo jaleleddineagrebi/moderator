@@ -492,7 +492,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 0,
+      "progress": 37,
       "started_at": "2026-12-28T22:32:11+00:00",
       "ended_at": null,
       "attempt": 1,
@@ -519,6 +519,21 @@
           "ts": "2026-12-28T22:32:11+00:00",
           "level": "info",
           "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
+        },
+        {
+          "ts": "2026-12-28T22:32:26+00:00",
+          "level": "info",
+          "msg": "scene_03: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-28T22:32:32+00:00",
+          "level": "info",
+          "msg": "scene_01: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-28T22:32:36+00:00",
+          "level": "info",
+          "msg": "scene_02: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -533,7 +548,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 0,
+      "progress": 80,
       "started_at": "2026-12-28T22:32:11+00:00",
       "ended_at": null,
       "attempt": 1,
@@ -560,6 +575,16 @@
           "ts": "2026-12-28T22:32:11+00:00",
           "level": "info",
           "msg": "Narrating en with en-GB-RyanNeural"
+        },
+        {
+          "ts": "2026-12-28T22:32:38+00:00",
+          "level": "info",
+          "msg": "en voiceover: 40.8s"
+        },
+        {
+          "ts": "2026-12-28T22:32:38+00:00",
+          "level": "info",
+          "msg": "Generating an ambient music bed (no library tracks): progression #3, transpose +0, 4s chords"
         }
       ],
       "errors": [],
@@ -690,7 +715,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-28T22:32:25+00:00",
+    "exported_at": "2026-12-28T22:32:49+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52399449091"
   }
