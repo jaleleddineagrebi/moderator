@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:03.09,Headline,,0,0,0,,{\fad(150,150)}TRY THIS NOW 🖐️
+Dialogue: 1,0:00:03.19,0:00:08.58,Headline,,0,0,0,,{\fad(150,150)}ITS WATCHING YOU
+Dialogue: 1,0:00:08.68,0:00:14.62,Headline,,0,0,0,,{\fad(150,150)}HIDDEN TRACKING
+Dialogue: 1,0:00:14.72,0:00:20.37,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
+Dialogue: 1,0:00:20.47,0:00:26.49,Headline,,0,0,0,,{\fad(150,150)}KEYSTROKE SPYING
+Dialogue: 1,0:00:26.59,0:00:32.51,Headline,,0,0,0,,{\fad(150,150)}ZERO PERMISSION
+Dialogue: 1,0:00:32.61,0:00:39.59,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.07,0:00:00.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Hover{\c&H00FFFFFF&} your hand
+Dialogue: 0,0:00:00.91,0:00:01.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}over{\c&H00FFFFFF&} the top
+Dialogue: 0,0:00:01.52,0:00:02.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of your {\c&H0000E5FF&}phone{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.11,0:00:02.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} now
+Dialogue: 0,0:00:03.19,0:00:03.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}If the {\c&H0000E5FF&}screen{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.77,0:00:04.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}flickers{\c&H00FFFFFF&} or turns
+Dialogue: 0,0:00:04.74,0:00:05.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}black{\c&H00FFFFFF&} your phone
+Dialogue: 0,0:00:05.97,0:00:07.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}actively{\c&H00FFFFFF&} watching
+Dialogue: 0,0:00:07.09,0:00:08.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}physical{\c&H00FFFFFF&} presence
+Dialogue: 0,0:00:08.71,0:00:09.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}proximity{\c&H00FFFFFF&} sensor
+Dialogue: 0,0:00:09.84,0:00:10.58,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}designed{\c&H00FFFFFF&} for
+Dialogue: 0,0:00:10.59,0:00:11.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}calls{\c&H00FFFFFF&} but many
+Dialogue: 0,0:00:11.82,0:00:12.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}apps{\c&H00FFFFFF&} use it
+Dialogue: 0,0:00:12.46,0:00:13.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}track{\c&H00FFFFFF&} when
+Dialogue: 0,0:00:13.20,0:00:13.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}device{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:13.83,0:00:14.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}moved
+Dialogue: 0,0:00:14.75,0:00:15.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Wait{\c&H00FFFFFF&} here is
+Dialogue: 0,0:00:15.54,0:00:16.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:16.99,0:00:17.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}they know {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.79,0:00:18.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}when your {\c&H0000E5FF&}phone{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.37,0:00:18.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is in your
+Dialogue: 0,0:00:18.75,0:00:19.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}pocket{\c&H00FFFFFF&} or face
+Dialogue: 0,0:00:19.61,0:00:20.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}down
+Dialogue: 0,0:00:20.52,0:00:21.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Researchers{\c&H00FFFFFF&} found this
+Dialogue: 0,0:00:21.63,0:00:22.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}data{\c&H00FFFFFF&} can be
+Dialogue: 0,0:00:22.26,0:00:23.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exploited{\c&H00FFFFFF&} to record
+Dialogue: 0,0:00:23.39,0:00:24.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}keystrokes{\c&H00FFFFFF&} just
+Dialogue: 0,0:00:24.41,0:00:25.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}by {\c&H0000E5FF&}measuring{\c&H00FFFFFF&} tiny
+Dialogue: 0,0:00:25.35,0:00:26.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}vibrations
+Dialogue: 0,0:00:26.62,0:00:27.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Unlike{\c&H00FFFFFF&} your camera
+Dialogue: 0,0:00:27.54,0:00:28.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}or {\c&H0000E5FF&}microphone{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.82,0:00:29.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}apps {\c&H0000E5FF&}don't{\c&H00FFFFFF&} even
+Dialogue: 0,0:00:29.51,0:00:30.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}need your {\c&H0000E5FF&}permission{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.26,0:00:31.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}access{\c&H00FFFFFF&} this
+Dialogue: 0,0:00:31.11,0:00:32.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}hidden{\c&H00FFFFFF&} sensor data
+Dialogue: 0,0:00:32.64,0:00:33.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:33.66,0:00:34.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}privacy{\c&H00FFFFFF&} secrets and
+Dialogue: 0,0:00:34.83,0:00:35.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} SENSOR if
+Dialogue: 0,0:00:35.75,0:00:36.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your screen {\c&H0000E5FF&}reacted{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.98,0:00:37.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.85,0:00:38.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why you {\c&H0000E5FF&}should{\c&H00FFFFFF&}
