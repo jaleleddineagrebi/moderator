@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:05.37,Headline,,0,0,0,,{\fad(150,150)}Watch their eyelids closely.
+Dialogue: 1,0:00:05.47,0:00:12.03,Headline,,0,0,0,,{\fad(150,150)}Brain overload creates flutters.
+Dialogue: 1,0:00:12.13,0:00:18.56,Headline,,0,0,0,,{\fad(150,150)}Blink rate triples instantly.
+Dialogue: 1,0:00:18.66,0:00:21.98,Headline,,0,0,0,,{\fad(150,150)}The creepy part revealed.
+Dialogue: 1,0:00:22.08,0:00:27.33,Headline,,0,0,0,,{\fad(150,150)}Nervous system betrays them.
+Dialogue: 1,0:00:27.43,0:00:31.83,Headline,,0,0,0,,{\fad(150,150)}Watch the micro tremor.
+Dialogue: 1,0:00:31.93,0:00:37.74,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:00.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Watch their {\c&H0000E5FF&}eyelids{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.99,0:00:02.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}closely{\c&H00FFFFFF&} right now
+Dialogue: 0,0:00:02.41,0:00:03.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}A sudden {\c&H0000E5FF&}flutter{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.38,0:00:04.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exposes{\c&H00FFFFFF&} a lie
+Dialogue: 0,0:00:04.40,0:00:05.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}instantly
+Dialogue: 0,0:00:05.49,0:00:06.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}When someone {\c&H0000E5FF&}fabricates{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.61,0:00:07.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a story {\c&H0000E5FF&}cognitive{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.94,0:00:08.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}overload{\c&H00FFFFFF&} forces an
+Dialogue: 0,0:00:08.97,0:00:10.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}involuntary {\c&H0000E5FF&}micro-movement{\c&H00FFFFFF&} in
+Dialogue: 0,0:00:10.58,0:00:11.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the eyelid {\c&H0000E5FF&}muscles{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.16,0:00:13.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Normal {\c&H0000E5FF&}blinking{\c&H00FFFFFF&} happens
+Dialogue: 0,0:00:13.52,0:00:14.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}every four {\c&H0000E5FF&}seconds{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.95,0:00:15.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But a {\c&H0000E5FF&}liar's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.74,0:00:16.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}rate {\c&H0000E5FF&}triples{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:16.61,0:00:17.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}exact {\c&H0000E5FF&}second{\c&H00FFFFFF&} they
+Dialogue: 0,0:00:17.51,0:00:18.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}deceive{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:18.69,0:00:19.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:19.35,0:00:20.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:20.27,0:00:20.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}most {\c&H0000E5FF&}people{\c&H00FFFFFF&} miss
+Dialogue: 0,0:00:21.00,0:00:21.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}entirely
+Dialogue: 0,0:00:22.10,0:00:23.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}They cannot {\c&H0000E5FF&}control{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.02,0:00:23.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it {\c&H0000E5FF&}because{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:23.58,0:00:24.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}autonomic{\c&H00FFFFFF&} nervous system
+Dialogue: 0,0:00:24.86,0:00:26.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}completely{\c&H00FFFFFF&} bypasses conscious
+Dialogue: 0,0:00:26.56,0:00:26.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}thought
+Dialogue: 0,0:00:27.42,0:00:27.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Next{\c&H00FFFFFF&} time you
+Dialogue: 0,0:00:27.90,0:00:28.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}suspect{\c&H00FFFFFF&} someone just
+Dialogue: 0,0:00:28.87,0:00:30.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}watch that {\c&H0000E5FF&}micro-tremor{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.27,0:00:31.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.04,0:00:31.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why
+Dialogue: 0,0:00:31.95,0:00:33.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.06,0:00:34.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} hack and
+Dialogue: 0,0:00:34.04,0:00:34.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} YES if
+Dialogue: 0,0:00:35.00,0:00:35.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}worked{\c&H00FFFFFF&} which
+Dialogue: 0,0:00:35.77,0:00:36.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
