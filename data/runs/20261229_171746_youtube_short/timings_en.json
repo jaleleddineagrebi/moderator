@@ -1,0 +1,568 @@
+{
+  "voice": "en-US-AvaMultilingualNeural",
+  "duration": 35.17805,
+  "scenes": [
+    {
+      "scene": "scene_01",
+      "start": 0.0,
+      "end": 2.568,
+      "words": [
+        {
+          "start": 0.071,
+          "end": 0.226,
+          "text": "Your"
+        },
+        {
+          "start": 0.238,
+          "end": 0.583,
+          "text": "battery"
+        },
+        {
+          "start": 0.595,
+          "end": 0.988,
+          "text": "level"
+        },
+        {
+          "start": 1.0,
+          "end": 1.19,
+          "text": "is"
+        },
+        {
+          "start": 1.202,
+          "end": 1.524,
+          "text": "leaking"
+        },
+        {
+          "start": 1.524,
+          "end": 1.655,
+          "text": "your"
+        },
+        {
+          "start": 1.655,
+          "end": 2.238,
+          "text": "identity"
+        }
+      ]
+    },
+    {
+      "scene": "scene_02",
+      "start": 2.658,
+      "end": 9.906,
+      "words": [
+        {
+          "start": 2.741,
+          "end": 3.063,
+          "text": "Most"
+        },
+        {
+          "start": 3.075,
+          "end": 3.658,
+          "text": "websites"
+        },
+        {
+          "start": 3.67,
+          "end": 3.813,
+          "text": "use"
+        },
+        {
+          "start": 3.825,
+          "end": 3.86,
+          "text": "a"
+        },
+        {
+          "start": 3.872,
+          "end": 4.194,
+          "text": "hidden"
+        },
+        {
+          "start": 4.194,
+          "end": 4.706,
+          "text": "API"
+        },
+        {
+          "start": 4.718,
+          "end": 4.825,
+          "text": "to"
+        },
+        {
+          "start": 4.837,
+          "end": 5.003,
+          "text": "see"
+        },
+        {
+          "start": 5.003,
+          "end": 5.098,
+          "text": "your"
+        },
+        {
+          "start": 5.098,
+          "end": 5.42,
+          "text": "exact"
+        },
+        {
+          "start": 5.42,
+          "end": 5.896,
+          "text": "charge"
+        },
+        {
+          "start": 6.277,
+          "end": 6.36,
+          "text": "They"
+        },
+        {
+          "start": 6.372,
+          "end": 6.527,
+          "text": "don't"
+        },
+        {
+          "start": 6.527,
+          "end": 6.682,
+          "text": "need"
+        },
+        {
+          "start": 6.682,
+          "end": 7.253,
+          "text": "cookies"
+        },
+        {
+          "start": 7.265,
+          "end": 7.575,
+          "text": "or"
+        },
+        {
+          "start": 7.587,
+          "end": 7.968,
+          "text": "tracking"
+        },
+        {
+          "start": 7.979,
+          "end": 8.277,
+          "text": "scripts"
+        },
+        {
+          "start": 8.289,
+          "end": 8.372,
+          "text": "to"
+        },
+        {
+          "start": 8.384,
+          "end": 8.598,
+          "text": "know"
+        },
+        {
+          "start": 8.61,
+          "end": 9.039,
+          "text": "exactly"
+        },
+        {
+          "start": 9.051,
+          "end": 9.146,
+          "text": "who"
+        },
+        {
+          "start": 9.158,
+          "end": 9.289,
+          "text": "you"
+        },
+        {
+          "start": 9.289,
+          "end": 9.563,
+          "text": "are"
+        }
+      ]
+    },
+    {
+      "scene": "scene_03",
+      "start": 9.996,
+      "end": 18.492,
+      "words": [
+        {
+          "start": 10.091,
+          "end": 10.27,
+          "text": "Your"
+        },
+        {
+          "start": 10.282,
+          "end": 10.722,
+          "text": "precise"
+        },
+        {
+          "start": 10.734,
+          "end": 11.258,
+          "text": "percentage"
+        },
+        {
+          "start": 11.27,
+          "end": 11.734,
+          "text": "combined"
+        },
+        {
+          "start": 11.746,
+          "end": 11.865,
+          "text": "with"
+        },
+        {
+          "start": 11.877,
+          "end": 12.008,
+          "text": "your"
+        },
+        {
+          "start": 12.02,
+          "end": 12.448,
+          "text": "remaining"
+        },
+        {
+          "start": 12.448,
+          "end": 12.841,
+          "text": "charging"
+        },
+        {
+          "start": 12.841,
+          "end": 13.282,
+          "text": "seconds"
+        },
+        {
+          "start": 13.294,
+          "end": 13.698,
+          "text": "creates"
+        },
+        {
+          "start": 13.758,
+          "end": 13.794,
+          "text": "a"
+        },
+        {
+          "start": 13.806,
+          "end": 14.377,
+          "text": "unique"
+        },
+        {
+          "start": 14.389,
+          "end": 14.71,
+          "text": "digital"
+        },
+        {
+          "start": 14.722,
+          "end": 15.306,
+          "text": "fingerprint"
+        },
+        {
+          "start": 15.425,
+          "end": 15.603,
+          "text": "that"
+        },
+        {
+          "start": 15.615,
+          "end": 15.936,
+          "text": "stays"
+        },
+        {
+          "start": 15.948,
+          "end": 16.032,
+          "text": "the"
+        },
+        {
+          "start": 16.044,
+          "end": 16.401,
+          "text": "same"
+        },
+        {
+          "start": 16.877,
+          "end": 17.139,
+          "text": "even"
+        },
+        {
+          "start": 17.151,
+          "end": 17.258,
+          "text": "in"
+        },
+        {
+          "start": 17.258,
+          "end": 17.615,
+          "text": "private"
+        },
+        {
+          "start": 17.615,
+          "end": 18.127,
+          "text": "tabs"
+        }
+      ]
+    },
+    {
+      "scene": "scene_04",
+      "start": 18.582,
+      "end": 20.454,
+      "words": [
+        {
+          "start": 18.653,
+          "end": 18.772,
+          "text": "But"
+        },
+        {
+          "start": 18.772,
+          "end": 19.058,
+          "text": "here"
+        },
+        {
+          "start": 19.07,
+          "end": 19.213,
+          "text": "is"
+        },
+        {
+          "start": 19.225,
+          "end": 19.308,
+          "text": "the"
+        },
+        {
+          "start": 19.32,
+          "end": 19.641,
+          "text": "creepy"
+        },
+        {
+          "start": 19.653,
+          "end": 19.999,
+          "text": "part"
+        }
+      ]
+    },
+    {
+      "scene": "scene_05",
+      "start": 20.544,
+      "end": 27.384,
+      "words": [
+        {
+          "start": 20.627,
+          "end": 21.08,
+          "text": "Companies"
+        },
+        {
+          "start": 21.092,
+          "end": 21.223,
+          "text": "can"
+        },
+        {
+          "start": 21.234,
+          "end": 21.52,
+          "text": "use"
+        },
+        {
+          "start": 21.52,
+          "end": 21.687,
+          "text": "this"
+        },
+        {
+          "start": 21.699,
+          "end": 22.056,
+          "text": "data"
+        },
+        {
+          "start": 22.139,
+          "end": 22.294,
+          "text": "for"
+        },
+        {
+          "start": 22.306,
+          "end": 22.604,
+          "text": "price"
+        },
+        {
+          "start": 22.604,
+          "end": 23.056,
+          "text": "surging"
+        },
+        {
+          "start": 23.437,
+          "end": 23.544,
+          "text": "If"
+        },
+        {
+          "start": 23.556,
+          "end": 23.651,
+          "text": "your"
+        },
+        {
+          "start": 23.663,
+          "end": 23.901,
+          "text": "phone"
+        },
+        {
+          "start": 23.913,
+          "end": 24.02,
+          "text": "is"
+        },
+        {
+          "start": 24.02,
+          "end": 24.425,
+          "text": "dying"
+        },
+        {
+          "start": 24.651,
+          "end": 24.746,
+          "text": "they"
+        },
+        {
+          "start": 24.758,
+          "end": 25.02,
+          "text": "know"
+        },
+        {
+          "start": 25.032,
+          "end": 25.163,
+          "text": "you’re"
+        },
+        {
+          "start": 25.175,
+          "end": 25.52,
+          "text": "desperate"
+        },
+        {
+          "start": 25.532,
+          "end": 25.758,
+          "text": "enough"
+        },
+        {
+          "start": 25.77,
+          "end": 25.842,
+          "text": "to"
+        },
+        {
+          "start": 25.842,
+          "end": 26.127,
+          "text": "pay"
+        },
+        {
+          "start": 26.139,
+          "end": 26.342,
+          "text": "more"
+        },
+        {
+          "start": 26.354,
+          "end": 26.449,
+          "text": "for"
+        },
+        {
+          "start": 26.461,
+          "end": 26.663,
+          "text": "that"
+        },
+        {
+          "start": 26.675,
+          "end": 27.044,
+          "text": "ride"
+        }
+      ]
+    },
+    {
+      "scene": "scene_06",
+      "start": 27.474,
+      "end": 35.178,
+      "words": [
+        {
+          "start": 27.569,
+          "end": 27.819,
+          "text": "Check"
+        },
+        {
+          "start": 27.831,
+          "end": 27.938,
+          "text": "your"
+        },
+        {
+          "start": 27.95,
+          "end": 28.498,
+          "text": "percentage"
+        },
+        {
+          "start": 28.498,
+          "end": 28.879,
+          "text": "now"
+        },
+        {
+          "start": 29.248,
+          "end": 29.772,
+          "text": "Subscribe"
+        },
+        {
+          "start": 29.784,
+          "end": 29.903,
+          "text": "for"
+        },
+        {
+          "start": 29.914,
+          "end": 30.141,
+          "text": "more"
+        },
+        {
+          "start": 30.141,
+          "end": 30.426,
+          "text": "daily"
+        },
+        {
+          "start": 30.438,
+          "end": 30.855,
+          "text": "privacy"
+        },
+        {
+          "start": 30.867,
+          "end": 31.224,
+          "text": "hacks"
+        },
+        {
+          "start": 31.236,
+          "end": 31.462,
+          "text": "and"
+        },
+        {
+          "start": 31.474,
+          "end": 31.891,
+          "text": "comment"
+        },
+        {
+          "start": 31.903,
+          "end": 32.034,
+          "text": "your"
+        },
+        {
+          "start": 32.045,
+          "end": 32.307,
+          "text": "current"
+        },
+        {
+          "start": 32.307,
+          "end": 32.653,
+          "text": "battery"
+        },
+        {
+          "start": 32.664,
+          "end": 32.903,
+          "text": "level"
+        },
+        {
+          "start": 32.914,
+          "end": 33.283,
+          "text": "below"
+        },
+        {
+          "start": 33.653,
+          "end": 33.831,
+          "text": "which"
+        },
+        {
+          "start": 33.843,
+          "end": 33.938,
+          "text": "is"
+        },
+        {
+          "start": 33.95,
+          "end": 34.474,
+          "text": "exactly"
+        },
+        {
+          "start": 34.486,
+          "end": 34.831,
+          "text": "why"
+        }
+      ]
+    }
+  ]
+}
