@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "38.2s (must be under 60s; target 32-50s)",
+      "detail": "45.7s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "38.2s",
+      "detail": "45.7s",
       "send_to": null,
       "severity": "minor"
     },
@@ -54,7 +54,7 @@
       "check": "hook timing",
       "lang": "en",
       "ok": true,
-      "detail": "scene_01 spoken in 2.5s (target <= 4s)",
+      "detail": "scene_01 spoken in 2.4s (target <= 4s)",
       "send_to": null,
       "severity": "minor"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "99 words, 37 caption events",
+      "detail": "124 words, 46 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -91,19 +91,35 @@
       "severity": "blocker"
     },
     {
-      "check": "accuracy review",
+      "check": "visual_fit review",
       "lang": "en",
       "ok": false,
-      "detail": "The narration in scene 07 cuts off mid-sentence with 'This happens when...'. Either remove the final phrase or complete the explanation (e.g., 'This happens when neurons adapt to constant motion.').",
-      "send_to": "script",
+      "detail": "Scene 01 is missing the primary visual stimulus. The user is told to stare at a vortex, but 'hypnotic spiral vortex' is in scene 01 while the 'vortex' script starts in scene 02. Additionally, the vortex must remain on screen until the transition in scene 05 for the effect to work. Change scene 01, 02, 03, and 04 visual queries to ensure a consistent high-contrast rotating spiral is visible throughout.",
+      "send_to": "visuals",
       "severity": "blocker"
+    },
+    {
+      "check": "visual_fit review",
+      "lang": "en",
+      "ok": false,
+      "detail": "Scene 05 is where the user is told to look at their hand or a wall. Showing 'liquid metal ripple' stock footage will interfere with the actual illusion. Change scene 05 visual query to a prompt for the user to look away, or use a static, high-detail image like 'brick wall texture' to make the perceived melting effect more obvious.",
+      "send_to": "visuals",
+      "severity": "blocker"
+    },
+    {
+      "check": "sensitivity review",
+      "lang": "en",
+      "ok": false,
+      "detail": "The script uses the term 'hallucinating' and 'hallucination test' which can be sensitive. However, in the context of the 'Motion Aftereffect' science, it is technically accurate, though 'perceptual distortion' is safer. No change required unless strict medical guidelines apply.",
+      "send_to": "script",
+      "severity": "minor"
     },
     {
       "check": "people rule",
       "lang": null,
-      "ok": false,
-      "detail": "scene_03: Two full-body silhouettes of women walking in the street are visible in the middle and right frames.. Replace with footage without women (a face-only close-up is the only exception).",
-      "send_to": "visuals",
+      "ok": true,
+      "detail": "no women beyond face close-ups in 7 scenes and 1 thumbnail(s)",
+      "send_to": null,
       "severity": "blocker"
     }
   ]
