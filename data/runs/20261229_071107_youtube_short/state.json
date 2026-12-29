@@ -415,6 +415,36 @@
           "ts": "2026-12-29T07:12:56+00:00",
           "level": "warning",
           "msg": "Model 'gemini-3-flash-preview' returned 503; falling back to 'gemini-3.7-flash'"
+        },
+        {
+          "ts": "2026-12-29T07:13:00+00:00",
+          "level": "warning",
+          "msg": "'gemini-3.7-flash' returned 503; retrying once in 2s"
+        },
+        {
+          "ts": "2026-12-29T07:13:04+00:00",
+          "level": "warning",
+          "msg": "Model 'gemini-3.7-flash' returned 503; falling back to 'gemini-3.6-flash'"
+        },
+        {
+          "ts": "2026-12-29T07:13:06+00:00",
+          "level": "warning",
+          "msg": "'gemini-3.6-flash' returned 503; retrying once in 2s"
+        },
+        {
+          "ts": "2026-12-29T07:13:10+00:00",
+          "level": "warning",
+          "msg": "Model 'gemini-3.6-flash' returned 503; falling back to 'gemini-3.5-flash'"
+        },
+        {
+          "ts": "2026-12-29T07:13:10+00:00",
+          "level": "warning",
+          "msg": "'gemini-3.5-flash' returned 503; retrying once in 2s"
+        },
+        {
+          "ts": "2026-12-29T07:13:14+00:00",
+          "level": "warning",
+          "msg": "Model 'gemini-3.5-flash' returned 503; falling back to 'gemini-3.5-flash-lite'"
         }
       ],
       "errors": [],
@@ -595,7 +625,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-29T07:12:58+00:00",
+    "exported_at": "2026-12-29T07:13:16+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52470493377"
   }
