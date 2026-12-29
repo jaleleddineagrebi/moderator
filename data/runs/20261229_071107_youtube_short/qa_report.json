@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "37.8s (must be under 60s; target 32-50s)",
+      "detail": "35.1s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "37.8s",
+      "detail": "35.1s",
       "send_to": null,
       "severity": "minor"
     },
@@ -53,16 +53,16 @@
     {
       "check": "hook timing",
       "lang": "en",
-      "ok": false,
-      "detail": "scene_01 spoken in 5.3s (target <= 4s)",
-      "send_to": "script",
-      "severity": "blocker"
+      "ok": true,
+      "detail": "scene_01 spoken in 3.5s (target <= 4s)",
+      "send_to": null,
+      "severity": "minor"
     },
     {
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "96 words, 35 caption events",
+      "detail": "94 words, 34 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,7 +94,7 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "The claim that blinking triples the exact second someone lies is factually incorrect and pseudoscience, change the VO in scene_03 to reflect general behavioral cues rather than an absolute medical fact.",
+      "detail": "The script claims eye fluttering is a reliable indicator of lying, which is pseudo-science. This promotes misinformation about human psychology. Change script to 'Some claim that eye fluttering reveals lies, though body language is complex.'",
       "send_to": "script",
       "severity": "blocker"
     },
@@ -102,7 +102,7 @@
       "check": "grammar review",
       "lang": "en",
       "ok": false,
-      "detail": "Scene 06 VO trails off incoherently with 'which is exactly why...', complete the sentence or end it with a period.",
+      "detail": "In scene 06, 'micro-tremor' should be hyphenated as in the voiceover, or consistent with scene 06 on-screen text. Change on-screen text from 'Watch the micro tremor' to 'Watch the micro-tremor'.",
       "send_to": "script",
       "severity": "minor"
     },
@@ -110,9 +110,9 @@
       "check": "grammar review",
       "lang": "en",
       "ok": false,
-      "detail": "Scene 07 VO also trails off incoherently at the end with 'which is exactly why', fix the sentence ending.",
+      "detail": "Scene 07 script ends abruptly with 'which is exactly why'. This is a fragment and makes no sense. Delete 'which is exactly why'.",
       "send_to": "script",
-      "severity": "minor"
+      "severity": "blocker"
     },
     {
       "check": "people rule",
