@@ -69,9 +69,12 @@
   "ended_at": null,
   "revision_rounds": 0,
   "cost": {
-    "total_usd": 0.0,
+    "total_usd": 0.033342,
     "budget_usd": 1.0,
-    "by_agent": {}
+    "by_agent": {
+      "trend_researcher": 0.022267,
+      "scriptwriter": 0.011076
+    }
   },
   "agents": {
     "viral_scout": {
@@ -344,10 +347,10 @@
         "scout"
       ],
       "checkpoint": "A",
-      "status": "running",
-      "progress": 25,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-29T23:42:07+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-29T23:42:45+00:00",
       "attempt": 2,
       "retries": 1,
       "max_retries": 2,
@@ -359,7 +362,10 @@
           "en"
         ]
       },
-      "outputs": {},
+      "outputs": {
+        "ideas": "ideas.md",
+        "data": "ideas.json"
+      },
       "logs": [
         {
           "ts": "2026-12-29T23:41:01+00:00",
@@ -430,6 +436,21 @@
           "ts": "2026-12-29T23:42:17+00:00",
           "level": "warning",
           "msg": "Model 'gemini-3.8-flash' returned 503; falling back to 'gemini-3-flash-preview'"
+        },
+        {
+          "ts": "2026-12-29T23:42:45+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 38.1s (tokens in 1413, out 1129, thinking 6058)"
+        },
+        {
+          "ts": "2026-12-29T23:42:45+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-29T23:42:45+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve) (choice: liquid-reality-glitch)"
         }
       ],
       "errors": [
@@ -441,7 +462,7 @@
         }
       ],
       "feedback": [],
-      "cost_usd": 0.0
+      "cost_usd": 0.022267
     },
     "script": {
       "title": "Write the script",
@@ -450,20 +471,60 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "queued",
-      "progress": 0,
-      "started_at": null,
-      "ended_at": null,
-      "attempt": 0,
+      "status": "done",
+      "progress": 100,
+      "started_at": "2026-12-29T23:42:45+00:00",
+      "ended_at": "2026-12-29T23:42:59+00:00",
+      "attempt": 1,
       "retries": 0,
       "max_retries": 2,
-      "strategy": null,
-      "inputs": {},
-      "outputs": {},
-      "logs": [],
+      "strategy": "default",
+      "inputs": {
+        "idea": "The Liquid Reality Glitch",
+        "languages": [
+          "en"
+        ],
+        "comment_at_selection": null
+      },
+      "outputs": {
+        "script": "script.md",
+        "data": "script.json"
+      },
+      "logs": [
+        {
+          "ts": "2026-12-29T23:42:45+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'default'"
+        },
+        {
+          "ts": "2026-12-29T23:42:45+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        },
+        {
+          "ts": "2026-12-29T23:42:59+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 13.5s (tokens in 1103, out 1032, thinking 2476)"
+        },
+        {
+          "ts": "2026-12-29T23:42:59+00:00",
+          "level": "info",
+          "msg": "Estimated narration: en 36.0s"
+        },
+        {
+          "ts": "2026-12-29T23:42:59+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-29T23:42:59+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve)"
+        }
+      ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.0
+      "cost_usd": 0.011076
     },
     "visuals": {
       "title": "Source scene visuals",
@@ -472,17 +533,36 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "queued",
+      "status": "running",
       "progress": 0,
-      "started_at": null,
+      "started_at": "2026-12-29T23:42:59+00:00",
       "ended_at": null,
-      "attempt": 0,
+      "attempt": 1,
       "retries": 0,
       "max_retries": 2,
-      "strategy": null,
-      "inputs": {},
+      "strategy": "stock_video",
+      "inputs": {
+        "script": "script.json",
+        "providers": [
+          "pixabay",
+          "wikimedia"
+        ],
+        "nano_banana": true,
+        "starting_tier": "stock_video"
+      },
       "outputs": {},
-      "logs": [],
+      "logs": [
+        {
+          "ts": "2026-12-29T23:42:59+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'stock_video'"
+        },
+        {
+          "ts": "2026-12-29T23:42:59+00:00",
+          "level": "info",
+          "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
+        }
+      ],
       "errors": [],
       "feedback": [],
       "cost_usd": 0.0
@@ -494,17 +574,36 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "queued",
+      "status": "running",
       "progress": 0,
-      "started_at": null,
+      "started_at": "2026-12-29T23:42:59+00:00",
       "ended_at": null,
-      "attempt": 0,
+      "attempt": 1,
       "retries": 0,
       "max_retries": 2,
-      "strategy": null,
-      "inputs": {},
+      "strategy": "primary_voice",
+      "inputs": {
+        "script": "script.json",
+        "languages": [
+          "en"
+        ],
+        "voices": {
+          "en": "en-US-BrianMultilingualNeural"
+        }
+      },
       "outputs": {},
-      "logs": [],
+      "logs": [
+        {
+          "ts": "2026-12-29T23:42:59+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'primary_voice'"
+        },
+        {
+          "ts": "2026-12-29T23:42:59+00:00",
+          "level": "info",
+          "msg": "Narrating en with en-US-BrianMultilingualNeural"
+        }
+      ],
       "errors": [],
       "feedback": [],
       "cost_usd": 0.0
@@ -585,22 +684,38 @@
       "type": "choice",
       "step": "research",
       "route_to": "research",
-      "status": "idle",
-      "options": [],
-      "choice": null,
+      "status": "approved",
+      "options": [
+        {
+          "id": "liquid-reality-glitch",
+          "label": "1. The Liquid Reality Glitch",
+          "detail": "This video uses a high-contrast spinning spiral to trigger the Motion Aftereffect (MAE). By forcing the viewer to stare for 20 seconds, the brain's motion sensors fatigue, making their physical room appear to melt like liquid. Triggers massive comment confirmation and 100%+ APV due to the mandatory stare time.\nHook (en): Stare at the center now.\nWhy: This utilizes the 'Interactive Test' archetype. Because the effect requires a 20-second fixed gaze to work, it mathematically guarantees high retention and forces users into the comment section to report their results, which signals the algorithm for explosive reach.\nRemake of a viral Short: https://www.youtube.com/shorts/u_k_Y_L6_vI"
+        },
+        {
+          "id": "invisible-hand-hole",
+          "label": "2. The Invisible Hand-Hole Glitch",
+          "detail": "An interactive challenge where the viewer looks through a rolled-up paper with one eye while placing their other hand next to it. Binocular Rivalry forces the brain to merge the images, creating the horrifying illusion of a hole through their palm. High subscriber conversion for more 'body glitches'.\nHook (en): Look through your hand right now.\nWhy: This fits the 'Bizarre Body Glitch' archetype. It is a 'live challenge' that requires immediate viewer participation. The high-relevancy and tactile nature of the test drive high 'Viewed-vs-Swiped' rates because the viewer wants to see if their body actually 'breaks'.\nRemake of a viral Short: https://www.youtube.com/shorts/l26Y4v8eYIs"
+        },
+        {
+          "id": "gasp-reflex-survival",
+          "label": "3. The 1-Second Cold Survival Secret",
+          "detail": "Explains the 'Cold Shock Response' which kills people in freezing water before hypothermia even starts. The body's involuntary 'Gasp Reflex' causes immediate drowning upon impact. The video teaches the counter-intuitive hack: exhaling *before* you hit the water to override the reflex.\nHook (en): Breathe out before you fall.\nWhy: Fits the 'Extreme Survival Science' pillar. It uses a high-stakes, life-or-death scenario to grab attention. Survival hacks have a naturally high share rate and retention because the information is perceived as essential, high-value knowledge."
+        }
+      ],
+      "choice": "liquid-reality-glitch",
       "comment": null,
-      "decided_at": null
+      "decided_at": "2026-12-29T23:42:45+00:00"
     },
     "B": {
       "title": "Approve the script",
       "type": "approve",
       "step": "script",
       "route_to": "script",
-      "status": "idle",
+      "status": "approved",
       "options": [],
       "choice": null,
       "comment": null,
-      "decided_at": null
+      "decided_at": "2026-12-29T23:42:59+00:00"
     },
     "C": {
       "title": "Approve the final videos (never uploaded without your OK)",
@@ -617,7 +732,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-29T23:42:28+00:00",
+    "exported_at": "2026-12-29T23:43:03+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52638793320"
   }
