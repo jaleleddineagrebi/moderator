@@ -1,0 +1,126 @@
+{
+  "title": "The Hidden Battery Status Privacy Leak",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Your battery level is leaking your identity."
+      },
+      "on_screen": {
+        "en": "BATTERY LEAKS IDENTITY 🔋"
+      },
+      "visual": {
+        "description": "A man in a dark room holding a smartphone that illuminates his face with a blue glow.",
+        "search_terms": [
+          "man holding smartphone",
+          "phone screen reflection",
+          "glowing mobile device"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Hidden Leak",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Most websites use a hidden API to see your exact charge. They don't need cookies or tracking scripts to know exactly who you are."
+      },
+      "on_screen": {
+        "en": "NO COOKIES NEEDED 🚫"
+      },
+      "visual": {
+        "description": "Abstract visualization of digital data streaming across a server room background.",
+        "search_terms": [
+          "digital data stream",
+          "cyber security background",
+          "server rack lights"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Your precise percentage combined with your remaining charging seconds creates a unique digital fingerprint that stays the same, even in private tabs."
+      },
+      "on_screen": {
+        "en": "UNIQUE DIGITAL FINGERPRINT 🧬"
+      },
+      "visual": {
+        "description": "Close up of a man's thumb pressing onto a futuristic glass scanner with digital circuits.",
+        "search_terms": [
+          "man fingerprint scan",
+          "biometric digital security",
+          "futuristic interface tech"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But here is the creepy part."
+      },
+      "on_screen": {
+        "en": "THE CREEPY PART... 😱"
+      },
+      "visual": {
+        "description": "A man looking nervously over his shoulder in a dimly lit urban alleyway.",
+        "search_terms": [
+          "man looking worried",
+          "suspenseful man face",
+          "cinematic low light"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Pricing Trap",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Companies can use this data for price surging. If your phone is dying, they know you’re desperate enough to pay more for that ride."
+      },
+      "on_screen": {
+        "en": "PRICE SURGING TRAP 💸"
+      },
+      "visual": {
+        "description": "A close up of hands quickly counting dollar bills and passing them to another person.",
+        "search_terms": [
+          "counting cash hands",
+          "money exchange close",
+          "paying for service"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Check your percentage now. Subscribe for more daily privacy hacks and comment your current battery level below, which is exactly why..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A smartphone screen showing a red low-battery icon and a hand reaching for a charger.",
+        "search_terms": [
+          "red low battery",
+          "charging cable plug",
+          "phone power warning"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    }
+  ],
+  "idea_id": "battery-status-tracking-secret",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 37.8
+  }
+}
