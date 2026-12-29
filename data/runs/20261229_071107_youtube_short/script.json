@@ -1,0 +1,138 @@
+{
+  "title": "The 1-Second Eyelid Flutter Lie Detector",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Watch their eyelids closely right now. A sudden flutter exposes a lie instantly."
+      },
+      "on_screen": {
+        "en": "Watch their eyelids closely."
+      },
+      "visual": {
+        "description": "Close up shot of a man rapidly blinking his eyes in disbelief.",
+        "search_terms": [
+          "man blinking eyes",
+          "close up eye",
+          "rapid eye blink"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "When someone fabricates a story, cognitive overload forces an involuntary micro-movement in the eyelid muscles."
+      },
+      "on_screen": {
+        "en": "Brain overload creates flutters."
+      },
+      "visual": {
+        "description": "A man thinking hard with a puzzled expression under dramatic studio lighting.",
+        "search_terms": [
+          "man thinking hard",
+          "neurological brain scan",
+          "puzzled facial expression"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Normal blinking happens every four seconds. But a liar's rate triples the exact second they deceive you."
+      },
+      "on_screen": {
+        "en": "Blink rate triples instantly."
+      },
+      "visual": {
+        "description": "Macro shot of a digital clock ticking down rapidly in a dark room.",
+        "search_terms": [
+          "digital clock ticking",
+          "fast passing time",
+          "stopwatch macro shot"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But here is the creepy part most people miss entirely."
+      },
+      "on_screen": {
+        "en": "The creepy part revealed."
+      },
+      "visual": {
+        "description": "Silhouette of a mysterious figure standing in a dark atmospheric hallway.",
+        "search_terms": [
+          "shadowy figure silhouette",
+          "mysterious dark room",
+          "suspicious man profile"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "They cannot control it because the autonomic nervous system completely bypasses conscious thought."
+      },
+      "on_screen": {
+        "en": "Nervous system betrays them."
+      },
+      "visual": {
+        "description": "Close up of a pulse throbbing heavily on a man's neck.",
+        "search_terms": [
+          "pulsing nervous system",
+          "human pulse neck",
+          "heart rate monitor"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Next time you suspect someone, just watch that micro-tremor, which is exactly why..."
+      },
+      "on_screen": {
+        "en": "Watch the micro tremor."
+      },
+      "visual": {
+        "description": "A man pointing a finger during an intense debate or negotiation.",
+        "search_terms": [
+          "man pointing finger",
+          "intense discussion gestures",
+          "suspicious conversation close"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's brain hack and comment YES if this worked, which is exactly why"
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Neon glowing subscribe button animation popping up on a dark background screen.",
+        "search_terms": [
+          "subscribe button animation",
+          "neon glowing icon",
+          "digital notification pop"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "eyelid-flutter-lie-detector",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 34.9
+  }
+}
