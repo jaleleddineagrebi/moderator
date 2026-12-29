@@ -3,36 +3,36 @@
   "scenes": [
     {
       "vo": {
-        "en": "Fix your eyes here. Don't blink."
+        "en": "Lock your eyes here. Don't blink."
       },
       "on_screen": {
-        "en": "FIX YOUR EYES"
+        "en": "LOCK YOUR EYES"
       },
       "visual": {
-        "description": "A high-contrast black and white hypnotic spiral spinning rapidly towards the center.",
+        "description": "High contrast black and white spiral spinning rapidly, drawing the viewer into the center point.",
         "search_terms": [
-          "hypnotic spiral spin",
-          "optical illusion loop",
-          "monochrome vortex"
+          "hypnotic spiral vortex",
+          "spinning optical illusion",
+          "monochrome motion"
         ],
         "prefer": "video"
       },
-      "chapter": "The Initiation",
+      "chapter": "The Visual Lock",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "We’re going to force your brain to glitch. Keep staring at that center point while the spiral spins."
+        "en": "I’m about to break your vision. Just keep staring at the center of this vortex as it drains your brain's motion sensors."
       },
       "on_screen": {
-        "en": "BRAIN GLITCH INCOMING"
+        "en": "BREAK YOUR VISION"
       },
       "visual": {
-        "description": "Macro extreme close-up of a man's eye staring intensely with the pupil slightly dilating.",
+        "description": "Extreme macro close-up of a man's iris and pupil staring intensely without blinking.",
         "search_terms": [
           "man eye macro",
-          "pupil dilation zoom",
-          "intense gaze"
+          "intense pupil gaze",
+          "staring eye"
         ],
         "prefer": "video"
       },
@@ -41,17 +41,17 @@
     },
     {
       "vo": {
-        "en": "Your motion-sensitive neurons are getting exhausted. They are literally recalibrating to this rotation right now."
+        "en": "Your neurons are fatiguing. They're struggling to track this movement, forcing your internal balance to adapt to a distorted baseline."
       },
       "on_screen": {
         "en": "NEURONS FATIGUING"
       },
       "visual": {
-        "description": "A digital countdown timer with a neon yellow glow flickering over a dark tech background.",
+        "description": "Cyber-yellow digital countdown numbers flashing rapidly against a dark, tech-themed background.",
         "search_terms": [
-          "neon countdown timer",
-          "digital clock fast",
-          "cyberpunk numbers"
+          "cyber countdown timer",
+          "digital glitch numbers",
+          "fast clock numbers"
         ],
         "prefer": "video"
       },
@@ -60,36 +60,36 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part: your reality is about to liquify. Don't look away yet."
+        "en": "But here is the creepy part: you won't believe what happens once this movement finally stops. Keep staring, almost there."
       },
       "on_screen": {
-        "en": "REALITY IS WARPING"
+        "en": "THE CREEPY PART"
       },
       "visual": {
-        "description": "Abstract cybernetic glitch effects with horizontal lines and static noise patterns.",
+        "description": "Abstract visual distortion effects with geometric lines warping and twisting in a dark space.",
         "search_terms": [
-          "glitch overlay background",
-          "static noise effect",
-          "data stream motion"
+          "abstract warp motion",
+          "geometric distortion lines",
+          "trippy visual effect"
         ],
         "prefer": "video"
       },
-      "chapter": "The Payoff",
+      "chapter": "The Reality Warp",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "Now, look at your room or your hand. Everything is melting and shifting, isn't it?"
+        "en": "Look at your hand or the wall right now. Everything is melting like liquid, isn’t it? Your brain is actually hallucinating."
       },
       "on_screen": {
         "en": "EVERYTHING IS MELTING"
       },
       "visual": {
-        "description": "Cinematic shot of liquid silver or mercury-like fluid rippling and flowing across a surface.",
+        "description": "Cinematic shot of liquid silver or mercury-like substance rippling and flowing across a flat surface.",
         "search_terms": [
-          "liquid metal flow",
-          "melting silver texture",
-          "rippling water surface"
+          "liquid metal ripple",
+          "flowing mercury texture",
+          "melting silver surface"
         ],
         "prefer": "video"
       },
@@ -98,36 +98,36 @@
     },
     {
       "vo": {
-        "en": "That’s the Motion Aftereffect. Your brain is overcompensating for the spin, warping your physical world."
+        "en": "This is the Motion Aftereffect. Your neural pathways are overcompensating for the spin, warping the physical world in real-time."
       },
       "on_screen": {
-        "en": "MOTION AFTEREFFECT"
+        "en": "BRAIN GLITCH"
       },
       "visual": {
-        "description": "A 3D medical animation showing neurons firing and glowing blue energy pulses in a neural network.",
+        "description": "3D neural network animation with glowing blue energy pulses traveling through synapses.",
         "search_terms": [
-          "brain neurons firing",
-          "synapse animation",
-          "medical data visualization"
+          "neural network firing",
+          "brain energy pulses",
+          "synapse connection glow"
         ],
         "prefer": "video"
       },
-      "chapter": "",
+      "chapter": "The Neural Science",
       "id": "scene_06"
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow’s brain test and comment MELT if this worked. This happens when..."
+        "en": "Subscribe for more brain hacks and comment LIQUID if it worked. This glitch starts when you..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A man in a dimly lit room looking at his own hands with an expression of shock and disbelief.",
+        "description": "A man looking down at his own hands in a dimly lit room with an expression of pure shock.",
         "search_terms": [
-          "man looking surprised",
-          "staring at hands",
-          "shocked expression male"
+          "man looking at hands",
+          "shocked male expression",
+          "surprised face man"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 36.0
+    "en": 45.1
   }
 }
