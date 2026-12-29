@@ -1,159 +1,174 @@
 {
   "voice": "en-US-BrianMultilingualNeural",
-  "duration": 37.452063,
+  "duration": 44.988073,
   "scenes": [
     {
       "scene": "scene_01",
       "start": 0.0,
-      "end": 2.472,
+      "end": 2.448,
       "words": [
         {
-          "start": 0.08,
-          "end": 0.287,
-          "text": "Fix"
+          "start": 0.057,
+          "end": 0.275,
+          "text": "Lock"
         },
         {
-          "start": 0.298,
-          "end": 0.482,
+          "start": 0.287,
+          "end": 0.459,
           "text": "your"
         },
         {
-          "start": 0.493,
-          "end": 0.734,
+          "start": 0.47,
+          "end": 0.711,
           "text": "eyes"
         },
         {
-          "start": 0.745,
-          "end": 1.089,
+          "start": 0.722,
+          "end": 1.066,
           "text": "here"
         },
         {
-          "start": 1.433,
-          "end": 1.663,
+          "start": 1.411,
+          "end": 1.64,
           "text": "Don't"
         },
         {
-          "start": 1.674,
-          "end": 2.122,
+          "start": 1.651,
+          "end": 2.099,
           "text": "blink"
         }
       ]
     },
     {
       "scene": "scene_02",
-      "start": 2.562,
-      "end": 8.058,
+      "start": 2.538,
+      "end": 9.09,
       "words": [
         {
-          "start": 2.631,
-          "end": 2.723,
-          "text": "We’re"
+          "start": 2.595,
+          "end": 2.687,
+          "text": "I’m"
         },
         {
-          "start": 2.734,
-          "end": 2.86,
-          "text": "going"
+          "start": 2.699,
+          "end": 2.985,
+          "text": "about"
         },
         {
-          "start": 2.872,
-          "end": 2.917,
+          "start": 2.997,
+          "end": 3.1,
           "text": "to"
         },
         {
-          "start": 2.929,
-          "end": 3.307,
-          "text": "force"
+          "start": 3.111,
+          "end": 3.387,
+          "text": "break"
         },
         {
-          "start": 3.319,
-          "end": 3.445,
+          "start": 3.398,
+          "end": 3.524,
           "text": "your"
         },
         {
-          "start": 3.456,
-          "end": 3.766,
-          "text": "brain"
+          "start": 3.536,
+          "end": 4.017,
+          "text": "vision"
         },
         {
-          "start": 3.778,
-          "end": 3.892,
-          "text": "to"
+          "start": 4.373,
+          "end": 4.556,
+          "text": "Just"
         },
         {
-          "start": 3.904,
-          "end": 4.408,
-          "text": "glitch"
+          "start": 4.568,
+          "end": 4.751,
+          "text": "keep"
         },
         {
-          "start": 4.775,
-          "end": 4.982,
-          "text": "Keep"
-        },
-        {
-          "start": 4.993,
-          "end": 5.544,
+          "start": 4.763,
+          "end": 5.313,
           "text": "staring"
         },
         {
-          "start": 5.555,
-          "end": 5.67,
+          "start": 5.325,
+          "end": 5.439,
           "text": "at"
         },
         {
-          "start": 5.681,
-          "end": 5.842,
-          "text": "that"
-        },
-        {
-          "start": 5.853,
-          "end": 6.117,
-          "text": "center"
-        },
-        {
-          "start": 6.129,
-          "end": 6.484,
-          "text": "point"
-        },
-        {
-          "start": 6.495,
-          "end": 6.679,
-          "text": "while"
-        },
-        {
-          "start": 6.69,
-          "end": 6.771,
+          "start": 5.451,
+          "end": 5.52,
           "text": "the"
         },
         {
-          "start": 6.782,
-          "end": 7.184,
-          "text": "spiral"
+          "start": 5.531,
+          "end": 5.932,
+          "text": "center"
         },
         {
-          "start": 7.195,
-          "end": 7.711,
-          "text": "spins"
+          "start": 5.944,
+          "end": 6.013,
+          "text": "of"
+        },
+        {
+          "start": 6.024,
+          "end": 6.173,
+          "text": "this"
+        },
+        {
+          "start": 6.185,
+          "end": 6.724,
+          "text": "vortex"
+        },
+        {
+          "start": 6.747,
+          "end": 6.919,
+          "text": "as"
+        },
+        {
+          "start": 6.93,
+          "end": 7.022,
+          "text": "it"
+        },
+        {
+          "start": 7.033,
+          "end": 7.4,
+          "text": "drains"
+        },
+        {
+          "start": 7.412,
+          "end": 7.526,
+          "text": "your"
+        },
+        {
+          "start": 7.538,
+          "end": 7.859,
+          "text": "brain's"
+        },
+        {
+          "start": 7.871,
+          "end": 8.192,
+          "text": "motion"
+        },
+        {
+          "start": 8.203,
+          "end": 8.742,
+          "text": "sensors"
         }
       ]
     },
     {
       "scene": "scene_03",
-      "start": 8.148,
-      "end": 14.796,
+      "start": 9.18,
+      "end": 16.788,
       "words": [
         {
-          "start": 8.24,
-          "end": 8.469,
+          "start": 9.26,
+          "end": 9.375,
           "text": "Your"
         },
         {
-          "start": 8.481,
-          "end": 9.352,
-          "text": "motion-sensitive"
-        },
-        {
-          "start": 9.364,
-          "end": 9.903,
+          "start": 9.386,
+          "end": 9.902,
           "text": "neurons"
         },
         {
@@ -162,387 +177,497 @@
           "text": "are"
         },
         {
-          "start": 10.075,
-          "end": 10.338,
-          "text": "getting"
+          "start": 10.074,
+          "end": 10.705,
+          "text": "fatiguing"
         },
         {
-          "start": 10.35,
-          "end": 11.072,
-          "text": "exhausted"
+          "start": 11.049,
+          "end": 11.175,
+          "text": "They're"
         },
         {
-          "start": 11.439,
-          "end": 11.577,
-          "text": "They"
+          "start": 11.187,
+          "end": 11.68,
+          "text": "struggling"
         },
         {
-          "start": 11.588,
-          "end": 11.76,
-          "text": "are"
-        },
-        {
-          "start": 11.772,
-          "end": 12.253,
-          "text": "literally"
-        },
-        {
-          "start": 12.265,
-          "end": 13.068,
-          "text": "recalibrating"
-        },
-        {
-          "start": 13.079,
-          "end": 13.205,
+          "start": 11.691,
+          "end": 11.783,
           "text": "to"
         },
         {
-          "start": 13.217,
-          "end": 13.412,
+          "start": 11.795,
+          "end": 12.116,
+          "text": "track"
+        },
+        {
+          "start": 12.127,
+          "end": 12.276,
           "text": "this"
         },
         {
-          "start": 13.423,
-          "end": 13.916,
-          "text": "rotation"
+          "start": 12.288,
+          "end": 12.781,
+          "text": "movement"
         },
         {
-          "start": 13.928,
-          "end": 14.111,
-          "text": "right"
+          "start": 13.194,
+          "end": 13.664,
+          "text": "forcing"
         },
         {
-          "start": 14.123,
-          "end": 14.444,
-          "text": "now"
+          "start": 13.675,
+          "end": 13.824,
+          "text": "your"
+        },
+        {
+          "start": 13.836,
+          "end": 14.203,
+          "text": "internal"
+        },
+        {
+          "start": 14.214,
+          "end": 14.65,
+          "text": "balance"
+        },
+        {
+          "start": 14.662,
+          "end": 14.788,
+          "text": "to"
+        },
+        {
+          "start": 14.799,
+          "end": 15.235,
+          "text": "adapt"
+        },
+        {
+          "start": 15.246,
+          "end": 15.361,
+          "text": "to"
+        },
+        {
+          "start": 15.373,
+          "end": 15.43,
+          "text": "a"
+        },
+        {
+          "start": 15.441,
+          "end": 15.889,
+          "text": "distorted"
+        },
+        {
+          "start": 15.9,
+          "end": 16.439,
+          "text": "baseline"
         }
       ]
     },
     {
       "scene": "scene_04",
-      "start": 14.886,
-      "end": 20.262,
+      "start": 16.878,
+      "end": 23.958,
       "words": [
         {
-          "start": 14.955,
-          "end": 15.047,
+          "start": 16.958,
+          "end": 17.039,
           "text": "But"
         },
         {
-          "start": 15.058,
-          "end": 15.345,
+          "start": 17.05,
+          "end": 17.337,
           "text": "here"
         },
         {
-          "start": 15.356,
-          "end": 15.494,
+          "start": 17.348,
+          "end": 17.486,
           "text": "is"
         },
         {
-          "start": 15.505,
-          "end": 15.597,
+          "start": 17.497,
+          "end": 17.589,
           "text": "the"
         },
         {
-          "start": 15.608,
-          "end": 15.941,
+          "start": 17.6,
+          "end": 17.899,
           "text": "creepy"
         },
         {
-          "start": 15.953,
-          "end": 16.377,
+          "start": 17.91,
+          "end": 18.3,
           "text": "part"
         },
         {
-          "start": 16.664,
-          "end": 16.881,
-          "text": "your"
+          "start": 18.862,
+          "end": 19.0,
+          "text": "you"
         },
         {
-          "start": 16.893,
-          "end": 17.397,
-          "text": "reality"
+          "start": 19.011,
+          "end": 19.206,
+          "text": "won't"
         },
         {
-          "start": 17.409,
-          "end": 17.524,
-          "text": "is"
+          "start": 19.217,
+          "end": 19.573,
+          "text": "believe"
         },
         {
-          "start": 17.535,
-          "end": 17.799,
-          "text": "about"
+          "start": 19.584,
+          "end": 19.699,
+          "text": "what"
         },
         {
-          "start": 17.81,
-          "end": 17.902,
-          "text": "to"
+          "start": 19.711,
+          "end": 20.123,
+          "text": "happens"
         },
         {
-          "start": 17.914,
-          "end": 18.533,
-          "text": "liquify"
+          "start": 20.135,
+          "end": 20.422,
+          "text": "once"
         },
         {
-          "start": 18.877,
-          "end": 19.083,
-          "text": "Don't"
+          "start": 20.433,
+          "end": 20.594,
+          "text": "this"
         },
         {
-          "start": 19.095,
-          "end": 19.267,
-          "text": "look"
+          "start": 20.605,
+          "end": 20.961,
+          "text": "movement"
         },
         {
-          "start": 19.278,
-          "end": 19.565,
-          "text": "away"
+          "start": 20.972,
+          "end": 21.316,
+          "text": "finally"
         },
         {
-          "start": 19.576,
-          "end": 19.92,
-          "text": "yet"
+          "start": 21.328,
+          "end": 21.844,
+          "text": "stops"
+        },
+        {
+          "start": 22.176,
+          "end": 22.337,
+          "text": "Keep"
+        },
+        {
+          "start": 22.348,
+          "end": 22.887,
+          "text": "staring"
+        },
+        {
+          "start": 22.91,
+          "end": 23.277,
+          "text": "almost"
+        },
+        {
+          "start": 23.289,
+          "end": 23.61,
+          "text": "there"
         }
       ]
     },
     {
       "scene": "scene_05",
-      "start": 20.352,
-      "end": 25.488,
+      "start": 24.048,
+      "end": 31.8,
       "words": [
         {
-          "start": 20.409,
-          "end": 20.673,
-          "text": "Now"
+          "start": 24.128,
+          "end": 24.3,
+          "text": "Look"
         },
         {
-          "start": 20.685,
-          "end": 20.902,
-          "text": "look"
-        },
-        {
-          "start": 20.914,
-          "end": 21.006,
+          "start": 24.312,
+          "end": 24.403,
           "text": "at"
         },
         {
-          "start": 21.017,
-          "end": 21.178,
+          "start": 24.415,
+          "end": 24.541,
           "text": "your"
         },
         {
-          "start": 21.189,
-          "end": 21.499,
-          "text": "room"
-        },
-        {
-          "start": 21.51,
-          "end": 21.636,
-          "text": "or"
-        },
-        {
-          "start": 21.648,
-          "end": 21.774,
-          "text": "your"
-        },
-        {
-          "start": 21.785,
-          "end": 22.164,
+          "start": 24.553,
+          "end": 24.965,
           "text": "hand"
         },
         {
-          "start": 22.508,
-          "end": 22.898,
+          "start": 24.977,
+          "end": 25.092,
+          "text": "or"
+        },
+        {
+          "start": 25.103,
+          "end": 25.195,
+          "text": "the"
+        },
+        {
+          "start": 25.206,
+          "end": 25.504,
+          "text": "wall"
+        },
+        {
+          "start": 25.516,
+          "end": 25.711,
+          "text": "right"
+        },
+        {
+          "start": 25.722,
+          "end": 26.078,
+          "text": "now"
+        },
+        {
+          "start": 26.414,
+          "end": 26.827,
           "text": "Everything"
         },
         {
-          "start": 22.909,
-          "end": 23.047,
+          "start": 26.839,
+          "end": 26.965,
           "text": "is"
         },
         {
-          "start": 23.058,
-          "end": 23.54,
+          "start": 26.976,
+          "end": 27.366,
           "text": "melting"
         },
         {
-          "start": 23.552,
-          "end": 23.632,
-          "text": "and"
+          "start": 27.378,
+          "end": 27.596,
+          "text": "like"
         },
         {
-          "start": 23.643,
-          "end": 24.228,
-          "text": "shifting"
+          "start": 27.607,
+          "end": 28.112,
+          "text": "liquid"
         },
         {
-          "start": 24.63,
-          "end": 24.905,
-          "text": "isn't"
+          "start": 28.57,
+          "end": 28.834,
+          "text": "isn’t"
         },
         {
-          "start": 24.916,
-          "end": 25.134,
+          "start": 28.846,
+          "end": 29.052,
           "text": "it"
+        },
+        {
+          "start": 29.415,
+          "end": 29.553,
+          "text": "Your"
+        },
+        {
+          "start": 29.564,
+          "end": 29.931,
+          "text": "brain"
+        },
+        {
+          "start": 29.942,
+          "end": 30.149,
+          "text": "is"
+        },
+        {
+          "start": 30.16,
+          "end": 30.585,
+          "text": "actually"
+        },
+        {
+          "start": 30.596,
+          "end": 31.445,
+          "text": "hallucinating"
         }
       ]
     },
     {
       "scene": "scene_06",
-      "start": 25.578,
-      "end": 32.058,
+      "start": 31.89,
+      "end": 39.546,
       "words": [
         {
-          "start": 25.658,
-          "end": 25.945,
-          "text": "That’s"
+          "start": 31.959,
+          "end": 32.142,
+          "text": "This"
         },
         {
-          "start": 25.956,
-          "end": 26.048,
-          "text": "the"
-        },
-        {
-          "start": 26.06,
-          "end": 26.461,
-          "text": "Motion"
-        },
-        {
-          "start": 26.472,
-          "end": 27.252,
-          "text": "Aftereffect"
-        },
-        {
-          "start": 27.619,
-          "end": 27.768,
-          "text": "Your"
-        },
-        {
-          "start": 27.78,
-          "end": 28.112,
-          "text": "brain"
-        },
-        {
-          "start": 28.124,
-          "end": 28.342,
+          "start": 32.154,
+          "end": 32.314,
           "text": "is"
         },
         {
-          "start": 28.353,
-          "end": 29.282,
-          "text": "overcompensating"
-        },
-        {
-          "start": 29.294,
-          "end": 29.443,
-          "text": "for"
-        },
-        {
-          "start": 29.454,
-          "end": 29.523,
+          "start": 32.326,
+          "end": 32.418,
           "text": "the"
         },
         {
-          "start": 29.534,
-          "end": 30.039,
+          "start": 32.429,
+          "end": 32.842,
+          "text": "Motion"
+        },
+        {
+          "start": 32.853,
+          "end": 33.667,
+          "text": "Aftereffect"
+        },
+        {
+          "start": 34.046,
+          "end": 34.184,
+          "text": "Your"
+        },
+        {
+          "start": 34.195,
+          "end": 34.436,
+          "text": "neural"
+        },
+        {
+          "start": 34.447,
+          "end": 35.009,
+          "text": "pathways"
+        },
+        {
+          "start": 35.021,
+          "end": 35.239,
+          "text": "are"
+        },
+        {
+          "start": 35.25,
+          "end": 36.145,
+          "text": "overcompensating"
+        },
+        {
+          "start": 36.156,
+          "end": 36.305,
+          "text": "for"
+        },
+        {
+          "start": 36.317,
+          "end": 36.385,
+          "text": "the"
+        },
+        {
+          "start": 36.397,
+          "end": 36.879,
           "text": "spin"
         },
         {
-          "start": 30.291,
-          "end": 30.716,
+          "start": 37.165,
+          "end": 37.624,
           "text": "warping"
         },
         {
-          "start": 30.727,
-          "end": 30.865,
-          "text": "your"
+          "start": 37.635,
+          "end": 37.716,
+          "text": "the"
         },
         {
-          "start": 30.876,
-          "end": 31.278,
+          "start": 37.727,
+          "end": 38.117,
           "text": "physical"
         },
         {
-          "start": 31.289,
-          "end": 31.713,
+          "start": 38.129,
+          "end": 38.461,
           "text": "world"
+        },
+        {
+          "start": 38.473,
+          "end": 38.61,
+          "text": "in"
+        },
+        {
+          "start": 38.622,
+          "end": 39.207,
+          "text": "real-time"
         }
       ]
     },
     {
       "scene": "scene_07",
-      "start": 32.148,
-      "end": 37.452,
+      "start": 39.636,
+      "end": 44.988,
       "words": [
         {
-          "start": 32.196,
-          "end": 32.792,
+          "start": 39.684,
+          "end": 40.234,
           "text": "Subscribe"
         },
         {
-          "start": 32.804,
-          "end": 32.976,
+          "start": 40.246,
+          "end": 40.395,
           "text": "for"
         },
         {
-          "start": 32.987,
-          "end": 33.423,
-          "text": "tomorrow’s"
+          "start": 40.406,
+          "end": 40.636,
+          "text": "more"
         },
         {
-          "start": 33.434,
-          "end": 33.71,
+          "start": 40.647,
+          "end": 40.911,
           "text": "brain"
         },
         {
-          "start": 33.721,
-          "end": 34.1,
-          "text": "test"
+          "start": 40.922,
+          "end": 41.347,
+          "text": "hacks"
         },
         {
-          "start": 34.111,
-          "end": 34.249,
+          "start": 41.358,
+          "end": 41.519,
           "text": "and"
         },
         {
-          "start": 34.26,
-          "end": 34.627,
+          "start": 41.53,
+          "end": 41.897,
           "text": "comment"
         },
         {
-          "start": 34.639,
-          "end": 34.937,
-          "text": "MELT"
+          "start": 41.909,
+          "end": 42.23,
+          "text": "LIQUID"
         },
         {
-          "start": 34.96,
-          "end": 35.12,
+          "start": 42.241,
+          "end": 42.379,
           "text": "if"
         },
         {
-          "start": 35.132,
-          "end": 35.292,
-          "text": "this"
+          "start": 42.39,
+          "end": 42.482,
+          "text": "it"
         },
         {
-          "start": 35.304,
-          "end": 35.717,
+          "start": 42.494,
+          "end": 42.895,
           "text": "worked"
         },
         {
-          "start": 36.081,
-          "end": 36.196,
+          "start": 43.237,
+          "end": 43.397,
           "text": "This"
         },
         {
-          "start": 36.208,
-          "end": 36.735,
-          "text": "happens"
+          "start": 43.409,
+          "end": 43.707,
+          "text": "glitch"
         },
         {
-          "start": 36.747,
-          "end": 37.114,
+          "start": 43.719,
+          "end": 44.143,
+          "text": "starts"
+        },
+        {
+          "start": 44.154,
+          "end": 44.326,
           "text": "when"
+        },
+        {
+          "start": 44.338,
+          "end": 44.636,
+          "text": "you"
         }
       ]
     }

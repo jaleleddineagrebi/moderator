@@ -12,47 +12,56 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.05,0:00:02.51,Headline,,0,0,0,,{\fad(150,150)}FIX YOUR EYES
-Dialogue: 1,0:00:02.61,0:00:08.10,Headline,,0,0,0,,{\fad(150,150)}BRAIN GLITCH INCOMING
-Dialogue: 1,0:00:08.20,0:00:14.84,Headline,,0,0,0,,{\fad(150,150)}NEURONS FATIGUING
-Dialogue: 1,0:00:14.94,0:00:20.30,Headline,,0,0,0,,{\fad(150,150)}REALITY IS WARPING
-Dialogue: 1,0:00:20.40,0:00:25.53,Headline,,0,0,0,,{\fad(150,150)}EVERYTHING IS MELTING
-Dialogue: 1,0:00:25.63,0:00:32.10,Headline,,0,0,0,,{\fad(150,150)}MOTION AFTEREFFECT
-Dialogue: 1,0:00:32.20,0:00:38.10,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
-Dialogue: 0,0:00:00.08,0:00:00.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Fix your {\c&H0000E5FF&}eyes{\c&H00FFFFFF&}
-Dialogue: 0,0:00:00.74,0:00:02.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}here {\c&H0000E5FF&}Don't{\c&H00FFFFFF&} blink
-Dialogue: 0,0:00:02.63,0:00:02.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}We’re{\c&H00FFFFFF&} going to
-Dialogue: 0,0:00:02.93,0:00:03.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}force{\c&H00FFFFFF&} your brain
-Dialogue: 0,0:00:03.78,0:00:04.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}glitch{\c&H00FFFFFF&}
-Dialogue: 0,0:00:04.78,0:00:05.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Keep {\c&H0000E5FF&}staring{\c&H00FFFFFF&} at
-Dialogue: 0,0:00:05.68,0:00:06.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}that {\c&H0000E5FF&}center{\c&H00FFFFFF&} point
-Dialogue: 0,0:00:06.50,0:00:07.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}while the {\c&H0000E5FF&}spiral{\c&H00FFFFFF&}
-Dialogue: 0,0:00:07.20,0:00:07.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}spins
-Dialogue: 0,0:00:08.24,0:00:09.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}motion-sensitive{\c&H00FFFFFF&} neurons
-Dialogue: 0,0:00:09.91,0:00:11.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}are getting {\c&H0000E5FF&}exhausted{\c&H00FFFFFF&}
-Dialogue: 0,0:00:11.44,0:00:12.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}They are {\c&H0000E5FF&}literally{\c&H00FFFFFF&}
-Dialogue: 0,0:00:12.27,0:00:13.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}recalibrating{\c&H00FFFFFF&} to this
-Dialogue: 0,0:00:13.42,0:00:14.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}rotation{\c&H00FFFFFF&} right now
-Dialogue: 0,0:00:14.96,0:00:15.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:15.51,0:00:16.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
-Dialogue: 0,0:00:16.66,0:00:17.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}reality{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:17.54,0:00:18.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}about to {\c&H0000E5FF&}liquify{\c&H00FFFFFF&}
-Dialogue: 0,0:00:18.88,0:00:19.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Don't{\c&H00FFFFFF&} look away
-Dialogue: 0,0:00:19.58,0:00:19.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}yet
-Dialogue: 0,0:00:20.41,0:00:21.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}look{\c&H00FFFFFF&} at
-Dialogue: 0,0:00:21.02,0:00:21.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}room{\c&H00FFFFFF&} or
-Dialogue: 0,0:00:21.65,0:00:22.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your hand {\c&H0000E5FF&}Everything{\c&H00FFFFFF&}
-Dialogue: 0,0:00:22.91,0:00:23.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}melting{\c&H00FFFFFF&} and
-Dialogue: 0,0:00:23.64,0:00:24.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}shifting
-Dialogue: 0,0:00:24.63,0:00:25.13,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}isn't{\c&H00FFFFFF&} it
-Dialogue: 0,0:00:25.66,0:00:26.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}That’s{\c&H00FFFFFF&} the Motion
-Dialogue: 0,0:00:26.47,0:00:27.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Aftereffect
-Dialogue: 0,0:00:27.62,0:00:28.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:28.35,0:00:29.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}overcompensating{\c&H00FFFFFF&} for the
-Dialogue: 0,0:00:29.53,0:00:30.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}spin {\c&H0000E5FF&}warping{\c&H00FFFFFF&} your
-Dialogue: 0,0:00:30.88,0:00:31.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}physical{\c&H00FFFFFF&} world
-Dialogue: 0,0:00:32.20,0:00:33.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow’s{\c&H00FFFFFF&}
-Dialogue: 0,0:00:33.43,0:00:34.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
-Dialogue: 0,0:00:34.26,0:00:35.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} MELT if
-Dialogue: 0,0:00:35.13,0:00:35.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}worked{\c&H00FFFFFF&}
-Dialogue: 0,0:00:36.08,0:00:37.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}happens{\c&H00FFFFFF&} when
+Dialogue: 1,0:00:00.05,0:00:02.49,Headline,,0,0,0,,{\fad(150,150)}LOCK YOUR EYES
+Dialogue: 1,0:00:02.59,0:00:09.13,Headline,,0,0,0,,{\fad(150,150)}BREAK YOUR VISION
+Dialogue: 1,0:00:09.23,0:00:16.83,Headline,,0,0,0,,{\fad(150,150)}NEURONS FATIGUING
+Dialogue: 1,0:00:16.93,0:00:24.00,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
+Dialogue: 1,0:00:24.10,0:00:31.84,Headline,,0,0,0,,{\fad(150,150)}EVERYTHING IS MELTING
+Dialogue: 1,0:00:31.94,0:00:39.59,Headline,,0,0,0,,{\fad(150,150)}BRAIN GLITCH
+Dialogue: 1,0:00:39.69,0:00:45.64,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.06,0:00:00.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Lock{\c&H00FFFFFF&} your eyes
+Dialogue: 0,0:00:00.72,0:00:02.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}here {\c&H0000E5FF&}Don't{\c&H00FFFFFF&} blink
+Dialogue: 0,0:00:02.60,0:00:03.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I’m {\c&H0000E5FF&}about{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:03.11,0:00:04.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}break your {\c&H0000E5FF&}vision{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.37,0:00:05.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Just keep {\c&H0000E5FF&}staring{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.33,0:00:05.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}at the {\c&H0000E5FF&}center{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.94,0:00:06.72,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of this {\c&H0000E5FF&}vortex{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.75,0:00:07.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}as it {\c&H0000E5FF&}drains{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.41,0:00:08.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}brain's{\c&H00FFFFFF&} motion
+Dialogue: 0,0:00:08.20,0:00:08.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}sensors
+Dialogue: 0,0:00:09.26,0:00:10.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}neurons{\c&H00FFFFFF&} are
+Dialogue: 0,0:00:10.07,0:00:11.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}fatiguing They're {\c&H0000E5FF&}struggling{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.69,0:00:12.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}track{\c&H00FFFFFF&} this
+Dialogue: 0,0:00:12.29,0:00:12.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}movement
+Dialogue: 0,0:00:13.19,0:00:14.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}forcing your {\c&H0000E5FF&}internal{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.21,0:00:15.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}balance{\c&H00FFFFFF&} to adapt
+Dialogue: 0,0:00:15.25,0:00:15.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to a {\c&H0000E5FF&}distorted{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.90,0:00:16.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}baseline
+Dialogue: 0,0:00:16.96,0:00:17.49,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:17.50,0:00:18.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:18.86,0:00:19.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you won't {\c&H0000E5FF&}believe{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.58,0:00:20.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}what {\c&H0000E5FF&}happens{\c&H00FFFFFF&} once
+Dialogue: 0,0:00:20.43,0:00:21.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}movement{\c&H00FFFFFF&} finally
+Dialogue: 0,0:00:21.33,0:00:22.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}stops Keep {\c&H0000E5FF&}staring{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.91,0:00:23.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}almost{\c&H00FFFFFF&} there
+Dialogue: 0,0:00:24.13,0:00:24.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Look{\c&H00FFFFFF&} at your
+Dialogue: 0,0:00:24.55,0:00:25.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}hand{\c&H00FFFFFF&} or the
+Dialogue: 0,0:00:25.21,0:00:26.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}wall {\c&H0000E5FF&}right{\c&H00FFFFFF&} now
+Dialogue: 0,0:00:26.41,0:00:27.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Everything{\c&H00FFFFFF&} is melting
+Dialogue: 0,0:00:27.38,0:00:28.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}like {\c&H0000E5FF&}liquid{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.57,0:00:29.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}isn’t{\c&H00FFFFFF&} it
+Dialogue: 0,0:00:29.41,0:00:30.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:30.16,0:00:31.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}actually {\c&H0000E5FF&}hallucinating{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.96,0:00:32.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This is the
+Dialogue: 0,0:00:32.43,0:00:33.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Motion {\c&H0000E5FF&}Aftereffect{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.05,0:00:35.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your neural {\c&H0000E5FF&}pathways{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.02,0:00:36.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}are {\c&H0000E5FF&}overcompensating{\c&H00FFFFFF&} for
+Dialogue: 0,0:00:36.32,0:00:37.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the spin {\c&H0000E5FF&}warping{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.63,0:00:38.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}physical{\c&H00FFFFFF&} world
+Dialogue: 0,0:00:38.47,0:00:39.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in {\c&H0000E5FF&}real-time{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.68,0:00:40.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:40.65,0:00:41.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} hacks and
+Dialogue: 0,0:00:41.53,0:00:42.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} LIQUID if
+Dialogue: 0,0:00:42.39,0:00:43.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it {\c&H0000E5FF&}worked{\c&H00FFFFFF&} This
+Dialogue: 0,0:00:43.41,0:00:44.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}glitch{\c&H00FFFFFF&} starts when
+Dialogue: 0,0:00:44.34,0:00:44.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you
