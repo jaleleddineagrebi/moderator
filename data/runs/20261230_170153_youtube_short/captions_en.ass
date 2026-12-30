@@ -12,48 +12,48 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.05,0:00:02.42,Headline,,0,0,0,,{\fad(150,150)}PICK A NUMBER NOW
-Dialogue: 1,0:00:02.52,0:00:08.55,Headline,,0,0,0,,{\fad(150,150)}ODD UNDER FIFTY
-Dialogue: 1,0:00:08.65,0:00:16.83,Headline,,0,0,0,,{\fad(150,150)}LOCK IT IN
-Dialogue: 1,0:00:16.93,0:00:22.25,Headline,,0,0,0,,{\fad(150,150)}DON'T CHANGE IT
-Dialogue: 1,0:00:22.35,0:00:28.50,Headline,,0,0,0,,{\fad(150,150)}YOU CHOSE 37
-Dialogue: 1,0:00:28.60,0:00:36.11,Headline,,0,0,0,,{\fad(150,150)}THE 37 MIND TRAP
-Dialogue: 1,0:00:36.21,0:00:42.83,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
-Dialogue: 0,0:00:00.10,0:00:00.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Quickly{\c&H00FFFFFF&} pick a
-Dialogue: 0,0:00:00.70,0:00:01.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}number{\c&H00FFFFFF&} right now
-Dialogue: 0,0:00:02.56,0:00:02.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Make{\c&H00FFFFFF&} it a
-Dialogue: 0,0:00:02.94,0:00:03.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}two-digit{\c&H00FFFFFF&} odd number
-Dialogue: 0,0:00:03.83,0:00:04.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}under{\c&H00FFFFFF&} fifty
-Dialogue: 0,0:00:05.25,0:00:06.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Both {\c&H0000E5FF&}digits{\c&H00FFFFFF&} must
-Dialogue: 0,0:00:06.12,0:00:07.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}be {\c&H0000E5FF&}completely{\c&H00FFFFFF&} different
-Dialogue: 0,0:00:07.08,0:00:07.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}from each {\c&H0000E5FF&}other{\c&H00FFFFFF&}
-Dialogue: 0,0:00:08.70,0:00:09.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Lock{\c&H00FFFFFF&} it in
-Dialogue: 0,0:00:10.14,0:00:10.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}That {\c&H0000E5FF&}means{\c&H00FFFFFF&} no
-Dialogue: 0,0:00:10.79,0:00:11.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}eleven and {\c&H0000E5FF&}definitely{\c&H00FFFFFF&}
-Dialogue: 0,0:00:11.93,0:00:12.83,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}no {\c&H0000E5FF&}thirty-three{\c&H00FFFFFF&}
-Dialogue: 0,0:00:13.64,0:00:14.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Got your {\c&H0000E5FF&}number{\c&H00FFFFFF&}
-Dialogue: 0,0:00:15.19,0:00:15.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Hold it {\c&H0000E5FF&}tight{\c&H00FFFFFF&}
-Dialogue: 0,0:00:16.97,0:00:17.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Wait{\c&H00FFFFFF&} do not
-Dialogue: 0,0:00:17.76,0:00:18.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}change{\c&H00FFFFFF&} your mind
-Dialogue: 0,0:00:18.49,0:00:19.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}now {\c&H0000E5FF&}because{\c&H00FFFFFF&} your
-Dialogue: 0,0:00:19.34,0:00:20.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}subconscious{\c&H00FFFFFF&} brain just
-Dialogue: 0,0:00:20.45,0:00:21.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}fell{\c&H00FFFFFF&} into a
-Dialogue: 0,0:00:21.01,0:00:21.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}trap
-Dialogue: 0,0:00:22.39,0:00:23.34,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}genuinely{\c&H00FFFFFF&} believe
-Dialogue: 0,0:00:23.35,0:00:23.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}made{\c&H00FFFFFF&} an
-Dialogue: 0,0:00:23.76,0:00:24.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}unpredictable{\c&H00FFFFFF&} choice
-Dialogue: 0,0:00:25.72,0:00:26.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But the {\c&H0000E5FF&}number{\c&H00FFFFFF&}
-Dialogue: 0,0:00:26.22,0:00:26.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in your {\c&H0000E5FF&}head{\c&H00FFFFFF&}
-Dialogue: 0,0:00:26.79,0:00:27.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}thirty-seven{\c&H00FFFFFF&}
-Dialogue: 0,0:00:28.65,0:00:29.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Cognitive{\c&H00FFFFFF&} research reveals
-Dialogue: 0,0:00:29.96,0:00:30.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your brain {\c&H0000E5FF&}instinctively{\c&H00FFFFFF&}
-Dialogue: 0,0:00:30.95,0:00:31.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}skips {\c&H0000E5FF&}numbers{\c&H00FFFFFF&} ending
-Dialogue: 0,0:00:31.93,0:00:32.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in one {\c&H0000E5FF&}five{\c&H00FFFFFF&}
-Dialogue: 0,0:00:33.08,0:00:34.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and nine {\c&H0000E5FF&}funneling{\c&H00FFFFFF&}
-Dialogue: 0,0:00:34.08,0:00:35.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}everyone{\c&H00FFFFFF&} directly here
-Dialogue: 0,0:00:36.25,0:00:37.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
-Dialogue: 0,0:00:37.36,0:00:38.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}daily{\c&H00FFFFFF&} mind test
-Dialogue: 0,0:00:38.24,0:00:38.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} your
-Dialogue: 0,0:00:38.82,0:00:39.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}number{\c&H00FFFFFF&} if I
-Dialogue: 0,0:00:39.34,0:00:40.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}failed{\c&H00FFFFFF&} so replay
-Dialogue: 0,0:00:40.53,0:00:41.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}clip{\c&H00FFFFFF&} and
+Dialogue: 1,0:00:00.05,0:00:02.49,Headline,,0,0,0,,{\fad(150,150)}PICK A NUMBER
+Dialogue: 1,0:00:02.59,0:00:08.24,Headline,,0,0,0,,{\fad(150,150)}BOTH DIGITS ODD & DIFFERENT
+Dialogue: 1,0:00:08.34,0:00:15.89,Headline,,0,0,0,,{\fad(150,150)}LOCK IT IN
+Dialogue: 1,0:00:15.99,0:00:21.33,Headline,,0,0,0,,{\fad(150,150)}YOU AREN'T RANDOM
+Dialogue: 1,0:00:21.43,0:00:27.02,Headline,,0,0,0,,{\fad(150,150)}YOU CHOSE 37
+Dialogue: 1,0:00:27.12,0:00:33.80,Headline,,0,0,0,,{\fad(150,150)}COGNITIVE MIND TRAP
+Dialogue: 1,0:00:33.90,0:00:40.12,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.10,0:00:00.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Pick a {\c&H0000E5FF&}random{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.74,0:00:01.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}two-digit{\c&H00FFFFFF&} number
+Dialogue: 0,0:00:02.63,0:00:03.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Make{\c&H00FFFFFF&} it a
+Dialogue: 0,0:00:03.02,0:00:03.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}two-digit{\c&H00FFFFFF&} number under
+Dialogue: 0,0:00:04.00,0:00:04.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}fifty{\c&H00FFFFFF&} where both
+Dialogue: 0,0:00:04.80,0:00:05.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}digits{\c&H00FFFFFF&} are odd
+Dialogue: 0,0:00:05.69,0:00:06.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and both {\c&H0000E5FF&}digits{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.37,0:00:07.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}are {\c&H0000E5FF&}completely{\c&H00FFFFFF&} different
+Dialogue: 0,0:00:08.39,0:00:09.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Lock{\c&H00FFFFFF&} it in
+Dialogue: 0,0:00:09.83,0:00:10.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}No {\c&H0000E5FF&}eleven{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:10.71,0:00:12.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}definitely no {\c&H0000E5FF&}thirty-three{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.97,0:00:13.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Focus{\c&H00FFFFFF&} on that
+Dialogue: 0,0:00:13.66,0:00:14.65,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}specific{\c&H00FFFFFF&} number right
+Dialogue: 0,0:00:14.66,0:00:15.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}now
+Dialogue: 0,0:00:16.04,0:00:16.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}here{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:16.55,0:00:17.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:17.54,0:00:17.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you think {\c&H0000E5FF&}you're{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.99,0:00:18.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}being {\c&H0000E5FF&}random{\c&H00FFFFFF&} but
+Dialogue: 0,0:00:19.00,0:00:19.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}brain{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:19.61,0:00:20.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}being {\c&H0000E5FF&}controlled{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.48,0:00:22.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}feel{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:22.04,0:00:22.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}choice{\c&H00FFFFFF&} was unique
+Dialogue: 0,0:00:23.77,0:00:24.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But the {\c&H0000E5FF&}number{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.24,0:00:24.80,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}in your {\c&H0000E5FF&}head{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.81,0:00:25.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} now is
+Dialogue: 0,0:00:25.48,0:00:26.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}thirty-seven
+Dialogue: 0,0:00:27.16,0:00:28.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Cognitive{\c&H00FFFFFF&} saliency forces
+Dialogue: 0,0:00:28.66,0:00:29.15,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you to {\c&H0000E5FF&}skip{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.16,0:00:30.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ones {\c&H0000E5FF&}fives{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:30.30,0:00:31.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}nines {\c&H0000E5FF&}funneling{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:31.34,0:00:32.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}mind{\c&H00FFFFFF&} into this
+Dialogue: 0,0:00:32.10,0:00:32.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}specific{\c&H00FFFFFF&} trap
+Dialogue: 0,0:00:33.95,0:00:35.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.08,0:00:35.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:35.78,0:00:36.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} your number
+Dialogue: 0,0:00:36.56,0:00:37.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if I {\c&H0000E5FF&}failed{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.43,0:00:38.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.10,0:00:38.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why you
