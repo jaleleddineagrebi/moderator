@@ -1,0 +1,145 @@
+{
+  "title": "The Decoy Popcorn Trap",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Stop buying the medium size."
+      },
+      "on_screen": {
+        "en": "NEVER BUY MEDIUM"
+      },
+      "visual": {
+        "description": "A man looking directly into the camera with a serious, warning expression.",
+        "search_terms": [
+          "man serious face",
+          "person looking camera",
+          "dramatic portrait man"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Decoy Trap",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Think about movie popcorn. Small is three bucks. Large is seven. Most people pick the small because it is cheaper."
+      },
+      "on_screen": {
+        "en": "THE PRICING TRAP"
+      },
+      "visual": {
+        "description": "Close-up of a person's hands holding a small and a large bucket of popcorn in a dark theater setting.",
+        "search_terms": [
+          "popcorn bucket hands",
+          "cinema snack",
+          "movie theater popcorn"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "But then they add a medium for six-fifty. Now, that seven-dollar Large feels like a bargain for just fifty cents more."
+      },
+      "on_screen": {
+        "en": "THE FAKE BARGAIN"
+      },
+      "visual": {
+        "description": "A close-up shot of price tags being swapped on a shelf by a man's hand.",
+        "search_terms": [
+          "price tag hand",
+          "dollar sign display",
+          "changing price labels"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Here is the creepy part. That medium isn't there for you to buy. It's a decoy meant to control your brain."
+      },
+      "on_screen": {
+        "en": "THE DECOY EFFECT"
+      },
+      "visual": {
+        "description": "Extremely tight macro shot of a human eye dilating in shock.",
+        "search_terms": [
+          "human eye macro",
+          "pupil dilating",
+          "nervous man eye"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "Psychological Manipulation",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "This asymmetric dominance overrides your logic, making you spend more money while thinking you found a total steal."
+      },
+      "on_screen": {
+        "en": "BRAIN MANIPULATION"
+      },
+      "visual": {
+        "description": "A hand moving a wooden chess piece aggressively across a board.",
+        "search_terms": [
+          "chess move hand",
+          "strategy board game",
+          "winning move"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "You will find this trap in coffee shops, car dealerships, and tech stores. They are not selling products; they are selling value."
+      },
+      "on_screen": {
+        "en": "EVERYWHERE YOU SHOP"
+      },
+      "visual": {
+        "description": "A male barista pouring hot coffee into a cup in a stylish, busy cafe.",
+        "search_terms": [
+          "male barista coffee",
+          "pouring espresso",
+          "busy coffee shop"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "Everyday Traps",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's brain hack and comment YES if they have ever tricked you. It is all because..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Close-up of a finger tapping a smartphone screen with a glowing interface.",
+        "search_terms": [
+          "finger clicking screen",
+          "smartphone interaction",
+          "tapping mobile display"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "the-decoy-popcorn-trap",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 45.5
+  }
+}
