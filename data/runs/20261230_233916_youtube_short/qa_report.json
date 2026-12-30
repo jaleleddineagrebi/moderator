@@ -1,12 +1,12 @@
 {
-  "passed": false,
-  "revision_round": 0,
+  "passed": true,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "37.0s (must be under 60s; target 32-50s)",
+      "detail": "40.3s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "37.0s",
+      "detail": "40.3s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.4 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.3 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -54,7 +54,7 @@
       "check": "hook timing",
       "lang": "en",
       "ok": true,
-      "detail": "scene_01 spoken in 2.2s (target <= 4s)",
+      "detail": "scene_01 spoken in 2.7s (target <= 4s)",
       "send_to": null,
       "severity": "minor"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "93 words, 35 caption events",
+      "detail": "112 words, 40 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,16 +94,16 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "The claim that apps track location via Wi-Fi/Bluetooth scanning 'even in airplane mode' is technically incorrect as airplane mode disables all radio frequency transmissions. Fix the narration in scene_04 to: 'Even without a signal, apps can use these scans to pinpoint your location.'",
+      "detail": "The script states 'Your phone's Wi-Fi never turns off,' which is hyperbole. While scanning stays on, the Wi-Fi radio itself can be turned off. Change to 'Your phone is secretly scanning for Wi-Fi even when it's off.'",
       "send_to": "script",
-      "severity": "blocker"
+      "severity": "minor"
     },
     {
-      "check": "visual_fit review",
+      "check": "grammar review",
       "lang": "en",
       "ok": false,
-      "detail": "The visual query for scene_06 shows a 'battery percentage charging' which contradicts the script about saving battery. Fix the query to: 'low battery icon' or 'battery life extension animation'.",
-      "send_to": "visuals",
+      "detail": "In scene 07, the phrase 'which is exactly why...' is a dangling sentence fragment that doesn't resolve. Remove 'which is exactly why...' to keep the call to action clean.",
+      "send_to": "script",
       "severity": "minor"
     },
     {
