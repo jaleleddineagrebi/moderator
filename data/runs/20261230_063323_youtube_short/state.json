@@ -507,7 +507,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 41,
+      "progress": 90,
       "started_at": "2026-12-30T06:40:29+00:00",
       "ended_at": null,
       "attempt": 1,
@@ -549,6 +549,26 @@
           "ts": "2026-12-30T06:40:53+00:00",
           "level": "info",
           "msg": "scene_02: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-30T06:41:16+00:00",
+          "level": "info",
+          "msg": "scene_04: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-30T06:41:17+00:00",
+          "level": "info",
+          "msg": "scene_05: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-30T06:41:18+00:00",
+          "level": "info",
+          "msg": "scene_06: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-30T06:41:23+00:00",
+          "level": "info",
+          "msg": "scene_07: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -562,10 +582,10 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "running",
-      "progress": 0,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-30T06:40:29+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-30T06:41:19+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -579,7 +599,9 @@
           "en": "en-US-EmmaMultilingualNeural"
         }
       },
-      "outputs": {},
+      "outputs": {
+        "timings_en": "timings_en.json"
+      },
       "logs": [
         {
           "ts": "2026-12-30T06:40:29+00:00",
@@ -590,6 +612,21 @@
           "ts": "2026-12-30T06:40:29+00:00",
           "level": "info",
           "msg": "Narrating en with en-US-EmmaMultilingualNeural"
+        },
+        {
+          "ts": "2026-12-30T06:41:09+00:00",
+          "level": "info",
+          "msg": "en voiceover: 42.8s"
+        },
+        {
+          "ts": "2026-12-30T06:41:09+00:00",
+          "level": "info",
+          "msg": "Generating an ambient music bed (no library tracks): progression #1, transpose -2, 5s chords"
+        },
+        {
+          "ts": "2026-12-30T06:41:19+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
@@ -720,7 +757,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-30T06:41:03+00:00",
+    "exported_at": "2026-12-30T06:41:23+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52695475345"
   }

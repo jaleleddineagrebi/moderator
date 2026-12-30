@@ -1,0 +1,680 @@
+{
+  "voice": "en-US-EmmaMultilingualNeural",
+  "duration": 42.756077,
+  "scenes": [
+    {
+      "scene": "scene_01",
+      "start": 0.0,
+      "end": 2.112,
+      "words": [
+        {
+          "start": 0.083,
+          "end": 0.401,
+          "text": "Stop"
+        },
+        {
+          "start": 0.413,
+          "end": 0.672,
+          "text": "buying"
+        },
+        {
+          "start": 0.684,
+          "end": 0.766,
+          "text": "the"
+        },
+        {
+          "start": 0.778,
+          "end": 1.191,
+          "text": "medium"
+        },
+        {
+          "start": 1.203,
+          "end": 1.769,
+          "text": "size"
+        }
+      ]
+    },
+    {
+      "scene": "scene_02",
+      "start": 2.202,
+      "end": 9.69,
+      "words": [
+        {
+          "start": 2.285,
+          "end": 2.45,
+          "text": "Think"
+        },
+        {
+          "start": 2.461,
+          "end": 2.733,
+          "text": "about"
+        },
+        {
+          "start": 2.744,
+          "end": 3.016,
+          "text": "movie"
+        },
+        {
+          "start": 3.027,
+          "end": 3.711,
+          "text": "popcorn"
+        },
+        {
+          "start": 4.089,
+          "end": 4.443,
+          "text": "Small"
+        },
+        {
+          "start": 4.454,
+          "end": 4.596,
+          "text": "is"
+        },
+        {
+          "start": 4.608,
+          "end": 4.796,
+          "text": "three"
+        },
+        {
+          "start": 4.808,
+          "end": 5.303,
+          "text": "bucks"
+        },
+        {
+          "start": 5.681,
+          "end": 5.999,
+          "text": "Large"
+        },
+        {
+          "start": 6.011,
+          "end": 6.117,
+          "text": "is"
+        },
+        {
+          "start": 6.129,
+          "end": 6.589,
+          "text": "seven"
+        },
+        {
+          "start": 6.978,
+          "end": 7.226,
+          "text": "Most"
+        },
+        {
+          "start": 7.237,
+          "end": 7.532,
+          "text": "people"
+        },
+        {
+          "start": 7.544,
+          "end": 7.768,
+          "text": "pick"
+        },
+        {
+          "start": 7.78,
+          "end": 7.874,
+          "text": "the"
+        },
+        {
+          "start": 7.886,
+          "end": 8.252,
+          "text": "small"
+        },
+        {
+          "start": 8.263,
+          "end": 8.57,
+          "text": "because"
+        },
+        {
+          "start": 8.582,
+          "end": 8.676,
+          "text": "it"
+        },
+        {
+          "start": 8.688,
+          "end": 8.818,
+          "text": "is"
+        },
+        {
+          "start": 8.829,
+          "end": 9.336,
+          "text": "cheaper"
+        }
+      ]
+    },
+    {
+      "scene": "scene_03",
+      "start": 9.78,
+      "end": 16.476,
+      "words": [
+        {
+          "start": 9.863,
+          "end": 9.98,
+          "text": "But"
+        },
+        {
+          "start": 9.992,
+          "end": 10.146,
+          "text": "then"
+        },
+        {
+          "start": 10.157,
+          "end": 10.287,
+          "text": "they"
+        },
+        {
+          "start": 10.299,
+          "end": 10.452,
+          "text": "add"
+        },
+        {
+          "start": 10.464,
+          "end": 10.499,
+          "text": "a"
+        },
+        {
+          "start": 10.511,
+          "end": 10.959,
+          "text": "medium"
+        },
+        {
+          "start": 10.971,
+          "end": 11.124,
+          "text": "for"
+        },
+        {
+          "start": 11.136,
+          "end": 11.903,
+          "text": "six-fifty"
+        },
+        {
+          "start": 12.292,
+          "end": 12.504,
+          "text": "Now"
+        },
+        {
+          "start": 12.528,
+          "end": 12.763,
+          "text": "that"
+        },
+        {
+          "start": 12.775,
+          "end": 13.436,
+          "text": "seven-dollar"
+        },
+        {
+          "start": 13.447,
+          "end": 13.766,
+          "text": "Large"
+        },
+        {
+          "start": 13.778,
+          "end": 14.025,
+          "text": "feels"
+        },
+        {
+          "start": 14.037,
+          "end": 14.179,
+          "text": "like"
+        },
+        {
+          "start": 14.19,
+          "end": 14.261,
+          "text": "a"
+        },
+        {
+          "start": 14.273,
+          "end": 14.697,
+          "text": "bargain"
+        },
+        {
+          "start": 14.709,
+          "end": 14.863,
+          "text": "for"
+        },
+        {
+          "start": 14.874,
+          "end": 15.098,
+          "text": "just"
+        },
+        {
+          "start": 15.11,
+          "end": 15.417,
+          "text": "fifty"
+        },
+        {
+          "start": 15.429,
+          "end": 15.759,
+          "text": "cents"
+        },
+        {
+          "start": 15.771,
+          "end": 16.124,
+          "text": "more"
+        }
+      ]
+    },
+    {
+      "scene": "scene_04",
+      "start": 16.566,
+      "end": 22.878,
+      "words": [
+        {
+          "start": 16.66,
+          "end": 16.837,
+          "text": "Here"
+        },
+        {
+          "start": 16.849,
+          "end": 16.943,
+          "text": "is"
+        },
+        {
+          "start": 16.955,
+          "end": 17.049,
+          "text": "the"
+        },
+        {
+          "start": 17.061,
+          "end": 17.403,
+          "text": "creepy"
+        },
+        {
+          "start": 17.415,
+          "end": 17.851,
+          "text": "part"
+        },
+        {
+          "start": 18.241,
+          "end": 18.406,
+          "text": "That"
+        },
+        {
+          "start": 18.417,
+          "end": 18.842,
+          "text": "medium"
+        },
+        {
+          "start": 18.866,
+          "end": 19.137,
+          "text": "isn't"
+        },
+        {
+          "start": 19.149,
+          "end": 19.314,
+          "text": "there"
+        },
+        {
+          "start": 19.325,
+          "end": 19.479,
+          "text": "for"
+        },
+        {
+          "start": 19.491,
+          "end": 19.632,
+          "text": "you"
+        },
+        {
+          "start": 19.644,
+          "end": 19.774,
+          "text": "to"
+        },
+        {
+          "start": 19.785,
+          "end": 20.163,
+          "text": "buy"
+        },
+        {
+          "start": 20.552,
+          "end": 20.693,
+          "text": "It's"
+        },
+        {
+          "start": 20.705,
+          "end": 20.788,
+          "text": "a"
+        },
+        {
+          "start": 20.8,
+          "end": 21.177,
+          "text": "decoy"
+        },
+        {
+          "start": 21.189,
+          "end": 21.424,
+          "text": "meant"
+        },
+        {
+          "start": 21.436,
+          "end": 21.531,
+          "text": "to"
+        },
+        {
+          "start": 21.542,
+          "end": 21.955,
+          "text": "control"
+        },
+        {
+          "start": 21.967,
+          "end": 22.097,
+          "text": "your"
+        },
+        {
+          "start": 22.108,
+          "end": 22.521,
+          "text": "brain"
+        }
+      ]
+    },
+    {
+      "scene": "scene_05",
+      "start": 22.968,
+      "end": 29.568,
+      "words": [
+        {
+          "start": 23.062,
+          "end": 23.286,
+          "text": "This"
+        },
+        {
+          "start": 23.357,
+          "end": 23.982,
+          "text": "asymmetric"
+        },
+        {
+          "start": 23.994,
+          "end": 24.572,
+          "text": "dominance"
+        },
+        {
+          "start": 24.631,
+          "end": 25.15,
+          "text": "overrides"
+        },
+        {
+          "start": 25.161,
+          "end": 25.291,
+          "text": "your"
+        },
+        {
+          "start": 25.303,
+          "end": 25.822,
+          "text": "logic"
+        },
+        {
+          "start": 26.128,
+          "end": 26.423,
+          "text": "making"
+        },
+        {
+          "start": 26.435,
+          "end": 26.541,
+          "text": "you"
+        },
+        {
+          "start": 26.553,
+          "end": 26.836,
+          "text": "spend"
+        },
+        {
+          "start": 26.848,
+          "end": 27.025,
+          "text": "more"
+        },
+        {
+          "start": 27.036,
+          "end": 27.355,
+          "text": "money"
+        },
+        {
+          "start": 27.378,
+          "end": 27.567,
+          "text": "while"
+        },
+        {
+          "start": 27.579,
+          "end": 27.956,
+          "text": "thinking"
+        },
+        {
+          "start": 27.968,
+          "end": 28.074,
+          "text": "you"
+        },
+        {
+          "start": 28.086,
+          "end": 28.334,
+          "text": "found"
+        },
+        {
+          "start": 28.345,
+          "end": 28.393,
+          "text": "a"
+        },
+        {
+          "start": 28.404,
+          "end": 28.723,
+          "text": "total"
+        },
+        {
+          "start": 28.734,
+          "end": 29.218,
+          "text": "steal"
+        }
+      ]
+    },
+    {
+      "scene": "scene_06",
+      "start": 29.658,
+      "end": 37.074,
+      "words": [
+        {
+          "start": 29.752,
+          "end": 29.835,
+          "text": "You"
+        },
+        {
+          "start": 29.847,
+          "end": 29.965,
+          "text": "will"
+        },
+        {
+          "start": 29.976,
+          "end": 30.248,
+          "text": "find"
+        },
+        {
+          "start": 30.259,
+          "end": 30.401,
+          "text": "this"
+        },
+        {
+          "start": 30.413,
+          "end": 30.707,
+          "text": "trap"
+        },
+        {
+          "start": 30.719,
+          "end": 30.825,
+          "text": "in"
+        },
+        {
+          "start": 30.837,
+          "end": 31.191,
+          "text": "coffee"
+        },
+        {
+          "start": 31.203,
+          "end": 31.639,
+          "text": "shops"
+        },
+        {
+          "start": 31.851,
+          "end": 32.064,
+          "text": "car"
+        },
+        {
+          "start": 32.075,
+          "end": 32.689,
+          "text": "dealerships"
+        },
+        {
+          "start": 32.712,
+          "end": 32.842,
+          "text": "and"
+        },
+        {
+          "start": 32.854,
+          "end": 33.054,
+          "text": "tech"
+        },
+        {
+          "start": 33.066,
+          "end": 33.608,
+          "text": "stores"
+        },
+        {
+          "start": 33.998,
+          "end": 34.08,
+          "text": "They"
+        },
+        {
+          "start": 34.092,
+          "end": 34.186,
+          "text": "are"
+        },
+        {
+          "start": 34.198,
+          "end": 34.434,
+          "text": "not"
+        },
+        {
+          "start": 34.446,
+          "end": 34.788,
+          "text": "selling"
+        },
+        {
+          "start": 34.799,
+          "end": 35.401,
+          "text": "products"
+        },
+        {
+          "start": 35.649,
+          "end": 35.755,
+          "text": "they"
+        },
+        {
+          "start": 35.767,
+          "end": 35.873,
+          "text": "are"
+        },
+        {
+          "start": 35.884,
+          "end": 36.226,
+          "text": "selling"
+        },
+        {
+          "start": 36.238,
+          "end": 36.733,
+          "text": "value"
+        }
+      ]
+    },
+    {
+      "scene": "scene_07",
+      "start": 37.164,
+      "end": 42.756,
+      "words": [
+        {
+          "start": 37.247,
+          "end": 37.777,
+          "text": "Subscribe"
+        },
+        {
+          "start": 37.789,
+          "end": 37.919,
+          "text": "for"
+        },
+        {
+          "start": 37.93,
+          "end": 38.414,
+          "text": "tomorrow's"
+        },
+        {
+          "start": 38.426,
+          "end": 38.685,
+          "text": "brain"
+        },
+        {
+          "start": 38.697,
+          "end": 39.004,
+          "text": "hack"
+        },
+        {
+          "start": 39.015,
+          "end": 39.122,
+          "text": "and"
+        },
+        {
+          "start": 39.133,
+          "end": 39.534,
+          "text": "comment"
+        },
+        {
+          "start": 39.546,
+          "end": 39.841,
+          "text": "YES"
+        },
+        {
+          "start": 39.853,
+          "end": 39.959,
+          "text": "if"
+        },
+        {
+          "start": 39.971,
+          "end": 40.065,
+          "text": "they"
+        },
+        {
+          "start": 40.077,
+          "end": 40.242,
+          "text": "have"
+        },
+        {
+          "start": 40.301,
+          "end": 40.548,
+          "text": "ever"
+        },
+        {
+          "start": 40.56,
+          "end": 40.879,
+          "text": "tricked"
+        },
+        {
+          "start": 40.89,
+          "end": 41.114,
+          "text": "you"
+        },
+        {
+          "start": 41.492,
+          "end": 41.574,
+          "text": "It"
+        },
+        {
+          "start": 41.586,
+          "end": 41.716,
+          "text": "is"
+        },
+        {
+          "start": 41.728,
+          "end": 41.928,
+          "text": "all"
+        },
+        {
+          "start": 41.94,
+          "end": 42.412,
+          "text": "because"
+        }
+      ]
+    }
+  ]
+}
