@@ -67,7 +67,7 @@
   },
   "started_at": "2026-12-30T17:01:53+00:00",
   "ended_at": null,
-  "revision_rounds": 0,
+  "revision_rounds": 1,
   "cost": {
     "total_usd": 0.063553,
     "budget_usd": 1.0,
@@ -463,11 +463,11 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-12-30T17:18:39+00:00",
-      "ended_at": "2026-12-30T17:24:50+00:00",
-      "attempt": 1,
+      "status": "running",
+      "progress": 10,
+      "started_at": "2026-12-30T17:51:35+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "default",
@@ -517,10 +517,36 @@
           "ts": "2026-12-30T17:24:50+00:00",
           "level": "info",
           "msg": "Approved by schedule (auto-approve)"
+        },
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[en] accuracy review: In scene_02, the instructions omit the requirement that both digits must be odd. Without specifying that both digits are odd, numbers starting with 2 and 4 (e.g., 23, 27, 43, 47) are valid, breaking the psychological force and making the explanation in scene_06 inaccurate. Change VO to: 'Make it a two-digit number under fifty where both digits are odd, and both digits are completely different from each other.' and change on_screen to: 'BOTH DIGITS ODD & DIFFERENT'."
+        },
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'default'"
+        },
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        },
+        {
+          "ts": "2026-12-30T17:51:39+00:00",
+          "level": "warning",
+          "msg": "'gemini-3.8-flash' returned 503; retrying once in 2s"
         }
       ],
       "errors": [],
-      "feedback": [],
+      "feedback": [
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[en] accuracy review: In scene_02, the instructions omit the requirement that both digits must be odd. Without specifying that both digits are odd, numbers starting with 2 and 4 (e.g., 23, 27, 43, 47) are valid, breaking the psychological force and making the explanation in scene_06 inaccurate. Change VO to: 'Make it a two-digit number under fifty where both digits are odd, and both digits are completely different from each other.' and change on_screen to: 'BOTH DIGITS ODD & DIFFERENT'."
+        }
+      ],
       "cost_usd": 0.017839
     },
     "visuals": {
@@ -530,8 +556,8 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-30T17:24:50+00:00",
       "ended_at": "2026-12-30T17:25:48+00:00",
       "attempt": 1,
@@ -601,6 +627,11 @@
           "ts": "2026-12-30T17:25:48+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [],
@@ -614,8 +645,8 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-30T17:24:50+00:00",
       "ended_at": "2026-12-30T17:25:34+00:00",
       "attempt": 1,
@@ -659,6 +690,11 @@
           "ts": "2026-12-30T17:25:34+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [],
@@ -673,8 +709,8 @@
         "visuals"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "needs_revision",
+      "progress": 0,
       "started_at": "2026-12-30T17:25:48+00:00",
       "ended_at": "2026-12-30T17:25:55+00:00",
       "attempt": 1,
@@ -758,10 +794,26 @@
           "ts": "2026-12-30T17:25:55+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[en] metadata review: The title 'Is Your Number 37? Read This' spoils the punchline and target number before the viewer participates, ruining the psychological reveal on YouTube Shorts where titles overlay the video. Change the title to: 'Can I Predict Your Number? (Mind Test)'."
         }
       ],
       "errors": [],
-      "feedback": [],
+      "feedback": [
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[en] metadata review: The title 'Is Your Number 37? Read This' spoils the punchline and target number before the viewer participates, ruining the psychological reveal on YouTube Shorts where titles overlay the video. Change the title to: 'Can I Predict Your Number? (Mind Test)'."
+        }
+      ],
       "cost_usd": 0.000446
     },
     "edit": {
@@ -772,8 +824,8 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-30T17:25:48+00:00",
       "ended_at": "2026-12-30T17:26:42+00:00",
       "attempt": 1,
@@ -819,6 +871,11 @@
           "ts": "2026-12-30T17:26:42+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [],
@@ -833,12 +890,12 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-30T17:36:47+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-30T17:51:35+00:00",
       "attempt": 2,
-      "retries": 1,
+      "retries": 0,
       "max_retries": 2,
       "strategy": "full_review",
       "inputs": {
@@ -850,7 +907,11 @@
         ],
         "metadata": "metadata.json"
       },
-      "outputs": {},
+      "outputs": {
+        "report": "qa_report.md",
+        "data": "qa_report.json",
+        "thumbnail_en": "thumbnail_en.png"
+      },
       "logs": [
         {
           "ts": "2026-12-30T17:26:42+00:00",
@@ -886,6 +947,26 @@
           "ts": "2026-12-30T17:41:35+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        },
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "level": "warning",
+          "msg": "2 blocking issue(s); sending back to: script, packaging"
+        },
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-30T17:51:35+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'packaging' is being revised"
         }
       ],
       "errors": [
@@ -933,7 +1014,7 @@
       "type": "approve",
       "step": "script",
       "route_to": "script",
-      "status": "approved",
+      "status": "idle",
       "options": [],
       "choice": null,
       "comment": null,
@@ -954,7 +1035,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-30T17:41:43+00:00",
+    "exported_at": "2026-12-30T17:51:46+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52797713336"
   }
