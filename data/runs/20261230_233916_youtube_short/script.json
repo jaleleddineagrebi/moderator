@@ -1,0 +1,138 @@
+{
+  "title": "Turn Off Wi-Fi Scanning Immediately",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Your phone is secretly watching you."
+      },
+      "on_screen": {
+        "en": "YOUR PHONE IS WATCHING"
+      },
+      "visual": {
+        "description": "Extreme close-up of a man's fingers scrolling through glowing smartphone screens in a pitch black room.",
+        "search_terms": [
+          "man using smartphone",
+          "dark room screen glow",
+          "scrolling phone screen"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "You tap Wi-Fi off in the control center, assuming you're safe. You're not."
+      },
+      "on_screen": {
+        "en": "YOU ARE NOT SAFE"
+      },
+      "visual": {
+        "description": "Macro shot of a finger tapping a quick-toggle icon on a modern smartphone display.",
+        "search_terms": [
+          "finger tapping screen",
+          "mobile touch interface",
+          "hand holding phone"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "By default, your operating system continuously scans nearby public networks to log your physical movements."
+      },
+      "on_screen": {
+        "en": "SILENT LOCATION TRACKING"
+      },
+      "visual": {
+        "description": "High-angle timelapse of an urban street intersection filled with walking pedestrians and moving vehicles.",
+        "search_terms": [
+          "city pedestrians timelapse",
+          "crosswalk crowd movement",
+          "urban street traffic"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Wait until you see the creepy part: apps track this even in airplane mode."
+      },
+      "on_screen": {
+        "en": "EVEN IN AIRPLANE MODE"
+      },
+      "visual": {
+        "description": "Dolly shot down a dark server room hallway filled with blinking blue and cyan rack lights.",
+        "search_terms": [
+          "data server lights",
+          "server rack corridor",
+          "flashing computer network"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Grab your device. Open Settings, search Wi-Fi scanning, and switch both Wi-Fi and Bluetooth scanning off."
+      },
+      "on_screen": {
+        "en": "SEARCH WI-FI SCANNING"
+      },
+      "visual": {
+        "description": "Overhead view of a man navigating through a system settings menu on a phone at a clean desk.",
+        "search_terms": [
+          "man navigating phone",
+          "phone menu scrolling",
+          "office desk phone"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Killing these hidden switches instantly blocks background location beacons and saves huge battery."
+      },
+      "on_screen": {
+        "en": "STOP ROGUE BEACONS"
+      },
+      "visual": {
+        "description": "Futuristic digital dashboard interface displaying a battery charge level rising rapidly with neon glowing lines.",
+        "search_terms": [
+          "battery percentage charging",
+          "digital battery icon",
+          "power level meter"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's digital privacy hack, and comment 'CHECKED' if yours was on, which is why..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Frontal shot of a man looking directly into camera with intense focus against moody studio lighting.",
+        "search_terms": [
+          "man looking at camera",
+          "cyberpunk neon lights",
+          "confident male portrait"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "turn-off-wifi-scanning-now",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 33.8
+  }
+}
