@@ -69,12 +69,12 @@
   "ended_at": null,
   "revision_rounds": 1,
   "cost": {
-    "total_usd": 0.07625,
+    "total_usd": 0.076737,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.022939,
       "scriptwriter": 0.030537,
-      "packaging": 0.000446,
+      "packaging": 0.000933,
       "qa_reviewer": 0.022329
     }
   },
@@ -809,10 +809,10 @@
         "visuals"
       ],
       "checkpoint": null,
-      "status": "running",
-      "progress": 0,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-30T17:53:17+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-30T17:53:26+00:00",
       "attempt": 2,
       "retries": 0,
       "max_retries": 2,
@@ -919,6 +919,26 @@
           "ts": "2026-12-30T17:53:18+00:00",
           "level": "warning",
           "msg": "'gemini-3.5-flash-lite' returned 503; retrying once in 2s"
+        },
+        {
+          "ts": "2026-12-30T17:53:25+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.5-flash-lite) answered in 7.6s (tokens in 603, out 224, thinking 0)"
+        },
+        {
+          "ts": "2026-12-30T17:53:25+00:00",
+          "level": "info",
+          "msg": "Generating 9:16 image with Nano Banana (gemini-nano-banana-2.1)"
+        },
+        {
+          "ts": "2026-12-30T17:53:25+00:00",
+          "level": "warning",
+          "msg": "Nano Banana thumbnail background failed (Gemini API 429: daily quota used up (or model not enabled) for gemini-nano-banana-2.1, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-2.5-flash-image); using scene_01 frame instead"
+        },
+        {
+          "ts": "2026-12-30T17:53:26+00:00",
+          "level": "info",
+          "msg": "Finished"
         }
       ],
       "errors": [],
@@ -929,7 +949,7 @@
           "comment": "QA found:\n[en] metadata review: The title 'Is Your Number 37? Read This' spoils the punchline and target number before the viewer participates, ruining the psychological reveal on YouTube Shorts where titles overlay the video. Change the title to: 'Can I Predict Your Number? (Mind Test)'."
         }
       ],
-      "cost_usd": 0.000446
+      "cost_usd": 0.000933
     },
     "edit": {
       "title": "Edit the final videos",
@@ -1160,7 +1180,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-30T17:53:24+00:00",
+    "exported_at": "2026-12-30T17:53:43+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52797713336"
   }
