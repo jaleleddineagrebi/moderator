@@ -67,15 +67,15 @@
   },
   "started_at": "2026-12-30T17:01:53+00:00",
   "ended_at": null,
-  "revision_rounds": 1,
+  "revision_rounds": 2,
   "cost": {
-    "total_usd": 0.078076,
+    "total_usd": 0.086937,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.022939,
-      "scriptwriter": 0.030537,
+      "scriptwriter": 0.037638,
       "packaging": 0.000933,
-      "qa_reviewer": 0.023668
+      "qa_reviewer": 0.025428
     }
   },
   "agents": {
@@ -465,9 +465,9 @@
       "checkpoint": "B",
       "status": "done",
       "progress": 100,
-      "started_at": "2026-12-30T17:51:35+00:00",
-      "ended_at": "2026-12-30T17:52:23+00:00",
-      "attempt": 2,
+      "started_at": "2026-12-30T17:58:56+00:00",
+      "ended_at": "2026-12-30T17:59:05+00:00",
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "default",
@@ -562,6 +562,41 @@
           "ts": "2026-12-30T17:52:23+00:00",
           "level": "info",
           "msg": "Approved by schedule (auto-approve)"
+        },
+        {
+          "ts": "2026-12-30T17:58:56+00:00",
+          "level": "warning",
+          "msg": "Sent back by qa: QA found:\n[en] accuracy review: The script claims cognitive saliency forces you to skip 1s, 5s, and 9s. However, the number 37 contains a 7, which is an odd digit, but the instruction in scene 2 asked for both digits to be odd and different under fifty. If 1s, 5s, and 9s are skipped, the only remaining odd digits are 3 and 7. The prompt effectively eliminates all options except 37 (since 11, 13, 15, 17, 19, 31, 33, 35, 39, etc. are eliminated by 'no 11/33' or 'no 1s/5s/9s'). The logic is sound but the claim that 'cognitive saliency' forces the skip is a pseudoscience explanation for a process of elimination; change 'forces you to skip' to 'guides you to skip' or ensure the mathematical funnel is clear."
+        },
+        {
+          "ts": "2026-12-30T17:58:56+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'default'"
+        },
+        {
+          "ts": "2026-12-30T17:58:56+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        },
+        {
+          "ts": "2026-12-30T17:59:05+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 9.4s (tokens in 2454, out 1043, thinking 915)"
+        },
+        {
+          "ts": "2026-12-30T17:59:05+00:00",
+          "level": "info",
+          "msg": "Estimated narration: en 37.8s"
+        },
+        {
+          "ts": "2026-12-30T17:59:05+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-30T17:59:05+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve)"
         }
       ],
       "errors": [],
@@ -570,9 +605,14 @@
           "ts": "2026-12-30T17:51:35+00:00",
           "from": "qa",
           "comment": "QA found:\n[en] accuracy review: In scene_02, the instructions omit the requirement that both digits must be odd. Without specifying that both digits are odd, numbers starting with 2 and 4 (e.g., 23, 27, 43, 47) are valid, breaking the psychological force and making the explanation in scene_06 inaccurate. Change VO to: 'Make it a two-digit number under fifty where both digits are odd, and both digits are completely different from each other.' and change on_screen to: 'BOTH DIGITS ODD & DIFFERENT'."
+        },
+        {
+          "ts": "2026-12-30T17:58:56+00:00",
+          "from": "qa",
+          "comment": "QA found:\n[en] accuracy review: The script claims cognitive saliency forces you to skip 1s, 5s, and 9s. However, the number 37 contains a 7, which is an odd digit, but the instruction in scene 2 asked for both digits to be odd and different under fifty. If 1s, 5s, and 9s are skipped, the only remaining odd digits are 3 and 7. The prompt effectively eliminates all options except 37 (since 11, 13, 15, 17, 19, 31, 33, 35, 39, etc. are eliminated by 'no 11/33' or 'no 1s/5s/9s'). The logic is sound but the claim that 'cognitive saliency' forces the skip is a pseudoscience explanation for a process of elimination; change 'forces you to skip' to 'guides you to skip' or ensure the mathematical funnel is clear."
         }
       ],
-      "cost_usd": 0.030537
+      "cost_usd": 0.037638
     },
     "visuals": {
       "title": "Source scene visuals",
@@ -581,11 +621,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-12-30T17:52:23+00:00",
-      "ended_at": "2026-12-30T17:53:17+00:00",
-      "attempt": 2,
+      "status": "running",
+      "progress": 0,
+      "started_at": "2026-12-30T17:59:05+00:00",
+      "ended_at": null,
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "stock_video",
@@ -707,6 +747,21 @@
           "ts": "2026-12-30T17:53:17+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-30T17:58:56+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-30T17:59:05+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'stock_video'"
+        },
+        {
+          "ts": "2026-12-30T17:59:05+00:00",
+          "level": "info",
+          "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
         }
       ],
       "errors": [],
@@ -720,11 +775,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
-      "started_at": "2026-12-30T17:52:23+00:00",
-      "ended_at": "2026-12-30T17:52:58+00:00",
-      "attempt": 2,
+      "status": "running",
+      "progress": 0,
+      "started_at": "2026-12-30T17:59:05+00:00",
+      "ended_at": null,
+      "attempt": 3,
       "retries": 0,
       "max_retries": 2,
       "strategy": "primary_voice",
@@ -795,6 +850,21 @@
           "ts": "2026-12-30T17:52:58+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-30T17:58:56+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-30T17:59:05+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'primary_voice'"
+        },
+        {
+          "ts": "2026-12-30T17:59:05+00:00",
+          "level": "info",
+          "msg": "Narrating en with en-GB-RyanNeural"
         }
       ],
       "errors": [],
@@ -809,8 +879,8 @@
         "visuals"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-30T17:53:17+00:00",
       "ended_at": "2026-12-30T17:53:26+00:00",
       "attempt": 2,
@@ -939,6 +1009,11 @@
           "ts": "2026-12-30T17:53:26+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-30T17:58:56+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [],
@@ -959,8 +1034,8 @@
         "audio"
       ],
       "checkpoint": null,
-      "status": "done",
-      "progress": 100,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-30T17:53:17+00:00",
       "ended_at": "2026-12-30T17:54:12+00:00",
       "attempt": 2,
@@ -1026,6 +1101,11 @@
           "ts": "2026-12-30T17:54:12+00:00",
           "level": "info",
           "msg": "Finished"
+        },
+        {
+          "ts": "2026-12-30T17:58:56+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [],
@@ -1040,10 +1120,10 @@
         "packaging"
       ],
       "checkpoint": "C",
-      "status": "running",
-      "progress": 60,
+      "status": "queued",
+      "progress": 0,
       "started_at": "2026-12-30T17:54:12+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-30T17:58:56+00:00",
       "attempt": 3,
       "retries": 0,
       "max_retries": 2,
@@ -1132,6 +1212,31 @@
           "ts": "2026-12-30T17:58:46+00:00",
           "level": "info",
           "msg": "Gemini (gemini-3-flash-preview) answered in 270.7s (tokens in 1249, out 238, thinking 0)"
+        },
+        {
+          "ts": "2026-12-30T17:58:53+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-30T17:58:56+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 2.9s (tokens in 3490, out 5, thinking 0)"
+        },
+        {
+          "ts": "2026-12-30T17:58:56+00:00",
+          "level": "warning",
+          "msg": "1 blocking issue(s); sending back to: script"
+        },
+        {
+          "ts": "2026-12-30T17:58:56+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-30T17:58:56+00:00",
+          "level": "info",
+          "msg": "Reset: upstream step 'script' is being revised"
         }
       ],
       "errors": [
@@ -1143,7 +1248,7 @@
         }
       ],
       "feedback": [],
-      "cost_usd": 0.023668
+      "cost_usd": 0.025428
     }
   },
   "checkpoints": {
@@ -1183,7 +1288,7 @@
       "options": [],
       "choice": null,
       "comment": null,
-      "decided_at": "2026-12-30T17:52:23+00:00"
+      "decided_at": "2026-12-30T17:59:05+00:00"
     },
     "C": {
       "title": "Approve the final videos (never uploaded without your OK)",
@@ -1200,7 +1305,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-30T17:58:49+00:00",
+    "exported_at": "2026-12-30T17:59:13+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52797713336"
   }

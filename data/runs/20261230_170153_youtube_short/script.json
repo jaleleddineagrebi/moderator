@@ -3,17 +3,17 @@
   "scenes": [
     {
       "vo": {
-        "en": "Pick a random two-digit number."
+        "en": "Pick a random two-digit odd number."
       },
       "on_screen": {
         "en": "PICK A NUMBER"
       },
       "visual": {
-        "description": "Extreme close-up of a man's intense, focused eyes staring into the camera with golden neon lighting.",
+        "description": "Extreme close-up of a man's intense, focused eye reflecting golden neon light patterns.",
         "search_terms": [
-          "man eyes intense",
-          "cyberpunk portrait neon",
-          "male gaze camera"
+          "man eye intense",
+          "cyberpunk neon reflection",
+          "macro iris gaze"
         ],
         "prefer": "video"
       },
@@ -22,17 +22,17 @@
     },
     {
       "vo": {
-        "en": "Make it a two-digit number under fifty where both digits are odd, and both digits are completely different."
+        "en": "Make it under fifty. Both digits must be odd, and both must be different from each other."
       },
       "on_screen": {
-        "en": "BOTH DIGITS ODD & DIFFERENT"
+        "en": "ODD & DIFFERENT DIGITS"
       },
       "visual": {
-        "description": "Macro shot of a man's hand writing glowing mathematical symbols and numbers on a dark glass pane.",
+        "description": "Macro shot of a man's hand writing glowing mathematical numbers on a dark vertical glass surface.",
         "search_terms": [
           "hand writing glass",
           "neon math numbers",
-          "marker writing board"
+          "marker board motion"
         ],
         "prefer": "video"
       },
@@ -47,11 +47,11 @@
         "en": "LOCK IT IN"
       },
       "visual": {
-        "description": "A close-up of a vintage analog stopwatch ticking rapidly in a man's palm.",
+        "description": "A close-up of a vintage analog stopwatch ticking rapidly in a man's steady palm.",
         "search_terms": [
           "stopwatch running fast",
           "hands holding timer",
-          "analog clock ticking"
+          "ticking clock macro"
         ],
         "prefer": "video"
       },
@@ -60,13 +60,13 @@
     },
     {
       "vo": {
-        "en": "But here is the creepy part: you think you're being random, but your brain is being controlled."
+        "en": "But here is the creepy part: you think you're choosing freely, but I’ve already cornered your mind."
       },
       "on_screen": {
         "en": "YOU AREN'T RANDOM"
       },
       "visual": {
-        "description": "Abstract 3D animation of blue neural networks and synapses firing in a dark digital space.",
+        "description": "Abstract 3D animation of blue neural networks and digital synapses firing in a dark void.",
         "search_terms": [
           "abstract neural network",
           "blue data stream",
@@ -79,13 +79,13 @@
     },
     {
       "vo": {
-        "en": "You feel your choice was unique. But the number in your head right now is thirty-seven."
+        "en": "You're feeling unique, but the number in your head right now is thirty-seven."
       },
       "on_screen": {
         "en": "YOU CHOSE 37"
       },
       "visual": {
-        "description": "A retro mechanical split-flap display flipping through numbers until it stops sharply on 37.",
+        "description": "A retro mechanical split-flap display flipping through digits until it stops sharply on 37.",
         "search_terms": [
           "mechanical flip counter",
           "airport display board",
@@ -98,17 +98,17 @@
     },
     {
       "vo": {
-        "en": "Cognitive saliency forces you to skip ones, fives, and nines, funneling your mind into this specific trap."
+        "en": "Cognitive saliency guides you to skip ones, fives, and nines, funneling your brain into this specific psychological trap."
       },
       "on_screen": {
-        "en": "COGNITIVE MIND TRAP"
+        "en": "PSYCHOLOGICAL FUNNEL"
       },
       "visual": {
-        "description": "Overhead drone shot of a man walking through a complex geometric hedge maze.",
+        "description": "Overhead drone shot of a man walking quickly through a complex geometric hedge maze.",
         "search_terms": [
           "overhead maze runner",
           "man walking labyrinth",
-          "geometric path motion"
+          "top down movement"
         ],
         "prefer": "video"
       },
@@ -123,11 +123,11 @@
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "A close-up macro shot of a thumb pressing a glowing button on a futuristic smartphone screen.",
+        "description": "A close-up macro shot of a thumb pressing a glowing button on a smartphone screen in a dark room.",
         "search_terms": [
-          "finger tapping glass",
-          "phone screen glow",
-          "hand pressing bell"
+          "finger tapping screen",
+          "phone glow macro",
+          "hand pressing button"
         ],
         "prefer": "video"
       },
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 38.5
+    "en": 37.8
   }
 }
