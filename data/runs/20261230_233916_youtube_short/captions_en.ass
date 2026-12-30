@@ -12,45 +12,50 @@ Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.05,0:00:02.27,Headline,,0,0,0,,{\fad(150,150)}YOUR PHONE IS WATCHING
-Dialogue: 1,0:00:02.37,0:00:06.99,Headline,,0,0,0,,{\fad(150,150)}YOU ARE NOT SAFE
-Dialogue: 1,0:00:07.09,0:00:13.32,Headline,,0,0,0,,{\fad(150,150)}SILENT LOCATION TRACKING
-Dialogue: 1,0:00:13.42,0:00:18.14,Headline,,0,0,0,,{\fad(150,150)}EVEN IN AIRPLANE MODE
-Dialogue: 1,0:00:18.24,0:00:25.43,Headline,,0,0,0,,{\fad(150,150)}SEARCH WI-FI SCANNING
-Dialogue: 1,0:00:25.53,0:00:31.16,Headline,,0,0,0,,{\fad(150,150)}STOP ROGUE BEACONS
-Dialogue: 1,0:00:31.26,0:00:36.93,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
-Dialogue: 0,0:00:00.08,0:00:00.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}phone{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:00.83,0:00:01.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}secretly{\c&H00FFFFFF&} watching you
-Dialogue: 0,0:00:02.39,0:00:03.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You tap {\c&H0000E5FF&}Wi-Fi{\c&H00FFFFFF&}
-Dialogue: 0,0:00:03.42,0:00:03.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}off in the
-Dialogue: 0,0:00:03.88,0:00:05.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}control center {\c&H0000E5FF&}assuming{\c&H00FFFFFF&}
-Dialogue: 0,0:00:05.14,0:00:06.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}you're{\c&H00FFFFFF&} safe You're
-Dialogue: 0,0:00:06.18,0:00:06.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}not
-Dialogue: 0,0:00:07.13,0:00:08.06,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}By {\c&H0000E5FF&}default{\c&H00FFFFFF&} your
-Dialogue: 0,0:00:08.07,0:00:09.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}operating system {\c&H0000E5FF&}continuously{\c&H00FFFFFF&}
-Dialogue: 0,0:00:09.56,0:00:10.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}scans {\c&H0000E5FF&}nearby{\c&H00FFFFFF&} public
-Dialogue: 0,0:00:10.87,0:00:11.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}networks{\c&H00FFFFFF&} to log
-Dialogue: 0,0:00:11.89,0:00:12.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your physical {\c&H0000E5FF&}movements{\c&H00FFFFFF&}
-Dialogue: 0,0:00:13.46,0:00:14.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
-Dialogue: 0,0:00:14.09,0:00:14.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}see the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&}
-Dialogue: 0,0:00:14.79,0:00:15.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}part
-Dialogue: 0,0:00:15.65,0:00:16.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}apps {\c&H0000E5FF&}track{\c&H00FFFFFF&} this
-Dialogue: 0,0:00:16.53,0:00:17.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}even in {\c&H0000E5FF&}airplane{\c&H00FFFFFF&}
-Dialogue: 0,0:00:17.36,0:00:17.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mode
-Dialogue: 0,0:00:18.27,0:00:19.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Grab your {\c&H0000E5FF&}device{\c&H00FFFFFF&}
-Dialogue: 0,0:00:19.59,0:00:20.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Open {\c&H0000E5FF&}Settings{\c&H00FFFFFF&} search
-Dialogue: 0,0:00:20.88,0:00:22.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wi-Fi {\c&H0000E5FF&}scanning{\c&H00FFFFFF&} and
-Dialogue: 0,0:00:22.24,0:00:23.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}switch{\c&H00FFFFFF&} both Wi-Fi
-Dialogue: 0,0:00:23.62,0:00:24.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}Bluetooth{\c&H00FFFFFF&} scanning
-Dialogue: 0,0:00:24.69,0:00:25.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}off
-Dialogue: 0,0:00:25.55,0:00:26.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Killing{\c&H00FFFFFF&} these hidden
-Dialogue: 0,0:00:26.30,0:00:27.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}switches {\c&H0000E5FF&}instantly{\c&H00FFFFFF&} blocks
-Dialogue: 0,0:00:27.71,0:00:29.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}background{\c&H00FFFFFF&} location beacons
-Dialogue: 0,0:00:29.30,0:00:30.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}saves{\c&H00FFFFFF&} huge
-Dialogue: 0,0:00:30.32,0:00:30.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}battery
-Dialogue: 0,0:00:31.30,0:00:32.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
-Dialogue: 0,0:00:32.45,0:00:33.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}digital{\c&H00FFFFFF&} privacy hack
-Dialogue: 0,0:00:33.52,0:00:34.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} CHECKED
-Dialogue: 0,0:00:34.56,0:00:34.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if {\c&H0000E5FF&}yours{\c&H00FFFFFF&} was
-Dialogue: 0,0:00:34.99,0:00:35.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}on {\c&H0000E5FF&}which{\c&H00FFFFFF&} is
-Dialogue: 0,0:00:35.56,0:00:35.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why
+Dialogue: 1,0:00:00.05,0:00:02.75,Headline,,0,0,0,,{\fad(150,150)}WIFI NEVER TURNS OFF
+Dialogue: 1,0:00:02.85,0:00:07.86,Headline,,0,0,0,,{\fad(150,150)}YOU ARE BEING TRACKED
+Dialogue: 1,0:00:07.96,0:00:13.83,Headline,,0,0,0,,{\fad(150,150)}SECRET LOCATION MAPPING
+Dialogue: 1,0:00:13.93,0:00:20.47,Headline,,0,0,0,,{\fad(150,150)}EVEN WITHOUT SIGNAL
+Dialogue: 1,0:00:20.57,0:00:27.35,Headline,,0,0,0,,{\fad(150,150)}SEARCH FOR SCANNING
+Dialogue: 1,0:00:27.45,0:00:33.92,Headline,,0,0,0,,{\fad(150,150)}KILL THE BEACONS
+Dialogue: 1,0:00:34.02,0:00:40.24,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:01.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}phone's{\c&H00FFFFFF&} Wi-Fi
+Dialogue: 0,0:00:01.38,0:00:02.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}never{\c&H00FFFFFF&} turns off
+Dialogue: 0,0:00:02.87,0:00:03.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}toggle{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:03.49,0:00:03.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}switch{\c&H00FFFFFF&} in the
+Dialogue: 0,0:00:03.94,0:00:05.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}menu and {\c&H0000E5FF&}think{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.11,0:00:05.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you are {\c&H0000E5FF&}invisible{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.18,0:00:06.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You are {\c&H0000E5FF&}actually{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.80,0:00:07.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}being {\c&H0000E5FF&}tracked{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.99,0:00:09.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your phone {\c&H0000E5FF&}secretly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.02,0:00:10.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}pings every {\c&H0000E5FF&}router{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.17,0:00:10.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}pass{\c&H00FFFFFF&} to
+Dialogue: 0,0:00:10.69,0:00:11.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}map your {\c&H0000E5FF&}exact{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.41,0:00:12.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}location{\c&H00FFFFFF&} in a
+Dialogue: 0,0:00:12.19,0:00:13.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}massive {\c&H0000E5FF&}database{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.96,0:00:14.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:14.69,0:00:15.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}see the {\c&H0000E5FF&}creepy{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.39,0:00:15.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}part
+Dialogue: 0,0:00:16.12,0:00:16.66,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Even {\c&H0000E5FF&}without{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:16.68,0:00:17.12,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}signal
+Dialogue: 0,0:00:17.55,0:00:18.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}apps{\c&H00FFFFFF&} can use
+Dialogue: 0,0:00:18.28,0:00:18.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}these{\c&H00FFFFFF&} scans to
+Dialogue: 0,0:00:18.95,0:00:20.08,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}pinpoint{\c&H00FFFFFF&} your location
+Dialogue: 0,0:00:20.60,0:00:21.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Stop{\c&H00FFFFFF&} this now
+Dialogue: 0,0:00:21.82,0:00:22.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Go to {\c&H0000E5FF&}Settings{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.75,0:00:23.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}search for {\c&H0000E5FF&}scanning{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.90,0:00:24.77,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}find{\c&H00FFFFFF&} both
+Dialogue: 0,0:00:24.78,0:00:26.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wi-Fi and {\c&H0000E5FF&}Bluetooth{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.08,0:00:26.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}scanning{\c&H00FFFFFF&} toggles
+Dialogue: 0,0:00:27.48,0:00:28.28,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Turn{\c&H00FFFFFF&} them off
+Dialogue: 0,0:00:28.65,0:00:29.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}This {\c&H0000E5FF&}kills{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:29.33,0:00:30.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}background{\c&H00FFFFFF&} beacons and
+Dialogue: 0,0:00:30.88,0:00:31.85,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}instantly{\c&H00FFFFFF&} makes your
+Dialogue: 0,0:00:31.87,0:00:32.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}phone {\c&H0000E5FF&}battery{\c&H00FFFFFF&} last
+Dialogue: 0,0:00:32.94,0:00:33.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}way {\c&H0000E5FF&}longer{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.05,0:00:34.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for more
+Dialogue: 0,0:00:34.94,0:00:36.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}digital {\c&H0000E5FF&}survival{\c&H00FFFFFF&} hacks
+Dialogue: 0,0:00:36.21,0:00:37.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} DONE
+Dialogue: 0,0:00:37.10,0:00:37.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}if you were
+Dialogue: 0,0:00:37.38,0:00:38.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}being {\c&H0000E5FF&}tracked{\c&H00FFFFFF&} which
+Dialogue: 0,0:00:38.25,0:00:39.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
