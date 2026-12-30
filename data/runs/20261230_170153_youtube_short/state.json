@@ -622,7 +622,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 0,
+      "progress": 29,
       "started_at": "2026-12-30T17:59:05+00:00",
       "ended_at": null,
       "attempt": 3,
@@ -762,6 +762,16 @@
           "ts": "2026-12-30T17:59:05+00:00",
           "level": "info",
           "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
+        },
+        {
+          "ts": "2026-12-30T17:59:37+00:00",
+          "level": "info",
+          "msg": "scene_01: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-30T17:59:37+00:00",
+          "level": "info",
+          "msg": "scene_02: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -776,7 +786,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 0,
+      "progress": 80,
       "started_at": "2026-12-30T17:59:05+00:00",
       "ended_at": null,
       "attempt": 3,
@@ -865,6 +875,16 @@
           "ts": "2026-12-30T17:59:05+00:00",
           "level": "info",
           "msg": "Narrating en with en-GB-RyanNeural"
+        },
+        {
+          "ts": "2026-12-30T17:59:26+00:00",
+          "level": "info",
+          "msg": "en voiceover: 39.1s"
+        },
+        {
+          "ts": "2026-12-30T17:59:26+00:00",
+          "level": "info",
+          "msg": "Generating an ambient music bed (no library tracks): progression #2, transpose -1, 6s chords"
         }
       ],
       "errors": [],
@@ -1305,7 +1325,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-30T17:59:13+00:00",
+    "exported_at": "2026-12-30T17:59:38+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52797713336"
   }
