@@ -3,128 +3,135 @@
   "scenes": [
     {
       "vo": {
-        "en": "Your phone is secretly watching you."
+        "en": "Your phone's Wi-Fi never turns off."
       },
       "on_screen": {
-        "en": "YOUR PHONE IS WATCHING"
+        "en": "WIFI NEVER TURNS OFF"
       },
       "visual": {
-        "description": "Extreme close-up of a man's fingers scrolling through glowing smartphone screens in a pitch black room.",
+        "description": "A man in a dim room looks intensely at his glowing smartphone screen while shadows dance behind him.",
         "search_terms": [
-          "man using smartphone",
-          "dark room screen glow",
-          "scrolling phone screen"
+          "man using smartphone dark",
+          "glowing phone screen",
+          "moody tech lighting"
         ],
         "prefer": "video"
       },
+      "chapter": "The Hidden Scan",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "You tap Wi-Fi off in the control center, assuming you're safe. You're not."
+        "en": "You toggle the switch in the menu and think you are invisible. You are actually being tracked."
       },
       "on_screen": {
-        "en": "YOU ARE NOT SAFE"
+        "en": "YOU ARE BEING TRACKED"
       },
       "visual": {
-        "description": "Macro shot of a finger tapping a quick-toggle icon on a modern smartphone display.",
+        "description": "Macro shot of a man's thumb flipping a toggle switch on a high-definition smartphone display.",
         "search_terms": [
-          "finger tapping screen",
-          "mobile touch interface",
-          "hand holding phone"
+          "finger swiping screen",
+          "mobile app interface",
+          "touch screen tap"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_02"
     },
     {
       "vo": {
-        "en": "By default, your operating system continuously scans nearby public networks to log your physical movements."
+        "en": "Your phone secretly pings every router you pass to map your exact location in a massive database."
       },
       "on_screen": {
-        "en": "SILENT LOCATION TRACKING"
+        "en": "SECRET LOCATION MAPPING"
       },
       "visual": {
-        "description": "High-angle timelapse of an urban street intersection filled with walking pedestrians and moving vehicles.",
+        "description": "An aerial drone shot of a busy urban intersection with cars and pedestrians moving in patterns.",
         "search_terms": [
-          "city pedestrians timelapse",
-          "crosswalk crowd movement",
-          "urban street traffic"
+          "city drone shot",
+          "traffic intersection overhead",
+          "night city streets"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_03"
     },
     {
       "vo": {
-        "en": "Wait until you see the creepy part: apps track this even in airplane mode."
+        "en": "Wait until you see the creepy part. Even without a signal, apps can use these scans to pinpoint your location."
       },
       "on_screen": {
-        "en": "EVEN IN AIRPLANE MODE"
+        "en": "EVEN WITHOUT SIGNAL"
       },
       "visual": {
-        "description": "Dolly shot down a dark server room hallway filled with blinking blue and cyan rack lights.",
+        "description": "Abstract digital visualization of blue data lines connecting across a dark grid.",
         "search_terms": [
-          "data server lights",
-          "server rack corridor",
-          "flashing computer network"
+          "digital world network",
+          "data stream lines",
+          "abstract cyber connection"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "Grab your device. Open Settings, search Wi-Fi scanning, and switch both Wi-Fi and Bluetooth scanning off."
+        "en": "Stop this now. Go to Settings, search for scanning, and find both Wi-Fi and Bluetooth scanning toggles."
       },
       "on_screen": {
-        "en": "SEARCH WI-FI SCANNING"
+        "en": "SEARCH FOR SCANNING"
       },
       "visual": {
-        "description": "Overhead view of a man navigating through a system settings menu on a phone at a clean desk.",
+        "description": "Close up of a man's hands quickly navigating through a smartphone system settings menu at a clean desk.",
         "search_terms": [
-          "man navigating phone",
-          "phone menu scrolling",
-          "office desk phone"
+          "typing on smartphone",
+          "scrolling phone menu",
+          "hands using device"
         ],
         "prefer": "video"
       },
+      "chapter": "The Solution",
       "id": "scene_05"
     },
     {
       "vo": {
-        "en": "Killing these hidden switches instantly blocks background location beacons and saves huge battery."
+        "en": "Turn them off. This kills the background beacons and instantly makes your phone battery last way longer."
       },
       "on_screen": {
-        "en": "STOP ROGUE BEACONS"
+        "en": "KILL THE BEACONS"
       },
       "visual": {
-        "description": "Futuristic digital dashboard interface displaying a battery charge level rising rapidly with neon glowing lines.",
+        "description": "A digital battery icon fills with green energy and sparks of electricity on a dark background.",
         "search_terms": [
-          "battery percentage charging",
-          "digital battery icon",
-          "power level meter"
+          "battery energy icon",
+          "glowing electric bolt",
+          "power charging progress"
         ],
         "prefer": "video"
       },
+      "chapter": "",
       "id": "scene_06"
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's digital privacy hack, and comment 'CHECKED' if yours was on, which is why..."
+        "en": "Subscribe for more digital survival hacks and comment DONE if you were being tracked, which is exactly why..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "Frontal shot of a man looking directly into camera with intense focus against moody studio lighting.",
+        "description": "A focused man looks directly into the camera lens with a confident expression in a tech-themed studio.",
         "search_terms": [
-          "man looking at camera",
-          "cyberpunk neon lights",
-          "confident male portrait"
+          "man confident look",
+          "serious face portrait",
+          "man nodding head"
         ],
         "prefer": "video"
       },
+      "chapter": "Take Control",
       "id": "scene_07"
     }
   ],
@@ -133,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 33.8
+    "en": 40.7
   }
 }
