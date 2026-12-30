@@ -834,10 +834,10 @@
       "checkpoint": "C",
       "status": "running",
       "progress": 60,
-      "started_at": "2026-12-30T17:26:42+00:00",
+      "started_at": "2026-12-30T17:36:47+00:00",
       "ended_at": null,
-      "attempt": 1,
-      "retries": 0,
+      "attempt": 2,
+      "retries": 1,
       "max_retries": 2,
       "strategy": "full_review",
       "inputs": {
@@ -860,9 +860,31 @@
           "ts": "2026-12-30T17:26:46+00:00",
           "level": "info",
           "msg": "Asking Gemini (gemini-3.8-flash, medium complexity, thinking low)"
+        },
+        {
+          "ts": "2026-12-30T17:36:46+00:00",
+          "level": "error",
+          "msg": "ReadTimeout: "
+        },
+        {
+          "ts": "2026-12-30T17:36:47+00:00",
+          "level": "info",
+          "msg": "Attempt 2/3, strategy 'full_review'"
+        },
+        {
+          "ts": "2026-12-30T17:36:50+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "ts": "2026-12-30T17:36:46+00:00",
+          "attempt": 1,
+          "strategy": "full_review",
+          "error": "ReadTimeout: "
+        }
+      ],
       "feedback": [],
       "cost_usd": 0.0
     }
@@ -921,7 +943,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-30T17:26:52+00:00",
+    "exported_at": "2026-12-30T17:36:55+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52797713336"
   }
