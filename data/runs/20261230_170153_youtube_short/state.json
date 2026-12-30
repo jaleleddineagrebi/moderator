@@ -69,11 +69,11 @@
   "ended_at": null,
   "revision_rounds": 1,
   "cost": {
-    "total_usd": 0.063553,
+    "total_usd": 0.07625,
     "budget_usd": 1.0,
     "by_agent": {
       "trend_researcher": 0.022939,
-      "scriptwriter": 0.017839,
+      "scriptwriter": 0.030537,
       "packaging": 0.000446,
       "qa_reviewer": 0.022329
     }
@@ -463,10 +463,10 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "running",
-      "progress": 10,
+      "status": "done",
+      "progress": 100,
       "started_at": "2026-12-30T17:51:35+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-30T17:52:23+00:00",
       "attempt": 2,
       "retries": 0,
       "max_retries": 2,
@@ -542,6 +542,26 @@
           "ts": "2026-12-30T17:51:48+00:00",
           "level": "warning",
           "msg": "Model 'gemini-3.8-flash' returned 503; falling back to 'gemini-3-flash-preview'"
+        },
+        {
+          "ts": "2026-12-30T17:52:23+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3-flash-preview) answered in 48.1s (tokens in 2271, out 1041, thinking 2813)"
+        },
+        {
+          "ts": "2026-12-30T17:52:23+00:00",
+          "level": "info",
+          "msg": "Estimated narration: en 38.5s"
+        },
+        {
+          "ts": "2026-12-30T17:52:23+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2026-12-30T17:52:23+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve)"
         }
       ],
       "errors": [],
@@ -552,7 +572,7 @@
           "comment": "QA found:\n[en] accuracy review: In scene_02, the instructions omit the requirement that both digits must be odd. Without specifying that both digits are odd, numbers starting with 2 and 4 (e.g., 23, 27, 43, 47) are valid, breaking the psychological force and making the explanation in scene_06 inaccurate. Change VO to: 'Make it a two-digit number under fifty where both digits are odd, and both digits are completely different from each other.' and change on_screen to: 'BOTH DIGITS ODD & DIFFERENT'."
         }
       ],
-      "cost_usd": 0.017839
+      "cost_usd": 0.030537
     },
     "visuals": {
       "title": "Source scene visuals",
@@ -561,11 +581,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "queued",
+      "status": "running",
       "progress": 0,
-      "started_at": "2026-12-30T17:24:50+00:00",
-      "ended_at": "2026-12-30T17:25:48+00:00",
-      "attempt": 1,
+      "started_at": "2026-12-30T17:52:23+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "stock_video",
@@ -637,6 +657,16 @@
           "ts": "2026-12-30T17:51:35+00:00",
           "level": "info",
           "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-30T17:52:23+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'stock_video'"
+        },
+        {
+          "ts": "2026-12-30T17:52:23+00:00",
+          "level": "info",
+          "msg": "Visual diversity: excluding 300 footage sources used in recent Shorts"
         }
       ],
       "errors": [],
@@ -650,11 +680,11 @@
         "script"
       ],
       "checkpoint": null,
-      "status": "queued",
+      "status": "running",
       "progress": 0,
-      "started_at": "2026-12-30T17:24:50+00:00",
-      "ended_at": "2026-12-30T17:25:34+00:00",
-      "attempt": 1,
+      "started_at": "2026-12-30T17:52:23+00:00",
+      "ended_at": null,
+      "attempt": 2,
       "retries": 0,
       "max_retries": 2,
       "strategy": "primary_voice",
@@ -700,6 +730,16 @@
           "ts": "2026-12-30T17:51:35+00:00",
           "level": "info",
           "msg": "Reset: upstream step 'script' is being revised"
+        },
+        {
+          "ts": "2026-12-30T17:52:23+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'primary_voice'"
+        },
+        {
+          "ts": "2026-12-30T17:52:23+00:00",
+          "level": "info",
+          "msg": "Narrating en with en-GB-RyanNeural"
         }
       ],
       "errors": [],
@@ -1019,11 +1059,11 @@
       "type": "approve",
       "step": "script",
       "route_to": "script",
-      "status": "idle",
+      "status": "approved",
       "options": [],
       "choice": null,
       "comment": null,
-      "decided_at": "2026-12-30T17:24:50+00:00"
+      "decided_at": "2026-12-30T17:52:23+00:00"
     },
     "C": {
       "title": "Approve the final videos (never uploaded without your OK)",
@@ -1040,7 +1080,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-30T17:52:03+00:00",
+    "exported_at": "2026-12-30T17:52:41+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52797713336"
   }

@@ -3,38 +3,36 @@
   "scenes": [
     {
       "vo": {
-        "en": "Quickly pick a number right now."
+        "en": "Pick a random two-digit number."
       },
       "on_screen": {
-        "en": "PICK A NUMBER NOW"
+        "en": "PICK A NUMBER"
       },
       "visual": {
-        "description": "Close-up of a focused man's eyes staring directly into the camera under moody neon amber lighting.",
+        "description": "Extreme close-up of a man's intense, focused eyes staring into the camera with golden neon lighting.",
         "search_terms": [
           "man eyes intense",
-          "cyberpunk neon portrait",
-          "male intense gaze",
-          "dramatic lighting face"
+          "cyberpunk portrait neon",
+          "male gaze camera"
         ],
         "prefer": "video"
       },
-      "chapter": "",
+      "chapter": "The Challenge",
       "id": "scene_01"
     },
     {
       "vo": {
-        "en": "Make it a two-digit odd number under fifty. Both digits must be completely different from each other."
+        "en": "Make it a two-digit number under fifty where both digits are odd, and both digits are completely different."
       },
       "on_screen": {
-        "en": "ODD UNDER FIFTY"
+        "en": "BOTH DIGITS ODD & DIFFERENT"
       },
       "visual": {
-        "description": "Close-up shot of a man's hand writing glowing mathematical figures on a dark glass board.",
+        "description": "Macro shot of a man's hand writing glowing mathematical symbols and numbers on a dark glass pane.",
         "search_terms": [
           "hand writing glass",
-          "chalkboard math calculations",
-          "person writing marker",
-          "equations dark background"
+          "neon math numbers",
+          "marker writing board"
         ],
         "prefer": "video"
       },
@@ -43,18 +41,17 @@
     },
     {
       "vo": {
-        "en": "Lock it in. That means no eleven, and definitely no thirty-three. Got your number? Hold it tight."
+        "en": "Lock it in. No eleven, and definitely no thirty-three. Focus on that specific number right now."
       },
       "on_screen": {
         "en": "LOCK IT IN"
       },
       "visual": {
-        "description": "Macro shot of golden sand falling rapidly through a vintage brass hourglass.",
+        "description": "A close-up of a vintage analog stopwatch ticking rapidly in a man's palm.",
         "search_terms": [
-          "hourglass sand falling",
-          "brass timer running",
-          "antique hourglass macro",
-          "time running out"
+          "stopwatch running fast",
+          "hands holding timer",
+          "analog clock ticking"
         ],
         "prefer": "video"
       },
@@ -63,38 +60,36 @@
     },
     {
       "vo": {
-        "en": "Wait, do not change your mind now, because your subconscious brain just fell into a trap."
+        "en": "But here is the creepy part: you think you're being random, but your brain is being controlled."
       },
       "on_screen": {
-        "en": "DON'T CHANGE IT"
+        "en": "YOU AREN'T RANDOM"
       },
       "visual": {
-        "description": "Cinematic 3D animation of electrical synapses firing rapidly across neural pathways in deep space.",
+        "description": "Abstract 3D animation of blue neural networks and synapses firing in a dark digital space.",
         "search_terms": [
-          "neural network glowing",
-          "synapse brain firing",
-          "electric neuron network",
-          "brain pulse animation"
+          "abstract neural network",
+          "blue data stream",
+          "digital synapse fire"
         ],
         "prefer": "video"
       },
-      "chapter": "",
+      "chapter": "The Mind Hack",
       "id": "scene_04"
     },
     {
       "vo": {
-        "en": "You genuinely believe you made an unpredictable choice. But the number in your head is thirty-seven."
+        "en": "You feel your choice was unique. But the number in your head right now is thirty-seven."
       },
       "on_screen": {
         "en": "YOU CHOSE 37"
       },
       "visual": {
-        "description": "Dramatic zoom-in on an analog split-flap mechanical board flipping and stopping sharply on the number thirty-seven.",
+        "description": "A retro mechanical split-flap display flipping through numbers until it stops sharply on 37.",
         "search_terms": [
-          "split flap display",
           "mechanical flip counter",
-          "digital counter numbers",
-          "neon sign numerals"
+          "airport display board",
+          "retro split flap"
         ],
         "prefer": "video"
       },
@@ -103,18 +98,17 @@
     },
     {
       "vo": {
-        "en": "Cognitive research reveals your brain instinctively skips numbers ending in one, five, and nine, funneling everyone directly here."
+        "en": "Cognitive saliency forces you to skip ones, fives, and nines, funneling your mind into this specific trap."
       },
       "on_screen": {
-        "en": "THE 37 MIND TRAP"
+        "en": "COGNITIVE MIND TRAP"
       },
       "visual": {
-        "description": "Top-down overhead aerial shot of a lone man navigating through a massive geometric hedge labyrinth.",
+        "description": "Overhead drone shot of a man walking through a complex geometric hedge maze.",
         "search_terms": [
-          "aerial hedge maze",
-          "man labyrinth overhead",
-          "geometric puzzle maze",
-          "top down maze"
+          "overhead maze runner",
+          "man walking labyrinth",
+          "geometric path motion"
         ],
         "prefer": "video"
       },
@@ -123,18 +117,17 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's daily mind test and comment your number if I failed, so replay this clip and..."
+        "en": "Subscribe for tomorrow's brain test and comment your number if I failed, which is exactly why you..."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
       },
       "visual": {
-        "description": "Macro shot of a man's thumb tapping an illuminated futuristic glass screen with glowing notifications.",
+        "description": "A close-up macro shot of a thumb pressing a glowing button on a futuristic smartphone screen.",
         "search_terms": [
-          "finger tapping screen",
-          "holographic user interface",
-          "touchscreen interaction macro",
-          "hand holding smartphone"
+          "finger tapping glass",
+          "phone screen glow",
+          "hand pressing bell"
         ],
         "prefer": "video"
       },
@@ -147,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 39.3
+    "en": 38.5
   }
 }
