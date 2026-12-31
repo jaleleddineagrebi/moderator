@@ -540,7 +540,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 0,
+      "progress": 37,
       "started_at": "2026-12-31T06:28:30+00:00",
       "ended_at": null,
       "attempt": 2,
@@ -645,6 +645,21 @@
           "ts": "2026-12-31T06:28:30+00:00",
           "level": "info",
           "msg": "Replacing scene_05; keeping 0 unchanged scene(s)"
+        },
+        {
+          "ts": "2026-12-31T06:28:45+00:00",
+          "level": "info",
+          "msg": "scene_01: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-31T06:28:45+00:00",
+          "level": "info",
+          "msg": "scene_02: stock_video (pixabay)"
+        },
+        {
+          "ts": "2026-12-31T06:28:48+00:00",
+          "level": "info",
+          "msg": "scene_03: stock_video (pixabay)"
         }
       ],
       "errors": [],
@@ -665,7 +680,7 @@
       ],
       "checkpoint": null,
       "status": "running",
-      "progress": 0,
+      "progress": 80,
       "started_at": "2026-12-31T06:28:30+00:00",
       "ended_at": null,
       "attempt": 2,
@@ -724,6 +739,16 @@
           "ts": "2026-12-31T06:28:30+00:00",
           "level": "info",
           "msg": "Narrating en with en-US-AvaMultilingualNeural"
+        },
+        {
+          "ts": "2026-12-31T06:28:59+00:00",
+          "level": "info",
+          "msg": "en voiceover: 38.2s"
+        },
+        {
+          "ts": "2026-12-31T06:28:59+00:00",
+          "level": "info",
+          "msg": "Generating an ambient music bed (no library tracks): progression #4, transpose -2, 4s chords"
         }
       ],
       "errors": [],
@@ -1047,7 +1072,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2026-12-31T06:28:40+00:00",
+    "exported_at": "2026-12-31T06:29:07+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/52915618869"
   }
