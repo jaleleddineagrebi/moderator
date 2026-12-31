@@ -1,0 +1,138 @@
+{
+  "title": "The False Memory Brain Trap",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Memorize these exact six words."
+      },
+      "on_screen": {
+        "en": "MEMORIZE THESE 6 WORDS"
+      },
+      "visual": {
+        "description": "Luminous 3D digital brain pulsing with rapid synaptic electrical flashes against a dark cybernetic backdrop.",
+        "search_terms": [
+          "digital brain pulse",
+          "glowing neural network",
+          "cyber abstract motion"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Ready? Bed. Awake. Rest. Tired. Snore. Blanket. Lock every single word inside your head."
+      },
+      "on_screen": {
+        "en": "LOCK THEM IN"
+      },
+      "visual": {
+        "description": "Fast-paced cinematic montage showing an alarm clock ticking rapidly and a man restless in bed in low moody lighting.",
+        "search_terms": [
+          "vintage alarm clock",
+          "man tossing turning",
+          "hands folding blanket"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Now clear your mind completely. Take a breath and count backwards: three, two, one."
+      },
+      "on_screen": {
+        "en": "COUNT DOWN: 3, 2, 1"
+      },
+      "visual": {
+        "description": "Extreme macro close-up of dark sand streaming rapidly through a glass hourglass with motion blur.",
+        "search_terms": [
+          "hourglass sand falling",
+          "countdown digital timer",
+          "smoke vortex motion"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Here is the creepy part. Answer honestly: did I ever say the word 'sleep'?"
+      },
+      "on_screen": {
+        "en": "DID YOU HEAR IT?"
+      },
+      "visual": {
+        "description": "Extreme macro shot of a man's eye with the pupil suddenly dilating under dramatic high-contrast neon illumination.",
+        "search_terms": [
+          "eye pupil dilating",
+          "man looking confused",
+          "macro eye blinking"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Over eighty percent of people swear I said it. But rewind and check—I never said sleep."
+      },
+      "on_screen": {
+        "en": "I NEVER SAID IT"
+      },
+      "visual": {
+        "description": "Fast rewind visual effects with retro tape static lines and digital glitch distortion tearing across the frame.",
+        "search_terms": [
+          "vhs rewind glitch",
+          "tape rewinding motion",
+          "screen static distortion"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Your brain triggered an instant false memory, automatically hallucinating the missing word because your synapses connected them."
+      },
+      "on_screen": {
+        "en": "FALSE MEMORY TRAP"
+      },
+      "visual": {
+        "description": "Intricate golden mechanical clock gears rapidly turning and interlocking amid luminous optical flares.",
+        "search_terms": [
+          "gears spinning macro",
+          "clockwork mechanism motion",
+          "abstract light streaks"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's mind test, and comment if you got trapped! Your memory glitched, which forces you to..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "Point-of-view shot of a man's finger tapping a glowing interactive holographic screen in a futuristic dark room.",
+        "search_terms": [
+          "finger pressing screen",
+          "holographic button tap",
+          "futuristic interface glowing"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "interactive-false-memory-word-trap",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 35.6
+  }
+}
