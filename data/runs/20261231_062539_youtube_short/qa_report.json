@@ -1,12 +1,12 @@
 {
   "passed": false,
-  "revision_round": 0,
+  "revision_round": 1,
   "checks": [
     {
       "check": "length",
       "lang": "en",
       "ok": true,
-      "detail": "36.7s (must be under 60s; target 32-50s)",
+      "detail": "38.9s (must be under 60s; target 32-50s)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -14,7 +14,7 @@
       "check": "target length",
       "lang": "en",
       "ok": true,
-      "detail": "36.7s",
+      "detail": "38.9s",
       "send_to": null,
       "severity": "minor"
     },
@@ -46,7 +46,7 @@
       "check": "loudness",
       "lang": "en",
       "ok": true,
-      "detail": "-14.6 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
+      "detail": "-14.5 LUFS, peak -1.5 dBFS (target -14 LUFS, peak <= -1)",
       "send_to": null,
       "severity": "blocker"
     },
@@ -54,7 +54,7 @@
       "check": "hook timing",
       "lang": "en",
       "ok": true,
-      "detail": "scene_01 spoken in 2.7s (target <= 4s)",
+      "detail": "scene_01 spoken in 2.3s (target <= 4s)",
       "send_to": null,
       "severity": "minor"
     },
@@ -62,7 +62,7 @@
       "check": "caption sync",
       "lang": "en",
       "ok": true,
-      "detail": "98 words, 35 caption events",
+      "detail": "105 words, 38 caption events",
       "send_to": null,
       "severity": "blocker"
     },
@@ -94,15 +94,15 @@
       "check": "accuracy review",
       "lang": "en",
       "ok": false,
-      "detail": "The claim that the ring finger is 'paralyzed' is medically inaccurate; it is simply mechanically constrained by the extensor tendons. Change 'paralyzed' to 'trapped' or 'stuck' in scene_01 (VO and on-screen) and title to avoid misleading medical claims.",
+      "detail": "The script claims it is 'physically impossible' to move the ring finger. While extremely difficult for most due to shared tendons, some people with high flexibility or independent tendon structures can lift it. Change 'It is physically impossible to move' to 'For most, it is physically impossible to move'.",
       "send_to": "script",
-      "severity": "blocker"
+      "severity": "minor"
     },
     {
       "check": "people rule",
       "lang": null,
       "ok": false,
-      "detail": "scene_05: shows a woman's back, hair, and lower body in tight athletic wear across all three frames. Replace with footage without women (a face-only close-up is the only exception).",
+      "detail": "scene_06: A woman is visible from the waist up, including her torso and shoulders, throughout the scene.. Replace with footage without women (a face-only close-up is the only exception).",
       "send_to": "visuals",
       "severity": "blocker"
     }
