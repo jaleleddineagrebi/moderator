@@ -1,4 +1,4 @@
-# QA report: CHANGES NEEDED
+# QA report: PASSED
 
 - ✅ **length** [en]: 38.9s (must be under 60s; target 32-50s)
 - ✅ **target length** [en]: 38.9s
@@ -12,4 +12,4 @@
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
 - ⚠️ **accuracy review** [en]: The script claims it is 'physically impossible' to move the ring finger. While extremely difficult for most due to shared tendons, some people with high flexibility or independent tendon structures can lift it. Change 'It is physically impossible to move' to 'For most, it is physically impossible to move'.
-- ❌ **people rule**: scene_06: A woman is visible from the waist up, including her torso and shoulders, throughout the scene.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
+- ✅ **people rule**: no women beyond face close-ups in 8 scenes and 1 thumbnail(s)
