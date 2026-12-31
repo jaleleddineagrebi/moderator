@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.49,Headline,,0,0,0,,{\fad(150,150)}MEMORIZE THESE 6 WORDS
+Dialogue: 1,0:00:02.59,0:00:10.93,Headline,,0,0,0,,{\fad(150,150)}LOCK THEM IN
+Dialogue: 1,0:00:11.03,0:00:15.84,Headline,,0,0,0,,{\fad(150,150)}COUNT DOWN: 3, 2, 1
+Dialogue: 1,0:00:15.94,0:00:20.95,Headline,,0,0,0,,{\fad(150,150)}DID YOU HEAR IT?
+Dialogue: 1,0:00:21.05,0:00:26.49,Headline,,0,0,0,,{\fad(150,150)}I NEVER SAID IT
+Dialogue: 1,0:00:26.59,0:00:33.49,Headline,,0,0,0,,{\fad(150,150)}FALSE MEMORY TRAP
+Dialogue: 1,0:00:33.59,0:00:40.79,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.08,0:00:01.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Memorize{\c&H00FFFFFF&} these exact
+Dialogue: 0,0:00:01.28,0:00:02.10,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}six {\c&H0000E5FF&}words{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.62,0:00:03.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Ready
+Dialogue: 0,0:00:03.33,0:00:03.73,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Bed
+Dialogue: 0,0:00:04.10,0:00:04.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Awake
+Dialogue: 0,0:00:05.00,0:00:05.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Rest
+Dialogue: 0,0:00:05.87,0:00:06.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Tired
+Dialogue: 0,0:00:06.72,0:00:07.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Snore
+Dialogue: 0,0:00:07.54,0:00:08.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Blanket
+Dialogue: 0,0:00:08.48,0:00:09.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Lock every {\c&H0000E5FF&}single{\c&H00FFFFFF&}
+Dialogue: 0,0:00:09.41,0:00:10.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}word {\c&H0000E5FF&}inside{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:10.19,0:00:10.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}head
+Dialogue: 0,0:00:11.06,0:00:11.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Now {\c&H0000E5FF&}clear{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:11.64,0:00:12.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mind {\c&H0000E5FF&}completely{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.98,0:00:13.57,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Take a {\c&H0000E5FF&}breath{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.58,0:00:14.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and count {\c&H0000E5FF&}backwards{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.56,0:00:15.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}three{\c&H00FFFFFF&} two one
+Dialogue: 0,0:00:15.99,0:00:16.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Here{\c&H00FFFFFF&} is the
+Dialogue: 0,0:00:16.38,0:00:17.20,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}creepy{\c&H00FFFFFF&} part
+Dialogue: 0,0:00:17.58,0:00:18.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Answer {\c&H0000E5FF&}honestly{\c&H00FFFFFF&} did
+Dialogue: 0,0:00:18.89,0:00:19.46,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I {\c&H0000E5FF&}ever{\c&H00FFFFFF&} say
+Dialogue: 0,0:00:19.47,0:00:20.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the word {\c&H0000E5FF&}sleep{\c&H00FFFFFF&}
+Dialogue: 0,0:00:21.08,0:00:22.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Over eighty {\c&H0000E5FF&}percent{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.03,0:00:22.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of {\c&H0000E5FF&}people{\c&H00FFFFFF&} swear
+Dialogue: 0,0:00:22.76,0:00:23.36,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}I {\c&H0000E5FF&}said{\c&H00FFFFFF&} it
+Dialogue: 0,0:00:23.75,0:00:24.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}But {\c&H0000E5FF&}rewind{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:24.51,0:00:25.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}check{\c&H00FFFFFF&} I never
+Dialogue: 0,0:00:25.42,0:00:26.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}said {\c&H0000E5FF&}sleep{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.63,0:00:27.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your brain {\c&H0000E5FF&}triggered{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.43,0:00:28.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}an {\c&H0000E5FF&}instant{\c&H00FFFFFF&} false
+Dialogue: 0,0:00:28.27,0:00:30.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}memory {\c&H0000E5FF&}automatically{\c&H00FFFFFF&} hallucinating
+Dialogue: 0,0:00:30.53,0:00:31.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the {\c&H0000E5FF&}missing{\c&H00FFFFFF&} word
+Dialogue: 0,0:00:31.27,0:00:32.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}because your {\c&H0000E5FF&}synapses{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.33,0:00:33.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}connected{\c&H00FFFFFF&} them
+Dialogue: 0,0:00:33.62,0:00:34.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.80,0:00:35.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}mind{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:35.85,0:00:36.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} if you
+Dialogue: 0,0:00:36.46,0:00:37.19,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}got {\c&H0000E5FF&}trapped{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.56,0:00:38.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your memory {\c&H0000E5FF&}glitched{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.73,0:00:39.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which {\c&H0000E5FF&}forces{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:39.51,0:00:39.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to
