@@ -1,0 +1,164 @@
+{
+  "title": "The Paralyzed Ring Finger Glitch",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Your ring finger is actually paralyzed."
+      },
+      "on_screen": {
+        "en": "RING FINGER PARALYZED"
+      },
+      "visual": {
+        "description": "A close-up of a man's hand hovering over a dark surface, looking mysterious.",
+        "search_terms": [
+          "man hand close up",
+          "hand anatomy",
+          "mysterious lighting"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Challenge",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Place your hand flat on a desk and follow my instructions carefully."
+      },
+      "on_screen": {
+        "en": "HAND ON TABLE"
+      },
+      "visual": {
+        "description": "A man's hand being placed firmly onto a wooden office desk.",
+        "search_terms": [
+          "hand on desk",
+          "wooden table surface",
+          "palm flat"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Fold your middle finger under so the middle knuckle is touching the surface."
+      },
+      "on_screen": {
+        "en": "TUCK MIDDLE FINGER"
+      },
+      "visual": {
+        "description": "Macro shot of a finger bending at the knuckle to press against a surface.",
+        "search_terms": [
+          "finger knuckle bend",
+          "hand movement close",
+          "tucking finger"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "But here is the creepy part. Keeping that middle finger tucked is a trap."
+      },
+      "on_screen": {
+        "en": "THE BODY GLITCH"
+      },
+      "visual": {
+        "description": "Digital glitch effects over a blurred background of a laboratory or dark room.",
+        "search_terms": [
+          "digital glitch overlay",
+          "vhs static effect",
+          "abstract distortion"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Glitch",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Now, lift your thumb. Easy. Your index? Easy. Your pinky? Piece of cake."
+      },
+      "on_screen": {
+        "en": "LIFT THE OTHERS"
+      },
+      "visual": {
+        "description": "Quick cuts of a man's thumb and index finger lifting successfully off a table.",
+        "search_terms": [
+          "lifting fingers",
+          "hand dexterity",
+          "moving fingers"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Now, try to lift your ring finger. You literally cannot move it an inch."
+      },
+      "on_screen": {
+        "en": "IT IS TOTALLY STUCK"
+      },
+      "visual": {
+        "description": "A man straining to lift his ring finger while the others stay down, showing effort.",
+        "search_terms": [
+          "strained hand",
+          "muscle tension",
+          "hand struggle"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Your tendons are physically tethered together, making independent movement impossible in this specific position."
+      },
+      "on_screen": {
+        "en": "TETHERED TENDONS"
+      },
+      "visual": {
+        "description": "An abstract visual of two ropes or cables being pulled tight together.",
+        "search_terms": [
+          "tight cables pulling",
+          "tension ropes",
+          "industrial wire strain"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "The Science",
+      "id": "scene_07"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow’s brain hack and comment STUCK if you failed because"
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A man's thumb clicking a smartphone screen rapidly.",
+        "search_terms": [
+          "clicking phone screen",
+          "typing on mobile",
+          "hand using app"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_08"
+    }
+  ],
+  "idea_id": "paralyzed-tendon-glitch",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 35.6
+  }
+}
