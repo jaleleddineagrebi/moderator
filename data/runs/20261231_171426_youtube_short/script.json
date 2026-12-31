@@ -1,0 +1,138 @@
+{
+  "title": "Why Every Store Turns The Screen Around",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Stop tapping that green tip button."
+      },
+      "on_screen": {
+        "en": "DON'T TAP IT"
+      },
+      "visual": {
+        "description": "Extreme close-up of a customer's index finger hovering hesitatingly over a digital touchscreen checkout terminal.",
+        "search_terms": [
+          "finger pressing screen",
+          "pos terminal payment",
+          "credit card reader touch"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "The moment a cashier spins that screen, your brain gets hijacked by anchor bias."
+      },
+      "on_screen": {
+        "en": "THE ANCHOR TRAP"
+      },
+      "visual": {
+        "description": "A male cashier's hands smoothly swiveling an electronic tablet across a clean wooden checkout counter toward the viewer.",
+        "search_terms": [
+          "tablet swivel counter",
+          "cashier point of sale",
+          "checkout counter hands"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Seeing twenty-five percent first tricks your subconscious into thinking fifteen percent is a bargain."
+      },
+      "on_screen": {
+        "en": "FAKE BARGAIN"
+      },
+      "visual": {
+        "description": "A massive iron ship anchor crashing into deep ocean water in slow motion with dramatic sea spray.",
+        "search_terms": [
+          "ship anchor dropping",
+          "heavy metal chain",
+          "ocean splash slow"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Wait, the psychological manipulation gets even darker."
+      },
+      "on_screen": {
+        "en": "IT GETS DARKER"
+      },
+      "visual": {
+        "description": "Macro close-up of a man's eye with dilated pupil shifting nervously under moody cinematic lighting.",
+        "search_terms": [
+          "male eye close up",
+          "pupil dilation macro",
+          "nervous eye glance"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "The cashier staring triggers the spotlight effect, sparking instant panic that you're being judged."
+      },
+      "on_screen": {
+        "en": "SPOTLIGHT EFFECT"
+      },
+      "visual": {
+        "description": "A blinding theatrical spotlight suddenly turning on and illuminating an empty wooden stage floor in darkness.",
+        "search_terms": [
+          "stage spotlight beam",
+          "bright searchlight moving",
+          "dark theater lighting"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Software engineers intentionally bury the 'No Tip' option in tiny gray font to weaponize social shame."
+      },
+      "on_screen": {
+        "en": "WEAPONIZED GUILT"
+      },
+      "visual": {
+        "description": "Macro tracking shot across an intricate glowing microchip board with flashing cybernetic data traces.",
+        "search_terms": [
+          "circuit board glowing",
+          "digital code microchip",
+          "cyber electronic components"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe to outsmart modern retail psychology, and comment the most absurd place you were asked to tip, which is why you must..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A man walking away alone into an urban street with neon shop signs glowing against the dark pavement.",
+        "search_terms": [
+          "man walking city night",
+          "neon street pedestrian",
+          "urban night sidewalk"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "ipad-tip-screen-trap",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 33.8
+  }
+}
