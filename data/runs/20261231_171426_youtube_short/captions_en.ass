@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.37,Headline,,0,0,0,,{\fad(150,150)}DON'T TAP IT
+Dialogue: 1,0:00:02.47,0:00:07.19,Headline,,0,0,0,,{\fad(150,150)}THE ANCHOR TRAP
+Dialogue: 1,0:00:07.29,0:00:12.68,Headline,,0,0,0,,{\fad(150,150)}FAKE BARGAIN
+Dialogue: 1,0:00:12.78,0:00:16.34,Headline,,0,0,0,,{\fad(150,150)}IT GETS DARKER
+Dialogue: 1,0:00:16.44,0:00:22.07,Headline,,0,0,0,,{\fad(150,150)}SPOTLIGHT EFFECT
+Dialogue: 1,0:00:22.17,0:00:28.14,Headline,,0,0,0,,{\fad(150,150)}WEAPONIZED GUILT
+Dialogue: 1,0:00:28.24,0:00:35.89,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.05,0:00:01.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Stop {\c&H0000E5FF&}tapping{\c&H00FFFFFF&} that
+Dialogue: 0,0:00:01.04,0:00:01.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}green tip {\c&H0000E5FF&}button{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.51,0:00:03.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}The {\c&H0000E5FF&}moment{\c&H00FFFFFF&} a
+Dialogue: 0,0:00:03.01,0:00:04.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}cashier{\c&H00FFFFFF&} spins that
+Dialogue: 0,0:00:04.01,0:00:05.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}screen{\c&H00FFFFFF&} your brain
+Dialogue: 0,0:00:05.02,0:00:05.97,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}gets {\c&H0000E5FF&}hijacked{\c&H00FFFFFF&} by
+Dialogue: 0,0:00:05.98,0:00:06.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}anchor{\c&H00FFFFFF&} bias
+Dialogue: 0,0:00:07.31,0:00:08.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Seeing {\c&H0000E5FF&}twenty-five{\c&H00FFFFFF&} percent
+Dialogue: 0,0:00:08.57,0:00:09.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}first {\c&H0000E5FF&}tricks{\c&H00FFFFFF&} your
+Dialogue: 0,0:00:09.42,0:00:10.75,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}subconscious{\c&H00FFFFFF&} into thinking
+Dialogue: 0,0:00:10.76,0:00:11.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}fifteen{\c&H00FFFFFF&} percent is
+Dialogue: 0,0:00:11.71,0:00:12.29,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}a {\c&H0000E5FF&}bargain{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.82,0:00:14.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait the {\c&H0000E5FF&}psychological{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.15,0:00:15.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}manipulation{\c&H00FFFFFF&} gets even
+Dialogue: 0,0:00:15.41,0:00:15.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}darker
+Dialogue: 0,0:00:16.46,0:00:17.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}The {\c&H0000E5FF&}cashier{\c&H00FFFFFF&} staring
+Dialogue: 0,0:00:17.39,0:00:18.44,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}triggers the {\c&H0000E5FF&}spotlight{\c&H00FFFFFF&}
+Dialogue: 0,0:00:18.46,0:00:18.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}effect
+Dialogue: 0,0:00:19.34,0:00:20.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}sparking{\c&H00FFFFFF&} instant panic
+Dialogue: 0,0:00:20.64,0:00:21.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}that {\c&H0000E5FF&}you're{\c&H00FFFFFF&} being
+Dialogue: 0,0:00:21.17,0:00:21.68,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}judged
+Dialogue: 0,0:00:22.20,0:00:23.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Software engineers {\c&H0000E5FF&}intentionally{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.87,0:00:24.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}bury{\c&H00FFFFFF&} the No
+Dialogue: 0,0:00:24.62,0:00:25.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Tip {\c&H0000E5FF&}option{\c&H00FFFFFF&} in
+Dialogue: 0,0:00:25.52,0:00:26.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}tiny{\c&H00FFFFFF&} gray font
+Dialogue: 0,0:00:26.48,0:00:27.35,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}weaponize{\c&H00FFFFFF&} social
+Dialogue: 0,0:00:27.36,0:00:27.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}shame
+Dialogue: 0,0:00:28.27,0:00:29.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} to outsmart
+Dialogue: 0,0:00:29.51,0:00:30.91,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}modern retail {\c&H0000E5FF&}psychology{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.20,0:00:31.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}and {\c&H0000E5FF&}comment{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:31.95,0:00:32.87,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}most {\c&H0000E5FF&}absurd{\c&H00FFFFFF&} place
+Dialogue: 0,0:00:32.88,0:00:33.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you were {\c&H0000E5FF&}asked{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.42,0:00:34.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to tip {\c&H0000E5FF&}which{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.04,0:00:34.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is why you
+Dialogue: 0,0:00:34.52,0:00:34.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}must
