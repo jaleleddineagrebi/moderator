@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:01.91,Headline,,0,0,0,,{\fad(150,150)}YOU FELL FOR IT
+Dialogue: 1,0:00:02.01,0:00:08.82,Headline,,0,0,0,,{\fad(150,150)}PICK YOUR PLAN
+Dialogue: 1,0:00:08.92,0:00:14.45,Headline,,0,0,0,,{\fad(150,150)}THE OBVIOUS CHOICE
+Dialogue: 1,0:00:14.55,0:00:18.05,Headline,,0,0,0,,{\fad(150,150)}THE HIDDEN TRAP
+Dialogue: 1,0:00:18.15,0:00:25.74,Headline,,0,0,0,,{\fad(150,150)}THE DECOY EFFECT
+Dialogue: 1,0:00:25.84,0:00:32.94,Headline,,0,0,0,,{\fad(150,150)}PUPPET MASTER PRICING
+Dialogue: 1,0:00:33.04,0:00:39.54,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.07,0:00:00.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}always{\c&H00FFFFFF&} fall
+Dialogue: 0,0:00:00.86,0:00:01.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}for this
+Dialogue: 0,0:00:02.04,0:00:02.76,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Quick{\c&H00FFFFFF&} test
+Dialogue: 0,0:00:03.14,0:00:04.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Digital{\c&H00FFFFFF&} is five
+Dialogue: 0,0:00:04.26,0:00:04.79,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}dollars
+Dialogue: 0,0:00:05.15,0:00:06.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Print{\c&H00FFFFFF&} is ten
+Dialogue: 0,0:00:06.34,0:00:07.62,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Both {\c&H0000E5FF&}combined{\c&H00FFFFFF&} are
+Dialogue: 0,0:00:07.63,0:00:08.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}ten {\c&H0000E5FF&}dollars{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.95,0:00:09.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}choose{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:09.62,0:00:11.03,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}bundle {\c&H0000E5FF&}immediately{\c&H00FFFFFF&} Getting
+Dialogue: 0,0:00:11.04,0:00:11.51,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}both{\c&H00FFFFFF&} for the
+Dialogue: 0,0:00:11.51,0:00:12.39,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}price{\c&H00FFFFFF&} of one
+Dialogue: 0,0:00:12.41,0:00:13.11,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}feels{\c&H00FFFFFF&} like an
+Dialogue: 0,0:00:13.12,0:00:14.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}absolute{\c&H00FFFFFF&} steal
+Dialogue: 0,0:00:14.59,0:00:15.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:15.22,0:00:15.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}see the {\c&H0000E5FF&}dark{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.92,0:00:17.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}psychological{\c&H00FFFFFF&} trick behind
+Dialogue: 0,0:00:17.31,0:00:17.71,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this
+Dialogue: 0,0:00:18.18,0:00:19.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}That {\c&H0000E5FF&}middle{\c&H00FFFFFF&} option
+Dialogue: 0,0:00:19.06,0:00:19.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}is a {\c&H0000E5FF&}fake{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.65,0:00:20.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}decoy
+Dialogue: 0,0:00:20.49,0:00:21.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Companies{\c&H00FFFFFF&} never expect
+Dialogue: 0,0:00:21.89,0:00:22.59,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}anyone{\c&H00FFFFFF&} to buy
+Dialogue: 0,0:00:22.59,0:00:23.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}it It {\c&H0000E5FF&}exists{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.65,0:00:24.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}purely to {\c&H0000E5FF&}manipulate{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.79,0:00:25.37,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}brain{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.86,0:00:27.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Behavioral{\c&H00FFFFFF&} economists call
+Dialogue: 0,0:00:27.21,0:00:28.81,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}asymmetric{\c&H00FFFFFF&} dominance
+Dialogue: 0,0:00:29.16,0:00:29.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It {\c&H0000E5FF&}makes{\c&H00FFFFFF&} the
+Dialogue: 0,0:00:29.65,0:00:30.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}most {\c&H0000E5FF&}expensive{\c&H00FFFFFF&} option
+Dialogue: 0,0:00:30.88,0:00:32.55,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}seem completely {\c&H0000E5FF&}irresistible{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.06,0:00:34.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for daily
+Dialogue: 0,0:00:34.06,0:00:34.90,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}mind {\c&H0000E5FF&}hacks{\c&H00FFFFFF&} and
+Dialogue: 0,0:00:34.91,0:00:35.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} which tier
+Dialogue: 0,0:00:35.83,0:00:36.63,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you picked {\c&H0000E5FF&}because{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.64,0:00:38.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}corporate {\c&H0000E5FF&}psychology{\c&H00FFFFFF&} guarantees
+Dialogue: 0,0:00:38.24,0:00:38.64,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}that
