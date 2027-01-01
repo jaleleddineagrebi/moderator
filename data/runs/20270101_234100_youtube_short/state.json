@@ -69,9 +69,11 @@
   "ended_at": null,
   "revision_rounds": 0,
   "cost": {
-    "total_usd": 0.0,
+    "total_usd": 0.003961,
     "budget_usd": 1.0,
-    "by_agent": {}
+    "by_agent": {
+      "trend_researcher": 0.003961
+    }
   },
   "agents": {
     "viral_scout": {
@@ -344,10 +346,10 @@
         "scout"
       ],
       "checkpoint": "A",
-      "status": "running",
-      "progress": 25,
+      "status": "done",
+      "progress": 100,
       "started_at": "2027-01-01T23:41:01+00:00",
-      "ended_at": null,
+      "ended_at": "2027-01-01T23:42:23+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -359,7 +361,10 @@
           "en"
         ]
       },
-      "outputs": {},
+      "outputs": {
+        "ideas": "ideas.md",
+        "data": "ideas.json"
+      },
       "logs": [
         {
           "ts": "2027-01-01T23:41:01+00:00",
@@ -395,11 +400,26 @@
           "ts": "2027-01-01T23:41:31+00:00",
           "level": "warning",
           "msg": "Gemini connection timed out on default route; retrying over IPv4"
+        },
+        {
+          "ts": "2027-01-01T23:42:23+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.8-flash) answered in 82.2s (tokens in 1412, out 774, thinking 0)"
+        },
+        {
+          "ts": "2027-01-01T23:42:23+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2027-01-01T23:42:23+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve) (choice: the-decoy-subscription-trap)"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.0
+      "cost_usd": 0.003961
     },
     "script": {
       "title": "Write the script",
@@ -408,17 +428,34 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "queued",
-      "progress": 0,
-      "started_at": null,
+      "status": "running",
+      "progress": 10,
+      "started_at": "2027-01-01T23:42:23+00:00",
       "ended_at": null,
-      "attempt": 0,
+      "attempt": 1,
       "retries": 0,
       "max_retries": 2,
-      "strategy": null,
-      "inputs": {},
+      "strategy": "default",
+      "inputs": {
+        "idea": "Why Streaming Services Hide This Fake Price",
+        "languages": [
+          "en"
+        ],
+        "comment_at_selection": null
+      },
       "outputs": {},
-      "logs": [],
+      "logs": [
+        {
+          "ts": "2027-01-01T23:42:23+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'default'"
+        },
+        {
+          "ts": "2027-01-01T23:42:23+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        }
+      ],
       "errors": [],
       "feedback": [],
       "cost_usd": 0.0
@@ -543,11 +580,27 @@
       "type": "choice",
       "step": "research",
       "route_to": "research",
-      "status": "idle",
-      "options": [],
-      "choice": null,
+      "status": "approved",
+      "options": [
+        {
+          "id": "the-decoy-subscription-trap",
+          "label": "1. Why Streaming Services Hide This Fake Price",
+          "detail": "Reveals the asymmetric dominance effect (decoy pricing) used by subscription platforms and movie theaters to force you to choose the most expensive tier. Includes an instant interactive test where viewers fall for the trap before realizing how their brain was steered, prompting them to comment which plan they picked.\nHook (en): You picked the expensive option on purpose.\nWhy: Consumer mind games consistently pull 100%+ APV because viewers feel personally attacked and enlightened at the same time. Decoy pricing (the Economist experiment) is an indisputable behavioral economics classic that converts massively into comments debate."
+        },
+        {
+          "id": "why-grocery-carts-got-huge",
+          "label": "2. Why Grocery Carts Suddenly Doubled in Size",
+          "detail": "Exposes how doubling shopping cart volume tricks spatial perception and stimulates subconscious scarcity panic, forcing shoppers to spend 40% more without noticing. Prompts viewers to comment the last time they left a store with only what was on their list.\nHook (en): Stop grabbing the big shopping cart.\nWhy: Retail architecture hacks consistently achieve viral velocity on Short-form platforms because every single viewer frequents grocery stores and relates to overspending."
+        },
+        {
+          "id": "the-reverse-menu-dollar-sign-trap",
+          "label": "3. Why High-End Menus Deleted Dollar Signs",
+          "detail": "Unpacks Cornell research proving that removing currency symbols ($) drops spending anxiety and cuts the brain's literal pain response to paying. Features a visual challenge comparing two menus to show viewers how their eyes track price vs flavor differently.\nHook (en): Check the menu for dollar signs.\nWhy: Revealing the subtle visual design tactics of luxury restaurants creates an instant 'insider knowledge' feeling that viewers immediately share and verify on their next dining experience."
+        }
+      ],
+      "choice": "the-decoy-subscription-trap",
       "comment": null,
-      "decided_at": null
+      "decided_at": "2027-01-01T23:42:23+00:00"
     },
     "B": {
       "title": "Approve the script",
@@ -575,7 +628,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2027-01-01T23:41:39+00:00",
+    "exported_at": "2027-01-01T23:42:26+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/53217669198"
   }
