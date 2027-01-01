@@ -1,0 +1,138 @@
+{
+  "title": "Why Streaming Services Hide This Fake Price",
+  "scenes": [
+    {
+      "vo": {
+        "en": "You always fall for this."
+      },
+      "on_screen": {
+        "en": "YOU FELL FOR IT"
+      },
+      "visual": {
+        "description": "A male hand rapidly tapping through subscription options on a glowing smartphone in a dark room.",
+        "search_terms": [
+          "man holding smartphone",
+          "finger tapping screen",
+          "mobile app checkout"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Quick test. Digital is five dollars. Print is ten. Both combined are ten dollars."
+      },
+      "on_screen": {
+        "en": "PICK YOUR PLAN"
+      },
+      "visual": {
+        "description": "A man sitting at a dark wooden table with an open printed newspaper and a steaming cup of black coffee.",
+        "search_terms": [
+          "man reading newspaper",
+          "coffee cup table",
+          "cash on table"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "You choose the bundle immediately. Getting both for the price of one feels like an absolute steal."
+      },
+      "on_screen": {
+        "en": "THE OBVIOUS CHOICE"
+      },
+      "visual": {
+        "description": "A vintage cash register drawer sliding open rapidly with stacks of paper currency inside.",
+        "search_terms": [
+          "cash register drawer",
+          "counting paper money",
+          "hands holding banknotes"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Wait until you see the dark psychological trick behind this."
+      },
+      "on_screen": {
+        "en": "THE HIDDEN TRAP"
+      },
+      "visual": {
+        "description": "A close-up of a carved wooden chess board where a male hand decisively slides a black knight forward.",
+        "search_terms": [
+          "chess game move",
+          "hand moving chess",
+          "board game macro"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "That middle option is a fake decoy. Companies never expect anyone to buy it. It exists purely to manipulate your brain."
+      },
+      "on_screen": {
+        "en": "THE DECOY EFFECT"
+      },
+      "visual": {
+        "description": "A commercial glass popcorn kettle violently popping kernels under warm golden concession lights.",
+        "search_terms": [
+          "popcorn machine popping",
+          "movie theater lobby",
+          "cinema concession stand"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Behavioral economists call this asymmetric dominance. It makes the most expensive option seem completely irresistible."
+      },
+      "on_screen": {
+        "en": "PUPPET MASTER PRICING"
+      },
+      "visual": {
+        "description": "A man intensely analyzing lines of code and financial charts illuminated across dual computer monitors.",
+        "search_terms": [
+          "man typing laptop night",
+          "computer screen reflection",
+          "cyber dark room"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for daily mind hacks and comment which tier you picked, because corporate psychology guarantees that..."
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A dynamic time lapse of speeding highway traffic streaks glowing red and gold against twilight skyscrapers.",
+        "search_terms": [
+          "night traffic timelapse",
+          "city highway lights",
+          "blurred traffic motion"
+        ],
+        "prefer": "video"
+      },
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "the-decoy-subscription-trap",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 35.6
+  }
+}
