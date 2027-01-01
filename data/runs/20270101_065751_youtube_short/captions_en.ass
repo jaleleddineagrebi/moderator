@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,9,3,2,70,70,560,1
+Style: Headline,Noto Sans Black,84,&H0000E5FF,&H0000E5FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,6,2,8,70,70,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.05,0:00:02.82,Headline,,0,0,0,,{\fad(150,150)}YOU ARE BEING TRACKED
+Dialogue: 1,0:00:02.92,0:00:08.03,Headline,,0,0,0,,{\fad(150,150)}LOCATION HISTORY IS FAKE
+Dialogue: 1,0:00:08.13,0:00:13.83,Headline,,0,0,0,,{\fad(150,150)}THE SECRET HIDDEN TRACKER
+Dialogue: 1,0:00:13.93,0:00:16.85,Headline,,0,0,0,,{\fad(150,150)}THE CREEPY PART
+Dialogue: 1,0:00:16.95,0:00:23.25,Headline,,0,0,0,,{\fad(150,150)}YOUR TIMELINE IS SAVED
+Dialogue: 1,0:00:23.35,0:00:28.88,Headline,,0,0,0,,{\fad(150,150)}TURN IT OFF NOW
+Dialogue: 1,0:00:28.98,0:00:37.72,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 0,0:00:00.10,0:00:00.78,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}phone{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:00.79,0:00:01.94,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}silently{\c&H00FFFFFF&} tracking you
+Dialogue: 0,0:00:02.97,0:00:03.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You {\c&H0000E5FF&}turned{\c&H00FFFFFF&} off
+Dialogue: 0,0:00:03.54,0:00:04.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Location{\c&H00FFFFFF&} History and
+Dialogue: 0,0:00:04.53,0:00:05.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}thought{\c&H00FFFFFF&} you were
+Dialogue: 0,0:00:05.01,0:00:05.48,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}safe
+Dialogue: 0,0:00:06.31,0:00:06.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}You were {\c&H0000E5FF&}lied{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.90,0:00:07.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to
+Dialogue: 0,0:00:08.17,0:00:08.88,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}A {\c&H0000E5FF&}hidden{\c&H00FFFFFF&} switch
+Dialogue: 0,0:00:08.89,0:00:09.53,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}called{\c&H00FFFFFF&} Web and
+Dialogue: 0,0:00:09.54,0:00:10.70,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}App {\c&H0000E5FF&}Activity{\c&H00FFFFFF&} silently
+Dialogue: 0,0:00:10.71,0:00:11.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}logs your {\c&H0000E5FF&}exact{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.55,0:00:12.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}coordinates{\c&H00FFFFFF&} around the
+Dialogue: 0,0:00:12.53,0:00:12.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}clock
+Dialogue: 0,0:00:13.98,0:00:14.67,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Wait {\c&H0000E5FF&}until{\c&H00FFFFFF&} you
+Dialogue: 0,0:00:14.68,0:00:15.52,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}see the {\c&H0000E5FF&}creepiest{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.54,0:00:15.96,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}part
+Dialogue: 0,0:00:16.99,0:00:17.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Check your {\c&H0000E5FF&}account{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.76,0:00:18.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}right{\c&H00FFFFFF&} now
+Dialogue: 0,0:00:19.19,0:00:19.54,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}There{\c&H00FFFFFF&} is a
+Dialogue: 0,0:00:19.54,0:00:20.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}precise {\c&H0000E5FF&}timeline{\c&H00FFFFFF&} of
+Dialogue: 0,0:00:20.57,0:00:21.42,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}every {\c&H0000E5FF&}single{\c&H00FFFFFF&} street
+Dialogue: 0,0:00:21.43,0:00:22.02,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}walked{\c&H00FFFFFF&} this
+Dialogue: 0,0:00:22.03,0:00:22.43,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}year
+Dialogue: 0,0:00:23.40,0:00:24.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Pause{\c&H00FFFFFF&} Web and
+Dialogue: 0,0:00:24.06,0:00:24.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}App {\c&H0000E5FF&}Activity{\c&H00FFFFFF&} in
+Dialogue: 0,0:00:24.85,0:00:25.98,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your settings {\c&H0000E5FF&}immediately{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.99,0:00:26.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to {\c&H0000E5FF&}finally{\c&H00FFFFFF&} cut
+Dialogue: 0,0:00:26.70,0:00:28.00,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}the invisible {\c&H0000E5FF&}surveillance{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.03,0:00:30.09,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Subscribe{\c&H00FFFFFF&} for daily
+Dialogue: 0,0:00:30.10,0:00:31.16,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}digital{\c&H00FFFFFF&} secrets and
+Dialogue: 0,0:00:31.17,0:00:31.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} what year
+Dialogue: 0,0:00:32.01,0:00:33.18,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}your {\c&H0000E5FF&}history{\c&H00FFFFFF&} started
+Dialogue: 0,0:00:34.00,0:00:34.86,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}It never {\c&H0000E5FF&}deletes{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.96,0:00:35.69,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}which is {\c&H0000E5FF&}exactly{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.71,0:00:36.22,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}why
