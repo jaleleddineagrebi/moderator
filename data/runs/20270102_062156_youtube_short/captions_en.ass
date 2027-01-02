@@ -16,9 +16,9 @@ Dialogue: 1,0:00:00.05,0:00:02.27,Headline,,0,0,0,,{\fad(150,150)}PICK A CARD
 Dialogue: 1,0:00:02.37,0:00:07.16,Headline,,0,0,0,,{\fad(150,150)}DROP THE RED
 Dialogue: 1,0:00:07.26,0:00:13.32,Headline,,0,0,0,,{\fad(150,150)}LOCK IT IN
 Dialogue: 1,0:00:13.42,0:00:17.71,Headline,,0,0,0,,{\fad(150,150)}NO FREE WILL?
-Dialogue: 1,0:00:17.81,0:00:23.42,Headline,,0,0,0,,{\fad(150,150)}ACE OF SPADES
-Dialogue: 1,0:00:23.52,0:00:28.14,Headline,,0,0,0,,{\fad(150,150)}70% CHOOSE THIS
-Dialogue: 1,0:00:28.24,0:00:35.17,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
+Dialogue: 1,0:00:17.81,0:00:23.39,Headline,,0,0,0,,{\fad(150,150)}ACE OF SPADES
+Dialogue: 1,0:00:23.49,0:00:27.99,Headline,,0,0,0,,{\fad(150,150)}70% PICK THIS
+Dialogue: 1,0:00:28.09,0:00:36.81,Headline,,0,0,0,,{\fad(150,150)}SUBSCRIBE 🔔
 Dialogue: 0,0:00:00.06,0:00:00.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Picture{\c&H00FFFFFF&} any playing
 Dialogue: 0,0:00:00.96,0:00:01.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}card {\c&H0000E5FF&}right{\c&H00FFFFFF&} now
 Dialogue: 0,0:00:02.38,0:00:03.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Do not {\c&H0000E5FF&}overthink{\c&H00FFFFFF&}
@@ -37,20 +37,20 @@ Dialogue: 0,0:00:14.04,0:00:14.89,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx10
 Dialogue: 0,0:00:15.37,0:00:16.21,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}actually{\c&H00FFFFFF&} believe
 Dialogue: 0,0:00:16.22,0:00:16.84,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}you {\c&H0000E5FF&}chose{\c&H00FFFFFF&} that
 Dialogue: 0,0:00:16.85,0:00:17.32,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}freely
-Dialogue: 0,0:00:17.83,0:00:19.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Psychological{\c&H00FFFFFF&} salience just
-Dialogue: 0,0:00:19.24,0:00:20.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}hijacked your {\c&H0000E5FF&}instincts{\c&H00FFFFFF&}
-Dialogue: 0,0:00:20.77,0:00:21.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}tricking{\c&H00FFFFFF&} you into
-Dialogue: 0,0:00:21.57,0:00:22.17,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}locking{\c&H00FFFFFF&} on the
-Dialogue: 0,0:00:22.18,0:00:23.04,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Ace of {\c&H0000E5FF&}Spades{\c&H00FFFFFF&}
-Dialogue: 0,0:00:23.56,0:00:24.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Over {\c&H0000E5FF&}seventy{\c&H00FFFFFF&} percent
-Dialogue: 0,0:00:24.62,0:00:25.50,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of {\c&H0000E5FF&}people{\c&H00FFFFFF&} land
-Dialogue: 0,0:00:25.53,0:00:26.31,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}on this {\c&H0000E5FF&}exact{\c&H00FFFFFF&}
-Dialogue: 0,0:00:26.32,0:00:27.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}card under {\c&H0000E5FF&}sudden{\c&H00FFFFFF&}
-Dialogue: 0,0:00:27.24,0:00:27.74,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}pressure
-Dialogue: 0,0:00:28.27,0:00:29.45,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
-Dialogue: 0,0:00:29.46,0:00:30.40,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}mental{\c&H00FFFFFF&} test and
-Dialogue: 0,0:00:30.41,0:00:31.01,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} if I
-Dialogue: 0,0:00:31.02,0:00:31.95,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exposed{\c&H00FFFFFF&} your mind
-Dialogue: 0,0:00:31.97,0:00:33.07,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}because {\c&H0000E5FF&}cognitive{\c&H00FFFFFF&} priming
-Dialogue: 0,0:00:33.08,0:00:33.92,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}secretly{\c&H00FFFFFF&} forced you
-Dialogue: 0,0:00:33.93,0:00:34.33,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}to
+Dialogue: 0,0:00:17.84,0:00:19.25,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}Psychological{\c&H00FFFFFF&} salience just
+Dialogue: 0,0:00:19.27,0:00:20.30,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}hijacked{\c&H00FFFFFF&} your brain
+Dialogue: 0,0:00:20.61,0:00:21.38,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}tricking{\c&H00FFFFFF&} you into
+Dialogue: 0,0:00:21.39,0:00:22.14,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}locking{\c&H00FFFFFF&} onto the
+Dialogue: 0,0:00:22.15,0:00:22.99,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Ace of {\c&H0000E5FF&}Spades{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.52,0:00:24.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Over {\c&H0000E5FF&}seventy{\c&H00FFFFFF&} percent
+Dialogue: 0,0:00:24.61,0:00:25.41,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}of {\c&H0000E5FF&}people{\c&H00FFFFFF&} choose
+Dialogue: 0,0:00:25.42,0:00:26.47,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}this {\c&H0000E5FF&}exact{\c&H00FFFFFF&} card
+Dialogue: 0,0:00:26.50,0:00:27.60,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}under rapid {\c&H0000E5FF&}pressure{\c&H00FFFFFF&}
+Dialogue: 0,0:00:28.09,0:00:29.27,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Subscribe for {\c&H0000E5FF&}tomorrow's{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.29,0:00:30.56,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}brain{\c&H00FFFFFF&} test and
+Dialogue: 0,0:00:30.57,0:00:31.26,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}comment{\c&H00FFFFFF&} if I
+Dialogue: 0,0:00:31.28,0:00:32.05,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}read{\c&H00FFFFFF&} your mind
+Dialogue: 0,0:00:32.43,0:00:33.61,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}Your {\c&H0000E5FF&}subconscious{\c&H00FFFFFF&} falls
+Dialogue: 0,0:00:33.62,0:00:34.23,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}for this {\c&H0000E5FF&}every{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.24,0:00:34.93,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}time {\c&H0000E5FF&}which{\c&H00FFFFFF&} is
+Dialogue: 0,0:00:34.94,0:00:35.82,Caption,,0,0,0,,{\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H0000E5FF&}exactly{\c&H00FFFFFF&} why
