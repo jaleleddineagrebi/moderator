@@ -1,6 +1,6 @@
 {
   "voice": "en-US-BrianMultilingualNeural",
-  "duration": 34.524082,
+  "duration": 36.1561,
   "scenes": [
     {
       "scene": "scene_01",
@@ -263,256 +263,271 @@
     {
       "scene": "scene_05",
       "start": 17.76,
-      "end": 23.376,
+      "end": 23.352,
       "words": [
         {
-          "start": 17.829,
-          "end": 18.443,
+          "start": 17.841,
+          "end": 18.466,
           "text": "Psychological"
         },
         {
-          "start": 18.454,
-          "end": 18.987,
+          "start": 18.478,
+          "end": 19.01,
           "text": "salience"
         },
         {
-          "start": 18.998,
-          "end": 19.23,
+          "start": 19.022,
+          "end": 19.253,
           "text": "just"
         },
         {
-          "start": 19.242,
-          "end": 19.716,
+          "start": 19.265,
+          "end": 19.739,
           "text": "hijacked"
         },
         {
-          "start": 19.728,
-          "end": 19.832,
+          "start": 19.751,
+          "end": 19.843,
           "text": "your"
         },
         {
-          "start": 19.843,
-          "end": 20.468,
-          "text": "instincts"
+          "start": 19.855,
+          "end": 20.295,
+          "text": "brain"
         },
         {
-          "start": 20.769,
-          "end": 21.128,
+          "start": 20.607,
+          "end": 20.966,
           "text": "tricking"
         },
         {
-          "start": 21.14,
-          "end": 21.313,
+          "start": 20.978,
+          "end": 21.14,
           "text": "you"
         },
         {
-          "start": 21.325,
-          "end": 21.556,
+          "start": 21.151,
+          "end": 21.383,
           "text": "into"
         },
         {
-          "start": 21.568,
-          "end": 21.973,
+          "start": 21.394,
+          "end": 21.776,
           "text": "locking"
         },
         {
-          "start": 21.985,
-          "end": 22.1,
-          "text": "on"
+          "start": 21.788,
+          "end": 22.066,
+          "text": "onto"
         },
         {
-          "start": 22.112,
-          "end": 22.17,
+          "start": 22.077,
+          "end": 22.135,
           "text": "the"
         },
         {
-          "start": 22.181,
-          "end": 22.424,
+          "start": 22.147,
+          "end": 22.378,
           "text": "Ace"
         },
         {
-          "start": 22.436,
-          "end": 22.494,
+          "start": 22.39,
+          "end": 22.448,
           "text": "of"
         },
         {
-          "start": 22.505,
-          "end": 23.038,
+          "start": 22.459,
+          "end": 22.991,
           "text": "Spades"
         }
       ]
     },
     {
       "scene": "scene_06",
-      "start": 23.466,
-      "end": 28.098,
+      "start": 23.442,
+      "end": 27.954,
       "words": [
         {
-          "start": 23.559,
-          "end": 23.813,
+          "start": 23.523,
+          "end": 23.766,
           "text": "Over"
         },
         {
-          "start": 23.825,
-          "end": 24.207,
+          "start": 23.778,
+          "end": 24.16,
           "text": "seventy"
         },
         {
-          "start": 24.218,
-          "end": 24.612,
+          "start": 24.171,
+          "end": 24.599,
           "text": "percent"
         },
         {
-          "start": 24.623,
-          "end": 24.716,
+          "start": 24.611,
+          "end": 24.715,
           "text": "of"
         },
         {
-          "start": 24.728,
-          "end": 25.04,
+          "start": 24.727,
+          "end": 24.981,
           "text": "people"
         },
         {
-          "start": 25.052,
-          "end": 25.503,
-          "text": "land"
+          "start": 24.993,
+          "end": 25.41,
+          "text": "choose"
         },
         {
-          "start": 25.526,
-          "end": 25.677,
-          "text": "on"
-        },
-        {
-          "start": 25.688,
-          "end": 25.85,
+          "start": 25.421,
+          "end": 25.606,
           "text": "this"
         },
         {
-          "start": 25.862,
-          "end": 26.313,
+          "start": 25.618,
+          "end": 26.069,
           "text": "exact"
         },
         {
-          "start": 26.325,
-          "end": 26.718,
+          "start": 26.081,
+          "end": 26.474,
           "text": "card"
         },
         {
-          "start": 26.741,
-          "end": 26.95,
+          "start": 26.498,
+          "end": 26.775,
           "text": "under"
         },
         {
-          "start": 26.961,
-          "end": 27.228,
-          "text": "sudden"
+          "start": 26.787,
+          "end": 27.111,
+          "text": "rapid"
         },
         {
-          "start": 27.239,
-          "end": 27.737,
+          "start": 27.123,
+          "end": 27.597,
           "text": "pressure"
         }
       ]
     },
     {
       "scene": "scene_07",
-      "start": 28.188,
-      "end": 34.524,
+      "start": 28.044,
+      "end": 36.156,
       "words": [
         {
-          "start": 28.269,
-          "end": 28.836,
+          "start": 28.093,
+          "end": 28.66,
           "text": "Subscribe"
         },
         {
-          "start": 28.848,
-          "end": 28.998,
+          "start": 28.672,
+          "end": 28.822,
           "text": "for"
         },
         {
-          "start": 29.01,
-          "end": 29.45,
+          "start": 28.834,
+          "end": 29.274,
           "text": "tomorrow's"
         },
         {
-          "start": 29.461,
-          "end": 29.75,
-          "text": "mental"
+          "start": 29.285,
+          "end": 29.551,
+          "text": "brain"
         },
         {
-          "start": 29.762,
-          "end": 30.19,
+          "start": 29.563,
+          "end": 30.014,
           "text": "test"
         },
         {
-          "start": 30.213,
-          "end": 30.399,
+          "start": 30.35,
+          "end": 30.558,
           "text": "and"
         },
         {
-          "start": 30.41,
-          "end": 30.792,
+          "start": 30.57,
+          "end": 30.998,
           "text": "comment"
         },
         {
-          "start": 30.804,
-          "end": 30.943,
+          "start": 31.01,
+          "end": 31.172,
           "text": "if"
         },
         {
-          "start": 30.954,
-          "end": 31.012,
+          "start": 31.183,
+          "end": 31.264,
           "text": "I"
         },
         {
-          "start": 31.024,
-          "end": 31.463,
-          "text": "exposed"
+          "start": 31.276,
+          "end": 31.484,
+          "text": "read"
         },
         {
-          "start": 31.475,
-          "end": 31.556,
+          "start": 31.496,
+          "end": 31.6,
           "text": "your"
         },
         {
-          "start": 31.568,
-          "end": 31.95,
+          "start": 31.612,
+          "end": 32.051,
           "text": "mind"
         },
         {
-          "start": 31.973,
-          "end": 32.227,
-          "text": "because"
+          "start": 32.431,
+          "end": 32.569,
+          "text": "Your"
         },
         {
-          "start": 32.239,
-          "end": 32.69,
-          "text": "cognitive"
+          "start": 32.581,
+          "end": 33.206,
+          "text": "subconscious"
         },
         {
-          "start": 32.702,
-          "end": 33.072,
-          "text": "priming"
+          "start": 33.218,
+          "end": 33.611,
+          "text": "falls"
         },
         {
-          "start": 33.084,
-          "end": 33.5,
-          "text": "secretly"
+          "start": 33.623,
+          "end": 33.762,
+          "text": "for"
         },
         {
-          "start": 33.512,
-          "end": 33.825,
-          "text": "forced"
+          "start": 33.773,
+          "end": 33.958,
+          "text": "this"
         },
         {
-          "start": 33.836,
-          "end": 33.917,
-          "text": "you"
+          "start": 33.982,
+          "end": 34.225,
+          "text": "every"
         },
         {
-          "start": 33.929,
-          "end": 34.183,
-          "text": "to"
+          "start": 34.236,
+          "end": 34.595,
+          "text": "time"
+        },
+        {
+          "start": 34.618,
+          "end": 34.803,
+          "text": "which"
+        },
+        {
+          "start": 34.815,
+          "end": 34.931,
+          "text": "is"
+        },
+        {
+          "start": 34.942,
+          "end": 35.428,
+          "text": "exactly"
+        },
+        {
+          "start": 35.44,
+          "end": 35.822,
+          "text": "why"
         }
       ]
     }

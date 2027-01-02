@@ -9,11 +9,11 @@
         "en": "PICK A CARD"
       },
       "visual": {
-        "description": "Male hands rapidly shuffling a vintage poker deck across a dark felt table under dramatic rim lighting.",
+        "description": "Close-up of a man's hands rapidly shuffling a vintage poker deck on a dark felt table under dramatic rim lighting.",
         "search_terms": [
           "hands shuffling cards",
           "poker deck shuffle",
-          "playing cards table"
+          "dealer shuffling deck"
         ],
         "prefer": "video"
       },
@@ -28,11 +28,11 @@
         "en": "DROP THE RED"
       },
       "visual": {
-        "description": "Red wooden chess pieces violently swept off a dark slate surface, bursting into glowing red embers.",
+        "description": "Red wooden dominoes violently toppling across dark slate and catching fire with glowing red embers.",
         "search_terms": [
-          "red flame burning",
-          "chess pieces falling",
-          "dark fire embers"
+          "red dominoes falling",
+          "fire burning embers",
+          "red flame slow motion"
         ],
         "prefer": "video"
       },
@@ -47,11 +47,11 @@
         "en": "LOCK IT IN"
       },
       "visual": {
-        "description": "Macro shot of a heavy steel padlock clicking shut with mechanical precision amidst rising smoke.",
+        "description": "Macro shot of a heavy steel padlock clicking shut with mechanical gears turning amidst rising smoke.",
         "search_terms": [
           "padlock snapping shut",
           "pocket watch gears",
-          "macro clock ticking"
+          "mechanical lock turning"
         ],
         "prefer": "video"
       },
@@ -70,7 +70,7 @@
         "search_terms": [
           "brain neural scan",
           "cyberpunk digital synapse",
-          "ai brain network"
+          "ai neural network"
         ],
         "prefer": "video"
       },
@@ -79,13 +79,13 @@
     },
     {
       "vo": {
-        "en": "Psychological salience just hijacked your instincts, tricking you into locking on the Ace of Spades."
+        "en": "Psychological salience just hijacked your brain, tricking you into locking onto the Ace of Spades."
       },
       "on_screen": {
         "en": "ACE OF SPADES"
       },
       "visual": {
-        "description": "A close-up of a man flicking a single Ace of Spades onto a glossy black table in ultra slow motion.",
+        "description": "Close-up of a man flicking a single Ace of Spades onto a glossy black table in ultra slow motion.",
         "search_terms": [
           "ace card flip",
           "magician hands card",
@@ -98,10 +98,10 @@
     },
     {
       "vo": {
-        "en": "Over seventy percent of people land on this exact card under sudden pressure."
+        "en": "Over seventy percent of people choose this exact card under rapid pressure."
       },
       "on_screen": {
-        "en": "70% CHOOSE THIS"
+        "en": "70% PICK THIS"
       },
       "visual": {
         "description": "Fast-motion overhead shot of anonymous pedestrians streaming through a dimly lit concrete subway terminal.",
@@ -117,7 +117,7 @@
     },
     {
       "vo": {
-        "en": "Subscribe for tomorrow's mental test, and comment if I exposed your mind—because cognitive priming secretly forced you to"
+        "en": "Subscribe for tomorrow's brain test, and comment if I read your mind. Your subconscious falls for this every time, which is exactly why."
       },
       "on_screen": {
         "en": "SUBSCRIBE 🔔"
@@ -140,6 +140,6 @@
     "en"
   ],
   "estimated_seconds": {
-    "en": 33.5
+    "en": 34.9
   }
 }
