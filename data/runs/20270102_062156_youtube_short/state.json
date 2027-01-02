@@ -69,9 +69,11 @@
   "ended_at": null,
   "revision_rounds": 0,
   "cost": {
-    "total_usd": 0.0,
+    "total_usd": 0.00473,
     "budget_usd": 1.0,
-    "by_agent": {}
+    "by_agent": {
+      "trend_researcher": 0.00473
+    }
   },
   "agents": {
     "viral_scout": {
@@ -344,10 +346,10 @@
         "scout"
       ],
       "checkpoint": "A",
-      "status": "running",
-      "progress": 25,
+      "status": "done",
+      "progress": 100,
       "started_at": "2027-01-02T06:21:56+00:00",
-      "ended_at": null,
+      "ended_at": "2027-01-02T06:26:19+00:00",
       "attempt": 1,
       "retries": 0,
       "max_retries": 2,
@@ -359,7 +361,10 @@
           "en"
         ]
       },
-      "outputs": {},
+      "outputs": {
+        "ideas": "ideas.md",
+        "data": "ideas.json"
+      },
       "logs": [
         {
           "ts": "2027-01-02T06:21:56+00:00",
@@ -400,11 +405,26 @@
           "ts": "2027-01-02T06:22:30+00:00",
           "level": "warning",
           "msg": "Gemini connection timed out on default route; retrying over IPv4"
+        },
+        {
+          "ts": "2027-01-02T06:26:19+00:00",
+          "level": "info",
+          "msg": "Gemini (gemini-3.8-flash) answered in 262.5s (tokens in 1416, out 978, thinking 0)"
+        },
+        {
+          "ts": "2027-01-02T06:26:19+00:00",
+          "level": "info",
+          "msg": "Finished, waiting for your approval"
+        },
+        {
+          "ts": "2027-01-02T06:26:19+00:00",
+          "level": "info",
+          "msg": "Approved by schedule (auto-approve) (choice: interactive-card-mentalism-trap)"
         }
       ],
       "errors": [],
       "feedback": [],
-      "cost_usd": 0.0
+      "cost_usd": 0.00473
     },
     "script": {
       "title": "Write the script",
@@ -413,17 +433,34 @@
         "research"
       ],
       "checkpoint": "B",
-      "status": "queued",
-      "progress": 0,
-      "started_at": null,
+      "status": "running",
+      "progress": 10,
+      "started_at": "2027-01-02T06:26:19+00:00",
       "ended_at": null,
-      "attempt": 0,
+      "attempt": 1,
       "retries": 0,
       "max_retries": 2,
-      "strategy": null,
-      "inputs": {},
+      "strategy": "default",
+      "inputs": {
+        "idea": "Think Of A Playing Card Right Now",
+        "languages": [
+          "en"
+        ],
+        "comment_at_selection": null
+      },
       "outputs": {},
-      "logs": [],
+      "logs": [
+        {
+          "ts": "2027-01-02T06:26:19+00:00",
+          "level": "info",
+          "msg": "Attempt 1/3, strategy 'default'"
+        },
+        {
+          "ts": "2027-01-02T06:26:19+00:00",
+          "level": "info",
+          "msg": "Asking Gemini (gemini-3.8-flash, high complexity, thinking high)"
+        }
+      ],
       "errors": [],
       "feedback": [],
       "cost_usd": 0.0
@@ -548,11 +585,27 @@
       "type": "choice",
       "step": "research",
       "route_to": "research",
-      "status": "idle",
-      "options": [],
-      "choice": null,
+      "status": "approved",
+      "options": [
+        {
+          "id": "interactive-card-mentalism-trap",
+          "label": "1. Think Of A Playing Card Right Now",
+          "detail": "An interactive live test forces viewers through rapid color and suit priming, predicting over 70% pick the Ace of Spades. Viewers flood the comments shouting whether it worked, driving over 115% APV with a seamless replay loop.\nHook (en): Picture any playing card right now.\nWhy: Direct cognitive priming tricks generate massive comment velocity because viewers immediately verify if their choice was predicted. Card mentalism consistently hits 85%+ VVSA due to instant participation."
+        },
+        {
+          "id": "triangular-eye-lie-detection-hack",
+          "label": "2. Watch Their Eyeline: The Micro-Lie Glitch",
+          "detail": "Exposes the high-stakes micro-behavior of triangular gaze vs cognitive load shifts during confrontation. Teaches viewers how to spot micro-discomfort instantly, prompting saves and shares from viewers who test it on friends.\nHook (en): Look at their eyebrows when they answer.\nWhy: Micro-behavior decoding around deception holds extreme curiosity value on short-form feeds, driving high re-watches and shares as viewers mentally analyze recent conversations."
+        },
+        {
+          "id": "the-rubber-hand-table-tap-glitch",
+          "label": "3. The 5-Second Brain Sync Glitch",
+          "detail": "Guides the viewer through a synchronous bilateral fingertip tapping illusion on their screen that briefly tricks sensory maps into misattributing tactile delay. Leaves viewers stunned, generating high repeat loops and immediate comment debates.\nHook (en): Tap your screen with both thumbs.\nWhy: Physical interaction shorts have the lowest swipe rate on YouTube Shorts because viewers must physically mirror the screen prompts, guaranteeing full completion rates above 100%."
+        }
+      ],
+      "choice": "interactive-card-mentalism-trap",
       "comment": null,
-      "decided_at": null
+      "decided_at": "2027-01-02T06:26:19+00:00"
     },
     "B": {
       "title": "Approve the script",
@@ -580,7 +633,7 @@
   "notifications": [],
   "pages_meta": {
     "repo": "jaleleddineagrebi/moderator",
-    "exported_at": "2027-01-02T06:22:33+00:00",
+    "exported_at": "2027-01-02T06:26:21+00:00",
     "uploads": [],
     "gh_run_url": "https://github.com/jaleleddineagrebi/moderator/actions/runs/53259523871"
   }
