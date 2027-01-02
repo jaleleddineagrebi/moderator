@@ -1,0 +1,145 @@
+{
+  "title": "Think Of A Playing Card Right Now",
+  "scenes": [
+    {
+      "vo": {
+        "en": "Picture any playing card right now."
+      },
+      "on_screen": {
+        "en": "PICK A CARD"
+      },
+      "visual": {
+        "description": "Male hands rapidly shuffling a vintage poker deck across a dark felt table under dramatic rim lighting.",
+        "search_terms": [
+          "hands shuffling cards",
+          "poker deck shuffle",
+          "playing cards table"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_01"
+    },
+    {
+      "vo": {
+        "en": "Do not overthink it. Toss out all red cards and focus only on black."
+      },
+      "on_screen": {
+        "en": "DROP THE RED"
+      },
+      "visual": {
+        "description": "Red wooden chess pieces violently swept off a dark slate surface, bursting into glowing red embers.",
+        "search_terms": [
+          "red flame burning",
+          "chess pieces falling",
+          "dark fire embers"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_02"
+    },
+    {
+      "vo": {
+        "en": "Make it sharp, commanding, and unforgettable. Lock that single card in your mind."
+      },
+      "on_screen": {
+        "en": "LOCK IT IN"
+      },
+      "visual": {
+        "description": "Macro shot of a heavy steel padlock clicking shut with mechanical precision amidst rising smoke.",
+        "search_terms": [
+          "padlock snapping shut",
+          "pocket watch gears",
+          "macro clock ticking"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_03"
+    },
+    {
+      "vo": {
+        "en": "Now here is the creepy part: you actually believe you chose that freely."
+      },
+      "on_screen": {
+        "en": "NO FREE WILL?"
+      },
+      "visual": {
+        "description": "Futuristic 3D volumetric human brain hologram pulsing rapidly with bright yellow synaptic firing pathways.",
+        "search_terms": [
+          "brain neural scan",
+          "cyberpunk digital synapse",
+          "ai brain network"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_04"
+    },
+    {
+      "vo": {
+        "en": "Psychological salience just hijacked your instincts, tricking you into locking on the Ace of Spades."
+      },
+      "on_screen": {
+        "en": "ACE OF SPADES"
+      },
+      "visual": {
+        "description": "A close-up of a man flicking a single Ace of Spades onto a glossy black table in ultra slow motion.",
+        "search_terms": [
+          "ace card flip",
+          "magician hands card",
+          "spade card reveal"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_05"
+    },
+    {
+      "vo": {
+        "en": "Over seventy percent of people land on this exact card under sudden pressure."
+      },
+      "on_screen": {
+        "en": "70% CHOOSE THIS"
+      },
+      "visual": {
+        "description": "Fast-motion overhead shot of anonymous pedestrians streaming through a dimly lit concrete subway terminal.",
+        "search_terms": [
+          "crowded pedestrian tunnel",
+          "subway commuters rushing",
+          "metro station timelapse"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_06"
+    },
+    {
+      "vo": {
+        "en": "Subscribe for tomorrow's mental test, and comment if I exposed your mind—because cognitive priming secretly forced you to"
+      },
+      "on_screen": {
+        "en": "SUBSCRIBE 🔔"
+      },
+      "visual": {
+        "description": "A man's index finger slamming down on a glowing mechanical push button, triggering an endless recursive neon mirror tunnel.",
+        "search_terms": [
+          "pressing glowing button",
+          "infinite neon tunnel",
+          "finger pushing button"
+        ],
+        "prefer": "video"
+      },
+      "chapter": "",
+      "id": "scene_07"
+    }
+  ],
+  "idea_id": "interactive-card-mentalism-trap",
+  "languages": [
+    "en"
+  ],
+  "estimated_seconds": {
+    "en": 33.5
+  }
+}
