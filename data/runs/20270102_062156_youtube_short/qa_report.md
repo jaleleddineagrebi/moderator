@@ -11,6 +11,6 @@
 - ✅ **visual licenses**: 7 assets: pixabay
 - ✅ **visual diversity**: all scenes use distinct footage
 - ✅ **audio licenses**: music: original work, no third-party rights; sfx: original work, no third-party rights; voice: synthetic voice; no third-party performance rights
-- ⚠️ **grammar review** [en]: Scene 07 ends mid-thought with 'which is exactly why.' Cut the incomplete clause or complete it. Suggested fix: 'Subscribe for tomorrow's brain test, and comment if I read your mind. Your subconscious falls for this every time.'
-- ❌ **people rule**: scene_01: The torso and chest of a person wearing a feminine-patterned blouse are visible behind the hands.. Replace with footage without women (a face-only close-up is the only exception). → sent to visuals
-- ❌ **people rule**: thumbnail_en: The torso of a person wearing a feminine-patterned blouse is visible.. Replace with footage without women (a face-only close-up is the only exception). → sent to packaging
+- ⚠️ **visual_fit review** [en]: The visual query 'red dominoes falling' for scene_02 does not match the card-themed narration about tossing out red playing cards. Change query to 'red playing cards being discarded' or 'red cards flying'.
+- ❌ **grammar review** [en]: The narration in scene_07 ends abruptly on an incomplete thought: '...which is exactly why.' Fix by deleting the final clause so it ends at 'every time.' → sent to script
+- ✅ **people rule**: no women beyond face close-ups in 7 scenes and 1 thumbnail(s)

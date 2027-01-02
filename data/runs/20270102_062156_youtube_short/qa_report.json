@@ -1,6 +1,6 @@
 {
   "passed": false,
-  "revision_round": 1,
+  "revision_round": 2,
   "checks": [
     {
       "check": "length",
@@ -91,27 +91,27 @@
       "severity": "blocker"
     },
     {
-      "check": "grammar review",
+      "check": "visual_fit review",
       "lang": "en",
       "ok": false,
-      "detail": "Scene 07 ends mid-thought with 'which is exactly why.' Cut the incomplete clause or complete it. Suggested fix: 'Subscribe for tomorrow's brain test, and comment if I read your mind. Your subconscious falls for this every time.'",
-      "send_to": "script",
+      "detail": "The visual query 'red dominoes falling' for scene_02 does not match the card-themed narration about tossing out red playing cards. Change query to 'red playing cards being discarded' or 'red cards flying'.",
+      "send_to": "visuals",
       "severity": "minor"
     },
     {
-      "check": "people rule",
-      "lang": null,
+      "check": "grammar review",
+      "lang": "en",
       "ok": false,
-      "detail": "scene_01: The torso and chest of a person wearing a feminine-patterned blouse are visible behind the hands.. Replace with footage without women (a face-only close-up is the only exception).",
-      "send_to": "visuals",
+      "detail": "The narration in scene_07 ends abruptly on an incomplete thought: '...which is exactly why.' Fix by deleting the final clause so it ends at 'every time.'",
+      "send_to": "script",
       "severity": "blocker"
     },
     {
       "check": "people rule",
       "lang": null,
-      "ok": false,
-      "detail": "thumbnail_en: The torso of a person wearing a feminine-patterned blouse is visible.. Replace with footage without women (a face-only close-up is the only exception).",
-      "send_to": "packaging",
+      "ok": true,
+      "detail": "no women beyond face close-ups in 7 scenes and 1 thumbnail(s)",
+      "send_to": null,
       "severity": "blocker"
     }
   ]
